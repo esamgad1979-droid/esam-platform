@@ -28,14 +28,16 @@ const foundationSeventh={quant:['الدرس ٧: الأسس والجذور وال
 const foundationEighth={quant:['الدرس ٨: الجبر والمقارنة','qudurat-quant-08','٢:١٩'],verbal:['الدرس ٨: الارتباط والاختلاف','qudurat-verbal-08','٢:١٤']};
 const foundationNinth={quant:['الدرس ٩: الحركة والعمل والوحدات','qudurat-quant-09','٢:١٦'],verbal:['الدرس ٩: مراجعة لفظية','qudurat-verbal-09','٢:٤٨']};
 const foundationTenth=['الدرس ١٠: الهندسة والقياس','qudurat-quant-10','٢:٢٢'];
+const foundationEleventh=['الدرس ١١: البيانات والإحصاء والاحتمال','qudurat-quant-11','٢:٣٢'];
+const foundationTwelfth=['الدرس ١٢: مراجعة ومهارات الاختبار','qudurat-quant-12','٢:٤٨'];
 const schoolVideo=['الدرس ٤–٥: الجبر: حل التناسبات','sa-middle1-term1-04-05','٧:١٦'];
 const schoolVideoNext=['الدرس ٤–٦: استراتيجية حل المسألة: الرسم','sa-middle1-term1-04-06','٤:١٧'];
 function videoLesson(title,slug,duration){const path=mu+'video/'+slug;return card(title,'المدة: '+duration,el('video',{class:'slessonvideo',controls:true,playsinline:true,preload:'none',poster:path+'.jpg','aria-label':title},el('source',{src:path+'.mp4',type:'video/mp4'}),A('افتح الفيديو',path+'.mp4')));}
-function foundationLinks(){return Object.entries(foundation).map(([id,[title]])=>pair(title,id==='quant'?'١٠ دروس متاحة للمشاهدة.':'٩ دروس متاحة للمشاهدة.',qRoute(id)));}
+function foundationLinks(){return Object.entries(foundation).map(([id,[title]])=>pair(title,id==='quant'?'١٢ درسًا متاحًا للمشاهدة.':'٩ دروس متاحة للمشاهدة.',qRoute(id)));}
 
 async function qLanding(){
  const section=Q.get('section'), trail=[['مكتبة التعلّم',gradeRoute()]];
- if(Object.hasOwn(foundation,section)){const [title,lesson,slug,duration]=foundation[section];frame(title,'شاهد الدروس حسب ترتيبها.',[...trail,['القدرات',qRoute()]]);row('الدروس',null,[videoLesson(lesson,slug,duration),videoLesson(...foundationNext[section]),videoLesson(...foundationThird[section]),videoLesson(...foundationFourth[section]),videoLesson(...foundationFifth[section]),videoLesson(...foundationSixth[section]),videoLesson(...foundationSeventh[section]),videoLesson(...foundationEighth[section]),videoLesson(...foundationNinth[section]),...(section==='quant'?[videoLesson(...foundationTenth)]:[])]);return;}
+ if(Object.hasOwn(foundation,section)){const [title,lesson,slug,duration]=foundation[section];frame(title,'شاهد الدروس حسب ترتيبها.',[...trail,['القدرات',qRoute()]]);row('الدروس',null,[videoLesson(lesson,slug,duration),videoLesson(...foundationNext[section]),videoLesson(...foundationThird[section]),videoLesson(...foundationFourth[section]),videoLesson(...foundationFifth[section]),videoLesson(...foundationSixth[section]),videoLesson(...foundationSeventh[section]),videoLesson(...foundationEighth[section]),videoLesson(...foundationNinth[section]),...(section==='quant'?[videoLesson(...foundationTenth),videoLesson(...foundationEleventh),videoLesson(...foundationTwelfth)]:[])]);return;}
 
  if(!Object.hasOwn(qSections,section)){
   frame('القدرات','تدريبات واختبارات القدرات العامة. النماذج المتوفرة هنا غير مرتبطة بصف أو فصل دراسي محدد.',trail);
@@ -123,10 +125,28 @@ async function gradeLanding(){
 
 const egStages={primary:['المرحلة الابتدائية',{3:'الثالث الابتدائي',4:'الرابع الابتدائي',5:'الخامس الابتدائي',6:'السادس الابتدائي'}],middle:['المرحلة الإعدادية',{1:'الأول الإعدادي',2:'الثاني الإعدادي',3:'الثالث الإعدادي'}]};
 const egRoute=(o={})=>hub({track:'egypt',...o});
+const egBookGrades={primary:{1:'الأول الابتدائي',2:'الثاني الابتدائي'},secondary:{1:'الأول الثانوي',2:'الثاني الثانوي',3:'الثالث الثانوي'}};
+const egBooksRoute=(o={})=>egRoute({section:'books',...o});
+async function egyptBooksLanding(){
+ const st=Q.get('stage'),g=Number(Q.get('grade')),names=Object.hasOwn(egBookGrades,st)?egBookGrades[st]:null;
+ const trail=[['المنهج المصري',egRoute()]];
+ if(!names||!Object.hasOwn(names,g)){
+  frame('كتب الرياضيات · المنهج المصري','كتب الطالب الرسمية لصفوف إضافية. لا تتضمن هذه الصفحات اختبارات أو فيديوهات.',trail);
+  for(const [stage,grades] of Object.entries(egBookGrades))row(stage==='primary'?'المرحلة الابتدائية':'المرحلة الثانوية',null,Object.entries(grades).map(([grade,title])=>pair(title,null,egBooksRoute({stage,grade}))));
+  return;
+ }
+ frame('كتب الرياضيات · '+names[g],'المنهج المصري · روابط رسمية لكتب الطالب فقط.',[...trail,['كتب الرياضيات',egBooksRoute()]]);
+ try{
+  const books=(await load('egypt-books-extra'))[`${st}-${g}`]??[];
+  const label=st==='secondary'&&g===3?'العام الدراسي 2026/2027 · نسخة الطالب':'الفصل الدراسي الأول · طبعة 2026/2027 · نسخة الطالب';
+  if(books.length)row('كتب الطالب',null,books.map(b=>card(b.userLabel,label,external('افتح الكتاب الرسمي',b.sourceUrl))));
+ }catch{root.append(P('تعذّر تحميل روابط الكتب. حاول مرة أخرى.','snote'));}
+}
 async function egyptLanding(){
+ if(Q.get('section')==='books')return egyptBooksLanding();
  const st=Q.get('stage'), data=Object.hasOwn(egStages,st)?egStages[st]:null,t=Number(Q.get('term')),g=Number(Q.get('grade'));
  const trail=[['المراحل والموارد',gradeRoute()],['المنهج المصري',egRoute()]];
- if(!data){frame('المنهج المصري','اختر المرحلة، ثم الفصل الدراسي، ثم الصف.',trail.slice(0,-1));row('المراحل الدراسية',null,Object.entries(egStages).map(([stage,[title]])=>pair(title,null,egRoute({stage}))));return;}
+ if(!data){frame('المنهج المصري','اختر المرحلة، ثم الفصل الدراسي، ثم الصف.',trail.slice(0,-1));row('المراحل الدراسية',null,Object.entries(egStages).map(([stage,[title]])=>pair(title,null,egRoute({stage}))));row('الكتب',null,[pair('كتب الرياضيات','كتب الطالب الرسمية لصفوف إضافية.',egBooksRoute())]);return;}
  const [stage,grades]=data;trail.push([stage,egRoute({stage:st})]);
  if(!Object.hasOwn(terms,t)){frame(stage,'المنهج المصري · اختر الفصل الدراسي.',trail.slice(0,-1));row('الفصل الدراسي',null,[1,2].map(term=>pair(terms[term],null,egRoute({stage:st,term}))));return;}
  trail.push([terms[t],egRoute({stage:st,term:t})]);
