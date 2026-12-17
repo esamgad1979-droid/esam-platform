@@ -80,11 +80,18 @@ async function mathLanding(){const country=Q.get('country')==='eg'?'eg':'sa',st=
  if([3,4,5,6,9,10].includes(g)){for(const [a,t] of [['notes','مذكرة مراجعة'],['a','النموذج الورقي الأول'],['b','النموذج الورقي الثاني']])rows.push(pair(t,'ملف الطالب (PDF).',mu+`g${g}-${a}.pdf`));}
  if(g===7)rows.push(pair('مراجعة عامة للكتاب','١٢ صفحة و١١٧ سؤالًا · نسخة الطالب.',hub({track:'review'})));
  if(g===8){rows.push(card('مراجعة الصف الثاني المتوسط','القائمة المرتبة لفيديوهات الشرح.',external('افتح قائمة يوتيوب',chapterUrl)));rows.push(card('مذكرة المراجعة الشاملة','كتاب الطالب.',external('افتح المذكرة','https://drive.google.com/file/d/1_28G5v_DbazITPmu097wLw_CxG1mDa2h/view?usp=sharing')));}
+ const books=await saBookCards(g,1);if(books.length)row('كتاب الرياضيات',null,books);
  if(rows.length) row('موارد '+names[g],null,rows);else root.append(P('لا توجد ملفات موثقة لهذا الصف في المواد المتاحة بعد.','snote'));
 }
 const terms={1:'الفصل الدراسي الأول',2:'الفصل الدراسي الثاني'};
 const gradeRoute=(o={})=>hub({track:'grades',...o});
 const noMaterials='لا توجد مواد منشورة لهذا الصف والفصل في هذا القسم بعد.';
+async function saBookCards(g,t){
+ if(g<1||g>11||!Object.hasOwn(terms,t))return [];
+ try{const books=(await load('sa-official-textbooks'))[`${g}-${t}`]??[];
+ return books.map(b=>card('كتاب الرياضيات للطالب · الجزء '+(b.part===1?'الأول':'الثاني'),(b.track?b.track+' · ':'')+'الطبعة '+ar(b.edition)+' هـ · وزارة التعليم السعودية',external('افتح الكتاب من مدرستي',b.url)));
+ }catch{return [];}
+}
 async function gradeLanding(){
  const st=Q.get('stage'),data=Object.hasOwn(stages,st)?stages[st]:null,t=Number(Q.get('term')),valid=Object.hasOwn(terms,t),g=Number(Q.get('grade'));
  const trail=[['المراحل الدراسية',gradeRoute()]];
@@ -109,6 +116,7 @@ async function gradeLanding(){
   if(g===8){videos.push(card('مراجعة الصف الثاني المتوسط','قائمة الشرح المرتبة.',external('افتح قائمة يوتيوب',chapterUrl)));const vv=(await load('library-videos')).filter(x=>x.group==='grade8'||x.group==='start');videos.push(...vv.map(x=>card(x.title,x.desc,external('شاهد على يوتيوب',x.url))));library.push(card('مذكرة المراجعة الشاملة','نسخة الطالب.',external('افتح المذكرة','https://drive.google.com/file/d/1_28G5v_DbazITPmu097wLw_CxG1mDa2h/view?usp=sharing')));}
  }
  for(const [title,items] of [['اختبارات تفاعلية',scored],['اختبارات تدريبية',practice],['فيديوهات الشرح',videos]])items.length?row(title,null,items):root.append(E('h2',null,title),P(noMaterials,'snote'));
+ const books=await saBookCards(g,t);if(books.length)row('كتاب الرياضيات',null,books);
  if(library.length)row('المذكرات وملفات الطالب',null,library);
  root.append(E('div','schips',A('اختيار صف آخر',gradeRoute({stage:st,term:t})),A('تغيير الفصل الدراسي',gradeRoute({stage:st})),A('كل المراحل والموارد الإضافية',gradeRoute())));
 }
