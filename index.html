@@ -353,6 +353,9 @@ body.home .htb .end .sp .ico circle,body.home .htb .end .sp .ico path,body.home 
 </style>
 <style id="clabelcss">.clabel{margin:0 0 10px;text-align:center;font-size:13px;font-weight:800;color:#4C6C2A;font-family:'Cairo',system-ui,-apple-system,sans-serif;line-height:1.6;letter-spacing:0}</style>
 <style id="cwacss">.cwa{margin:6px 0 0;display:flex;align-items:center;justify-content:center;gap:4px;text-align:center;font-size:15px;font-weight:600;color:#F43F5E;font-family:'Cairo',system-ui,-apple-system,sans-serif;line-height:1.6}.cwa a{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:18px;height:18px;border-radius:50%;background:#F43F5E;text-decoration:none}.cwa a svg{width:11px;height:11px;display:block}</style>
+<style>
+.hub-home{display:block}.hub-priority{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-block:12px 16px}.hub-priority a,.hub-educate a{display:grid;gap:4px;align-content:start;padding:12px 5px;text-align:center;background:#fff9ee;color:#243020;border:1px solid #bac5a4;border-radius:15px;min-width:0}.hub-priority a span,.hub-educate a span{display:grid;place-items:center;width:34px;height:34px;margin:auto;border-radius:10px;background:#4c6c2a;color:white;font-size:19px}.hub-priority a:first-child span{background:#a95b25}.hub-priority a:nth-child(2) span{background:#a92e45}.hub-priority a b,.hub-educate a b{font-weight:900}.hub-priority small,.hub-educate small{line-height:1.4;color:#4f5847}.hub-secondary{display:grid;grid-template-columns:minmax(0,1fr) minmax(110px,.55fr);gap:13px;align-items:start}.hub-subjects p{margin:4px 0 7px;color:#4f5847}.hub-subjects a{display:inline-flex;align-items:center;min-height:44px;padding:4px 9px;border-radius:10px;background:#395725;color:#fff;font-weight:800}.hub-educate a{min-height:110px;background:#e8f0d8}.hub-educate a span{width:38px;height:38px}.hub-home a:focus-visible{outline:3px solid #a4561e;outline-offset:2px}.hub-home a:hover{border-color:#56713d}
+</style>
 </head><body class="home">
 <div class="intro" id="intro" role="dialog" aria-label="البداية">
   <span class="intro-bg" aria-hidden="true"></span>
@@ -404,6 +407,19 @@ body.home .htb .end .sp .ico circle,body.home .htb .end .sp .ico path,body.home 
 
 <div class="below">
 
+  <section class="sec hub-home" id="study-hub" aria-labelledby="study-hub-title">
+    <h2 class="h2" id="study-hub-title">المراحل <em>الدراسية</em></h2>
+    <div class="hub-priority" aria-label="المراحل الدراسية">
+      <a href="study.html?track=grades&amp;stage=primary"><b>المرحلة الابتدائية</b></a>
+      <a href="study.html?track=grades&amp;stage=middle"><b>المرحلة المتوسطة</b></a>
+      <a href="study.html?track=grades&amp;stage=secondary"><b>المرحلة الثانوية</b></a>
+    </div>
+    <div class="hub-secondary">
+      <div class="hub-subjects"><h2 class="h2">مكتبة التعلّم</h2><p>الاختبارات والتدريبات وفيديوهات الشرح والموارد الإضافية.</p><a href="study.html?track=grades">افتح المكتبة</a></div>
+      <aside class="hub-educate" aria-label="ثقّف نفسك"><a href="https://www.alandals.net/Default.aspx" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▤</span><b>ثقّف نفسك</b><small>أرشيف فتاوى نور على الدرب ↗</small></a></aside>
+    </div>
+  </section>
+
   <section class="sec" id="level">
     <div class="rv" style="--i:0"><div class="sway">
       <a class="level" id="levelCard" href="lesson.html?v=69">
@@ -414,39 +430,6 @@ body.home .htb .end .sp .ico circle,body.home .htb .end .sp .ico path,body.home 
         </span>
         <span class="arw">‹</span>
       </a>
-    </div></div>
-  </section>
-
-  <section class="sec" id="stage">
-    <div class="rv" style="--i:0">
-      <h2 class="h2">اختر <em>صفك</em></h2>
-      <svg class="sq" width="150" height="14" viewBox="0 0 150 14"><path d="M4 9c18-7 34 5 52-1s34 6 52-1 26 3 38-1"/></svg>
-    </div>
-    <div class="rv" style="--i:1">
-      <div class="stages">
-        <span class="stage">الابتدائي</span>
-        <span class="stage on">الإعدادي</span>
-        <span class="stage">الثانوي</span>
-      </div>
-      <div class="grades">
-        <span class="grade">الأول</span>
-        <span class="grade on">الثاني</span>
-        <span class="grade">الثالث</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="subjects">
-    <div class="rv" style="--i:0">
-      <h2 class="h2"><em>المواد</em></h2>
-      <svg class="sq" width="110" height="14" viewBox="0 0 110 14"><path d="M4 9c14-7 26 5 40-1s26 6 40-1 18 3 22-1"/></svg>
-    </div>
-    <div class="rv" style="--i:1"><div class="sway">
-      <div class="subs">
-        <a class="scard" href="courses.html?subject=الرياضيات&v=42" style="background:#FFEFF2"><div class="bd" style="background:#F43F5E">∑</div><b>الرياضيات</b></a>
-        <a class="scard" href="courses.html?subject=القدرات&v=42" style="background:#FFF4E2"><div class="bd" style="background:#EF9636">◆</div><b>القدرات</b></a>
-        <a class="scard" href="courses.html?subject=موهبة&v=42" style="background:#EDF3E2"><div class="bd" style="background:#4C6C2A">★</div><b>موهبة</b></a>
-      </div>
     </div></div>
   </section>
 
