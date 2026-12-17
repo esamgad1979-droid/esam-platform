@@ -126,7 +126,7 @@ async function gradeLanding(){
 const egStages={primary:['المرحلة الابتدائية',{3:'الثالث الابتدائي',4:'الرابع الابتدائي',5:'الخامس الابتدائي',6:'السادس الابتدائي'}],middle:['المرحلة الإعدادية',{1:'الأول الإعدادي',2:'الثاني الإعدادي',3:'الثالث الإعدادي'}]};
 const egRoute=(o={})=>hub({track:'egypt',...o});
 const egBookGrades={primary:{1:'الأول الابتدائي',2:'الثاني الابتدائي'},secondary:{1:'الأول الثانوي',2:'الثاني الثانوي',3:'الثالث الثانوي'}};
-const verifiedEgyptPrepT1=[1,2];
+const verifiedEgyptPrepT1=[1,2,3];
 const egBooksRoute=(o={})=>egRoute({section:'books',...o});
 async function egyptBooksLanding(){
  const st=Q.get('stage'),g=Number(Q.get('grade')),names=Object.hasOwn(egBookGrades,st)?egBookGrades[st]:null;
