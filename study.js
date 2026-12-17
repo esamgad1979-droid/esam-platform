@@ -16,8 +16,33 @@ const chapterUrl='https://www.youtube.com/playlist?list=PLbRw65pY3pQ8';
 const banks={red:'الأقسام الحمراء · أرقام جديدة',shahd:'مذكرة الشهد · اختبارات أصلية',latest:'الأحدث في القدرات',verbal:'اختبارات القدرات اللفظية',maw1:'اختبارات موهبة · المستوى الأول'};
 const files={red:'red-tests',shahd:'qud-shahd',latest:'qud-latest',verbal:'qud-verbal',maw1:'maw-existing-1'};
 const tests=(bank)=>hub({track:'quiz',bank});
-async function qLanding(){frame('القدرات','اختبارات وتمارين كمية ولفظية. الدرجات للتقييم الذاتي.');row('التدريبات والاختبارات',null,[...Object.keys(banks).slice(0,4).map(k=>pair(banks[k],k==='red'?'١٠ نماذج × ٤٠ سؤالًا. أسئلة أصلية تستند إلى المهارات نفسها، وليست نصوص الملف.':null,tests(k))),pair('اختبارات المنصة السابقة','المسار القصير الموجود سابقًا.', 'exam.html')]); const v=(await load('library-videos')).filter(x=>x.group==='qudurat');if(v.length)row('شروحات القدرات',null,v.map(x=>card(x.title,x.desc,external('شاهد على يوتيوب',x.url))));}
-async function mawLanding(){frame('الموهبة','٣٠٠ سؤال أصلي، ١٠٠ لكل مستوى. التصحيح بعد محاولة كل سؤال من دون مؤقّت أو تسليم اختبار.');const x=await load('mawhiba-practice-bank');for(const [i,l] of x.levels.entries()){const label='موهبة '+ar(i+1);const entries=l.sets.map((s,j)=>pair('المجموعة '+ar(j+1),'٢٥ سؤالًا مع تصحيح فوري.',tests(`m${i+1}p${j+1}`)));if(i===0)entries.push(pair(banks.maw1,'النماذج المتاحة حاليًا.',tests('maw1')));entries.push(card('نماذج من الكتب','تُضاف بعد استلام الكتب وتجهيز الأسئلة.'));row(label,null,entries);}row('فيديوهات الموهبة',null,[...(await load('library-videos')).filter(x=>x.group==='mawhiba').map(v=>card(v.title,v.desc,external('شاهد على يوتيوب',v.url)))]);}
+const qSections={interactive:'اختبارات تفاعلية',practice:'اختبارات تدريبية',videos:'فيديوهات الشرح'};
+const qRoute=(section)=>hub(section?{track:'qudurat',section}:{track:'qudurat'});
+async function qLanding(){
+ const section=Q.get('section'), trail=[['مكتبة التعلّم',gradeRoute()]];
+ if(!Object.hasOwn(qSections,section)){
+  frame('القدرات','تدريبات واختبارات القدرات العامة. النماذج المتوفرة هنا غير مرتبطة بصف أو فصل دراسي محدد.',trail);
+  row('أقسام القدرات',null,Object.entries(qSections).map(([k,name])=>pair(name,null,qRoute(k))));return;
+ }
+ frame(qSections[section],'القدرات العامة',[...trail,['القدرات',qRoute()]]);
+ if(section==='interactive'){row('كمي',null,['red','shahd','latest'].map(k=>pair(banks[k],k==='red'?'١٠ نماذج × ٤٠ سؤالًا بأرقام جديدة. تظهر الدرجة بعد التسليم.':null,tests(k))));row('لفظي',null,[pair(banks.verbal,null,tests('verbal'))]);row('نماذج سابقة',null,[pair('اختبارات المنصة السابقة',null,'exam.html')]);return;}
+ if(section==='practice'){
+   const practiceLink=k=>pair(banks[k],'تدرّب على أسئلة هذا البنك الأصلي، وتحقّق من الإجابة بعد كل محاولة.',hub({track:'quiz',bank:k,practice:1}));
+   row('كمي',null,['shahd','latest'].map(practiceLink));row('لفظي',null,[practiceLink('verbal')]);return;
+ }
+ const clips=(await load('library-videos')).filter(x=>x.group==='qudurat');
+ row('شروحات القدرات',null,clips.map(x=>card(x.title,x.desc,external('شاهد على يوتيوب',x.url))));
+}
+const mawLevels={1:'موهبة ١',2:'موهبة ٢',3:'موهبة ٣'};
+const mawRoute=(level)=>hub(level?{track:'mawhiba',level}:{track:'mawhiba'});
+async function mawLanding(){
+ const level=Number(Q.get('level')), trail=[['مكتبة التعلّم',gradeRoute()]];
+ if(!Object.hasOwn(mawLevels,level)){frame('الموهبة','اختر المستوى. في كل مستوى ١٠٠ سؤال تدريبي أصلي متاح الآن.',trail);row('مستويات الموهبة',null,[1,2,3].map((n,i)=>pair(mawLevels[n],['المستوى الأول','المستوى الثاني','المستوى الثالث'][i],mawRoute(n))));return;}
+ frame(mawLevels[level],'تدريبات بتصحيح فوري بعد كل محاولة.',[...trail,['الموهبة',mawRoute()]]);
+ const data=(await load('mawhiba-practice-bank')).levels[level-1];const entries=data.sets.map((s,j)=>pair('المجموعة '+ar(j+1),'٢٥ سؤالًا مع تصحيح فوري.',tests(`m${level}p${j+1}`)));
+ if(level===1)entries.push(pair(banks.maw1,'النماذج المتاحة حاليًا.',tests('maw1')));entries.push(card('نماذج من الكتب','تُضاف بعد استلام الكتب وتجهيز الأسئلة.'));row('التدريبات والنماذج',null,entries);
+ if(level===3){const m=(await load('library-videos')).filter(x=>x.group==='mawhiba');if(m.length)row('فيديوهات الموهبة',null,m.map(v=>card(v.title,v.desc,external('شاهد على يوتيوب',v.url))));}
+}
 function subjects(){frame('المواد','اختر المادة أولًا، ثم المرحلة والصف والفصل الدراسي الأول.');row('المواد الدراسية',null,[pair('الرياضيات','المجلدات والمراجعات والاختبارات المتاحة.',hub({track:'math'}))]);root.append(P('لم تُنقل مواد دراسية أخرى من الملفات المتاحة. لا نعرض مجلدات غير مكتملة على أنها جاهزة.','snote'));}
 async function mathLanding(){const country=Q.get('country')==='eg'?'eg':'sa',st=Q.get('stage'),g=Number(Q.get('grade')),T=Q.get('term')==='1';const math=hub({track:'math'}),path=[['المواد',main()],['الرياضيات',math]];
  const names=country==='eg'?{1:'أول إعدادي مصري',2:'ثاني إعدادي مصري',3:'ثالث إعدادي مصري'}:gradeLabels; const avail=country==='eg'?(st==='middle'?[1,2,3]:[]):stages[st]?.[1]||[];const route=(next)=>hub({track:'math',country,...next});
@@ -101,7 +126,7 @@ async function getQuiz(k){if(files[k]){const v=await load(files[k]);return {titl
  m=k.match(/^c([38])(practice|scored)$/);if(!m)throw Error('quiz');const practice=m[2]==='practice',d=await load(`central-math-grade${m[1]}-${practice?'practice':'self-check'}`);const title=practice?'تدريب على الاختبار المركزي':'اختبار مركزي تجريبي';
  if(m[1]==='3'){const models=d[m[2]].map(f=>({id:f.id,title:f.title,items:f.items.map(y=>{const o=y.options??y.inputOptions?.map(z=>({id:z,text:z}));const k=practice?(y.correctOptionId??y.answer):y.check;return{stem:y.prompt,options:o?.map(x=>x.text),key:o?o.findIndex(x=>x.id===k):k,points:y.points,exp:y.explanation,diagram:y.diagram,vertical:y.vertical,symbol:y.type==='symbol'};})}));return{title,practice,models};}
  return{title,practice,models:d.forms.map(f=>({id:f.id,title:f.title,items:f.items.map(y=>({stem:y.stem,options:y.options,key:y.check,points:y.points,exp:y.explanation,display:y.display,size:y.size,figure:y.figure,label:y.label}))}))};}
-async function quiz(){const k=Q.get('bank')||'';const d=await getQuiz(k);if(/^(sa(10|[1-9])|eg[1-3])$/.test(k)&&Q.get('practice')==='1')d.practice=true;const context=k.startsWith('c')?hub({track:'central',grade:k[1]}):k.startsWith('m')?hub({track:'mawhiba'}):k.startsWith('eg')?egRoute({stage:'middle',grade:k[2],term:1}):k.startsWith('sa')?gradeRoute({stage:Object.keys(stages).find(st=>stages[st][1].includes(Number(k.slice(2)))),term:1,grade:Number(k.slice(2))}):hub({track:'qudurat'});const base=[['رجوع إلى المسار',context]];
+async function quiz(){const k=Q.get('bank')||'';const d=await getQuiz(k);if(/^(sa(10|[1-9])|eg[1-3]|shahd|latest|verbal)$/.test(k)&&Q.get('practice')==='1')d.practice=true;const context=k.startsWith('c')?hub({track:'central',grade:k[1]}):k.startsWith('m')?mawRoute(k==='maw1'?1:Number(k[1])):k.startsWith('eg')?egRoute({stage:'middle',grade:k[2],term:1}):k.startsWith('sa')?gradeRoute({stage:Object.keys(stages).find(st=>stages[st][1].includes(Number(k.slice(2)))),term:1,grade:Number(k.slice(2))}):qRoute(Q.get('practice')==='1'?'practice':'interactive');const base=[['رجوع إلى المسار',context]];
  function list(){frame(d.title,d.practice?'جرب إجابتك قبل عرض التصحيح. لا تُحسب درجة اختبار.':'تقييم ذاتي من غير مراقبة. تظهر الدرجة بعد التسليم. التصحيح بحسب الإجابة النهائية في متصفحك.',base);if(d.note)root.append(P(d.note,'snote'));row(d.practice?'المجموعات':'النماذج',null,d.models.map(m=>card(m.title,m.note??(ar(m.items.length)+' سؤالًا'),B(d.practice?'ابدأ التدريب':'ابدأ الاختبار',()=>run(m)))));}
  function run(model){let at=0,submitted=false,confirm=false,feedback=false;const reps=[],kinds=[];frame(model.title,d.practice?'صحّح بعد كل محاولة.':'لا تظهر الإجابات قبل التسليم.',base);const area=E('section','sqbox');root.append(B('كل النماذج',list),area);const total=model.items.length,possible=model.items.reduce((s,q)=>s+q.points,0);const marks=(i)=>same({...model.items[i],which:kinds[i]},reps[i]);const answered=(i)=>reps[i]!=null&&String(reps[i]).trim()!==''&&(!model.items[i].size||!!kinds[i]);
  function move(i){at=i;confirm=false;feedback=false;draw(true);}function choose(v){if(submitted)return;reps[at]=v;confirm=false;feedback=!!d.auto;draw(false);}function submit(){if(!confirm&&model.items.some((_,i)=>!answered(i))){confirm=true;draw(false);return;}submitted=true;move(0);}
