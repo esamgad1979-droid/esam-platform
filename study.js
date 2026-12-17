@@ -32,7 +32,9 @@ const foundationEleventh=['الدرس ١١: البيانات والإحصاء و
 const foundationTwelfth=['الدرس ١٢: مراجعة ومهارات الاختبار','qudurat-quant-12','٢:٤٨'];
 const schoolVideo=['الدرس ٤–٥: الجبر: حل التناسبات','sa-middle1-term1-04-05','٧:١٦'];
 const schoolVideoNext=['الدرس ٤–٦: استراتيجية حل المسألة: الرسم','sa-middle1-term1-04-06','٤:١٧'];
-function videoLesson(title,slug,duration){const path=mu+'video/'+slug;return card(title,'المدة: '+duration,el('video',{class:'slessonvideo',controls:true,playsinline:true,preload:'none',poster:path+'.jpg','aria-label':title},el('source',{src:path+'.mp4',type:'video/mp4'}),A('افتح الفيديو',path+'.mp4')));}
+const schoolVideoSeventh=['الدرس ٤–٧: مقياس الرسم','sa-middle1-term1-04-07','٤:١٣'];
+const schoolVideoEighth=['الدرس ٤–٨: الكسور والنسب المئوية','sa-middle1-term1-04-08','٤:٤٣'];
+function videoLesson(title,slug,duration){const path=mu+'video/'+slug,match=slug.startsWith('sa-middle1-')&&title.match(/^(الدرس )([٠-٩]+–[٠-٩]+)(:.*)$/);const heading=match?[match[1],el('bdi',{dir:'ltr',style:'display:inline-flex'},...match[2].split('–').flatMap((n,i)=>i?[el('span',{},'–'),el('span',{},n)]:[el('span',{},n)])),match[3]]:title;return card(heading,'المدة: '+duration,el('video',{class:'slessonvideo',controls:true,playsinline:true,preload:'none',poster:path+'.jpg','aria-label':title},el('source',{src:path+'.mp4',type:'video/mp4'}),A('افتح الفيديو',path+'.mp4')));}
 function foundationLinks(){return Object.entries(foundation).map(([id,[title]])=>pair(title,id==='quant'?'١٢ درسًا متاحًا للمشاهدة.':'٩ دروس متاحة للمشاهدة.',qRoute(id)));}
 
 async function qLanding(){
@@ -114,7 +116,7 @@ async function gradeLanding(){
   if(g>=3&&g<=9)practice.push(pair('النموذج المركزي السابق والروابط','نماذج تدريبية وروابط التجميع حسب الصف.',hub({track:'central',grade:g})));
   if([3,4,5,6,9,10].includes(g))for(const [a,title] of [['notes','مذكرة مراجعة'],['a','النموذج الورقي الأول'],['b','النموذج الورقي الثاني']])library.push(pair(title,'ملف الطالب (PDF).',mu+`g${g}-${a}.pdf`));
   if(g===7){scored.push(pair('اختبارات تفاعلية من المراجعة العامة','١٠ نماذج بأرقام جديدة · تظهر الدرجة والتصحيح بعد التسليم.',tests('sa7-review-t1-scored')));practice.push(pair('تدريبات من المراجعة العامة','١٠ نماذج بأسئلة مختلفة · تحقق من إجابتك بعد كل محاولة.',tests('sa7-review-t1-practice')));}
-  if(g===7){videos.push(videoLesson(...schoolVideo),videoLesson(...schoolVideoNext));library.push(pair('مراجعة عامة للكتاب','١٢ صفحة و١١٧ سؤالًا · نسخة الطالب.',hub({track:'review'})));}
+  if(g===7){videos.push(videoLesson(...schoolVideo),videoLesson(...schoolVideoNext),videoLesson(...schoolVideoSeventh),videoLesson(...schoolVideoEighth));library.push(pair('مراجعة عامة للكتاب','١٢ صفحة و١١٧ سؤالًا · نسخة الطالب.',hub({track:'review'})));}
   if(g===8){videos.push(card('مراجعة الصف الثاني المتوسط','قائمة الشرح المرتبة.',external('افتح قائمة يوتيوب',chapterUrl)));const vv=(await load('library-videos')).filter(x=>x.group==='grade8'||x.group==='start');videos.push(...vv.map(x=>card(x.title,x.desc,external('شاهد على يوتيوب',x.url))));library.push(card('مذكرة المراجعة الشاملة','نسخة الطالب.',external('افتح المذكرة','https://drive.google.com/file/d/1_28G5v_DbazITPmu097wLw_CxG1mDa2h/view?usp=sharing')));}
  }
  for(const [title,items] of [['اختبارات تفاعلية',scored],['اختبارات تدريبية',practice],['فيديوهات الشرح',videos]])items.length?row(title,null,items):root.append(E('h2',null,title),P(noMaterials,'snote'));
