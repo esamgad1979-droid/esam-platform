@@ -91,7 +91,7 @@ async function mathLanding(){const country=Q.get('country')==='eg'?'eg':'sa',st=
  if(rows.length) row('موارد '+names[g],null,rows);else root.append(P('لا توجد ملفات موثقة لهذا الصف في المواد المتاحة بعد.','snote'));
 }
 const verifiedSaudiPrimaryT1=[1,2,3,4,5,6];
-const verifiedSaudiSecondaryT1=[10,11];
+const verifiedSaudiSecondaryT1=[10,11,12];
 const terms={1:'الفصل الدراسي الأول',2:'الفصل الدراسي الثاني'};
 const gradeRoute=(o={})=>hub({track:'grades',...o});
 const noMaterials='لا توجد مواد منشورة لهذا الصف والفصل في هذا القسم بعد.';
