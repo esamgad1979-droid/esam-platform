@@ -44,7 +44,7 @@ async function qLanding(){
 }
 const mawLevels={1:'موهبة ١',2:'موهبة ٢',3:'موهبة ٣'};
 const mawRoute=(level)=>hub(level?{track:'mawhiba',level}:{track:'mawhiba'});
-const mawVideos={2:['البكرات: كيف نقرأ الرسم؟ · خيطان يحملان الحمل','mawhiba-pulleys-level-2','٢:٢٩'],3:['البكرات: كيف نقرأ الرسم؟ · تحدّي الخيوط الثلاثة','mawhiba-pulleys-level-3','٤:٢٩']};
+const mawVideos={1:['أنماط الأشكال: أين تتكرّر المجموعة؟','mawhiba-patterns-level-1','٣:٠٠'],2:['البكرات: كيف نقرأ الرسم؟ · خيطان يحملان الحمل','mawhiba-pulleys-level-2','٢:٢٩'],3:['البكرات: كيف نقرأ الرسم؟ · تحدّي الخيوط الثلاثة','mawhiba-pulleys-level-3','٤:٢٩']};
 async function mawLanding(){
  const level=Number(Q.get('level')), trail=[['مكتبة التعلّم',gradeRoute()]];
  if(!Object.hasOwn(mawLevels,level)){frame('الموهبة','اختر المستوى. في كل مستوى ١٠٠ سؤال تدريبي أصلي متاح الآن.',trail);row('مستويات الموهبة',null,[1,2,3].map((n,i)=>pair(mawLevels[n],['المستوى الأول','المستوى الثاني','المستوى الثالث'][i],mawRoute(n))));return;}
