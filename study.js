@@ -46,13 +46,14 @@ async function qLanding(){
 const mawLevels={1:'موهبة ١',2:'موهبة ٢',3:'موهبة ٣'};
 const mawRoute=(level)=>hub(level?{track:'mawhiba',level}:{track:'mawhiba'});
 const mawVideos={1:['أنماط الأشكال: أين تتكرّر المجموعة؟','mawhiba-patterns-level-1','٣:٠٠'],2:['البكرات: كيف نقرأ الرسم؟ · خيطان يحملان الحمل','mawhiba-pulleys-level-2','٢:٢٩'],3:['البكرات: كيف نقرأ الرسم؟ · تحدّي الخيوط الثلاثة','mawhiba-pulleys-level-3','٤:٢٩']};
+const mawNext={1:['الاستنتاج من النص: ماذا يفهم القارئ؟','mawhiba-inference-level-1','١:٥٢'],2:['المسار الأسرع: لماذا لا نعدّ المحطات؟','mawhiba-fastest-route-level-2','١:٥٦'],3:['الشرط اللازم: ماذا نستطيع أن نجزم؟','mawhiba-necessary-condition-level-3','١:٤٨']};
 async function mawLanding(){
  const level=Number(Q.get('level')), trail=[['مكتبة التعلّم',gradeRoute()]];
  if(!Object.hasOwn(mawLevels,level)){frame('الموهبة','اختر المستوى. في كل مستوى ١٠٠ سؤال تدريبي أصلي متاح الآن.',trail);row('مستويات الموهبة',null,[1,2,3].map((n,i)=>pair(mawLevels[n],['المستوى الأول','المستوى الثاني','المستوى الثالث'][i],mawRoute(n))));return;}
  frame(mawLevels[level],'تدريبات بتصحيح فوري بعد كل محاولة.',[...trail,['الموهبة',mawRoute()]]);
  const data=(await load('mawhiba-practice-bank')).levels[level-1];const entries=data.sets.map((s,j)=>pair('المجموعة '+ar(j+1),'٢٥ سؤالًا مع تصحيح فوري.',tests(`m${level}p${j+1}`)));
  if(level===1)entries.push(pair(banks.maw1,'النماذج المتاحة حاليًا.',tests('maw1')));entries.push(card('نماذج من الكتب','تُضاف بعد استلام الكتب وتجهيز الأسئلة.'));row('التدريبات والنماذج',null,entries);
- if(mawVideos[level])row('فيديوهات التأسيس',null,[videoLesson(...mawVideos[level])]);
+ if(mawVideos[level])row('فيديوهات التأسيس',null,[videoLesson(...mawVideos[level]),videoLesson(...mawNext[level])]);
  if(level===3){const m=(await load('library-videos')).filter(x=>x.group==='mawhiba');if(m.length)row('فيديوهات الموهبة',null,m.map(v=>card(v.title,v.desc,external('شاهد على يوتيوب',v.url))));}
 }
 function subjects(){frame('المواد','اختر المادة أولًا، ثم المرحلة والصف والفصل الدراسي الأول.');row('المواد الدراسية',null,[pair('الرياضيات','المجلدات والمراجعات والاختبارات المتاحة.',hub({track:'math'}))]);root.append(P('لم تُنقل مواد دراسية أخرى من الملفات المتاحة. لا نعرض مجلدات غير مكتملة على أنها جاهزة.','snote'));}
