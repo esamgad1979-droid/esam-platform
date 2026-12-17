@@ -18,10 +18,18 @@ const files={red:'red-tests',shahd:'qud-shahd',latest:'qud-latest',verbal:'qud-v
 const tests=(bank)=>hub({track:'quiz',bank});
 const qSections={interactive:'اختبارات تفاعلية',practice:'اختبارات تدريبية',videos:'فيديوهات الشرح'};
 const qRoute=(section)=>hub(section?{track:'qudurat',section}:{track:'qudurat'});
+const foundation={quant:['كورس التأسيس الكمي','الدرس ١: الأعداد ذات الإشارة وترتيب العمليات','qudurat-quant-01','٣:١٧'],verbal:['كورس التأسيس اللفظي','الدرس ١: معنى الكلمة من السياق','qudurat-verbal-01','٢:٣٢']};
+const schoolVideo=['الدرس ٤–٥: الجبر: حل التناسبات','sa-middle1-term1-04-05','٧:١٦'];
+function videoLesson(title,slug,duration){const path=mu+'video/'+slug;return card(title,'المدة: '+duration,el('video',{class:'slessonvideo',controls:true,playsinline:true,preload:'none',poster:path+'.jpg','aria-label':title},el('source',{src:path+'.mp4',type:'video/mp4'}),A('افتح الفيديو',path+'.mp4')));}
+function foundationLinks(){return Object.entries(foundation).map(([id,[title]])=>pair(title,'الدرس الأول متاح للمشاهدة.',qRoute(id)));}
+
 async function qLanding(){
  const section=Q.get('section'), trail=[['مكتبة التعلّم',gradeRoute()]];
+ if(Object.hasOwn(foundation,section)){const [title,lesson,slug,duration]=foundation[section];frame(title,'شاهد الدروس حسب ترتيبها. الدرس الأول متاح الآن.',[...trail,['القدرات',qRoute()]]);row('الدروس',null,[videoLesson(lesson,slug,duration)]);return;}
+
  if(!Object.hasOwn(qSections,section)){
   frame('القدرات','تدريبات واختبارات القدرات العامة. النماذج المتوفرة هنا غير مرتبطة بصف أو فصل دراسي محدد.',trail);
+  row('كورسات التأسيس',null,foundationLinks());
   row('أقسام القدرات',null,Object.entries(qSections).map(([k,name])=>pair(name,null,qRoute(k))));return;
  }
  frame(qSections[section],'القدرات العامة',[...trail,['القدرات',qRoute()]]);
@@ -30,6 +38,7 @@ async function qLanding(){
    const practiceLink=k=>pair(banks[k],'تدرّب على أسئلة هذا البنك الأصلي، وتحقّق من الإجابة بعد كل محاولة.',hub({track:'quiz',bank:k,practice:1}));
    row('كمي',null,['shahd','latest'].map(practiceLink));row('لفظي',null,[practiceLink('verbal')]);return;
  }
+ row('كورسات التأسيس',null,foundationLinks());
  const clips=(await load('library-videos')).filter(x=>x.group==='qudurat');
  row('شروحات القدرات',null,clips.map(x=>card(x.title,x.desc,external('شاهد على يوتيوب',x.url))));
 }
@@ -82,7 +91,7 @@ async function gradeLanding(){
   if([3,8].includes(g)){scored.push(pair('اختبار مركزي تجريبي','تقييم ذاتي من غير مراقبة.',tests(`c${g}scored`)));practice.push(pair('تدريب على الاختبار المركزي','تحقق من الإجابة بعد المحاولة.',tests(`c${g}practice`)));}
   if(g>=3&&g<=9)practice.push(pair('النموذج المركزي السابق والروابط','نماذج تدريبية وروابط التجميع حسب الصف.',hub({track:'central',grade:g})));
   if([3,4,5,6,9,10].includes(g))for(const [a,title] of [['notes','مذكرة مراجعة'],['a','النموذج الورقي الأول'],['b','النموذج الورقي الثاني']])library.push(pair(title,'ملف الطالب (PDF).',mu+`g${g}-${a}.pdf`));
-  if(g===7)library.push(pair('مراجعة عامة للكتاب','١٢ صفحة و١١٧ سؤالًا · نسخة الطالب.',hub({track:'review'})));
+  if(g===7){videos.push(videoLesson(...schoolVideo));library.push(pair('مراجعة عامة للكتاب','١٢ صفحة و١١٧ سؤالًا · نسخة الطالب.',hub({track:'review'})));}
   if(g===8){videos.push(card('مراجعة الصف الثاني المتوسط','قائمة الشرح المرتبة.',external('افتح قائمة يوتيوب',chapterUrl)));const vv=(await load('library-videos')).filter(x=>x.group==='grade8'||x.group==='start');videos.push(...vv.map(x=>card(x.title,x.desc,external('شاهد على يوتيوب',x.url))));library.push(card('مذكرة المراجعة الشاملة','نسخة الطالب.',external('افتح المذكرة','https://drive.google.com/file/d/1_28G5v_DbazITPmu097wLw_CxG1mDa2h/view?usp=sharing')));}
  }
  for(const [title,items] of [['اختبارات تفاعلية',scored],['اختبارات تدريبية',practice],['فيديوهات الشرح',videos]])items.length?row(title,null,items):root.append(E('h2',null,title),P(noMaterials,'snote'));
