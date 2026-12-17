@@ -19,13 +19,14 @@ const tests=(bank)=>hub({track:'quiz',bank});
 const qSections={interactive:'اختبارات تفاعلية',practice:'اختبارات تدريبية',videos:'فيديوهات الشرح'};
 const qRoute=(section)=>hub(section?{track:'qudurat',section}:{track:'qudurat'});
 const foundation={quant:['كورس التأسيس الكمي','الدرس ١: الأعداد ذات الإشارة وترتيب العمليات','qudurat-quant-01','٣:١٧'],verbal:['كورس التأسيس اللفظي','الدرس ١: معنى الكلمة من السياق','qudurat-verbal-01','٢:٣٢']};
+const foundationNext={quant:['الدرس ٢: قابلية القسمة والعوامل والمضاعفات','qudurat-quant-02','٢:٥٢'],verbal:['الدرس ٢: التناظر اللفظي: العلاقة والاتجاه','qudurat-verbal-02','٢:٣٨']};
 const schoolVideo=['الدرس ٤–٥: الجبر: حل التناسبات','sa-middle1-term1-04-05','٧:١٦'];
 function videoLesson(title,slug,duration){const path=mu+'video/'+slug;return card(title,'المدة: '+duration,el('video',{class:'slessonvideo',controls:true,playsinline:true,preload:'none',poster:path+'.jpg','aria-label':title},el('source',{src:path+'.mp4',type:'video/mp4'}),A('افتح الفيديو',path+'.mp4')));}
-function foundationLinks(){return Object.entries(foundation).map(([id,[title]])=>pair(title,'الدرس الأول متاح للمشاهدة.',qRoute(id)));}
+function foundationLinks(){return Object.entries(foundation).map(([id,[title]])=>pair(title,'الدرسان الأول والثاني متاحان للمشاهدة.',qRoute(id)));}
 
 async function qLanding(){
  const section=Q.get('section'), trail=[['مكتبة التعلّم',gradeRoute()]];
- if(Object.hasOwn(foundation,section)){const [title,lesson,slug,duration]=foundation[section];frame(title,'شاهد الدروس حسب ترتيبها. الدرس الأول متاح الآن.',[...trail,['القدرات',qRoute()]]);row('الدروس',null,[videoLesson(lesson,slug,duration)]);return;}
+ if(Object.hasOwn(foundation,section)){const [title,lesson,slug,duration]=foundation[section];frame(title,'شاهد الدروس حسب ترتيبها. الدرسان الأول والثاني متاحان الآن.',[...trail,['القدرات',qRoute()]]);row('الدروس',null,[videoLesson(lesson,slug,duration),videoLesson(...foundationNext[section])]);return;}
 
  if(!Object.hasOwn(qSections,section)){
   frame('القدرات','تدريبات واختبارات القدرات العامة. النماذج المتوفرة هنا غير مرتبطة بصف أو فصل دراسي محدد.',trail);
