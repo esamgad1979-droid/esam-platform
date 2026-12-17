@@ -24,14 +24,18 @@ const foundationThird={quant:['الدرس ٣: الكسور والأعداد ال
 const foundationFourth={quant:['الدرس ٤: النسبة والمعدل والتناسب الطردي','qudurat-quant-04','٢:٣٩'],verbal:['الدرس ٤: إكمال الجمل','qudurat-verbal-04','٢:٤٩']};
 const foundationFifth={quant:['الدرس ٥: التناسب العكسي','qudurat-quant-05','٢:٥٢'],verbal:['الدرس ٥: الخطأ السياقي','qudurat-verbal-05','٢:٣١']};
 const foundationSixth={quant:['الدرس ٦: النسبة المئوية','qudurat-quant-06','٢:٣١'],verbal:['الدرس ٦: استيعاب المقروء: الفكرة والتفاصيل','qudurat-verbal-06','٢:٢٢']};
+const foundationSeventh={quant:['الدرس ٧: الأسس والجذور والأنماط','qudurat-quant-07','٢:٢٤'],verbal:['الدرس ٧: استيعاب المقروء: الاستنتاج والإحالات','qudurat-verbal-07','٢:١٨']};
+const foundationEighth={quant:['الدرس ٨: الجبر والمقارنة','qudurat-quant-08','٢:١٩'],verbal:['الدرس ٨: الارتباط والاختلاف','qudurat-verbal-08','٢:١٤']};
+const foundationNinth={quant:['الدرس ٩: الحركة والعمل والوحدات','qudurat-quant-09','٢:١٦'],verbal:['الدرس ٩: مراجعة لفظية','qudurat-verbal-09','٢:٤٨']};
+const foundationTenth=['الدرس ١٠: الهندسة والقياس','qudurat-quant-10','٢:٢٢'];
 const schoolVideo=['الدرس ٤–٥: الجبر: حل التناسبات','sa-middle1-term1-04-05','٧:١٦'];
 const schoolVideoNext=['الدرس ٤–٦: استراتيجية حل المسألة: الرسم','sa-middle1-term1-04-06','٤:١٧'];
 function videoLesson(title,slug,duration){const path=mu+'video/'+slug;return card(title,'المدة: '+duration,el('video',{class:'slessonvideo',controls:true,playsinline:true,preload:'none',poster:path+'.jpg','aria-label':title},el('source',{src:path+'.mp4',type:'video/mp4'}),A('افتح الفيديو',path+'.mp4')));}
-function foundationLinks(){return Object.entries(foundation).map(([id,[title]])=>pair(title,'الدروس الستة الأولى متاحة للمشاهدة.',qRoute(id)));}
+function foundationLinks(){return Object.entries(foundation).map(([id,[title]])=>pair(title,id==='quant'?'١٠ دروس متاحة للمشاهدة.':'٩ دروس متاحة للمشاهدة.',qRoute(id)));}
 
 async function qLanding(){
  const section=Q.get('section'), trail=[['مكتبة التعلّم',gradeRoute()]];
- if(Object.hasOwn(foundation,section)){const [title,lesson,slug,duration]=foundation[section];frame(title,'شاهد الدروس حسب ترتيبها.',[...trail,['القدرات',qRoute()]]);row('الدروس',null,[videoLesson(lesson,slug,duration),videoLesson(...foundationNext[section]),videoLesson(...foundationThird[section]),videoLesson(...foundationFourth[section]),videoLesson(...foundationFifth[section]),videoLesson(...foundationSixth[section])]);return;}
+ if(Object.hasOwn(foundation,section)){const [title,lesson,slug,duration]=foundation[section];frame(title,'شاهد الدروس حسب ترتيبها.',[...trail,['القدرات',qRoute()]]);row('الدروس',null,[videoLesson(lesson,slug,duration),videoLesson(...foundationNext[section]),videoLesson(...foundationThird[section]),videoLesson(...foundationFourth[section]),videoLesson(...foundationFifth[section]),videoLesson(...foundationSixth[section]),videoLesson(...foundationSeventh[section]),videoLesson(...foundationEighth[section]),videoLesson(...foundationNinth[section]),...(section==='quant'?[videoLesson(...foundationTenth)]:[])]);return;}
 
  if(!Object.hasOwn(qSections,section)){
   frame('القدرات','تدريبات واختبارات القدرات العامة. النماذج المتوفرة هنا غير مرتبطة بصف أو فصل دراسي محدد.',trail);
