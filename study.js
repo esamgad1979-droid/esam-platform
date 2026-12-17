@@ -62,10 +62,11 @@ const mawVideos={1:['أنماط الأشكال: أين تتكرّر المجمو
 const mawNext={1:['الاستنتاج من النص: ماذا يفهم القارئ؟','mawhiba-inference-level-1','١:٥٢'],2:['المسار الأسرع: لماذا لا نعدّ المحطات؟','mawhiba-fastest-route-level-2','١:٥٦'],3:['الشرط اللازم: ماذا نستطيع أن نجزم؟','mawhiba-necessary-condition-level-3','١:٤٨']};
 async function mawLanding(){
  const level=Number(Q.get('level')), trail=[['مكتبة التعلّم',gradeRoute()]];
- if(!Object.hasOwn(mawLevels,level)){frame('الموهبة','اختر المستوى. في كل مستوى ١٠٠ سؤال تدريبي أصلي متاح الآن.',trail);row('مستويات الموهبة',null,[1,2,3].map((n,i)=>pair(mawLevels[n],['المستوى الأول','المستوى الثاني','المستوى الثالث'][i],mawRoute(n))));return;}
- frame(mawLevels[level],'تدريبات بتصحيح فوري بعد كل محاولة.',[...trail,['الموهبة',mawRoute()]]);
+ if(!Object.hasOwn(mawLevels,level)){frame('الموهبة','اختر المستوى لعرض التدريبات والاختبارات المتاحة.',trail);row('مستويات الموهبة',null,[1,2,3].map((n,i)=>pair(mawLevels[n],['المستوى الأول','المستوى الثاني','المستوى الثالث'][i],mawRoute(n))));return;}
+ frame(mawLevels[level],level===3?'تدريبات بتصحيح فوري واختبارات تظهر درجتها بعد التسليم.':'تدريبات بتصحيح فوري بعد كل محاولة.',[...trail,['الموهبة',mawRoute()]]);
+ if(level===3){row('النماذج الجديدة · المستوى الثالث','أول ثلاثة نماذج في كل قسم للبكرات والتروس فقط.',[pair('التدريبات','١٠ نماذج · ٥٠ سؤالًا لكل نموذج · تصحيح فوري.',tests('m3new-practice')),pair('الاختبارات التفاعلية','١٠ نماذج · ٥٠ سؤالًا لكل نموذج · الدرجة بعد التسليم.',tests('m3new-scored'))]);}
  const data=(await load('mawhiba-practice-bank')).levels[level-1];const entries=data.sets.map((s,j)=>pair('المجموعة '+ar(j+1),'٢٥ سؤالًا مع تصحيح فوري.',tests(`m${level}p${j+1}`)));
- if(level===1)entries.push(pair(banks.maw1,'النماذج المتاحة حاليًا.',tests('maw1')));entries.push(card('نماذج من الكتب','تُضاف بعد استلام الكتب وتجهيز الأسئلة.'));row('التدريبات والنماذج',null,entries);
+ if(level===1)entries.push(pair(banks.maw1,'النماذج المتاحة حاليًا.',tests('maw1')));if(level!==3)entries.push(card('نماذج من الكتب','تُضاف بعد استلام الكتب وتجهيز الأسئلة.'));row(level===3?'المجموعات السابقة':'التدريبات والنماذج',null,entries);
  if(mawVideos[level])row('فيديوهات التأسيس',null,[videoLesson(...mawVideos[level]),videoLesson(...mawNext[level])]);
  if(level===3){const m=(await load('library-videos')).filter(x=>x.group==='mawhiba');if(m.length)row('فيديوهات الموهبة',null,m.map(v=>card(v.title,v.desc,external('شاهد على يوتيوب',v.url))));}
 }
@@ -187,6 +188,7 @@ async function getQuiz(k){if(files[k]){const v=await load(files[k]);return {titl
  m=k.match(/^sa([12345])t1-(practice|scored)$/);if(m&&verifiedSaudiPrimaryT1.includes(Number(m[1]))){const v=await load(`sa-primary-${m[1]}-t1-${m[2]}`);return{title:v.title,note:v.note,practice:m[2]==='practice',models:v.models.map(classic)};}
  m=k.match(/^sa(10|[1-9])$/);if(m){const v=await load('sa-grade-'+m[1]);return{title:v.title,note:['4','5'].includes(m[1])?'٢٠ نموذجًا سابقًا · ٤٠ سؤالًا لكل نموذج.':v.note,models:v.models.map(classic)};}
  m=k.match(/^c([3-9])legacy$/);if(m){const v=(await load('central-existing')).find(x=>x.grade===Number(m[1])).track;return{title:v.title,note:v.note,models:v.models.map(classic)};}
+ m=k.match(/^m3new-(practice|scored)$/);if(m){const d=await load('mawhiba-level-3-'+m[1]);return{title:d.title,note:d.notice,practice:m[1]==='practice',auto:m[1]==='practice',models:d.sets.map(z=>({id:z.id,title:z.title,note:z.note,items:z.items.map(y=>({stem:y.prompt,options:y.choices,key:y.correctIndex,exp:y.explanation,points:1,figure:y.figure}))}))};}
  m=k.match(/^m([123])p([1-4])$/);if(m){const b=await load('mawhiba-practice-bank'),s=b.levels[m[1]-1].sets[m[2]-1];const title='موهبة · المستوى '+ar(m[1])+' · المجموعة '+ar(m[2]);return{title,practice:true,models:[{id:k,title,items:(s.questions??s.items).map(y=>({stem:y.prompt,options:y.choices??y.options,key:y.correctIndex??y.answerIndex,exp:y.explanation,points:1}))}],auto:true};}
  m=k.match(/^c([38])(practice|scored)$/);if(!m)throw Error('quiz');const practice=m[2]==='practice',d=await load(`central-math-grade${m[1]}-${practice?'practice':'self-check'}`);const title=practice?'تدريب على الاختبار المركزي':'اختبار مركزي تجريبي';
  if(m[1]==='3'){const models=d[m[2]].map(f=>({id:f.id,title:f.title,items:f.items.map(y=>{const o=y.options??y.inputOptions?.map(z=>({id:z,text:z}));const k=practice?(y.correctOptionId??y.answer):y.check;return{stem:y.prompt,options:o?.map(x=>x.text),key:o?o.findIndex(x=>x.id===k):k,points:y.points,exp:y.explanation,diagram:y.diagram,vertical:y.vertical,symbol:y.type==='symbol'};})}));return{title,practice,models};}
@@ -203,7 +205,7 @@ async function quiz(){const k=Q.get('bank')||'';const d=await getQuiz(k),western
  parts.push(E('div','sactions',B('السابق',()=>move(at-1),{disabled:at===0}),B('التالي',()=>move(at+1),{disabled:at===total-1}),checkBtn,!d.practice&&!submitted&&B(confirm?'تأكيد التسليم':'سلّم الاختبار',submit,{id:'study-submit'})),confirm&&el('p',{class:'salert',role:'alert'},'بعض الأسئلة بلا إجابة. يمكنك الرجوع إليها أو تأكيد التسليم.'));
  area.replaceChildren(...parts.filter(Boolean).map(n=>n instanceof Node?n:document.createTextNode(n)));if(focus)head.focus();}
  draw(true);}
- if(d.auto)run(d.models[0]);else list();}
+ if(d.auto&&d.models.length===1)run(d.models[0]);else list();}
 const views={grades:gradeLanding,egypt:egyptLanding,qudurat:qLanding,math:mathLanding,mawhiba:mawLanding,subjects,central,review,quiz};
 const requested=Q.get('track');
 Promise.resolve().then(Object.hasOwn(views,requested)?views[requested]:gradeLanding).catch(()=>{root.append(el('p',{class:'salert',role:'alert'},'تعذّر تحميل هذا المورد. حاول مرة أخرى أو ارجع إلى المواد.'),A('العودة إلى المواد',main()));});
