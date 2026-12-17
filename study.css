@@ -7,3 +7,5 @@
 .srtlm,.srneg,.srpow,.sratom,.srpar{display:inline-flex;direction:rtl;align-items:baseline;white-space:nowrap;max-width:100%;unicode-bidi:isolate;vertical-align:middle}
 .srtlm{gap:.2em;align-items:center}.srneg,.sratom,.srpar{gap:.06em}.srpow{gap:.02em;align-items:baseline;position:relative;padding-top:.20em}
 .srpow>sup{font-size:.72em;position:relative;top:-1.12em;line-height:1}.srpar>.srtlm{gap:.1em}
+
+.srsqrt{display:inline-flex;direction:ltr;align-items:flex-start;white-space:nowrap;unicode-bidi:isolate;vertical-align:middle;padding-top:.14em;line-height:1.1;margin-inline:.08em}.ssqrtn{border-top:1.55px solid currentColor;min-width:.55em;text-align:center;padding:.12em .10em 0 .10em;direction:ltr}.ssqrtmark{display:inline-block;position:relative;width:.57em;height:1.1em;flex:none}.ssqrtmark:before{position:absolute;content:"";height:1.1em;width:.57em;top:0;right:0;background:currentColor;transform:scaleX(-1);clip-path:polygon(100% 0,84% 0,54% 81%,45% 88%,26% 51%,6% 58%,0 70%,20% 65%,44% 100%,57% 100%,92% 8%,100% 8%)}
