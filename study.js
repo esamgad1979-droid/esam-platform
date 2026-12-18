@@ -118,9 +118,14 @@ async function gradeLanding(){
  trail.push([terms[t],gradeRoute({stage:st,term:t})]);
  if(!grades.includes(g)){frame(terms[t],stageName+' · اختر الصف.',trail.slice(0,-1));row('الصفوف',null,grades.map(grade=>pair(gradeLabels[grade],null,gradeRoute({stage:st,term:t,grade}))));return;}
  frame(gradeLabels[g],stageName+' · '+terms[t],trail);
- if(st==='middle'&&g===7&&t===1)row('الدرس ١–١: الخطوات الأربع لحل المسألة',null,[
-  pair('تدريب الدرس','تحقّق من إجابتك بعد كل محاولة، من دون درجة.',tests('sa7t1-l01-01-practice')),
-  pair('اختبار الدرس التفاعلي','تظهر الدرجة وشرح الحل بعد التسليم.',tests('sa7t1-l01-01-scored'))]);
+ if(st==='middle'&&g===7&&t===1){
+  for(const [n,title] of [['01','الخطوات الأربع لحل المسألة'],['02','القوى والأسس']]){
+   const heading=['الدرس ',el('bdi',{dir:'ltr'},'١–'+ar(Number(n))),': '+title];
+   row(heading,null,[
+    pair('تدريب الدرس','تحقّق من إجابتك بعد كل محاولة، من دون درجة.',tests(`sa7t1-l01-${n}-practice`)),
+    pair('اختبار الدرس التفاعلي','تظهر الدرجة وشرح الحل بعد التسليم.',tests(`sa7t1-l01-${n}-scored`))]);
+  }
+ }
  const scored=[],practice=[],videos=[],library=[];
  if(t===1){
   if(verifiedSaudiPrimaryT1.includes(g)){scored.push(pair('نماذج الرياضيات التفاعلية','١٠ نماذج · ٣٠ سؤالًا · تظهر الدرجة بعد التسليم.',tests(`sa${g}t1-scored`)));practice.push(pair('نماذج الرياضيات التدريبية','١٠ نماذج بأسئلة مختلفة · ٣٠ سؤالًا · تصحيح بعد كل محاولة.',tests(`sa${g}t1-practice`)));}
@@ -207,7 +212,7 @@ function tahseeli(){
   pair('اختبارات المسار العلمي المختلطة','40 سؤالًا في كل نموذج: الرياضيات، الفيزياء، الكيمياء والأحياء.',tests('tahseeli-mixed'))]);
 }
 async function getQuiz(k){
- if(/^sa7t1-l01-01-(practice|scored)$/.test(k)){
+ if(/^sa7t1-l01-0[12]-(practice|scored)$/.test(k)){
   const v=await load(k);
   return{title:v.title,note:v.note,numerals:v.numerals,practice:k.endsWith('-practice'),models:v.models.map(classic)};
  }
@@ -237,7 +242,7 @@ if(k==='m3-full'||k==='m1-full'||k==='m2-full'){const d=await load('mawhiba-leve
  m=k.match(/^c([38])(practice|scored)$/);if(!m)throw Error('quiz');const practice=m[2]==='practice',d=await load(`central-math-grade${m[1]}-${practice?'practice':'self-check'}`);const title=practice?'تدريب على الاختبار المركزي':'اختبار مركزي تجريبي';
  if(m[1]==='3'){const models=d[m[2]].map(f=>({id:f.id,title:f.title,items:f.items.map(y=>{const o=y.options??y.inputOptions?.map(z=>({id:z,text:z}));const k=practice?(y.correctOptionId??y.answer):y.check;return{stem:y.prompt,options:o?.map(x=>x.text),key:o?o.findIndex(x=>x.id===k):k,points:y.points,exp:y.explanation,diagram:y.diagram,vertical:y.vertical,symbol:y.type==='symbol'};})}));return{title,practice,models};}
  return{title,practice,models:d.forms.map(f=>({id:f.id,title:f.title,items:f.items.map(y=>({stem:y.stem,options:y.options,key:y.check,points:y.points,exp:y.explanation,display:y.display,size:y.size,figure:y.figure,label:y.label}))}))};}
-async function quiz(){const k=Q.get('bank')||'';const d=await getQuiz(k),western=d.numerals==='western',quizNum=western?String:ar;if(/^(sa(10|[1-9])|eg[1-3]|shahd|latest|verbal)$/.test(k)&&Q.get('practice')==='1')d.practice=true;const context=k.startsWith('tahseeli-')?hub({track:'tahseeli'}):/^sa(?:[123456]t1-|[4635]-wizari-t1$)/.test(k)?gradeRoute({stage:'primary',term:1,grade:Number(k[2])}):/^sa[89](t1-|-wizari-t1$)/.test(k)?gradeRoute({stage:'middle',term:1,grade:Number(k[2])}):/^sa1[012]t1-/.test(k)?gradeRoute({stage:'secondary',term:1,grade:Number(k.slice(2,4))}):/^(sa7-review-t1-|sa7t1-l01-01-)/.test(k)?gradeRoute({stage:'middle',term:1,grade:7}):k.startsWith('c')?hub({track:'central',grade:k[1]}):k.startsWith('m')?mawRoute(k==='maw1'?1:Number(k[1])):/^egp[3456]t1-/.test(k)?egRoute({stage:'primary',grade:Number(k[3]),term:1}):k.startsWith('eg')?egRoute({stage:'middle',grade:k.startsWith('egm')?k[3]:k[2],term:1}):k.startsWith('sa')?gradeRoute({stage:Object.keys(stages).find(st=>stages[st][1].includes(Number(k.slice(2)))),term:1,grade:Number(k.slice(2))}):qRoute(Q.get('practice')==='1'?'practice':'interactive');const base=[['رجوع إلى المسار',context]];
+async function quiz(){const k=Q.get('bank')||'';const d=await getQuiz(k),western=d.numerals==='western',quizNum=western?String:ar;if(/^(sa(10|[1-9])|eg[1-3]|shahd|latest|verbal)$/.test(k)&&Q.get('practice')==='1')d.practice=true;const context=k.startsWith('tahseeli-')?hub({track:'tahseeli'}):/^sa(?:[123456]t1-|[4635]-wizari-t1$)/.test(k)?gradeRoute({stage:'primary',term:1,grade:Number(k[2])}):/^sa[89](t1-|-wizari-t1$)/.test(k)?gradeRoute({stage:'middle',term:1,grade:Number(k[2])}):/^sa1[012]t1-/.test(k)?gradeRoute({stage:'secondary',term:1,grade:Number(k.slice(2,4))}):/^(sa7-review-t1-|sa7t1-l01-0[12]-)/.test(k)?gradeRoute({stage:'middle',term:1,grade:7}):k.startsWith('c')?hub({track:'central',grade:k[1]}):k.startsWith('m')?mawRoute(k==='maw1'?1:Number(k[1])):/^egp[3456]t1-/.test(k)?egRoute({stage:'primary',grade:Number(k[3]),term:1}):k.startsWith('eg')?egRoute({stage:'middle',grade:k.startsWith('egm')?k[3]:k[2],term:1}):k.startsWith('sa')?gradeRoute({stage:Object.keys(stages).find(st=>stages[st][1].includes(Number(k.slice(2)))),term:1,grade:Number(k.slice(2))}):qRoute(Q.get('practice')==='1'?'practice':'interactive');const base=[['رجوع إلى المسار',context]];
  function list(){frame(d.title,d.practice?'جرب إجابتك قبل عرض التصحيح. لا تُحسب درجة اختبار.':'تقييم ذاتي من غير مراقبة. تظهر الدرجة بعد التسليم. التصحيح بحسب الإجابة النهائية في متصفحك.',base);if(d.note)root.append(P(d.note,'snote'));if(d.duration)root.append(P('يبدأ المؤقت عند فتح النموذج. التنقل بين المجالات مسموح. تُسلّم الإجابات عند انتهاء الوقت؛ إعادة تحميل الصفحة تبدأ محاولة جديدة.','snote'));row(d.practice?'المجموعات':'النماذج',null,d.models.map(m=>card(m.title,m.note??(quizNum(m.items.length)+' سؤالًا'),B(d.practice?'ابدأ التدريب':'ابدأ الاختبار',()=>run(m)))));}
  function run(model){let at=0,submitted=false,confirm=false,feedback=false,timedOut=false,timerId=null;const deadline=d.duration?Date.now()+d.duration*60000:0;const reps=[],kinds=[];frame(model.title,d.blocks?'نموذج تدريبي · لا تظهر الإجابات قبل التسليم.':d.instant?'تظهر الإجابة والشرح بمجرد اختيارك.':d.practice?'صحّح بعد كل محاولة.':'لا تظهر الإجابات قبل التسليم.',base);const area=E('section','sqbox'),timer=deadline&&el('p',{id:'maw-clock',class:'snote',role:'timer','aria-live':'off',style:'position:sticky;top:0;z-index:2;background:#f9f3e1;border:1px solid #b0a78b;border-radius:.5rem;margin:.55rem 0;padding:.55rem .75rem;color:#26341e;font-weight:700' },'الوقت المتبقي: ',el('bdi',{dir:'ltr'}));root.append(B('كل النماذج',()=>{if(deadline&&!submitted&&!window.confirm('هل تريد الخروج؟ لن تُحفظ هذه المحاولة.'))return;clearInterval(timerId);list();}),timer||'',area);
  const expire=()=>{if(deadline&&!submitted&&Date.now()>=deadline){timedOut=true;submitted=true;clearInterval(timerId);timer.hidden=true;move(0);return true;}return false;};
