@@ -16,3 +16,5 @@
 .stahmath .sradicand,.stahwide .sradicand{display:inline-block;line-height:1;padding-top:.04em}
 
 .sen-title,.senglish .sqtitle,.senglish .sopts button,.senglish .sen-expl{text-align:left}.sen-title{display:block}.senglish .sopts button{direction:ltr}
+
+.sfolders{margin-block:1rem 1.5rem}.sfolders .scell{display:flex;flex-direction:column;align-items:flex-start;gap:.2rem}.sfolders .scell p{flex:1}.sfolders h3{font-size:1.1rem}.sfolders .sbtn{margin-top:.3rem}
