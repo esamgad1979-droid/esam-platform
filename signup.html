@@ -326,6 +326,20 @@
   .fld .box:focus-within{border-color:var(--olive);background:#fff}
   .fld .box.err{border-color:var(--orange);box-shadow:0 0 0 3px rgba(239,150,54,.16)}
   .su-country{width:100%;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--cream2);color:var(--ink);padding:0 12px;font:inherit}
+  .su-picker{position:relative}
+  .su-picker [hidden]{display:none!important}
+  .su-flag-toggle,.su-flag-menu button{min-height:44px;display:flex;align-items:center;gap:8px;font-family:inherit;color:#2B2A22;cursor:pointer}
+  .su-flag-toggle{border:1px solid #9DA785;border-radius:12px;background:#FBF7EA;padding:0 10px;min-width:112px;font-weight:800}
+  .su-flag-toggle[aria-expanded=true]{border-color:#4C6C2A;background:#fffdf5}
+  .su-flag-toggle:disabled{opacity:.55;cursor:default}
+  .su-flag-toggle:focus-visible,.su-flag-menu button:focus-visible{outline:2px solid #4C6C2A;outline-offset:-2px}
+  .su-flag-toggle svg{width:12px;height:12px;flex:none;margin-inline-start:auto}
+  .su-flag-toggle img,.su-flag-menu img{width:28px;height:19px;display:block;object-fit:contain;border-radius:2px;flex:none}
+  .su-flag-toggle bdi,.su-flag-menu bdi{font-size:14px;line-height:1.3;white-space:nowrap}
+  .su-flag-menu{position:absolute;inset-inline-start:0;inset-block-start:calc(100% + 4px);z-index:20;width:198px;max-width:100%;padding:4px;background:#FFFCF1;border:1px solid #9DA785;border-radius:12px;box-shadow:0 7px 18px rgba(31,44,20,.18)}
+  .su-flag-menu button{width:100%;border:0;border-radius:8px;padding:0 7px;background:transparent;text-align:start;font-size:13px}
+  .su-flag-menu button[aria-pressed=true]{background:#E5ECD4;font-weight:800}
+  .su-flag-menu button:hover{background:#EDF0DD}
   .fld .errhint{display:none}
   .fld .box.err + .errhint{display:block}
 </style>
@@ -513,13 +527,22 @@ body.home .hero .peek{display:none}
   <p class="hlp">اكتب بياناتك بشكل صحيح</p>
 
   <div class="fields">
-    <label class="fld" for="signupCountry">
-      <span class="cap">بلد رقم الموبايل</span>
+    <div class="fld su-picker" id="signupFlagPicker">
+      <label class="cap" for="signupCountry" id="signupCountryLabel">بلد رقم الموبايل</label>
       <select class="su-country" id="signupCountry" name="country">
         <option value="eg" selected>مصر (⁦+20⁩)</option>
         <option value="sa">السعودية (⁦+966⁩)</option>
       </select>
-    </label>
+      <button type="button" class="su-flag-toggle" hidden aria-expanded="false" aria-controls="signupFlagMenu" aria-labelledby="signupCountryLabel signupFlagCurrent">
+        <img src="assets/signup-flag-eg.png" alt="" width="28" height="19">
+        <span id="signupFlagCurrent" hidden>مصر +20</span><bdi dir="ltr" aria-hidden="true">+20</bdi>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="su-flag-menu" id="signupFlagMenu" role="group" aria-labelledby="signupCountryLabel" hidden>
+        <button type="button" data-country="eg" aria-pressed="true"><img src="assets/signup-flag-eg.png" alt="" width="28" height="19"><bdi dir="ltr">+20</bdi><span>مصر</span></button>
+        <button type="button" data-country="sa" aria-pressed="false"><img src="assets/signup-flag-sa.png" alt="" width="28" height="19"><bdi dir="ltr">+966</bdi><span>السعودية</span></button>
+      </div>
+    </div>
     <label class="fld">
       <span class="cap">رقم الموبايل</span>
       <span class="box on"><svg class="ico" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.4"/><path d="M11 18.4h2"/></svg><input class="val num" type="tel" name="phone" inputmode="numeric" autocomplete="tel" placeholder="01xxxxxxxxx" aria-label="رقم الموبايل" aria-describedby="signupPhoneHint signupPhoneError"></span>
@@ -544,4 +567,38 @@ body.home .hero .peek{display:none}
 <script src="assets/site.js?v=69-reg-combined-1" defer></script><script src="assets/avatar.js?v=69" defer></script>
 <script src="assets/catalog.js?v=69" defer></script>
 <script src="assets/panels.js?v=69" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var picker=document.getElementById('signupFlagPicker'), native=picker.querySelector('select'), toggle=picker.querySelector('.su-flag-toggle'), menu=picker.querySelector('.su-flag-menu');
+  var options=Array.from(menu.querySelectorAll('button'));
+  function close(returnFocus){menu.hidden=true;toggle.setAttribute('aria-expanded','false');if(returnFocus&&!toggle.disabled)toggle.focus();}
+  function sync(){
+    var selected=options.find(function(o){return o.dataset.country===native.value;})||options[0];
+    options.forEach(function(o){o.setAttribute('aria-pressed',o===selected?'true':'false');});
+    toggle.querySelector('img').src=selected.querySelector('img').src;
+    toggle.querySelector('bdi').textContent=selected.querySelector('bdi').textContent;
+    document.getElementById('signupFlagCurrent').textContent=selected.querySelector('span').textContent+' '+selected.querySelector('bdi').textContent;
+    toggle.disabled=native.disabled;if(native.disabled)close(false);
+  }
+  function open(){if(native.disabled)return;menu.hidden=false;toggle.setAttribute('aria-expanded','true');(menu.querySelector('[aria-pressed=true]')||options[0]).focus();}
+  toggle.addEventListener('click',function(){if(menu.hidden)open();else close(true);});
+  options.forEach(function(o){o.addEventListener('click',function(){
+    if(native.disabled)return;
+    if(native.value!==o.dataset.country){native.value=o.dataset.country;native.dispatchEvent(new Event('change',{bubbles:true}));}
+    close(true);
+  });});
+  picker.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&!menu.hidden){e.preventDefault();close(true);return;}
+    if(e.key!=='ArrowDown'&&e.key!=='ArrowUp'&&e.key!=='Home'&&e.key!=='End')return;
+    if(e.target===toggle&&(e.key==='ArrowDown'||e.key==='ArrowUp')){e.preventDefault();open();return;}
+    var i=options.indexOf(e.target);if(menu.hidden||i<0)return;
+    e.preventDefault();i=e.key==='Home'?0:e.key==='End'?options.length-1:(i+(e.key==='ArrowDown'?1:-1)+options.length)%options.length;options[i].focus();
+  });
+  picker.addEventListener('focusout',function(e){if(e.relatedTarget&&!picker.contains(e.relatedTarget))close(false);});
+  document.addEventListener('pointerdown',function(e){if(!picker.contains(e.target))close(false);});
+  native.addEventListener('change',sync);window.addEventListener('pageshow',sync);
+  new MutationObserver(sync).observe(native,{attributes:true,attributeFilter:['disabled']});
+  sync();native.hidden=true;toggle.hidden=false;document.getElementById('signupCountryLabel').htmlFor=toggle.id='signupFlagToggle';
+});
+</script>
 </body></html>
