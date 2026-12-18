@@ -14,3 +14,5 @@
 .stahmath,.stahwide{display:inline-block;white-space:nowrap;vertical-align:baseline}
 .stahwide{font-size:.82em}
 .stahmath .sradicand,.stahwide .sradicand{display:inline-block;line-height:1;padding-top:.04em}
+
+.sen-title,.senglish .sqtitle,.senglish .sopts button,.senglish .sen-expl{text-align:left}.sen-title{display:block}.senglish .sopts button{direction:ltr}
