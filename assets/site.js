@@ -188,6 +188,38 @@
       return String(c >= 0x06F0 ? c - 0x06F0 : c - 0x0660);
     }).replace(/\D/g, '');
   }
+  function suCanonicalPhone(country, value) {
+    if (!/^[0-9\u0660-\u0669\u06F0-\u06F9\s()\-]+$/.test(value || '')) return '';
+    var digits = suNormalizePhone(value);
+    if (country === 'sa') return /^05[0-9]{8}$/.test(digits) ? '966' + digits.slice(1) : '';
+    if (country === 'eg') return /^01[0-9]{9}$/.test(digits) ? digits : '';
+    return '';
+  }
+  function suReadStage() {
+    try { return JSON.parse(sessionStorage.getItem(SU_STAGE_KEY) || 'null'); } catch (err) { return null; }
+  }
+  function suIsStage(stage) {
+    if (!stage || !/^[0-9a-f]{64}$/.test(stage.hash || '') || !/^[0-9a-f]{32}$/.test(stage.salt || '')) return false;
+    return stage.country === 'eg' ? /^01[0-9]{9}$/.test(stage.phone) : stage.country === 'sa' && /^9665[0-9]{8}$/.test(stage.phone);
+  }
+  function suGradeGroups(country) {
+    var grades = ['الأول','الثاني','الثالث','الرابع','الخامس','السادس'];
+    return [
+      ['primary','المرحلة الابتدائية','الابتدائي',grades,1],
+      ['middle',country === 'sa' ? 'المرحلة المتوسطة' : 'المرحلة الإعدادية',country === 'sa' ? 'المتوسط' : 'الإعدادي',grades.slice(0,3),country === 'sa' ? 7 : 1],
+      ['secondary','المرحلة الثانوية','الثانوي',grades.slice(0,3),country === 'sa' ? 10 : 1]
+    ];
+  }
+  function suStoredGrade(country, grade) {
+    if (country === 'sa') return grade.label + ' (المنهج السعودي)';
+    return grade.stage === 'middle' && grade.year === 2 ? 'التاني الإعدادي' : grade.label;
+  }
+  function suGradeURL(country, grade) {
+    var q = new URLSearchParams({track: country === 'sa' ? 'grades' : 'egypt', stage: grade.stage, grade: grade.year});
+    if (country === 'eg' && (grade.stage === 'secondary' || (grade.stage === 'primary' && grade.year < 3))) q.set('section', 'books');
+    else q.set('term', '1');
+    return 'study.html?' + q;
+  }
   function suHex(bytes) {
     return Array.prototype.map.call(new Uint8Array(bytes), function (b) {
       return ('0' + b.toString(16)).slice(-2);
@@ -221,92 +253,108 @@
     }).then(function (res) {
       if (!res.ok) throw new Error('check failed: ' + res.status);
       return res.json();
-    }).then(function (v) { return v === true; });
+    }).then(function (v) {
+      if (typeof v !== 'boolean') throw new Error('unexpected duplicate-check response');
+      return v;
+    });
   }
   function suMark(box, on) {
     if (!box) return;
     if (on) { box.classList.add('err'); } else { box.classList.remove('err'); }
   }
-  function suStage(digits, pw) {
+  function suStage(country, digits, pw) {
     var salt = suNewSalt();
     return suHash(pw, salt).then(function (hash) {
-      try {
-        sessionStorage.setItem(SU_STAGE_KEY, JSON.stringify({ phone: digits, hash: hash, salt: salt }));
-      } catch (err) {}
+      sessionStorage.setItem(SU_STAGE_KEY, JSON.stringify({ country: country, phone: digits, hash: hash, salt: salt }));
       window.location.href = suNext.getAttribute('href');
     });
   }
   if (suNext && suPhone) {
+    var suCountry = document.getElementById('signupCountry');
     var suPhoneBox = suPhone.closest('.box');
     var suPassBox = suPass ? suPass.closest('.box') : null;
-    var suHintField = suPhone.closest('.fld');
-    var suHint = suHintField ? suHintField.querySelector('.errhint') : null;
-    var suHintDefault = suHint ? suHint.textContent : '';
+    var suPhoneHint = document.getElementById('signupPhoneHint');
+    var suPhoneError = document.getElementById('signupPhoneError');
     var suBusy1 = false;
-    var suSetHint = function (t) { if (suHint) suHint.textContent = t; };
-    suNext.addEventListener('click', function (e) {
-      e.preventDefault();
-      if (suBusy1) return;
-      var digits = suNormalizePhone(suPhone.value);
-      var pw = suPass ? suPass.value : '';
-      if (!/^01\d{9}$/.test(digits)) {
-        suSetHint(suHintDefault);
-        suMark(suPhoneBox, true);
-        suPhone.focus();
-        return;
+    var suHintFor = function (country) { return country === 'sa' ? 'اكتب 10 أرقام تبدأ بـ 05 من دون رمز البلد.' : 'اكتب 11 رقمًا تبدأ بـ 01 من دون رمز البلد.'; };
+    function suVerifyMessage(text) {
+      suPhoneError.textContent = text;
+      suPhone.setAttribute('aria-invalid', text ? 'true' : 'false');
+      suMark(suPhoneBox, Boolean(text));
+    }
+    function suUpdateCountry() {
+      suPhone.placeholder = suCountry.value === 'sa' ? '05xxxxxxxx' : '01xxxxxxxxx';
+      suPhoneHint.textContent = suHintFor(suCountry.value);
+      suVerifyMessage('');
+    }
+    if (suCountry) {
+      var suPrevious = suReadStage();
+      if (suIsStage(suPrevious)) {
+        suCountry.value = suPrevious.country;
+        suPhone.value = suPrevious.country === 'sa' ? '0' + suPrevious.phone.slice(3) : suPrevious.phone;
       }
-      suMark(suPhoneBox, false);
-      if (pw.length < 6) {
-        suMark(suPassBox, true);
-        if (suPass) suPass.focus();
-        return;
-      }
-      suMark(suPassBox, false);
-      suBusy1 = true;
-      suPhoneTaken(digits).then(function (taken) {
-        if (taken) {
+      suUpdateCountry();
+      window.addEventListener('pageshow', function (ev) {
+        if (ev.persisted) {
           suBusy1 = false;
-          suSetHint('الرقم ده متسجل قبل كده');
-          suMark(suPhoneBox, true);
-          suPhone.focus();
-          return;
+          suCountry.disabled = suPhone.disabled = suPass.disabled = false;
+          suNext.removeAttribute('aria-disabled');
         }
-        return suStage(digits, pw);
-      }).catch(function () {
-        suBusy1 = false;
-        suStage(digits, pw);
       });
-    });
-    suPhone.addEventListener('input', function () {
-      suSetHint(suHintDefault);
-      suMark(suPhoneBox, false);
-    });
-    if (suPass) {
-      suPass.addEventListener('input', function () { suMark(suPassBox, false); });
+      suCountry.addEventListener('change', suUpdateCountry);
+      suNext.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (suBusy1) return;
+        var country = suCountry.value;
+        var digits = suCanonicalPhone(country, suPhone.value);
+        var pw = suPass ? suPass.value : '';
+        if (!digits) { suVerifyMessage(suHintFor(country)); suPhone.focus(); return; }
+        suVerifyMessage('');
+        if (pw.length < 6) { suMark(suPassBox, true); if (suPass) suPass.focus(); return; }
+        suMark(suPassBox, false);
+        suBusy1 = true;
+        suCountry.disabled = suPhone.disabled = suPass.disabled = true;
+        suNext.setAttribute('aria-disabled','true');
+        function suUnlock() {
+          suBusy1 = false;
+          suCountry.disabled = suPhone.disabled = suPass.disabled = false;
+          suNext.removeAttribute('aria-disabled');
+        }
+        suPhoneTaken(digits).then(function (taken) {
+          if (taken) { suUnlock(); suVerifyMessage('هذا الرقم مسجّل بالفعل.'); suPhone.focus(); return; }
+          return suStage(country, digits, pw);
+        }).catch(function () {
+          suUnlock(); suVerifyMessage('تعذّر التحقق من الرقم الآن. حاول مرة أخرى.'); suPhone.focus();
+        });
+      });
+      suPhone.addEventListener('input', function () { suVerifyMessage(''); });
+      if (suPass) suPass.addEventListener('input', function () { suMark(suPassBox, false); });
     }
   }
 
   if (suCreate) {
-    var suChips = all('.chips span');
-    var suGrade = '';
-    var suPick = null;
-    try { suPick = JSON.parse(localStorage.getItem(PICK_KEY) || 'null'); } catch (err) {}
-    if (suPick && suPick.grade) {
-      var suMatch = suChips.filter(function (c) { return c.textContent.trim() === suPick.grade; })[0];
-      if (suMatch) {
-        suChips.forEach(function (x) { x.classList.remove('on'); });
-        suMatch.classList.add('on');
-      }
-    }
-    suChips.forEach(function (chip) {
-      if (chip.classList.contains('on')) suGrade = chip.textContent.trim();
-      chip.addEventListener('click', function (e) {
-        e.preventDefault();
-        suChips.forEach(function (x) { x.classList.remove('on'); });
-        chip.classList.add('on');
-        suGrade = chip.textContent.trim();
-        rememberGrade(suGrade);
+    var suInitial = suReadStage();
+    var suGrade = null;
+    var suGradeEl = document.getElementById('signupGradeGroups');
+    var suGradeError = document.getElementById('signupGradeError');
+    if (!suIsStage(suInitial) || !suGradeEl) { window.location.replace('signup.html'); return; }
+    var suCurriculumLabel = document.getElementById('signupCurriculumText');
+    if (suCurriculumLabel) suCurriculumLabel.textContent = suInitial.country === 'sa' ? 'المنهج السعودي · اختار صفك الحالي.' : 'المنهج المصري · اختار صفك الحالي.';
+    suGradeGroups(suInitial.country).forEach(function (group) {
+      var section = document.createElement('div'), title = document.createElement('h2'), chips = document.createElement('div');
+      section.className = 'su-grade-group'; title.textContent = group[1]; chips.className = 'chips';
+      group[3].forEach(function (ordinal, i) {
+        var choice = {stage: group[0], year: group[4] + i, label: ordinal + ' ' + group[2]};
+        var chip = document.createElement('button');
+        chip.type = 'button'; chip.textContent = choice.label; chip.setAttribute('aria-pressed', 'false');
+        chip.addEventListener('click', function () {
+          all('button', suGradeEl).forEach(function (el) { el.classList.toggle('on', el === chip); el.setAttribute('aria-pressed', el === chip ? 'true' : 'false'); });
+          suGrade = choice;
+          suGradeError.classList.remove('on');
+        });
+        chips.appendChild(chip);
       });
+      section.appendChild(title); section.appendChild(chips); suGradeEl.appendChild(section);
     });
     var suNameBox = suName ? suName.closest('.box') : null;
     var suBusy2 = false;
@@ -331,13 +379,18 @@
         return;
       }
       suMark(suNameBox, false);
-      var stage = null;
-      try { stage = JSON.parse(sessionStorage.getItem(SU_STAGE_KEY) || 'null'); } catch (err) {}
-      if (!stage || !stage.phone || !stage.hash) {
+      if (!suGrade) {
+        suGradeError.classList.add('on');
+        suGradeEl.querySelector('button').focus();
+        return;
+      }
+      var stage = suReadStage();
+      if (!suIsStage(stage) || stage.country !== suInitial.country || stage.phone !== suInitial.phone) {
         window.location.href = 'signup.html';
         return;
       }
-      var done = suCreate.getAttribute('href');
+      var selectedGrade = suGrade;
+      var done = suGradeURL(stage.country, selectedGrade);
       suBusy2 = true;
       var headers = suHeaders();
       headers['Prefer'] = 'return=minimal';
@@ -349,17 +402,19 @@
           password_hash: stage.hash,
           password_salt: stage.salt,
           name: nm,
-          grade: suGrade
+          grade: suStoredGrade(stage.country, selectedGrade)
         })
       }).then(function (res) {
         suBusy2 = false;
         if (res.ok) {
-          try { localStorage.setItem('esam_student', JSON.stringify({ grade: suGrade, name: nm, phone: stage.phone })); } catch (err) {}
+          try { localStorage.setItem('esam_student', JSON.stringify({ grade: selectedGrade.label, name: nm, phone: stage.phone, curriculum: stage.country, schoolStage: selectedGrade.stage, schoolYear: selectedGrade.year })); } catch (err) {}
           try { sessionStorage.removeItem(SU_STAGE_KEY); } catch (err) {}
           /* a short welcome that greets the student by the name they just typed.
              it only ever runs on a real successful save. */
           var welc = document.getElementById('welc');
           if (welc) {
+            var go = document.getElementById('welcGo');
+            if (go) go.href = done;
             var wn = document.getElementById('welcName');
             if (wn) wn.textContent = nm;
             var frm = document.querySelector('section.form');
