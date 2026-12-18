@@ -140,7 +140,7 @@ function grade7ChapterBankGroups(mode){
  ]);
 }
 const grade7LessonLabel=(c,n,title)=>['الدرس ',el('bdi',{dir:'ltr'},ar(Number(c))+'–'+ar(Number(n))),': '+title];
-const grade7LessonWatchUrls={'01-01':'https://youtu.be/bAeOSDSLyys'};
+const grade7LessonWatchUrls={'01-01':'https://youtu.be/bAeOSDSLyys','01-02':'https://youtu.be/Wj26IQa0WSM'};
 const grade7Watch=(url)=>external('شاهد شرح الدرس على يوتيوب',url);
 function grade7LessonVideoGroups(){
  return Object.entries(grade7Lessons).map(([c,lessons])=>[
