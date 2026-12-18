@@ -127,7 +127,7 @@ function gradeFolders(view,makeRoute,back,trail,gradeTitle,data){
 const grade7Lessons={
  '01':[['01','الخطوات الأربع لحل المسألة'],['02','القوى والأسس'],['03','ترتيب العمليات'],['04','استراتيجية حل المسألة: التخمين والتحقق'],['05','الجبر: المتغيرات والعبارات الجبرية'],['06','الجبر: المعادلات'],['07','الجبر: الخصائص'],['08','الجبر: المعادلات والدوال']],
  '02':[['01','الأعداد الصحيحة والقيمة المطلقة'],['02','مقارنة الأعداد الصحيحة وترتيبها'],['03','المستوى الإحداثي'],['04','جمع الأعداد الصحيحة'],['05','طرح الأعداد الصحيحة'],['06','ضرب الأعداد الصحيحة'],['07','استراتيجية حل المسألة: البحث عن نمط'],['08','قسمة الأعداد الصحيحة']],
- '03':[['01','كتابة العبارات الجبرية والمعادلات']]
+ '03':[['01','كتابة العبارات الجبرية والمعادلات'],['02','معادلات الجمع والطرح']]
 };
 const grade7LessonBank=(key)=>{const m=/^sa7t1-l(\d{2})-(\d{2})-(practice|scored)$/.exec(key);return m&&Object.hasOwn(grade7Lessons,m[1])&&grade7Lessons[m[1]].some(([n])=>n===m[2])?m:null;};
 const grade7Chapters={'01':{title:'الجبر والدوال',versions:[1,2]},'02':{title:'الأعداد الصحيحة',versions:[1,2]}};
@@ -145,6 +145,10 @@ function grade7LessonBankGroups(mode){
   (mode==='practice'?'تدريبات الدروس':'اختبارات الدروس')+' · الفصل '+ar(Number(c)),
   lessons.map(([n,title])=>pair(grade7LessonLabel(c,n,title),mode==='practice'?'تحقّق من إجابتك بعد كل محاولة، من دون درجة.':'تظهر الدرجة وشرح الحل بعد التسليم.',tests(`sa7t1-l${c}-${n}-${mode}`)))
  ]);
+}
+function grade7SchoolBankGroups(mode){
+ const chapters=Object.keys(grade7Lessons), models=grade7ChapterBankGroups(mode), byChapter=Object.fromEntries(Object.keys(grade7Chapters).map((c,i)=>[c,models[i]]));
+ return grade7LessonBankGroups(mode).flatMap((group,i)=>[group,...(byChapter[chapters[i]]?[byChapter[chapters[i]]]:[])]);
 }
 async function gradeLanding(){
  const st=Q.get('stage'),data=Object.hasOwn(stages,st)?stages[st]:null,t=Number(Q.get('term')),valid=Object.hasOwn(terms,t),g=Number(Q.get('grade'));
@@ -183,8 +187,8 @@ async function gradeLanding(){
  const folder=(section)=>gradeRoute({stage:st,term:t,grade:g,section});
  if(gradeFolders(Q.get('section'),folder,active,trail,gradeLabels[g],{
   lessons:[['فيديوهات الشرح',videos]],
-  practice:[...(lessonCourse?[...grade7LessonBankGroups('practice'),...grade7ChapterBankGroups('practice')]:[]),['تدريبات الفصل',practice],['تدريبات على النماذج السابقة',pastPractice]],
-  interactive:[...(lessonCourse?[...grade7LessonBankGroups('scored'),...grade7ChapterBankGroups('scored')]:[]),['اختبارات الفصل',scored],['اختبارات سابقة',pastScored]]
+  practice:[...(lessonCourse?grade7SchoolBankGroups('practice'):[]),['تدريبات الفصل',practice],['تدريبات على النماذج السابقة',pastPractice]],
+  interactive:[...(lessonCourse?grade7SchoolBankGroups('scored'):[]),['اختبارات الفصل',scored],['اختبارات سابقة',pastScored]]
  }))return;
  if(st==='secondary'&&g===12)row('كتاب الرياضيات',null,[card('الوصول إلى كتاب الرياضيات من خلال مدرستي','لا يتوفر هنا رابط مباشر للكتاب. تتطلب خدمة مقرراتي حسابًا فعالًا على منصة مدرستي.',external('افتح خدمة مقرراتي','https://moe.gov.sa/ar/services/unified-services-guide/courses'))]);
  else {const books=await saBookCards(g,t);if(books.length)row('كتاب الرياضيات',null,books);}
