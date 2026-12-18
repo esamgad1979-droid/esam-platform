@@ -9,3 +9,8 @@
 .srpow>sup{font-size:.72em;position:relative;top:-1.12em;line-height:1}.srpar>.srtlm{gap:.1em}
 
 .srsqrt{display:inline-flex;direction:ltr;align-items:flex-start;white-space:nowrap;unicode-bidi:isolate;vertical-align:middle;padding-top:.14em;line-height:1.1;margin-inline:.08em}.ssqrtn{border-top:1.55px solid currentColor;min-width:.55em;text-align:center;padding:.12em .10em 0 .10em;direction:ltr}.ssqrtmark{display:inline-block;position:relative;width:.57em;height:1.1em;flex:none}.ssqrtmark:before{position:absolute;content:"";height:1.1em;width:.57em;top:0;right:0;background:currentColor;transform:scaleX(-1);clip-path:polygon(100% 0,84% 0,54% 81%,45% 88%,26% 51%,6% 58%,0 70%,20% 65%,44% 100%,57% 100%,92% 8%,100% 8%)}
+
+/* Keep Western formulas together inside Arabic text. */
+.stahmath,.stahwide{display:inline-block;white-space:nowrap;vertical-align:baseline}
+.stahwide{font-size:.82em}
+.stahmath .sradicand,.stahwide .sradicand{display:inline-block;line-height:1;padding-top:.04em}
