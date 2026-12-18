@@ -61,6 +61,7 @@ const mawRoute=(level)=>hub(level?{track:'mawhiba',level}:{track:'mawhiba'});
 const mawVideos={1:['أنماط الأشكال: أين تتكرّر المجموعة؟','mawhiba-patterns-level-1','٣:٠٠'],2:['البكرات: كيف نقرأ الرسم؟ · خيطان يحملان الحمل','mawhiba-pulleys-level-2','٢:٢٩'],3:['البكرات: كيف نقرأ الرسم؟ · تحدّي الخيوط الثلاثة','mawhiba-pulleys-level-3','٤:٢٩']};
 const mawNext={1:['الاستنتاج من النص: ماذا يفهم القارئ؟','mawhiba-inference-level-1','١:٥٢'],2:['المسار الأسرع: لماذا لا نعدّ المحطات؟','mawhiba-fastest-route-level-2','١:٥٦'],3:['الشرط اللازم: ماذا نستطيع أن نجزم؟','mawhiba-necessary-condition-level-3','١:٤٨']};
 const mawThird={1:['كيف نجعل التجربة عادلة؟','mawhiba-fair-test-level-1','١:٤٤'],2:['أي نظام بكرات يحقّق الشرطين؟','mawhiba-pulley-constraints-level-2','١:٥٦'],3:['التروس على مرحلتين','mawhiba-compound-gears-level-3','٢:٠٤']};
+const mawFourth={1:["الانعكاس في المرآة: المكان والاتجاه", "mawhiba-mirror-reflection-level-1", "١:٤٢"],2:["البكرات: ما الذي يرتفع؟", "mawhiba-moving-pulley-weight-level-2", "١:٥٨"],3:["البكرات: من القوة المثالية إلى القياس", "mawhiba-pulley-efficiency-level-3", "٢:٠٨"]};
 async function mawLanding(){
  const level=Number(Q.get('level')), trail=[['مكتبة التعلّم',gradeRoute()]];
  if(!Object.hasOwn(mawLevels,level)){frame('الموهبة','اختر المستوى لعرض التدريبات والاختبارات المتاحة.',trail);row('مستويات الموهبة',null,[1,2,3].map((n,i)=>pair(mawLevels[n],['المستوى الأول','المستوى الثاني','المستوى الثالث'][i],mawRoute(n))));return;}
@@ -73,7 +74,7 @@ async function mawLanding(){
  if(level===2){row('النماذج الجديدة · المستوى الثاني','أول نموذجين في كل قسم للبكرات والتروس فقط.',[pair('التدريبات','١٠ نماذج · ٥٠ سؤالًا لكل نموذج · تصحيح فوري.',tests('m2new-practice')),pair('الاختبارات التفاعلية','١٠ نماذج · ٥٠ سؤالًا لكل نموذج · الدرجة بعد التسليم.',tests('m2new-scored'))]);}
  const data=(await load('mawhiba-practice-bank')).levels[level-1];const entries=data.sets.map((s,j)=>pair('المجموعة '+ar(j+1),'٢٥ سؤالًا مع تصحيح فوري.',tests(`m${level}p${j+1}`)));
  if(level===1)entries.push(pair(banks.maw1,'النماذج المتاحة حاليًا.',tests('maw1')));if(level!==3)entries.push(card('نماذج من الكتب','تُضاف بعد استلام الكتب وتجهيز الأسئلة.'));row('المجموعات السابقة',null,entries);
- if(mawVideos[level])row('فيديوهات التأسيس',null,[videoLesson(...mawVideos[level]),videoLesson(...mawNext[level]),videoLesson(...mawThird[level])]);
+ if(mawVideos[level])row('فيديوهات التأسيس',null,[videoLesson(...mawVideos[level]),videoLesson(...mawNext[level]),videoLesson(...mawThird[level]),videoLesson(...mawFourth[level])]);
  if(level===3){const m=(await load('library-videos')).filter(x=>x.group==='mawhiba');if(m.length)row('فيديوهات الموهبة',null,m.map(v=>card(v.title,v.desc,external('شاهد على يوتيوب',v.url))));}
 }
 function subjects(){frame('المواد','اختر المادة أولًا، ثم المرحلة والصف والفصل الدراسي الأول.');row('المواد الدراسية',null,[pair('الرياضيات','المجلدات والمراجعات والاختبارات المتاحة.',hub({track:'math'}))]);root.append(P('لم تُنقل مواد دراسية أخرى من الملفات المتاحة. لا نعرض مجلدات غير مكتملة على أنها جاهزة.','snote'));}
