@@ -5,7 +5,7 @@ const E=(tag,c,...cs)=>el(tag,c?{class:c}:{},...cs),B=(label,fn,attrs)=>el('butt
 const gradeLabels=['','الأول الابتدائي','الثاني الابتدائي','الثالث الابتدائي','الرابع الابتدائي','الخامس الابتدائي','السادس الابتدائي','الأول المتوسط','الثاني المتوسط','الثالث المتوسط','الأول الثانوي','الثاني الثانوي','الثالث الثانوي'];
 const stages={primary:['المرحلة الابتدائية',[1,2,3,4,5,6]],middle:['المرحلة المتوسطة',[7,8,9]],secondary:['المرحلة الثانوية',[10,11,12]]};
 const mu='study-materials/',term='الفصل الدراسي الأول';
-const load=async(n)=>{const r=await fetch(mu+n+'.json');if(!r.ok)throw Error('material');return r.json();};
+const load=async(n)=>{const r=await fetch(mu+n+'.json'+(/^sa7t1-l02-0[456]-(practice|scored)$/.test(n)?'?v=signed-options-1':''));if(!r.ok)throw Error('material');return r.json();};
 function frame(title,desc,parts=[]){const trail=[['الرئيسية','./'],...parts];root.replaceChildren(E('nav','sbread',trail.map(([t,u],i)=>[i?'‹ ':null,A(t,u,'sprint')])),E('h1',null,title),desc&&P(desc,'snote'));}
 function row(title,txt,items){root.append(E('h2',null,title),...(txt?[P(txt,'snote')]:[]),E('div','sgrid',items));}
 function card(title,desc,action){return E('article','scell',E('h3',null,title),desc&&P(desc),action);}
