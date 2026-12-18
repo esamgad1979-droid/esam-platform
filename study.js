@@ -140,10 +140,24 @@ function grade7ChapterBankGroups(mode){
  ]);
 }
 const grade7LessonLabel=(c,n,title)=>['الدرس ',el('bdi',{dir:'ltr'},ar(Number(c))+'–'+ar(Number(n))),': '+title];
+const grade7LessonWatchUrls={'01-01':'https://youtu.be/bAeOSDSLyys'};
+const grade7Watch=(url)=>external('شاهد شرح الدرس على يوتيوب',url);
+function grade7LessonVideoGroups(){
+ return Object.entries(grade7Lessons).map(([c,lessons])=>[
+  'شرح الدروس · الفصل '+ar(Number(c)),
+  lessons.flatMap(([n,title])=>{
+   const watch=grade7LessonWatchUrls[`${c}-${n}`];
+   return watch?[card(grade7LessonLabel(c,n,title),null,grade7Watch(watch))]:[];
+  })
+ ]);
+}
 function grade7LessonBankGroups(mode){
  return Object.entries(grade7Lessons).map(([c,lessons])=>[
   (mode==='practice'?'تدريبات الدروس':'اختبارات الدروس')+' · الفصل '+ar(Number(c)),
-  lessons.map(([n,title])=>pair(grade7LessonLabel(c,n,title),mode==='practice'?'تحقّق من إجابتك بعد كل محاولة، من دون درجة.':'تظهر الدرجة وشرح الحل بعد التسليم.',tests(`sa7t1-l${c}-${n}-${mode}`)))
+  lessons.map(([n,title])=>{
+   const watch=grade7LessonWatchUrls[`${c}-${n}`], open=A('افتح',tests(`sa7t1-l${c}-${n}-${mode}`));
+   return card(grade7LessonLabel(c,n,title),mode==='practice'?'تحقّق من إجابتك بعد كل محاولة، من دون درجة.':'تظهر الدرجة وشرح الحل بعد التسليم.',watch?[open,P(grade7Watch(watch))]:open);
+  })
  ]);
 }
 function grade7SchoolBankGroups(mode){
@@ -186,7 +200,7 @@ async function gradeLanding(){
  const active=gradeRoute({stage:st,term:t,grade:g});
  const folder=(section)=>gradeRoute({stage:st,term:t,grade:g,section});
  if(gradeFolders(Q.get('section'),folder,active,trail,gradeLabels[g],{
-  lessons:[['فيديوهات الشرح',videos]],
+  lessons:[...(lessonCourse?grade7LessonVideoGroups():[]),['فيديوهات الشرح',videos]],
   practice:[...(lessonCourse?grade7SchoolBankGroups('practice'):[]),['تدريبات الفصل',practice],['تدريبات على النماذج السابقة',pastPractice]],
   interactive:[...(lessonCourse?grade7SchoolBankGroups('scored'):[]),['اختبارات الفصل',scored],['اختبارات سابقة',pastScored]]
  }))return;
