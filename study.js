@@ -16,7 +16,7 @@ const chapterUrl='https://www.youtube.com/playlist?list=PLbRw65pY3pQ8';
 const banks={'shahd-original':'الشهد في القدرات · اختبارات كمية أصلية',red:'الأقسام الحمراء · أرقام جديدة',shahd:'مذكرة الشهد · اختبارات أصلية',latest:'الأحدث في القدرات',verbal:'اختبارات القدرات اللفظية',maw1:'اختبارات موهبة · المستوى الأول'};
 const files={'shahd-original':'qud-shahd-original',red:'red-tests',shahd:'qud-shahd',latest:'qud-latest',verbal:'qud-verbal',maw1:'maw-existing-1'};
 const tests=(bank)=>hub({track:'quiz',bank});
-const qSections={interactive:'اختبارات تفاعلية',practice:'اختبارات تدريبية',videos:'فيديوهات الشرح'};
+const qSections={practice:'اختبارات تدريبية',interactive:'اختبارات تفاعلية',videos:'فيديوهات الشرح'};
 const qRoute=(section)=>hub(section?{track:'qudurat',section}:{track:'qudurat'});
 const foundation={quant:['كورس التأسيس الكمي','الدرس ١: الأعداد ذات الإشارة وترتيب العمليات','qudurat-quant-01','٣:١٧'],verbal:['كورس التأسيس اللفظي','الدرس ١: معنى الكلمة من السياق','qudurat-verbal-01','٢:٣٢']};
 const foundationNext={quant:['الدرس ٢: قابلية القسمة والعوامل والمضاعفات','qudurat-quant-02','٢:٥٢'],verbal:['الدرس ٢: التناظر اللفظي: العلاقة والاتجاه','qudurat-verbal-02','٢:٣٨']};
@@ -197,11 +197,11 @@ const classic=x=>({id:x.id,title:x.title,note:x.note,items:x.items.map(y=>({stem
 const tahs=Object.freeze({math:'الرياضيات',physics:'الفيزياء',chemistry:'الكيمياء',biology:'الأحياء'});
 function tahseeli(){
  frame('التحصيلي','تدريب أصلي للمسار العلمي. هذه نماذج تدريبية غير رسمية.');
+ row('اختبارات تدريبية بإجابة فورية','اختر إجابة لترى التصحيح والشرح فورًا، من دون تسليم أو درجة.',Object.entries(tahs).map(([id,title])=>pair(title,null,tests('tahseeli-instant-'+id))));
+ row('تدريبات حسب المادة','تحقق من الإجابة بعد المحاولة دون احتساب درجة اختبار.',Object.entries(tahs).map(([id,title])=>pair(title,null,tests('tahseeli-drills-'+id))));
  row('الاختبارات التفاعلية','تظهر الدرجة بعد تسليم النموذج.',[
   pair('اختبارات الرياضيات','40 سؤالًا في الرياضيات في كل نموذج.',tests('tahseeli-math')),
   pair('اختبارات المسار العلمي المختلطة','40 سؤالًا في كل نموذج: الرياضيات، الفيزياء، الكيمياء والأحياء.',tests('tahseeli-mixed'))]);
- row('اختبارات تدريبية بإجابة فورية','اختر إجابة لترى التصحيح والشرح فورًا، من دون تسليم أو درجة.',Object.entries(tahs).map(([id,title])=>pair(title,null,tests('tahseeli-instant-'+id))));
- row('تدريبات حسب المادة','تحقق من الإجابة بعد المحاولة دون احتساب درجة اختبار.',Object.entries(tahs).map(([id,title])=>pair(title,null,tests('tahseeli-drills-'+id))));
 }
 async function getQuiz(k){
  if(/^tahseeli-(math|mixed|(?:drills|instant)-(math|physics|chemistry|biology))$/.test(k)){
