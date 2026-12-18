@@ -137,7 +137,8 @@ async function gradeLanding(){
  if(g===10&&t===1)row('النماذج المشتركة السابقة',null,[pair('اختبارات الرياضيات السابقة','10 نماذج أصلية · 30 سؤالًا لكل نموذج.',tests('sa10')),pair('التدريب على النماذج السابقة','نفس النماذج السابقة · تصحيح بعد كل محاولة.',hub({track:'quiz',bank:'sa10',practice:1}))]);
  if([8,9].includes(g)&&t===1)row('النماذج المشتركة السابقة',null,[pair('اختبارات الرياضيات السابقة','٢٠ نموذجًا سابقًا · ٤٠ سؤالًا لكل نموذج.',tests('sa'+g)),pair('التدريب على النماذج السابقة','نفس النماذج السابقة · تصحيح بعد كل محاولة.',hub({track:'quiz',bank:'sa'+g,practice:1}))]);
  if(verifiedSaudiPrimaryT1.includes(g)&&t===1)row('النماذج المشتركة السابقة',null,[pair('اختبارات الرياضيات السابقة',([4,5].includes(g)?'٢٠ نموذجًا أصليًا · ٤٠ سؤالًا لكل نموذج.':'١٠ نماذج أصلية · ٣٠ سؤالًا لكل نموذج.'),tests('sa'+g)),pair('التدريب على النماذج السابقة','نفس النماذج الأصلية · تصحيح بعد كل محاولة.',hub({track:'quiz',bank:'sa'+g,practice:1}))]);
- const books=await saBookCards(g,t);if(books.length)row('كتاب الرياضيات',null,books);
+ if(st==='secondary'&&g===12)row('كتاب الرياضيات',null,[card('الوصول إلى كتاب الرياضيات من خلال مدرستي','لا يتوفر هنا رابط مباشر للكتاب. تتطلب خدمة مقرراتي حسابًا فعالًا على منصة مدرستي.',external('افتح خدمة مقرراتي','https://moe.gov.sa/ar/services/unified-services-guide/courses'))]);
+ else {const books=await saBookCards(g,t);if(books.length)row('كتاب الرياضيات',null,books);}
  if(library.length)row('المذكرات وملفات الطالب',null,library);
  root.append(E('div','schips',A('اختيار صف آخر',gradeRoute({stage:st,term:t})),A('تغيير الفصل الدراسي',gradeRoute({stage:st})),A('كل المراحل والموارد الإضافية',gradeRoute())));
 }
