@@ -1,0 +1,1523 @@
+{
+  "title": "اختبار تفاعلي | المستوى الإحداثي",
+  "note": "١٠ أسئلة. تظهر الدرجة وشرح الإجابات بعد التسليم.",
+  "numerals": "arabic-indic",
+  "lesson": "2-3",
+  "source": {
+    "title": "كتاب الرياضيات، الأول المتوسط، الفصل الدراسي الأول، طبعة ١٤٤٨",
+    "pages": [
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "url": "https://files.shawahid.sa/books/1448-GE-ME-K07-SM1-math-part1.pdf",
+    "note": "أسئلة ورسوم أصلية على مهارات الدرس."
+  },
+  "models": [
+    {
+      "id": "sa7t1-l02-03-scored",
+      "title": "اختبار تفاعلي | المستوى الإحداثي",
+      "items": [
+        {
+          "skill": "أحدد المحور ونقطة الأصل",
+          "q": [
+            "ما اسم المحور الرأسي؟",
+            [
+              "محور السينات",
+              "نقطة الأصل",
+              "محور الصادات"
+            ],
+            2,
+            "محور الصادات هو خط الأعداد الرأسي."
+          ]
+        },
+        {
+          "skill": "أقرأ الزوج المرتب",
+          "q": [
+            "ما الزوج المرتّب للنقطة د في الرسم؟",
+            [
+              [
+                [
+                  "rpar",
+                  [
+                    ")",
+                    "٣−",
+                    "،",
+                    "٢−",
+                    "("
+                  ]
+                ]
+              ],
+              [
+                [
+                  "rpar",
+                  [
+                    ")",
+                    "٢",
+                    "،",
+                    "٣−",
+                    "("
+                  ]
+                ]
+              ],
+              [
+                [
+                  "rpar",
+                  [
+                    ")",
+                    "٣",
+                    "،",
+                    "٢",
+                    "("
+                  ]
+                ]
+              ],
+              [
+                [
+                  "rpar",
+                  [
+                    ")",
+                    "٣",
+                    "،",
+                    "٢−",
+                    "("
+                  ]
+                ]
+              ]
+            ],
+            3,
+            "الإحداثي الأول ٣ يمينًا، والثاني سالب ٢، أي وحدتان أسفل الأصل."
+          ],
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 220 218",
+              "aria-label": "النقطة د ثلاث وحدات يمين الأصل ووحدتان أسفله."
+            },
+            [
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 30,
+                  "x2": 30,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 30,
+                  "x2": 190,
+                  "y2": 30,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 50,
+                  "y1": 30,
+                  "x2": 50,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 50,
+                  "x2": 190,
+                  "y2": 50,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 70,
+                  "y1": 30,
+                  "x2": 70,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 70,
+                  "x2": 190,
+                  "y2": 70,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 90,
+                  "y1": 30,
+                  "x2": 90,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 90,
+                  "x2": 190,
+                  "y2": 90,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 110,
+                  "y1": 30,
+                  "x2": 110,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 110,
+                  "x2": 190,
+                  "y2": 110,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 130,
+                  "y1": 30,
+                  "x2": 130,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 130,
+                  "x2": 190,
+                  "y2": 130,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 150,
+                  "y1": 30,
+                  "x2": 150,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 150,
+                  "x2": 190,
+                  "y2": 150,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 170,
+                  "y1": 30,
+                  "x2": 170,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 170,
+                  "x2": 190,
+                  "y2": 170,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 190,
+                  "y1": 30,
+                  "x2": 190,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 190,
+                  "x2": 190,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 23,
+                  "y1": 110,
+                  "x2": 198,
+                  "y2": 110,
+                  "stroke": "#19544a",
+                  "stroke-width": 2
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 110,
+                  "y1": 202,
+                  "x2": 110,
+                  "y2": 23,
+                  "stroke": "#19544a",
+                  "stroke-width": 2
+                },
+                []
+              ],
+              [
+                "path",
+                {
+                  "d": "M198 107L204 110L198 113zM107 23L110 17L113 23z",
+                  "fill": "#19544a"
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 210,
+                  "y": 114,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "س"
+              ],
+              [
+                "text",
+                {
+                  "x": 122,
+                  "y": 25,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "ص"
+              ],
+              [
+                "text",
+                {
+                  "x": 117,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٠"
+              ],
+              [
+                "text",
+                {
+                  "x": 30,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٤−"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 193,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٤−"
+              ],
+              [
+                "text",
+                {
+                  "x": 50,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٣−"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 173,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٣−"
+              ],
+              [
+                "text",
+                {
+                  "x": 70,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٢−"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 153,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٢−"
+              ],
+              [
+                "text",
+                {
+                  "x": 90,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "١−"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 133,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "١−"
+              ],
+              [
+                "text",
+                {
+                  "x": 130,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "١"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 93,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "١"
+              ],
+              [
+                "text",
+                {
+                  "x": 150,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٢"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 73,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٢"
+              ],
+              [
+                "text",
+                {
+                  "x": 170,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٣"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 53,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٣"
+              ],
+              [
+                "text",
+                {
+                  "x": 190,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٤"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 33,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٤"
+              ],
+              [
+                "circle",
+                {
+                  "cx": 170,
+                  "cy": 150,
+                  "r": 4,
+                  "fill": "#8e493a",
+                  "stroke": "#ffffff",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 179,
+                  "y": 144,
+                  "fill": "#72371b",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "د"
+              ]
+            ]
+          ]
+        },
+        {
+          "skill": "أحدد الربع",
+          "q": [
+            [
+              "في أي ربع تقع النقطة ",
+              [
+                "rpar",
+                [
+                  ")",
+                  "٣−",
+                  "،",
+                  "٤",
+                  "("
+                ]
+              ],
+              "؟"
+            ],
+            [
+              "الأول",
+              "الثاني",
+              "الثالث",
+              "الرابع"
+            ],
+            1,
+            "الإحداثي السيني سالب والصادي موجب. هذا هو الربع الثاني."
+          ]
+        },
+        {
+          "skill": "أحدد المحور ونقطة الأصل",
+          "q": [
+            [
+              "على أي محور تقع النقطة ",
+              [
+                "rpar",
+                [
+                  ")",
+                  "٤−",
+                  "،",
+                  "٠",
+                  "("
+                ]
+              ],
+              "؟"
+            ],
+            [
+              "محور السينات",
+              "محور الصادات",
+              "الربع الأول",
+              "الربع الرابع"
+            ],
+            0,
+            "الإحداثي الصادي صفر، لذا تقع النقطة على محور السينات."
+          ]
+        },
+        {
+          "skill": "أمثل النقاط",
+          "q": [
+            [
+              "أيُّ النقاط في الرسم تمثل الزوج ",
+              [
+                "rpar",
+                [
+                  ")",
+                  "١−",
+                  "،",
+                  "٣−",
+                  "("
+                ]
+              ],
+              "؟"
+            ],
+            [
+              "النقطة أ",
+              "النقطة ب",
+              "النقطة ج",
+              "النقطة د"
+            ],
+            1,
+            "يتعيّن التحرك وحدةً واحدة يسارًا وثلاث وحدات إلى أسفل؛ نقطة ب."
+          ],
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 220 218",
+              "aria-label": "أ: ثلاث وحدات يسارًا ووحدة أسفل. ب: وحدة يسارًا وثلاث وحدات أسفل. ج: وحدة يمينًا وثلاث وحدات أسفل. د: وحدة يسارًا وثلاث وحدات أعلى."
+            },
+            [
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 30,
+                  "x2": 30,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 30,
+                  "x2": 190,
+                  "y2": 30,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 50,
+                  "y1": 30,
+                  "x2": 50,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 50,
+                  "x2": 190,
+                  "y2": 50,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 70,
+                  "y1": 30,
+                  "x2": 70,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 70,
+                  "x2": 190,
+                  "y2": 70,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 90,
+                  "y1": 30,
+                  "x2": 90,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 90,
+                  "x2": 190,
+                  "y2": 90,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 110,
+                  "y1": 30,
+                  "x2": 110,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 110,
+                  "x2": 190,
+                  "y2": 110,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 130,
+                  "y1": 30,
+                  "x2": 130,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 130,
+                  "x2": 190,
+                  "y2": 130,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 150,
+                  "y1": 30,
+                  "x2": 150,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 150,
+                  "x2": 190,
+                  "y2": 150,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 170,
+                  "y1": 30,
+                  "x2": 170,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 170,
+                  "x2": 190,
+                  "y2": 170,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 190,
+                  "y1": 30,
+                  "x2": 190,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 30,
+                  "y1": 190,
+                  "x2": 190,
+                  "y2": 190,
+                  "stroke": "#bdcfc6",
+                  "stroke-width": 0.8
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 23,
+                  "y1": 110,
+                  "x2": 198,
+                  "y2": 110,
+                  "stroke": "#19544a",
+                  "stroke-width": 2
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 110,
+                  "y1": 202,
+                  "x2": 110,
+                  "y2": 23,
+                  "stroke": "#19544a",
+                  "stroke-width": 2
+                },
+                []
+              ],
+              [
+                "path",
+                {
+                  "d": "M198 107L204 110L198 113zM107 23L110 17L113 23z",
+                  "fill": "#19544a"
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 210,
+                  "y": 114,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "س"
+              ],
+              [
+                "text",
+                {
+                  "x": 122,
+                  "y": 25,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "ص"
+              ],
+              [
+                "text",
+                {
+                  "x": 117,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٠"
+              ],
+              [
+                "text",
+                {
+                  "x": 30,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٤−"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 193,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٤−"
+              ],
+              [
+                "text",
+                {
+                  "x": 50,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٣−"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 173,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٣−"
+              ],
+              [
+                "text",
+                {
+                  "x": 70,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٢−"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 153,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٢−"
+              ],
+              [
+                "text",
+                {
+                  "x": 90,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "١−"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 133,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "١−"
+              ],
+              [
+                "text",
+                {
+                  "x": 130,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "١"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 93,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "١"
+              ],
+              [
+                "text",
+                {
+                  "x": 150,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٢"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 73,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٢"
+              ],
+              [
+                "text",
+                {
+                  "x": 170,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٣"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 53,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٣"
+              ],
+              [
+                "text",
+                {
+                  "x": 190,
+                  "y": 123,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٤"
+              ],
+              [
+                "text",
+                {
+                  "x": 98,
+                  "y": 33,
+                  "fill": "#19544a",
+                  "direction": "ltr",
+                  "font-size": 11,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "٤"
+              ],
+              [
+                "circle",
+                {
+                  "cx": 50,
+                  "cy": 130,
+                  "r": 4,
+                  "fill": "#8e493a",
+                  "stroke": "#ffffff",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 59,
+                  "y": 124,
+                  "fill": "#72371b",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "أ"
+              ],
+              [
+                "circle",
+                {
+                  "cx": 90,
+                  "cy": 170,
+                  "r": 4,
+                  "fill": "#8e493a",
+                  "stroke": "#ffffff",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 99,
+                  "y": 164,
+                  "fill": "#72371b",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "ب"
+              ],
+              [
+                "circle",
+                {
+                  "cx": 130,
+                  "cy": 170,
+                  "r": 4,
+                  "fill": "#8e493a",
+                  "stroke": "#ffffff",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 139,
+                  "y": 164,
+                  "fill": "#72371b",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "ج"
+              ],
+              [
+                "circle",
+                {
+                  "cx": 90,
+                  "cy": 50,
+                  "r": 4,
+                  "fill": "#8e493a",
+                  "stroke": "#ffffff",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 99,
+                  "y": 44,
+                  "fill": "#72371b",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "text-anchor": "middle",
+                  "font-weight": "600"
+                },
+                [],
+                "د"
+              ]
+            ]
+          ]
+        },
+        {
+          "skill": "أقرأ الزوج المرتب",
+          "q": [
+            "صح أم خطأ: تبديل إحداثيين مختلفين في زوج مرتّب يغيّر موقع النقطة.",
+            [
+              "صح",
+              "خطأ"
+            ],
+            0,
+            "الأول يحدد الحركة الأفقية والثاني الرأسية، فلا يتبادلان الدور."
+          ]
+        },
+        {
+          "skill": "أمثل النقاط",
+          "q": [
+            "ملعب يبعد وحدتين يمين البوابة وثلاث وحدات فوقها. ما زوجه المرتّب إذا كانت البوابة هي الأصل؟",
+            [
+              [
+                [
+                  "rpar",
+                  [
+                    ")",
+                    "٣",
+                    "،",
+                    "٢",
+                    "("
+                  ]
+                ]
+              ],
+              [
+                [
+                  "rpar",
+                  [
+                    ")",
+                    "٢−",
+                    "،",
+                    "٣",
+                    "("
+                  ]
+                ]
+              ],
+              [
+                [
+                  "rpar",
+                  [
+                    ")",
+                    "٢",
+                    "،",
+                    "٣−",
+                    "("
+                  ]
+                ]
+              ],
+              [
+                [
+                  "rpar",
+                  [
+                    ")",
+                    "٢",
+                    "،",
+                    "٣",
+                    "("
+                  ]
+                ]
+              ]
+            ],
+            3,
+            "الحركة أفقية أولًا: ٢، ورأسية ثانيًا: ٣."
+          ]
+        },
+        {
+          "skill": "أقرأ الزوج المرتب",
+          "q": [
+            [
+              "ما الإحداثي السيني في الزوج ",
+              [
+                "rpar",
+                [
+                  ")",
+                  "٣−",
+                  "،",
+                  "١",
+                  "("
+                ]
+              ],
+              "؟"
+            ],
+            [
+              "١",
+              "٣",
+              "سالب ٣",
+              "سالب ١"
+            ],
+            2,
+            "الإحداثي السيني هو العدد الأول: سالب ٣."
+          ]
+        },
+        {
+          "skill": "أحدد الربع",
+          "q": [
+            "نقطة إحداثياها موجبان. في أي ربع تقع؟",
+            [
+              "الأول",
+              "الثاني",
+              "الثالث",
+              "الرابع"
+            ],
+            0,
+            "اليمين والأعلى يحددان الربع الأول."
+          ]
+        },
+        {
+          "skill": "أحدد المحور ونقطة الأصل",
+          "q": [
+            "نقطة على محور الصادات أسفل الأصل بوحدة واحدة. ما الزوج المرتّب؟",
+            [
+              [
+                [
+                  "rpar",
+                  [
+                    ")",
+                    "١−",
+                    "،",
+                    "٠",
+                    "("
+                  ]
+                ]
+              ],
+              [
+                [
+                  "rpar",
+                  [
+                    ")",
+                    "٠",
+                    "،",
+                    "١−",
+                    "("
+                  ]
+                ]
+              ],
+              [
+                [
+                  "rpar",
+                  [
+                    ")",
+                    "٠",
+                    "،",
+                    "١",
+                    "("
+                  ]
+                ]
+              ],
+              [
+                [
+                  "rpar",
+                  [
+                    ")",
+                    "١",
+                    "،",
+                    "٠",
+                    "("
+                  ]
+                ]
+              ]
+            ],
+            1,
+            "لا توجد حركة أفقية، ثم نتحرك وحدة أسفل الأصل."
+          ]
+        }
+      ]
+    }
+  ]
+}
