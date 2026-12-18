@@ -129,7 +129,7 @@ const grade7Lessons={
  '02':[['01','الأعداد الصحيحة والقيمة المطلقة'],['02','مقارنة الأعداد الصحيحة وترتيبها'],['03','المستوى الإحداثي'],['04','جمع الأعداد الصحيحة'],['05','طرح الأعداد الصحيحة'],['06','ضرب الأعداد الصحيحة'],['07','استراتيجية حل المسألة: البحث عن نمط'],['08','قسمة الأعداد الصحيحة']]
 };
 const grade7LessonBank=(key)=>{const m=/^sa7t1-l(\d{2})-(\d{2})-(practice|scored)$/.exec(key);return m&&Object.hasOwn(grade7Lessons,m[1])&&grade7Lessons[m[1]].some(([n])=>n===m[2])?m:null;};
-const grade7Chapters={'01':{title:'الجبر والدوال',versions:[1,2]}};
+const grade7Chapters={'01':{title:'الجبر والدوال',versions:[1,2]},'02':{title:'الأعداد الصحيحة',versions:[1,2]}};
 const grade7ChapterBank=(key)=>{const m=/^sa7t1-c(\d{2})-v([12])-(practice|scored)$/.exec(key);return Boolean(m&&Object.hasOwn(grade7Chapters,m[1])&&grade7Chapters[m[1]].versions.includes(Number(m[2])));};
 function grade7ChapterBankGroups(mode){
  const practice=mode==='practice';
