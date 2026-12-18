@@ -13,8 +13,8 @@ function pair(title,desc,url){return card(title,desc,A('افتح',url));}
 function chip(label,url){return A(label,url,'sbtn primary');}
 function external(label,url){const u=new URL(url);if(!['https:','http:'].includes(u.protocol))throw Error('link');return el('a',{href:u.href,class:'sbtn',target:'_blank',rel:'noopener noreferrer'},label);}
 const chapterUrl='https://www.youtube.com/playlist?list=PLbRw65pY3pQ8';
-const banks={red:'الأقسام الحمراء · أرقام جديدة',shahd:'مذكرة الشهد · اختبارات أصلية',latest:'الأحدث في القدرات',verbal:'اختبارات القدرات اللفظية',maw1:'اختبارات موهبة · المستوى الأول'};
-const files={red:'red-tests',shahd:'qud-shahd',latest:'qud-latest',verbal:'qud-verbal',maw1:'maw-existing-1'};
+const banks={'shahd-original':'الشهد في القدرات · اختبارات كمية أصلية',red:'الأقسام الحمراء · أرقام جديدة',shahd:'مذكرة الشهد · اختبارات أصلية',latest:'الأحدث في القدرات',verbal:'اختبارات القدرات اللفظية',maw1:'اختبارات موهبة · المستوى الأول'};
+const files={'shahd-original':'qud-shahd-original',red:'red-tests',shahd:'qud-shahd',latest:'qud-latest',verbal:'qud-verbal',maw1:'maw-existing-1'};
 const tests=(bank)=>hub({track:'quiz',bank});
 const qSections={interactive:'اختبارات تفاعلية',practice:'اختبارات تدريبية',videos:'فيديوهات الشرح'};
 const qRoute=(section)=>hub(section?{track:'qudurat',section}:{track:'qudurat'});
@@ -47,7 +47,7 @@ async function qLanding(){
   row('أقسام القدرات',null,Object.entries(qSections).map(([k,name])=>pair(name,null,qRoute(k))));return;
  }
  frame(qSections[section],'القدرات العامة',[...trail,['القدرات',qRoute()]]);
- if(section==='interactive'){row('كمي',null,['red','shahd','latest'].map(k=>pair(banks[k],k==='red'?'١٠ نماذج × ٤٠ سؤالًا بأرقام جديدة. تظهر الدرجة بعد التسليم.':null,tests(k))));row('لفظي',null,[pair(banks.verbal,null,tests('verbal'))]);row('كمي ولفظي',null,[pair('اختبار مطابق للاختبار الكمي واللفظي','نماذج تدريبية · ٢٠ نموذجًا × ١٠٠ سؤال، ٥٠ كميًا و٥٠ لفظيًا.',tests('qud-full'))]);row('نماذج سابقة',null,[pair('اختبارات المنصة السابقة',null,'exam.html')]);return;}
+ if(section==='interactive'){row('كمي',null,['shahd-original','red','shahd','latest'].map(k=>pair(banks[k],k==='shahd-original'?'٤٠ سؤالًا أصليًا في كل نموذج. تظهر الدرجة بعد التسليم.':k==='red'?'١٠ نماذج × ٤٠ سؤالًا بأرقام جديدة. تظهر الدرجة بعد التسليم.':null,tests(k))));row('لفظي',null,[pair(banks.verbal,null,tests('verbal'))]);row('كمي ولفظي',null,[pair('اختبار مطابق للاختبار الكمي واللفظي','نماذج تدريبية · ٢٠ نموذجًا × ١٠٠ سؤال، ٥٠ كميًا و٥٠ لفظيًا.',tests('qud-full'))]);row('نماذج سابقة',null,[pair('اختبارات المنصة السابقة',null,'exam.html')]);return;}
  if(section==='practice'){
    const practiceLink=k=>pair(banks[k],'تدرّب على أسئلة هذا البنك الأصلي، وتحقّق من الإجابة بعد كل محاولة.',hub({track:'quiz',bank:k,practice:1}));
    row('كمي',null,['shahd','latest'].map(practiceLink));row('لفظي',null,[practiceLink('verbal')]);return;
