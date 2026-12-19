@@ -21,3 +21,6 @@
 
 /* Egyptian curriculum index: section, stage, then grade. */
 .seg-tree{margin-block:1.35rem}.seg-tree>h2{margin-block:0 .65rem}.seg-tree .sgrid{margin-block:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,248px),1fr))}.seg-tree .scell{min-width:0;border-inline-start:.24rem solid #8c9b69}.seg-tree .scell:focus-within{border-color:#365724}.seg-choice{display:flex;gap:.65rem;align-items:center;justify-content:space-between;flex-wrap:wrap;width:100%;margin-block-start:.3rem}.seg-tag{background:#e3ecd5;border-radius:2rem;color:#33481e;font-size:.8rem;padding:.16rem .7rem}.seg-tree .sbtn:focus-visible{outline:.14rem solid #365724;outline-offset:.17rem}
+
+/* Keep the selected option readable on hover in Egyptian secondary quizzes. */
+.study-page .seg-secondary-quiz .sopts button[aria-pressed=true]:hover:not(:disabled){background:#395725;color:#fff}
