@@ -237,6 +237,7 @@ body.home .hero .peek{display:none}
 </style>
 <style id="cwacss">.cwa{margin:6px 0 0;display:flex;align-items:center;justify-content:center;gap:4px;text-align:center;font-size:15px;font-weight:600;color:#F43F5E;font-family:'Cairo',system-ui,-apple-system,sans-serif;line-height:1.6}.cwa a{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:18px;height:18px;border-radius:50%;background:#F43F5E;text-decoration:none}.cwa a svg{width:11px;height:11px;display:block}</style>
 <style id="exam-quiz-layout">
+#qtext[data-question-tone],#qtext[data-question-tone] + .eq {color:var(--question-tone,#6d3047)}
 .qcard .q {color:#6d3047;font-size:24px;line-height:1.52;font-weight:800;text-align:center;text-wrap:balance;overflow-wrap:anywhere}
 .qcard .q.long {font-size:18px;text-align:start;text-wrap:wrap}
 .qcard .q .num,.opts .v .num {color:inherit;font-size:1.15em;line-height:1}
@@ -380,6 +381,9 @@ body.home .hero .peek{display:none}
       segs += '<i class="' + (k < i ? 'done' : (k === i ? 'cur' : '')) + '"></i>';
     }
     prog.innerHTML = segs;
+    var studyQuestionTones = ['#a63245','#2b6c3f','#285c97','#74438d','#1e6e68'];
+    qtext.closest('.qcard').style.setProperty('--question-tone', studyQuestionTones[i % studyQuestionTones.length]);
+    qtext.dataset.questionTone = '';
     qtext.innerHTML = examDisplay(q.q);
     fitQuestion();
     if (q.eq) { qeq.style.display = ''; qeq.textContent = q.eq; }

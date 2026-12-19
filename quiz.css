@@ -199,3 +199,12 @@
   display:inline;
   white-space:normal;
 }
+
+/* Question text only; option, feedback and timer colors retain their meaning. */
+.study-page .sqtitle[data-question-tone="red"] {--question-tone:#a63245}
+.study-page .sqtitle[data-question-tone="green"] {--question-tone:#2b6c3f}
+.study-page .sqtitle[data-question-tone="blue"] {--question-tone:#285c97}
+.study-page .sqtitle[data-question-tone="purple"] {--question-tone:#74438d}
+.study-page .sqtitle[data-question-tone="teal"] {--question-tone:#1e6e68}
+#study.study-colors .sqtitle[data-question-tone],
+#study.study-colors .sqtitle[data-question-tone] :is(.sqnum,.sqp-frac,.sqcompare-value) {color:var(--question-tone)}
