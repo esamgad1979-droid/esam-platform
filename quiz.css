@@ -180,3 +180,5 @@
 
 .study-page .sq-structured .sfrac, .study-page .sq-structured .srtlm { font-size: 1.12em; }
 .study-page .sq-structured .sfrac .sfrac, .study-page .sq-structured .srtlm .sfrac { font-size: 1em; }
+
+.study-page .sq-midsen .sqtitle > .srtlm { flex-wrap: wrap; justify-content:flex-start; row-gap:.12em; }
