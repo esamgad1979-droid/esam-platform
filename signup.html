@@ -530,24 +530,24 @@ body.home .hero .peek{display:none}
     <div class="fld su-picker" id="signupFlagPicker">
       <label class="cap" for="signupCountry" id="signupCountryLabel">بلد رقم الموبايل</label>
       <select class="su-country" id="signupCountry" name="country">
-        <option value="eg" selected>مصر (⁦+20⁩)</option>
-        <option value="sa">السعودية (⁦+966⁩)</option>
+        <option value="eg">مصر (⁦+20⁩)</option>
+        <option value="sa" selected>السعودية (⁦+966⁩)</option>
       </select>
       <button type="button" class="su-flag-toggle" hidden aria-expanded="false" aria-controls="signupFlagMenu" aria-labelledby="signupCountryLabel signupFlagCurrent">
-        <img src="assets/signup-flag-eg.png" alt="" width="28" height="19">
-        <span id="signupFlagCurrent" hidden>مصر +20</span><bdi dir="ltr" aria-hidden="true">+20</bdi>
+        <img src="assets/signup-flag-sa.png" alt="" width="28" height="19">
+        <span id="signupFlagCurrent" hidden>السعودية +966</span><bdi dir="ltr" aria-hidden="true">+966</bdi>
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
       <div class="su-flag-menu" id="signupFlagMenu" role="group" aria-labelledby="signupCountryLabel" hidden>
-        <button type="button" data-country="eg" aria-pressed="true"><img src="assets/signup-flag-eg.png" alt="" width="28" height="19"><bdi dir="ltr">+20</bdi><span>مصر</span></button>
-        <button type="button" data-country="sa" aria-pressed="false"><img src="assets/signup-flag-sa.png" alt="" width="28" height="19"><bdi dir="ltr">+966</bdi><span>السعودية</span></button>
+        <button type="button" data-country="eg" aria-pressed="false"><img src="assets/signup-flag-eg.png" alt="" width="28" height="19"><bdi dir="ltr">+20</bdi><span>مصر</span></button>
+        <button type="button" data-country="sa" aria-pressed="true"><img src="assets/signup-flag-sa.png" alt="" width="28" height="19"><bdi dir="ltr">+966</bdi><span>السعودية</span></button>
       </div>
     </div>
     <label class="fld">
       <span class="cap">رقم الموبايل</span>
-      <span class="box on"><svg class="ico" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.4"/><path d="M11 18.4h2"/></svg><input class="val num" type="tel" name="phone" inputmode="numeric" autocomplete="tel" placeholder="01xxxxxxxxx" aria-label="رقم الموبايل" aria-describedby="signupPhoneHint signupPhoneError"></span>
+      <span class="box on"><svg class="ico" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.4"/><path d="M11 18.4h2"/></svg><input class="val num" type="tel" name="phone" inputmode="numeric" autocomplete="tel" placeholder="05xxxxxxxx" aria-label="رقم الموبايل" aria-describedby="signupPhoneHint signupPhoneError"></span>
       <span class="hint errhint" id="signupPhoneError" role="alert"></span>
-      <span class="hint" id="signupPhoneHint">اكتب 11 رقمًا تبدأ بـ 01 من دون رمز البلد.</span>
+      <span class="hint" id="signupPhoneHint">اكتب 10 أرقام تبدأ بـ 05 من دون رمز البلد.</span>
     </label>
     <label class="fld">
       <span class="cap">كلمة السر</span>
