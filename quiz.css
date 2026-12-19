@@ -208,3 +208,7 @@
 .study-page .sqtitle[data-question-tone="teal"] {--question-tone:#1e6e68}
 #study.study-colors .sqtitle[data-question-tone],
 #study.study-colors .sqtitle[data-question-tone] :is(.sqnum,.sqp-frac,.sqcompare-value) {color:var(--question-tone)}
+
+/* Choice text uses color ink; selected and scored states stay distinct. */
+#study.study-colors .sopts button:not([data-mark],[aria-pressed="true"]) > span {color:#3a5689}
+#study.study-colors .sqbox .snote {color:#3f5c80}

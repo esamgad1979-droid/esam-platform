@@ -61,9 +61,19 @@
 
 
 /* Practice group controls keep their existing action and order. */
-#study.study-colors .practice-model[data-palette] > button {
+#study.study-colors :is(.practice-model,.maw-model)[data-palette] > button {
  background:#fffdf7;border-color:var(--card-edge);color:var(--card-ink);
 }
-#study.study-colors .practice-model[data-palette] > button:hover {
+#study.study-colors :is(.practice-model,.maw-model)[data-palette] > button:hover {
  background:var(--card-ink);border-color:var(--card-ink);color:#fff;
 }
+
+/* Colored reading ink, kept separate from answer and feedback states. */
+#study.study-colors {color:#295b86}
+#study.study-colors :is(.snote,.scell p) {color:#3f5c80}
+#study.study-colors .scell[data-palette] p {color:color-mix(in srgb,var(--card-ink) 71%,#354a70)}
+#study.study-colors :is(.sbread,.sprint) a,#study.study-colors a.sprint {color:#654187}
+#study.study-colors :is(button,.sbtn,select):where(:not(.primary,[aria-pressed="true"],[data-mark])) {color:#2e5d88}
+#study.study-colors .sactions input,#study.study-colors .sqbox input {color:#295b86}
+#study.study-colors .sfeedback[data-mark="good"] {color:#266350}
+#study.study-colors .sfeedback[data-mark="bad"],#study.study-colors .salert {color:#8e2840}
