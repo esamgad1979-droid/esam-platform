@@ -182,3 +182,6 @@
 .study-page .sq-structured .sfrac .sfrac, .study-page .sq-structured .srtlm .sfrac { font-size: 1em; }
 
 .study-page .sq-midsen .sqtitle > .srtlm { flex-wrap: wrap; justify-content:flex-start; row-gap:.12em; }
+
+/* Keep English questions inside the card while preserving left-to-right reading. */
+.study-page .sq-pilot.senglish .sqtitle { inline-size:100%; inset-inline-start:auto; }
