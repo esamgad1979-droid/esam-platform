@@ -59,3 +59,11 @@
 #study.study-colors .scell[data-palette] .sbtn.primary,#study.study-colors .study-stages > .sbtn[data-palette].primary {background:var(--card-ink);border-color:var(--card-ink);color:#fff}
 #study.study-colors :is(.scell,.study-stages)[data-palette] :focus-visible,#study.study-colors .study-stages > .sbtn[data-palette]:focus-visible {outline:2px solid var(--card-ink);outline-offset:2px}
 
+
+/* Practice group controls keep their existing action and order. */
+#study.study-colors .practice-model[data-palette] > button {
+ background:#fffdf7;border-color:var(--card-edge);color:var(--card-ink);
+}
+#study.study-colors .practice-model[data-palette] > button:hover {
+ background:var(--card-ink);border-color:var(--card-ink);color:#fff;
+}
