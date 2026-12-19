@@ -188,3 +188,8 @@
 
 /* Diagram labels in the English secondary banks use English unit order. */
 .study-page .sq-pilot.seg-secondary-quiz.senglish .sfig svg { direction:ltr; }
+
+/* An equation in an Arabic Baccalaureate question wraps within its own LTR group. */
+.study-page .sq-pilot.seb-quiz:not(.senglish) .sqtitle .sltr {
+  display:inline-block; max-inline-size:100%; vertical-align:middle; text-align:start;
+}
