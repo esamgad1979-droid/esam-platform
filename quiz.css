@@ -1,20 +1,19 @@
-/* Shared question and choice treatment for study banks and the quick exam. */
-.study-page .sqbox .sqtitle, .qcard #qtext {
-  max-inline-size: 33rem;
+/* Qudurat December pilot only. */
+.study-page .sq-pilot .sqtitle {
+  max-inline-size: 26rem;
   margin-block: .65rem .9rem;
-  color: #27351e;
-  font-size: clamp(1.23rem, 2.6vw, 1.65rem);
+  color: #6d3047;
+  font-size: 18px;
   font-weight: 800;
   line-height: 1.52;
   text-align: start;
   text-wrap: balance;
   overflow-wrap: anywhere;
 }
-.qcard #qtext { margin-block-start: 0; }
-.study-page .sqbox .sopts, #opts.opts { gap: .58rem; }
-.study-page .sqbox .sopts { margin-block: .85rem .25rem; }
-.study-page .sqbox .sopts button, #opts .opt {
-  --choice-fill: #f3f5e9;
+.study-page .sq-pilot .sopts { gap: .58rem; }
+.study-page .sq-pilot .sopts { margin-block: .85rem .25rem; }
+.study-page .sq-pilot .sopts button {
+  --choice-fill: #edf4e3;
   --choice-accent: #455c32;
   --choice-edge: #889873;
   box-sizing: border-box;
@@ -35,23 +34,22 @@
   line-height: 1.5;
   overflow-wrap: anywhere;
 }
-#opts .opt { cursor: pointer; }
-.study-page .sqbox .sopts button:nth-child(4n+2), #opts .opt:nth-child(4n+2) {
-  --choice-fill: #fbf3df;
+.study-page .sq-pilot .sopts button:nth-child(4n+2) {
+  --choice-fill: #fff0cf;
   --choice-accent: #76531e;
   --choice-edge: #a5844c;
 }
-.study-page .sqbox .sopts button:nth-child(4n+3), #opts .opt:nth-child(4n+3) {
-  --choice-fill: #edf4f0;
+.study-page .sq-pilot .sopts button:nth-child(4n+3) {
+  --choice-fill: #e1f0ea;
   --choice-accent: #2e5f53;
   --choice-edge: #77978d;
 }
-.study-page .sqbox .sopts button:nth-child(4n+4), #opts .opt:nth-child(4n+4) {
-  --choice-fill: #f7eef2;
+.study-page .sq-pilot .sopts button:nth-child(4n+4) {
+  --choice-fill: #f7e8ef;
   --choice-accent: #704657;
   --choice-edge: #a48491;
 }
-.study-page .sopts button > b, #opts .opt > .l {
+.study-page .sq-pilot .sopts button > b {
   display: grid;
   place-items: center;
   flex: 0 0 2rem;
@@ -65,51 +63,79 @@
   font-weight: 900;
   line-height: 1;
 }
-.study-page .sopts button > :is(span,bdi), #opts .opt > .v {
+.study-page .sq-pilot .sopts button > :is(span,bdi) {
   min-inline-size: 0;
   color: inherit;
   font-size: inherit;
 }
 @media (hover: hover) {
-  .study-page .sqbox .sopts button:not(:disabled):hover, #opts .opt:hover {
+  .study-page .sq-pilot .sopts button:not(:disabled):hover {
     background: var(--choice-fill);
     border-color: var(--choice-accent);
     box-shadow: inset 0 0 0 1px var(--choice-accent);
   }
 }
-.study-page .sqbox .sopts button[aria-pressed=true],
-.study-page .sqbox .sopts button[aria-pressed=true]:hover:not(:disabled),
-#opts .opt.sel {
+.study-page .sq-pilot .sopts button[aria-pressed=true],
+.study-page .sq-pilot .sopts button[aria-pressed=true]:hover:not(:disabled) {
   background: #395725;
   color: #fff;
   border-color: #2a461a;
   box-shadow: inset 0 0 0 1px #2a461a;
 }
-.study-page .sopts button[aria-pressed=true] > b, #opts .opt.sel > .l {
+.study-page .sq-pilot .sopts button[aria-pressed=true] > b {
   background: #fff4cd;
   color: #253b19;
 }
-.study-page .sqbox .sopts button:disabled { opacity: 1; }
-.study-page .sqbox .sopts button[data-mark=good],
-.study-page .sqbox .sopts button[data-mark=good]:hover:not(:disabled) {
+.study-page .sq-pilot .sopts button:disabled { opacity: 1; }
+.study-page .sq-pilot .sopts button[data-mark=good],
+.study-page .sq-pilot .sopts button[data-mark=good]:hover:not(:disabled) {
   background: #deefcf;
   color: #263b1e;
   border-color: #50783a;
   --state-accent: #365a26;
   box-shadow: inset 0 0 0 1px var(--state-accent);
 }
-.study-page .sqbox .sopts button[data-mark=bad],
-.study-page .sqbox .sopts button[data-mark=bad]:hover:not(:disabled) {
+.study-page .sq-pilot .sopts button[data-mark=bad],
+.study-page .sq-pilot .sopts button[data-mark=bad]:hover:not(:disabled) {
   background: #fbe0d9;
   color: #6d2b20;
   border-color: #a85444;
   --state-accent: #8b382d;
   box-shadow: inset 0 0 0 1px var(--state-accent);
 }
-.study-page .sopts button[data-mark] > b {
+.study-page .sq-pilot .sopts button[data-mark] > b {
   background: var(--state-accent);
   color: #fff;
 }
-.study-page .sqbox .sopts button[data-mark][aria-pressed=true] {
+.study-page .sq-pilot .sopts button[data-mark][aria-pressed=true] {
   box-shadow: inset 0 0 0 2px var(--state-accent);
+}
+
+.study-page .sq-pilot .sqnum {
+  font-size: 1.25em;
+  font-weight: 900;
+  unicode-bidi: isolate;
+  white-space: nowrap;
+}
+.study-page .sq-pilot .sqp-frac {
+  display: inline-block;
+  math-style: normal;
+  direction: ltr;
+  unicode-bidi: isolate;
+  vertical-align: middle;
+  margin-inline: .15em;
+  margin-block: .12em;
+  font-size: 1.3em;
+  font-weight: 900;
+}
+.study-page .sq-pilot .sqp-frac mn { font-family: Cairo, system-ui, sans-serif; }
+
+/* Keep brief numeric choices together like the reference, without squeezing prose. */
+.study-page .sq-pilot .sopts-compact {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (min-width: 620px) {
+  .study-page .sq-pilot .sopts-compact {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
