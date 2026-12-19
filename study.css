@@ -24,3 +24,6 @@
 
 /* Keep the selected option readable on hover in Egyptian secondary quizzes. */
 .study-page .seg-secondary-quiz .sopts button[aria-pressed=true]:hover:not(:disabled){background:#395725;color:#fff}
+
+/* Keep Baccalaureate choices readable after scored submission. */
+.study-page .seb-quiz .sopts button:disabled{opacity:1}
