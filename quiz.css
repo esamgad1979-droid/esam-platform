@@ -212,3 +212,12 @@
 /* Choice text uses color ink; selected and scored states stay distinct. */
 #study.study-colors .sopts button:not([data-mark],[aria-pressed="true"]) > span {color:#3a5689}
 #study.study-colors .sqbox .snote {color:#3f5c80}
+
+/* Mawhiba models: black is one question color, alongside four accent colors. */
+#study.maw-run .sqtitle[data-question-tone="black"] {--question-tone:#000}
+#study.maw-run .sqtitle.sqtitle-maw-size:not(.sqtitle-long) {font-size:clamp(1.58rem,6vw,1.7rem)}
+#study.maw-run .sqtitle.sqtitle-maw-size.sqtitle-long {font-size:1.2rem}
+#study.maw-run .sopts button:not([data-mark],[aria-pressed="true"]) {color:#222}
+#study.maw-run .sopts button:not([data-mark],[aria-pressed="true"]) > span {color:#222}
+
+#study.maw-run .sopts button {font-size:1.05rem}

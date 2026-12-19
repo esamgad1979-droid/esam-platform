@@ -77,3 +77,19 @@
 #study.study-colors .sactions input,#study.study-colors .sqbox input {color:#295b86}
 #study.study-colors .sfeedback[data-mark="good"] {color:#266350}
 #study.study-colors .sfeedback[data-mark="bad"],#study.study-colors .salert {color:#8e2840}
+
+/* Main section titles, distinct from descriptions and quiz controls. */
+#study.study-colors > h2,#study.study-colors .seg-tree > h2 {
+ font-size:clamp(1.45rem,5.4vw,1.75rem);
+}
+#study.maw-landing .scell[data-palette] h3,#study.maw-selector .maw-model h3 {
+ font-size:clamp(1.15rem,4.4vw,1.32rem);font-weight:850;line-height:1.45;
+}
+#study:is(.maw-landing,.maw-selector,.maw-run) > .snote {font-size:1.025rem}
+#study.maw-run > h1 {--tone:var(--study-purple)}
+#study.maw-run .sqbox :is(.snote,.sfeedback) {font-size:1.02rem}
+#study.maw-run .sqbox section[aria-label] > p {color:#202020;font-size:1.03rem}
+#study.maw-run .sqbox section[aria-label] > h3 {color:#2b6c3f;font-size:1.2rem}
+#study.maw-run .sqbox #qud-blocks button:not([aria-current=step]) {background:#e9f2fb;color:#214d84;border-color:#7595bd}
+#study.maw-run .sqbox #qud-blocks button[aria-current=step] {background:#315b89;color:#fff;border-color:#315b89}
+#study.maw-run #maw-clock bdi {color:#64408a}
