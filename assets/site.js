@@ -189,10 +189,17 @@
     }).replace(/\D/g, '');
   }
   function suCanonicalPhone(country, value) {
-    if (!/^[0-9\u0660-\u0669\u06F0-\u06F9\s()\-]+$/.test(value || '')) return '';
-    var digits = suNormalizePhone(value);
-    if (country === 'sa') return /^05[0-9]{8}$/.test(digits) ? '966' + digits.slice(1) : '';
-    if (country === 'eg') return /^01[0-9]{9}$/.test(digits) ? digits : '';
+    if (country === 'sa') {
+      var raw = (value || '').trim();
+      if (!/^\+?[0-9\u0660-\u0669\u06F0-\u06F9\s()\-]+$/.test(raw)) return '';
+      var digits = suNormalizePhone(raw);
+      if (raw.charAt(0) === '+') return /^9665[0-9]{8}$/.test(digits) ? digits : '';
+      return /^05[0-9]{8}$/.test(digits) ? '966' + digits.slice(1) : '';
+    }
+    if (country === 'eg' && /^[0-9\u0660-\u0669\u06F0-\u06F9\s()\-]+$/.test(value || '')) {
+      var local = suNormalizePhone(value);
+      return /^01[0-9]{9}$/.test(local) ? local : '';
+    }
     return '';
   }
   function suReadStage() {
@@ -276,7 +283,7 @@
     var suPhoneHint = document.getElementById('signupPhoneHint');
     var suPhoneError = document.getElementById('signupPhoneError');
     var suBusy1 = false;
-    var suHintFor = function (country) { return country === 'sa' ? 'اكتب 10 أرقام تبدأ بـ 05 من دون رمز البلد.' : 'اكتب 11 رقمًا تبدأ بـ 01 من دون رمز البلد.'; };
+    var suHintFor = function (country) { return country === 'sa' ? 'اكتب رقمًا يبدأ بـ 05، أو ابدأ بـ +966 ثم 9 أرقام تبدأ بـ 5.' : 'اكتب 11 رقمًا تبدأ بـ 01 من دون رمز البلد.'; };
     function suVerifyMessage(text) {
       suPhoneError.textContent = text;
       suPhone.setAttribute('aria-invalid', text ? 'true' : 'false');
@@ -340,21 +347,43 @@
     if (!suIsStage(suInitial) || !suGradeEl) { window.location.replace('signup.html'); return; }
     var suCurriculumLabel = document.getElementById('signupCurriculumText');
     if (suCurriculumLabel) suCurriculumLabel.textContent = suInitial.country === 'sa' ? 'المنهج السعودي · اختار صفك الحالي.' : 'المنهج المصري · اختار صفك الحالي.';
+    // Proposed storage codes; release only after they and the nullable schema are confirmed.
+    var trackOptions = suInitial.country === 'sa'
+      ? [['general', 'عام'], ['computing-engineering', 'علوم الحاسب والهندسة']]
+      : [['science', 'علمي'], ['literary', 'أدبي']];
+    var trackFields = document.createElement('fieldset'), legend = document.createElement('legend');
+    trackFields.className = 'su-tracks';
+    trackFields.hidden = trackFields.disabled = true;
+    legend.textContent = 'مسار الثاني الثانوي (اختياري)';
+    trackFields.appendChild(legend);
+    trackOptions.forEach(function (option) {
+      var radio = document.createElement('input'), label = document.createElement('label');
+      radio.type = 'radio'; radio.name = 'school-track'; radio.value = option[0];
+      label.append(radio, document.createTextNode(option[1]));
+      trackFields.appendChild(label);
+    });
+    function suShowSchoolTrack(show) {
+      trackFields.hidden = trackFields.disabled = !show;
+      if (!show) all('input', trackFields).forEach(function (radio) { radio.checked = false; });
+    }
     suGradeGroups(suInitial.country).forEach(function (group) {
       var section = document.createElement('div'), title = document.createElement('h2'), chips = document.createElement('div');
       section.className = 'su-grade-group'; title.textContent = group[1]; chips.className = 'chips';
       group[3].forEach(function (ordinal, i) {
-        var choice = {stage: group[0], year: group[4] + i, label: ordinal + ' ' + group[2]};
+        var choice = {stage: group[0], year: group[4] + i, yearInStage: i + 1, label: ordinal + ' ' + group[2]};
         var chip = document.createElement('button');
         chip.type = 'button'; chip.textContent = choice.label; chip.setAttribute('aria-pressed', 'false');
         chip.addEventListener('click', function () {
           all('button', suGradeEl).forEach(function (el) { el.classList.toggle('on', el === chip); el.setAttribute('aria-pressed', el === chip ? 'true' : 'false'); });
           suGrade = choice;
+          suShowSchoolTrack(choice.stage === 'secondary' && choice.yearInStage === 2);
           suGradeError.classList.remove('on');
         });
         chips.appendChild(chip);
       });
-      section.appendChild(title); section.appendChild(chips); suGradeEl.appendChild(section);
+      section.appendChild(title); section.appendChild(chips);
+      if (group[0] === 'secondary') section.appendChild(trackFields);
+      suGradeEl.appendChild(section);
     });
     var suNameBox = suName ? suName.closest('.box') : null;
     var suBusy2 = false;
@@ -390,6 +419,10 @@
         return;
       }
       var selectedGrade = suGrade;
+      var checkedTrack = trackFields.disabled ? null : trackFields.querySelector('input:checked');
+      var selectedTrack = checkedTrack && trackOptions.some(function (option) {
+        return option[0] === checkedTrack.value;
+      }) ? checkedTrack.value : null;
       var done = suGradeURL(stage.country, selectedGrade);
       suBusy2 = true;
       var headers = suHeaders();
@@ -402,7 +435,9 @@
           password_hash: stage.hash,
           password_salt: stage.salt,
           name: nm,
-          grade: suStoredGrade(stage.country, selectedGrade)
+          grade: suStoredGrade(stage.country, selectedGrade),
+          grade_id: [stage.country, selectedGrade.stage, selectedGrade.yearInStage].join(':'),
+          school_track: selectedTrack
         })
       }).then(function (res) {
         suBusy2 = false;
