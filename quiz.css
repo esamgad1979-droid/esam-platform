@@ -177,3 +177,6 @@
 .study-page .sq-pilot .sqcompare-value { display: block; align-self: center; }
 
 .study-page .sq-pilot .sqcompare-outro { display:block; margin-block-start:.35rem; }
+
+.study-page .sq-structured .sfrac, .study-page .sq-structured .srtlm { font-size: 1.12em; }
+.study-page .sq-structured .sfrac .sfrac, .study-page .sq-structured .srtlm .sfrac { font-size: 1em; }
