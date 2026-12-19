@@ -185,3 +185,6 @@
 
 /* Keep English questions inside the card while preserving left-to-right reading. */
 .study-page .sq-pilot.senglish .sqtitle { inline-size:100%; inset-inline-start:auto; }
+
+/* Diagram labels in the English secondary banks use English unit order. */
+.study-page .sq-pilot.seg-secondary-quiz.senglish .sfig svg { direction:ltr; }
