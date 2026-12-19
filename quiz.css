@@ -193,3 +193,9 @@
 .study-page .sq-pilot.seb-quiz:not(.senglish) .sqtitle .sltr {
   display:inline-block; max-inline-size:100%; vertical-align:middle; text-align:start;
 }
+
+/* Preserve notation and allow long Tahseeli equations to wrap between terms. */
+.study-page .sq-tah-quiz :is(.stahmath,.stahwide) {
+  display:inline;
+  white-space:normal;
+}
