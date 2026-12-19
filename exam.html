@@ -236,6 +236,20 @@ body.home .hero .peek{display:none}
 <style id="cpcss">.cp{margin-top:26px;font-size:12px;font-weight:600;color:var(--muted);text-align:center;font-family:'Cairo',system-ui,sans-serif;padding-bottom:80px}
 </style>
 <style id="cwacss">.cwa{margin:6px 0 0;display:flex;align-items:center;justify-content:center;gap:4px;text-align:center;font-size:15px;font-weight:600;color:#F43F5E;font-family:'Cairo',system-ui,-apple-system,sans-serif;line-height:1.6}.cwa a{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:18px;height:18px;border-radius:50%;background:#F43F5E;text-decoration:none}.cwa a svg{width:11px;height:11px;display:block}</style>
+<style id="exam-quiz-layout">
+.qcard .q {color:#6d3047;font-size:24px;line-height:1.52;font-weight:800;text-align:center;text-wrap:balance;overflow-wrap:anywhere}
+.qcard .q.long {font-size:18px;text-align:start;text-wrap:wrap}
+.qcard .q .num,.opts .v .num {color:inherit;font-size:1.15em;line-height:1}
+.qcard .q math,.opts .v math {font-size:1.18em;vertical-align:middle;direction:ltr;unicode-bidi:isolate}
+.qcard .q .mathrun {direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.opts .opt {--fill:#edf4e3;--badge:#455c32;--edge:#889873;background:var(--fill);border-color:var(--edge);min-height:56px;box-sizing:border-box;cursor:pointer}
+.opts .opt:nth-child(2) {--fill:#fbefd0;--badge:#704d16;--edge:#b18741}
+.opts .opt:nth-child(3) {--fill:#e2f1e9;--badge:#285548;--edge:#68917f}
+.opts .opt:nth-child(4) {--fill:#f5e6ed;--badge:#693e50;--edge:#a57f92}
+.opts .opt .l {width:34px;height:34px;color:#fff;background:var(--badge);font-size:15px}
+.opts .opt .v {color:#202e1b;min-width:0;overflow-wrap:anywhere}
+.opts .opt.sel {outline:2px solid var(--badge);outline-offset:1px;border-color:var(--badge)}
+</style>
 </head>
 <body>
 <div class="app">
@@ -331,6 +345,32 @@ body.home .hero .peek{display:none}
     nextBtn.style.animation = enabled ? '' : 'none';
   }
 
+  // Render fractions in the existing numeric spans without changing the bank.
+  function examDisplay(html) {
+    var one = /<span class="num">(\d+)\/(\d+)<\/span>/g;
+    html = html.replace(/<span class="num">\d+\/\d+<\/span>\s*\+\s*<span class="num">\d+\/\d+<\/span>/g,
+      function (expression) { return '<bdi class="mathrun" dir="ltr">' + expression + '</bdi>'; });
+    return html.replace(one, '<math dir="ltr" displaystyle="true" aria-label="$1/$2"><mfrac><mn>$1</mn><mn>$2</mn></mfrac></math>');
+  }
+  function fitQuestion() {
+    qtext.classList.remove('long');
+    var size = parseFloat(getComputedStyle(qtext).fontSize), rows = [], tops = [];
+    Array.prototype.forEach.call(qtext.childNodes, function (node) {
+      if (!node.textContent.trim()) return;
+      var range = document.createRange();
+      if (node.nodeType === 3) range.selectNodeContents(node); else range.selectNode(node);
+      Array.prototype.forEach.call(range.getClientRects(), function (box) {
+        if (box.width > .5 && box.height > .5) tops.push((box.top + box.bottom) / 2);
+      });
+    });
+    tops.sort(function (a,b) { return a-b; }).forEach(function (y) {
+      if (!rows.length || y - rows[rows.length-1] > size * .72) rows.push(y);
+    });
+    if (rows.length > 3 || qtext.scrollWidth > qtext.clientWidth + 1) qtext.classList.add('long');
+  }
+  window.addEventListener('resize', fitQuestion);
+  if (document.fonts) document.fonts.ready.then(fitQuestion);
+
   function render() {
     var q = QS[i];
     kick.textContent = q.course;
@@ -340,12 +380,13 @@ body.home .hero .peek{display:none}
       segs += '<i class="' + (k < i ? 'done' : (k === i ? 'cur' : '')) + '"></i>';
     }
     prog.innerHTML = segs;
-    qtext.innerHTML = q.q;
+    qtext.innerHTML = examDisplay(q.q);
+    fitQuestion();
     if (q.eq) { qeq.style.display = ''; qeq.textContent = q.eq; }
     else { qeq.style.display = 'none'; qeq.textContent = ''; }
     var html = '';
     for (var j = 0; j < q.opts.length; j++) {
-      html += '<div class="opt" data-k="' + j + '"><span class="l">' + LETTERS[j] + '</span><span class="v">' + q.opts[j] + '</span></div>';
+      html += '<div class="opt" data-k="' + j + '"><span class="l">' + LETTERS[j] + '</span><span class="v">' + examDisplay(q.opts[j]) + '</span></div>';
     }
     optsBox.innerHTML = html;
     chosen = -1;
