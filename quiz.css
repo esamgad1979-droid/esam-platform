@@ -175,3 +175,5 @@
   white-space: nowrap;
 }
 .study-page .sq-pilot .sqcompare-value { display: block; align-self: center; }
+
+.study-page .sq-pilot .sqcompare-outro { display:block; margin-block-start:.35rem; }
