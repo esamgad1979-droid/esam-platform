@@ -440,8 +440,8 @@ function pilotLines(head){
 }
 function fitPilotQuestion(head){
  if(!head?.isConnected)return;
- head.style.removeProperty('font-size');
- if(pilotLines(head)>3)head.style.fontSize='18px';
+ head.classList.remove('sqtitle-long');
+ if(pilotLines(head)>3)head.classList.add('sqtitle-long');
 }
 const norm=s=>String(s??'').trim().replace(/[٠-٩]/g,c=>'٠١٢٣٤٥٦٧٨٩'.indexOf(c)).replace(/[۰-۹]/g,c=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(c)).replace(/٫/g,'.').replace(/[−–]/g,'-').replace(/[‎‏؜]/g,'').replace(/[،;]/g,',').replace(/\s+/g,'').replace(/^\((.*)\)$/,'$1');
 function frac(x){const y=x.replace(/^([\d./]+)-$/,'-$1');if(!/^[-+]?(?:\d+(?:\.\d+)?|\.\d+)(?:\/\d+)?$/.test(y))return null;const [a,b='1']=y.split('/'),[u,z='']=a.replace(/^[+\-]/,'').split('.');const d=BigInt(b)*10n**BigInt(z.length);return d===0n?null:[BigInt((a.startsWith('-')?'-':'')+(u||'0')+z),d];}
