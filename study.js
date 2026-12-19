@@ -16,7 +16,7 @@ const chapterUrl='https://www.youtube.com/playlist?list=PLbRw65pY3pQ8';
 const banks={'shahd-original':'الشهد في القدرات · اختبارات كمية أصلية',red:'الأقسام الحمراء · أرقام جديدة',shahd:'مذكرة الشهد · اختبارات أصلية',latest:'الأحدث في القدرات',verbal:'اختبارات القدرات اللفظية',maw1:'اختبارات موهبة · المستوى الأول'};
 const files={'shahd-original':'qud-shahd-original',red:'red-tests',shahd:'qud-shahd',latest:'qud-latest',verbal:'qud-verbal',maw1:'maw-existing-1'};
 const tests=(bank)=>hub({track:'quiz',bank});
-const qSections={practice:'اختبارات تدريبية',interactive:'اختبارات تفاعلية',videos:'فيديوهات الشرح'};
+const qSections={practice:'اختبارات تدريبية',interactive:'اختبارات تفاعلية',videos:'فيديوهات الشرح',booklets:'مذكرات القدرات'};
 const qRoute=(section)=>hub(section?{track:'qudurat',section}:{track:'qudurat'});
 const decemberRoute=()=>qRoute('december-quant');
 const decemberTitle='اختبارات ديسمبر';
@@ -43,6 +43,12 @@ function foundationLinks(){return Object.entries(foundation).map(([id,[title]])=
 
 async function qLanding(){
  const section=Q.get('section'), trail=[['مكتبة التعلّم',gradeRoute()]];
+ if(section==='booklets'){
+  const title='مذكرات القدرات', file='qudurat-booklet-december.pdf';
+  document.title=title+' · منصة الشهد';
+  frame(title,'مذكرات القدرات للقراءة والتحميل.',[...trail,['القدرات',qRoute()]]);
+  row('المذكرات',null,[card('مذكرة شهر 12','مذكرة الشهد ٢ · اختبارات ديسمبر · ٤١ صفحة',E('div','schips',el('a',{href:file,target:'_blank',rel:'noopener',class:'sbtn primary'},'افتح المذكرة (PDF)'),el('a',{href:file,download:'',class:'sbtn'},'حمّل المذكرة (PDF)'),el('a',{href:'qudurat-booklet-december-answers.pdf',target:'_blank',rel:'noopener',class:'sbtn'},'نموذج الإجابة')))]);return;
+ }
  if(section==='december-quant'){
   frame(decemberTitle,'٤٣ نموذجًا و٣٢٦ سؤالًا أصليًا في القدرات الكمية. الأسئلة نفسها في التدريب والاختبار للتدرّب ثم التأكد من مستواك.',[...trail,['القدرات',qRoute()],['اختبارات تفاعلية',qRoute('interactive')]]);
   row('اختر طريقة الحل',null,[pair('تدريب','تحقّق من إجابتك واقرأ الشرح بعد كل محاولة.',tests('december-quant-practice')),pair('اختبار','تظهر الدرجة وشرح الحل بعد تسليم النموذج.',tests('december-quant-scored'))]);
