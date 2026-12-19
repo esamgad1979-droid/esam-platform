@@ -555,4 +555,49 @@ const parts=[timedOut&&el('p',{role:'status',class:'snote'},'انتهت مدة �
  if(d.auto&&d.models.length===1)run(d.models[0]);else list();}
 const views={baccalaureate:ebLanding,'grade8-review':async()=> (await grade8ReviewLoad()).landing(),grades:gradeLanding,egypt:egyptLanding,qudurat:qLanding,math:mathLanding,mawhiba:mawLanding,subjects,central,review,quiz,tahseeli};
 const requested=Q.get('track');
-Promise.resolve().then(Object.hasOwn(views,requested)?views[requested]:gradeLanding).catch(()=>{root.append(el('p',{class:'salert',role:'alert'},'تعذّر تحميل هذا المورد. حاول مرة أخرى أو ارجع إلى المواد.'),A('العودة إلى المواد',main()));});
+const headingTones=['red','green','blue','purple','teal'];
+const headingTone=(label,fallback)=>{
+ const chapter=label.match(/الفصل\s+([0-9٠-٩]+)/u);
+ const no=chapter?Number(chapter[1].replace(/[٠-٩]/g,c=>'٠١٢٣٤٥٦٧٨٩'.indexOf(c))):0;
+ return headingTones[no?(no-1)%headingTones.length:fallback%headingTones.length];
+};
+function applyCurriculumColors(){
+ if(requested==='mawhiba'||requested==='quiz')return;
+ root.classList.add('study-colors');
+ const h1=root.querySelector(':scope > h1,.r8-hero > h1');
+ const title=h1?.textContent??'';
+ const tone=title==='المنهج السعودي'||requested==='subjects'?'green':requested==='math'?'purple':requested==='grade8-review'?'red':requested==='tahseeli'?'teal':requested==='qudurat'?'purple':'blue';
+ h1?.style.setProperty('--tone',`var(--study-${tone})`);
+ root.querySelectorAll(':scope > h2,.seg-tree > h2,.r8-section-head h2,.r8-chapter').forEach((h,i)=>{
+  const label=h.matches('.r8-chapter')?(h.querySelector('.r8-eyebrow')?.textContent??''):h.textContent;
+  h.style.setProperty('--tone',`var(--study-${headingTone(label,i+1)})`);
+ });
+ const stagePalettes=new Map(Object.keys(stages).map((id,i)=>[id,['mint','sky','violet'][i]]));
+ const roles=new Map([
+  ['القسم العربي','sun'],['قسم اللغات (التجريبي)','sky'],['قسم اللغات','sky'],['الرياضيات','violet'],['البكالوريا المصرية','violet'],
+  ['شرح المنهج','sky'],['تدريبات على المنهج','mint'],['اختبارات تفاعلية','rose'],
+ ]);
+ const headingFor=group=>group.previousElementSibling?.matches('h2')?group.previousElementSibling.textContent:'';
+ root.querySelectorAll('.sgrid,.schips,.r8-chapter-grid').forEach(group=>{
+  const children=[...group.children];
+  const stageOf=node=>{
+   if(node.matches('a.sbtn')&&headingFor(group)!=='المرحلة التعليمية')return [];
+   const label=node.querySelector('h3')?.textContent??node.textContent;
+   return Object.keys(stages).filter(id=>[stages[id][0],egStageNames[id],...(id==='middle'?['المرحلة الإعدادية']:[])].includes(label));
+  };
+  const isStageList=children.length>0&&children.every(n=>stageOf(n).length===1);
+  if(isStageList)group.classList.add('study-stages');
+  children.forEach((node,i)=>{
+   if(!node.matches('.scell,.r8-chapter')&&!(isStageList&&node.matches('.sbtn')))return;
+   if(node.querySelector('a[href*="track=mawhiba"]'))return;
+   const label=node.querySelector('h3')?.textContent??'';
+   const stage=stageOf(node)[0];
+   const palette=(stage&&stagePalettes.get(stage))||roles.get(label)
+    ||((/^كتب(?: |$)|^كتاب(?: |$)/u.test(headingFor(group))||/^كتب(?: |$)|^كتاب(?: |$)/u.test(label))?'sun':null)
+    ||(node.querySelector('a[href$=".pdf"]')?'sun':null)
+    ||(['sky','mint','rose','sun','violet'][i%5]);
+   node.dataset.palette=palette;
+  });
+ });
+}
+Promise.resolve().then(Object.hasOwn(views,requested)?views[requested]:gradeLanding).then(applyCurriculumColors).catch(()=>{root.append(el('p',{class:'salert',role:'alert'},'تعذّر تحميل هذا المورد. حاول مرة أخرى أو ارجع إلى المواد.'),A('العودة إلى المواد',main()));});

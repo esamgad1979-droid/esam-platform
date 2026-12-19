@@ -27,3 +27,35 @@
 
 /* Keep Baccalaureate choices readable after scored submission. */
 .study-page .seb-quiz .sopts button:disabled{opacity:1}
+
+/* Curriculum display, scoped away from Mawhiba and quiz logic. */
+#study.study-colors {--study-red:#a63245;--study-green:#2b6c3f;--study-blue:#285c97;--study-purple:#74438d;--study-teal:#1e6e68}
+#study.study-colors > h1,#study.study-colors .r8-hero > h1 {
+ color:var(--tone,var(--study-red));font-size:clamp(1.9rem,7.4vw,2.75rem);font-weight:850;
+ line-height:1.28;text-wrap:balance;padding-inline-start:.65rem;
+ border-inline-start:4px solid currentColor;margin-block:.2rem .45rem;
+}
+#study.study-colors > h2,#study.study-colors .seg-tree > h2,#study.study-colors .r8-section-head h2 {
+ color:var(--tone,var(--study-blue));font-size:clamp(1.27rem,4.6vw,1.56rem);font-weight:800;
+ line-height:1.45;margin-block:1.25rem .62rem;
+}
+#study.study-colors .r8-hero > h1 {color:#ffccc8}
+#study.study-colors .r8-chapter :is(h3,.r8-eyebrow) {color:var(--tone,var(--study-green))}
+
+#study.study-colors .study-stages {display:grid;grid-template-columns:minmax(0,1fr);align-items:stretch;gap:.55rem}
+#study.study-colors .study-stages > .sbtn {box-sizing:border-box;width:100%;text-align:start;padding-inline:.8rem;min-height:44px}
+
+#study.study-colors :is(.scell,.study-stages > .sbtn):where([data-palette]) {
+ background:var(--card-fill);border-color:var(--card-edge);border-inline-start-width:5px;
+}
+#study.study-colors :is(.scell,.study-stages > .sbtn)[data-palette="mint"] {--card-fill:#d7f2e6;--card-edge:#33836a;--card-ink:#155742}
+#study.study-colors :is(.scell,.study-stages > .sbtn)[data-palette="sky"] {--card-fill:#ddecff;--card-edge:#477dbd;--card-ink:#214d84}
+#study.study-colors :is(.scell,.study-stages > .sbtn)[data-palette="violet"] {--card-fill:#ebdfff;--card-edge:#8956aa;--card-ink:#613479}
+#study.study-colors :is(.scell,.study-stages > .sbtn)[data-palette="sun"] {--card-fill:#fff0cc;--card-edge:#ae7421;--card-ink:#744711}
+#study.study-colors :is(.scell,.study-stages > .sbtn)[data-palette="rose"] {--card-fill:#fbdfe8;--card-edge:#bc5576;--card-ink:#86324d}
+#study.study-colors .scell[data-palette] h3,#study.study-colors .study-stages > .sbtn[data-palette] {color:var(--card-ink)}
+#study.study-colors .scell[data-palette] .seg-tag {background:color-mix(in srgb,var(--card-edge) 18%,white);color:var(--card-ink)}
+#study.study-colors .scell[data-palette] .sbtn {background:#fffdf7;border-color:var(--card-edge);color:var(--card-ink)}
+#study.study-colors .scell[data-palette] .sbtn.primary,#study.study-colors .study-stages > .sbtn[data-palette].primary {background:var(--card-ink);border-color:var(--card-ink);color:#fff}
+#study.study-colors :is(.scell,.study-stages)[data-palette] :focus-visible,#study.study-colors .study-stages > .sbtn[data-palette]:focus-visible {outline:2px solid var(--card-ink);outline-offset:2px}
+
