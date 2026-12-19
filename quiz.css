@@ -1,12 +1,16 @@
 /* Qudurat December pilot only. */
 .study-page .sq-pilot .sqtitle {
-  max-inline-size: 26rem;
+  max-inline-size: 30rem;
   margin-block: .65rem .9rem;
+  margin-inline: auto;
+  inline-size: calc(100% + .7rem);
+  position: relative;
+  inset-inline-start: -.35rem;
   color: #6d3047;
   font-size: 24px;
   font-weight: 800;
   line-height: 1.52;
-  text-align: start;
+  text-align: center;
   text-wrap: balance;
   overflow-wrap: anywhere;
 }
