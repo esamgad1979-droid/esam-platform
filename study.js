@@ -428,7 +428,7 @@ async function egyptLanding(){
  },st==='primary'&&term===1&&g<=2))return;
  if(st==='middle'&&term===1&&[1,2,3].includes(g)){
   const pdf=`al-shahd-egypt-prep${g}-math-term1-2026-27.pdf`;
-  row('مذكرة المراجعة',null,[card('مذكرة مراجعة الرياضيات · '+grades[g],'خرائط ذهنية وأمثلة محلولة وتدريبات مع إجاباتها · الفصل الدراسي الأول 2026/2027 · 15 صفحة (PDF).',E('div','schips',el('a',{href:pdf,target:'_blank',rel:'noopener',class:'sbtn primary'},'افتح المذكرة (PDF)'),el('a',{href:pdf,download:'',class:'sbtn'},'حمّل المذكرة (PDF)')))]);
+  row('مذكرة المراجعة',null,[card('مذكرة مراجعة الرياضيات · '+grades[g],'خرائط ذهنية وأمثلة محلولة وتدريبات مع إجاباتها · الفصل الدراسي الأول 2026/2027 · 10 صفحات (PDF).',E('div','schips',el('a',{href:pdf,target:'_blank',rel:'noopener',class:'sbtn primary'},'افتح المذكرة (PDF)'),el('a',{href:pdf,download:'',class:'sbtn'},'حمّل المذكرة (PDF)')))]);
  }
  if(books.length)row('الكتب وملفات الطالب',null,books);
  root.append(E('div','schips',A('اختيار صف آخر',egPart('arabic',{stage:st})),A('تغيير القسم',egRoute())));
