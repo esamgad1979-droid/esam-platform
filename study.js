@@ -156,6 +156,7 @@ const mawFourth={1:["الانعكاس في المرآة: المكان والات
 const mawFifth={1:['عدّ المكعبات: فكّر في الطبقات','mawhiba-count-cube-layers-level-1','١:٣٨'],2:['البكرة الثابتة: ما قوة الحامل؟','mawhiba-fixed-pulley-support-level-2','١:٤٦'],3:['البكرات على مرحلتين: حبلان مستقلان','mawhiba-cascaded-pulleys-level-3','٢:١٧']};
 const mawSixth={1:['نرتّب الأشكال بشرطين','mawhiba-two-rule-sorting-level-1','١:٤٠'],2:['البكرة والميزان: هل تتغيّر القراءة؟','mawhiba-pulley-floor-scale-level-2','١:٥٥'],3:['البكرات: هل يعمل الشد كله إلى أعلى؟','mawhiba-angled-rope-support-level-3','١:٥٥']};
 const mawSeventh={"1":["شبكة المكعّب: أيّ وجه يقابله؟","mawhiba-cube-net-opposites-level-1","١:٤٩"],"2":["البكرة الثابتة: أيّ الصندوقين يهبط؟","mawhiba-pulley-two-hanging-boxes-level-2","٢:٠٢"],"3":["البكرات: ماذا يحدث إذا تحرّك طرفا الحبل؟","mawhiba-pulley-two-moving-ends-level-3","٢:٠٨"]};
+const mawEighth={"1":["اتجاه السهم بعد ربع دورة","mawhiba-quarter-turns-level-1","١:٤٣"],"2":["كيف يقرأ الميزان الزنبركي شدّ الحبل؟","mawhiba-inline-spring-scale-level-2","١:٥٤"],"3":["البكرة المتحرّكة والثقل الموازن","mawhiba-movable-pulley-counterweight-level-3","٢:٢١"]};
 async function mawLanding(){
  root.classList.add('maw-landing');
  const level=Number(Q.get('level')), trail=[['مكتبة التعلّم',gradeRoute()]];
@@ -171,7 +172,7 @@ async function mawLanding(){
  if(level===2){row('النماذج الجديدة · المستوى الثاني','أول نموذجين في كل قسم للبكرات والتروس فقط.',[pair('التدريبات','١٠ نماذج · من ٤٨ إلى ٥٠ سؤالًا حسب النموذج · تصحيح فوري.',tests('m2new-practice')),pair('الاختبارات التفاعلية','١٠ نماذج · ٥٠ سؤالًا لكل نموذج · الدرجة بعد التسليم.',tests('m2new-scored'))]);}
  const data=(await load('mawhiba-practice-bank')).levels[level-1];const entries=data.sets.map((s,j)=>pair('المجموعة '+ar(j+1),'٢٥ سؤالًا مع تصحيح فوري.',tests(`m${level}p${j+1}`)));
  if(level===1)entries.push(pair(banks.maw1,'النماذج المتاحة حاليًا.',tests('maw1')));if(level!==3)entries.push(card('نماذج من الكتب','تُضاف بعد استلام الكتب وتجهيز الأسئلة.'));row('المجموعات السابقة',null,entries);
- if(mawVideos[level])row('فيديوهات التأسيس',null,[videoLesson(...mawVideos[level]),videoLesson(...mawNext[level]),videoLesson(...mawThird[level]),videoLesson(...mawFourth[level]),videoLesson(...mawFifth[level]),videoLesson(...mawSixth[level]),videoLesson(...mawSeventh[level])]);
+ if(mawVideos[level])row('فيديوهات التأسيس',null,[videoLesson(...mawVideos[level]),videoLesson(...mawNext[level]),videoLesson(...mawThird[level]),videoLesson(...mawFourth[level]),videoLesson(...mawFifth[level]),videoLesson(...mawSixth[level]),videoLesson(...mawSeventh[level]),videoLesson(...mawEighth[level])]);
  if(level===3){const m=(await load('library-videos')).filter(x=>x.group==='mawhiba');if(m.length)row('فيديوهات الموهبة',null,m.map(v=>card(v.title,v.desc,external('شاهد على يوتيوب',v.url))));}
 }
 function subjects(){frame('المواد','اختر المادة أولًا، ثم المرحلة والصف والفصل الدراسي الأول.');row('المواد الدراسية',null,[pair('الرياضيات','المجلدات والمراجعات والاختبارات المتاحة.',hub({track:'math'}))]);root.append(P('لم تُنقل مواد دراسية أخرى من الملفات المتاحة. لا نعرض مجلدات غير مكتملة على أنها جاهزة.','snote'));}
