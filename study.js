@@ -51,7 +51,8 @@ const schoolVideoNext=['الدرس ٤–٦: استراتيجية حل المسأ
 const schoolVideoSeventh=['الدرس ٤–٧: مقياس الرسم','sa-middle1-term1-04-07','٤:١٣'];
 const schoolVideoEighth=['الدرس ٤–٨: الكسور والنسب المئوية','sa-middle1-term1-04-08','٤:٤٣'];
 function videoLesson(title,slug,duration){const path=mu+'video/'+slug,match=slug.startsWith('sa-middle1-')&&title.match(/^(الدرس )([٠-٩]+–[٠-٩]+)(:.*)$/);const heading=match?[match[1],el('bdi',{dir:'ltr',style:'display:inline-flex'},...match[2].split('–').flatMap((n,i)=>i?[el('span',{},'–'),el('span',{},n)]:[el('span',{},n)])),match[3]]:title;return card(heading,'المدة: '+duration,el('video',{class:'slessonvideo',controls:true,playsinline:true,preload:'none',poster:path+'.jpg','aria-label':title},el('source',{src:path+'.mp4',type:'video/mp4'}),A('افتح الفيديو',path+'.mp4')));}
-function foundationLinks(){return Object.entries(foundation).map(([id,[title]])=>pair(title,id==='quant'?'١٢ درسًا متاحًا للمشاهدة.':'٩ دروس متاحة للمشاهدة.',qRoute(id)));}
+const foundationSkillVideos={"quant":[["الدرس ١٣: المتوسط لمجموعتين: انتبه إلى العدد","qudurat-quant-13","٢:١٥"],["الدرس ١٤: الدائرة: المحيط أم المساحة؟","qudurat-quant-14","٢:١٥"]],"verbal":[["الدرس ١٠: استيعاب المقروء: غرض الكاتب","qudurat-verbal-10","٢:١٨"],["الدرس ١١: إكمال الجمل: فراغان ومعنى واحد","qudurat-verbal-11","٢:٢٠"]]};
+function foundationLinks(){return Object.entries(foundation).map(([id,[title]])=>pair(title,ar((id==='quant'?12:9)+foundationSkillVideos[id].length)+' درسًا متاحًا للمشاهدة.',qRoute(id)));}
 
 async function qLanding(){
  const section=Q.get('section'), trail=[['مكتبة التعلّم',gradeRoute()]];
@@ -71,7 +72,16 @@ async function qLanding(){
   row('اختر طريقة الحل',null,[pair('تدريب','تحقّق من إجابتك واقرأ الشرح بعد كل محاولة.',tests('december-quant-practice')),pair('اختبار','تظهر الدرجة وشرح الحل بعد تسليم النموذج.',tests('december-quant-scored'))]);
   root.append(P('نماذج تدريبية من إعداد منصة الشهد، وليست أسئلة اختبار رسمية.','snote'));return;
  }
- if(Object.hasOwn(foundation,section)){const [title,lesson,slug,duration]=foundation[section];frame(title,'شاهد الدروس حسب ترتيبها.',[...trail,['القدرات',qRoute()],[qFolderTitles[section==='quant'?qQuantFolder:qVerbalFolder],qRoute(section==='quant'?qQuantFolder:qVerbalFolder)]]);row('الدروس',null,[videoLesson(lesson,slug,duration),videoLesson(...foundationNext[section]),videoLesson(...foundationThird[section]),videoLesson(...foundationFourth[section]),videoLesson(...foundationFifth[section]),videoLesson(...foundationSixth[section]),videoLesson(...foundationSeventh[section]),videoLesson(...foundationEighth[section]),videoLesson(...foundationNinth[section]),...(section==='quant'?[videoLesson(...foundationTenth),videoLesson(...foundationEleventh),videoLesson(...foundationTwelfth)]:[])]);return;}
+ if(Object.hasOwn(foundation,section)){
+  const [title,lesson,slug,duration]=foundation[section];
+  document.title=title+' · منصة الشهد';
+  frame(title,'ابدأ بالدروس الأساسية بالترتيب، أو اختر فيديو مستقلًا لمهارة تريد تقويتها.',[...trail,['القدرات',qRoute()],[qFolderTitles[section==='quant'?qQuantFolder:qVerbalFolder],qRoute(section==='quant'?qQuantFolder:qVerbalFolder)]]);
+  const skills=foundationSkillVideos[section];
+  if(skills.length)row('دروس جديدة حسب المهارة',null,skills.map(([label,id,time])=>{const tile=videoLesson(label,id,time);tile.id=id;return tile;}));
+  row('الدروس الأساسية',null,[videoLesson(lesson,slug,duration),videoLesson(...foundationNext[section]),videoLesson(...foundationThird[section]),videoLesson(...foundationFourth[section]),videoLesson(...foundationFifth[section]),videoLesson(...foundationSixth[section]),videoLesson(...foundationSeventh[section]),videoLesson(...foundationEighth[section]),videoLesson(...foundationNinth[section]),...(section==='quant'?[videoLesson(...foundationTenth),videoLesson(...foundationEleventh),videoLesson(...foundationTwelfth)]:[])]);
+  const asked=location.hash.slice(1);if(skills.some(([,id])=>id===asked))document.getElementById(asked)?.scrollIntoView({block:'center'});
+  return;
+ }
 
  const qTrail=[...trail,['القدرات',qRoute()]];
  if(section===qQuantFolder){
