@@ -8,23 +8,24 @@ export function createGrade8Review({root,ar,el,E,B,A,P,hub,frame,load,classic}){
  const home=()=>hub({track:'grade8-review'});
  const grade=()=>hub({track:'grades',stage:'middle',term:1,grade:8});
  const quiz=(bank)=>hub({track:'quiz',bank});
- function ready(){
-  root.classList.add('r8');
-  if(!style)style=new Promise((resolve,reject)=>document.head.append(el('link',{rel:'stylesheet',href:'grade8-review.css?v=1',onload:resolve,onerror:reject})));
+ function boardReady(){
+  if(!style)style=new Promise((resolve,reject)=>document.head.append(el('link',{rel:'stylesheet',href:'grade8-review.css?v=chapter-board-1',onload:resolve,onerror:reject})));
   return style;
  }
+ function ready(){root.classList.add('r8');return boardReady();}
  function modeChip(text){return E('span','r8-tag',text);}
  function credit(full){return full?E('div','r8-credits',E('strong',null,teacher),P(schools),P(supervisor)):E('span','r8-lesson-credit',teacher);}
- function sketchboard(){
+ function sketchboard(english=false){
+  const words=(ar,en)=>english?en:ar;
   let ink=[],undoLog=[],live=null,tool='pen';
-  const canvas=el('canvas',{'aria-label':'مساحة كتابة بالقلم أو اللمس',role:'img'}), ctx=canvas.getContext('2d');
-  const status=el('p',{class:'r8-board-hint',role:'status'},'اكتب بالقلم أو بإصبعك. الكتابة لا تدخل في التصحيح.');
-  const title=el('h2',{id:'r8-board-title'},'سبورة الحل');
-  const close=B('إغلاق',()=>dialog.close()), pen=B('قلم',()=>setTool('pen'),{'aria-pressed':'true'}), eraser=B('ممحاة',()=>setTool('erase'),{'aria-pressed':'false'});
-  const undo=B('تراجع',()=>{if(undoLog.length){ink=undoLog.pop();draw();setButtons();status.textContent='تم التراجع.'; }},{disabled:true});
-  const clear=B('مسح الكل',()=>{if(ink.length){remember();ink=[];draw();setButtons();status.textContent='مُسحت السبورة. يمكنك التراجع.';}},{disabled:true});
+  const canvas=el('canvas',{'aria-label':words('مساحة كتابة بالقلم أو اللمس','Drawing area for pen or touch'),role:'img'}), ctx=canvas.getContext('2d');
+  const status=el('p',{class:'r8-board-hint',role:'status'},words('اكتب بالقلم أو بإصبعك. الكتابة لا تدخل في التصحيح.','Draw with your pen or finger. Your notes are not graded.'));
+  const title=el('h2',{id:'r8-board-title'},words('سبورة الحل','Working board'));
+  const close=B(words('إغلاق','Close'),()=>dialog.close()), pen=B(words('قلم','Pen'),()=>setTool('pen'),{'aria-pressed':'true'}), eraser=B(words('ممحاة','Eraser'),()=>setTool('erase'),{'aria-pressed':'false'});
+  const undo=B(words('تراجع','Undo'),()=>{if(undoLog.length){ink=undoLog.pop();draw();setButtons();status.textContent=words('تم التراجع.','Undone.'); }},{disabled:true});
+  const clear=B(words('مسح الكل','Clear'),()=>{if(ink.length){remember();ink=[];draw();setButtons();status.textContent=words('مُسحت السبورة. يمكنك التراجع.','Board cleared. You can undo this.');}},{disabled:true});
   const dialog=el('dialog',{class:'r8-board','aria-labelledby':title.id},E('div','r8-board-head',title,close),status,E('div','r8-board-sheet',canvas),E('div','r8-board-actions',pen,eraser,undo,clear));
-  const trigger=B('افتح سبورة الحل',()=>{dialog.showModal();resize();close.focus();},{class:'r8-board-open','aria-haspopup':'dialog'});
+  const trigger=B(words('افتح سبورة الحل','Open working board'),()=>{dialog.showModal();resize();close.focus();},{class:'r8-board-open','aria-haspopup':'dialog'});
   function remember(){undoLog.push(ink.slice());if(undoLog.length>80)undoLog.shift();}
   function setButtons(){undo.disabled=!undoLog.length;clear.disabled=!ink.length;}
   function setTool(value){tool=value;pen.setAttribute('aria-pressed',String(value==='pen'));eraser.setAttribute('aria-pressed',String(value==='erase'));}
@@ -42,7 +43,7 @@ export function createGrade8Review({root,ar,el,E,B,A,P,hub,frame,load,classic}){
   const observer=new ResizeObserver(resize);
   trigger.addEventListener('click',()=>observer.observe(canvas));
   dialog.addEventListener('close',()=>observer.disconnect());
-  return E('div','r8-tool',trigger,dialog);
+  return el('div',{class:'r8-tool',dir:english?'ltr':null,lang:english?'en':null},trigger,dialog);
  }
  function top(){return E('div','r8-quiz-tools',credit(false),sketchboard());}
  function entry(href,title,meta,cta,icon){return el('article',{class:'r8-card'},el('span',{'aria-hidden':'true',class:'r8-icon'},icon),E('div','r8-card-copy',E('h3',null,title),P(meta)),A(cta,href,'r8-card-go'));}
@@ -71,5 +72,5 @@ export function createGrade8Review({root,ar,el,E,B,A,P,hub,frame,load,classic}){
   if(models.some(x=>x.items.length!==30))throw Error('unexpected review coverage');
   return{title,practice,models};
  }
- return {landing,bank,ready,top,home,grade,isBank:k=>bench.test(k)};
+ return {landing,bank,ready,top,home,grade,boardReady,board:english=>E('div','r8-board-host',sketchboard(english)),isBank:k=>bench.test(k)};
 }
