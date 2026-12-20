@@ -195,10 +195,11 @@ async function mathLanding(){const country=Q.get('country')==='eg'?'eg':'sa',st=
 const verifiedSaudiPrimaryT1=[1,2,3,4,5,6];
 const verifiedSaudiSecondaryT1=[10,11,12];
 const terms={1:'الفصل الدراسي الأول',2:'الفصل الدراسي الثاني'};
+const activeSchoolTerm=1;
 const gradeRoute=(o={})=>hub({track:'grades',...o});
 const noMaterials='لا توجد مواد منشورة لهذا الصف والفصل في هذا القسم بعد.';
 async function saBookCards(g,t){
- if(g<1||g>11||!Object.hasOwn(terms,t))return [];
+ if(g<1||g>11||t!==activeSchoolTerm)return [];
  try{const books=(await load('sa-official-textbooks'))[`${g}-${t}`]??[];
  return books.map(b=>card('كتاب الرياضيات للطالب · الجزء '+(b.part===1?'الأول':'الثاني'),(b.track?b.track+' · ':'')+'الطبعة '+(g>=10?String(b.edition):ar(b.edition))+' هـ · وزارة التعليم السعودية',external('افتح الكتاب من مدرستي',b.url)));
  }catch{return [];}
