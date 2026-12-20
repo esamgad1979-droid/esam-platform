@@ -278,6 +278,9 @@ const egPartTrail=part=>[...egBaseTrail(),[egSections[part].short,egPart(part)]]
 const egStageTrail=(part,st)=>[...egPartTrail(part),[egStageNames[st],egPart(part,{stage:st})]];
 const egTermOne=(part,stage,grade)=>egPart(part,{stage,term:1,grade});
 const egSecondaryBanks = {"eg-secondary-1-lang-en-math-t1":{"part":"languages","grade":1,"label":"الرياضيات","englishLabel":"Mathematics","source":{"url":"https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/Mathematics_EN_Tr1_Secondary.pdf","edition":"2026/2027","term":1,"volumeScope":"term-1","pdfCatalogTerm":1,"track":"common","pages":123},"language":"en"},"eg-secondary-1-t1":{"part":"arabic","grade":1,"label":"الرياضيات","englishLabel":"Mathematics","source":{"url":"https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/Mathematics_AR_Tr1_Secondary.pdf","edition":"2026/2027","term":1,"volumeScope":"term-1","pdfCatalogTerm":1,"track":"common","pages":121},"language":"ar"},"eg-secondary-2-applied-lang-en-math-t1":{"part":"languages","grade":2,"label":"تطبيقات الرياضيات · القسم العلمي","englishLabel":"Mathematics Applications · Science","source":{"url":"https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Application_Mathematics_EN_Sec2_Tr1.pdf","edition":"2026/2027","term":1,"volumeScope":"term-1","pdfCatalogTerm":1,"track":"scientific","pages":91},"language":"en"},"eg-secondary-2-applied-t1":{"part":"arabic","grade":2,"label":"تطبيقات الرياضيات · القسم العلمي","englishLabel":"Mathematics Applications · Science","source":{"url":"https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Application_Mathematics_AR_Sec2_Tr1.pdf","edition":"2026/2027","term":1,"volumeScope":"term-1","pdfCatalogTerm":1,"track":"scientific","pages":89},"language":"ar"},"eg-secondary-2-general-lang-en-math-t1":{"part":"languages","grade":2,"label":"الرياضيات العامة · القسم الأدبي","englishLabel":"General Mathematics · Arts","source":{"url":"https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/General_Mathematics_ENGLISH_Sec2_Tr1.pdf","edition":"2026/2027","term":1,"volumeScope":"term-1","pdfCatalogTerm":1,"track":"literary","pages":101},"language":"en"},"eg-secondary-2-general-t1":{"part":"arabic","grade":2,"label":"الرياضيات العامة · القسم الأدبي","englishLabel":"General Mathematics · Arts","source":{"url":"https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/General_Mathematics_ARABIC_Sec2_Tr1.pdf","edition":"2026/2027","term":1,"volumeScope":"term-1","pdfCatalogTerm":1,"track":"literary","pages":191},"language":"ar"},"eg-secondary-2-pure-lang-en-math-t1":{"part":"languages","grade":2,"label":"الرياضيات البحتة · القسم العلمي","englishLabel":"Pure Mathematics · Science","source":{"url":"https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/pure_Mathematics_ENGLISH_Sec2_Tr1.pdf","edition":"2026/2027","term":1,"volumeScope":"term-1","pdfCatalogTerm":1,"track":"scientific","pages":148},"language":"en"},"eg-secondary-2-pure-t1":{"part":"arabic","grade":2,"label":"الرياضيات البحتة · القسم العلمي","englishLabel":"Pure Mathematics · Science","source":{"url":"https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/pure_Mathematics_ARABIC_Sec2_Tr1.pdf","edition":"2026/2027","term":1,"volumeScope":"term-1","pdfCatalogTerm":1,"track":"scientific","pages":148},"language":"ar"},"eg-secondary-3-applied-annual":{"part":"arabic","grade":3,"label":"الرياضيات التطبيقية · الميكانيكا","englishLabel":"Applied Mathematics · Mechanics","source":{"url":"https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/applied_Mathematics_ARABIC_Sec3.pdf","edition":"2026/2027","term":null,"volumeScope":"annual-volume","pdfCatalogTerm":1,"track":"mathematics","pages":162},"language":"ar"},"eg-secondary-3-applied-lang-en-math-annual":{"part":"languages","grade":3,"label":"الرياضيات التطبيقية · الميكانيكا","englishLabel":"Applied Mathematics · Mechanics","source":{"url":"https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/applied_Mathematics_ENGLISH_Sec3.pdf","edition":"2026/2027","term":null,"volumeScope":"annual-volume","pdfCatalogTerm":1,"track":"mathematics","pages":163},"language":"en"},"eg-secondary-3-pure-annual":{"part":"arabic","grade":3,"label":"الرياضيات البحتة","englishLabel":"Pure Mathematics","source":{"url":"https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/pure_Mathematics_ARABIC_Sec3.pdf","edition":"2026/2027","term":null,"volumeScope":"annual-volume","pdfCatalogTerm":1,"track":"mathematics","pages":203},"language":"ar"},"eg-secondary-3-pure-lang-en-math-annual":{"part":"languages","grade":3,"label":"الرياضيات البحتة","englishLabel":"Pure Mathematics","source":{"url":"https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/pure_Mathematics_ENGLISH_Sec3.pdf","edition":"2026/2027","term":null,"volumeScope":"annual-volume","pdfCatalogTerm":1,"track":"mathematics","pages":199},"language":"en"}};
+const egS3Statistics='eg-secondary-3-statistics-ar-annual';
+const egS3Pure='eg-secondary-3-pure-annual';
+egSecondaryBanks[egS3Statistics]={part:'arabic',grade:3,label:'الإحصاء',source:{volumeScope:'annual-volume'}};
 const egSecondaryRows=(part,g)=>Object.entries(egSecondaryBanks).filter(([,r])=>r.part===part&&(!g||r.grade===g));
 const egSecondaryBank=k=>Object.entries(egSecondaryBanks).find(([prefix])=>k===prefix+'-practice'||k===prefix+'-scored');
 const egVisibleStages=part=>(part==='arabic'||egSecondaryRows(part).length)?['primary','middle','secondary']:['primary','middle'];
@@ -296,8 +299,16 @@ function egSecondaryLanding(part,g){
  }
  frame(specs[view][0],annual?title+' · '+egAnnualLabel(part):title,[...trail,[title,home]]);
  const practice=view==='practice', books=view==='books';
- const item=([prefix,r])=>books?card(r.label,annual?egAnnualLabel(part)+' · طبعة 2026/2027':'الطبعة 2026/2027 · نسخة الطالب',external('افتح الكتاب الرسمي',r.source.url)):pair(r.label,practice?'10 نماذج · 30 سؤالًا في كل نموذج · تحقّق من الإجابة بعد المحاولة.':'10 نماذج · 30 سؤالًا في كل نموذج · تقييم ذاتي تظهر درجته بعد التسليم.',tests(prefix+(practice?'-practice':'-scored')));
- if(g!==2){const items=annual?[...entries.filter(([k])=>k.startsWith('eg-secondary-3-pure-')),...entries.filter(([k])=>k.startsWith('eg-secondary-3-applied-'))]:entries;row(books?'كتب الطالب':specs[view][0],null,items.map(item));return;}
+ const item=([prefix,r])=>{
+  if(books)return card(r.label,annual?egAnnualLabel(part)+' · طبعة 2026/2027':'الطبعة 2026/2027 · نسخة الطالب',external('افتح الكتاب الرسمي',r.source.url));
+  const count=prefix===egS3Statistics?'نموذجان · 10 أسئلة في كل نموذج':prefix===egS3Pure?'12 نموذجًا · 10 أسئلة في كل من النموذجين 1 و2، و30 سؤالًا في كل نموذج آخر':'10 نماذج · 30 سؤالًا في كل نموذج';
+  const mode=practice?'تحقّق من الإجابة بعد المحاولة.':'تقييم ذاتي تظهر درجته بعد التسليم.';
+  return pair(r.label,count+' · '+mode,tests(prefix+(practice?'-practice':'-scored')));
+ };
+ if(g!==2){
+  const items=annual?[...entries.filter(([k])=>k.startsWith('eg-secondary-3-pure-')),...entries.filter(([k])=>k.startsWith('eg-secondary-3-applied-')),...entries.filter(([k])=>!books&&k===egS3Statistics)]:entries;
+  row(books?'كتب الطالب':specs[view][0],null,items.map(item));return;
+ }
  const order=['pure','applied','general'];
  const courses=entries.slice().sort(([a],[b])=>order.indexOf(a.split('-')[3])-order.indexOf(b.split('-')[3]));
  for(const [track,label] of [['scientific','القسم العلمي'],['literary','القسم الأدبي']]){
@@ -621,9 +632,22 @@ function tahseeli(){
 }
 async function getQuiz(k){
  if(ebBank(k)){const v=await load(k);return {title:v.title,note:v.note,numerals:v.numerals,language:v.language,practice:k.endsWith('-practice'),models:v.models.map(classic)};}
- if(egSecondaryBank(k)){
+ const secondary=egSecondaryBank(k);
+ if(secondary){
+  const [prefix]=secondary,practice=k.endsWith('-practice'),mode=practice?'practice':'scored';
+  const mapModel=z=>{const model=classic(z);return {...model,items:model.items.map((q,i)=>({...q,label:z.items[i].label}))};};
+  const picked=(source,track)=>source[track].map(z=>mapModel({...z,id:`${z.id}-${mode}`}));
+  if(prefix===egS3Statistics){
+   const source=await load('eg-secondary-3-source-models');
+   return {title:'الثالث الثانوي المصري · الإحصاء · '+(practice?'التدريبات':'الاختبارات التفاعلية'),note:'النموذجان 1 و2: أسئلة مختارة من ملف الإحصاء المرسل. ليست نقلًا كاملًا للامتحانات.',numerals:'western',language:'ar',practice,models:picked(source,'statistics')};
+  }
+  if(prefix===egS3Pure){
+   const [v,source]=await Promise.all([load(k),load('eg-secondary-3-source-models')]);
+   const previous=v.models.map((z,i)=>mapModel({...z,title:`نموذج ${i+3}`}));
+   return {title:v.title,note:'النموذجان 1 و2: أسئلة مختارة من ملفات الجبر والهندسة الفراغية والتفاضل والتكامل المرسلة. النماذج 3 إلى 12: '+v.note,numerals:v.numerals,language:v.language,practice,models:[...picked(source,'pure'),...previous]};
+  }
   const v=await load(k);
-  return {title:v.title,note:v.note,numerals:v.numerals,language:v.language,practice:k.endsWith('-practice'),models:v.models.map(z=>{const model=classic(z);return {...model,items:model.items.map((q,i)=>({...q,label:z.items[i].label}))};})};
+  return {title:v.title,note:v.note,numerals:v.numerals,language:v.language,practice,models:v.models.map(mapModel)};
  }
  if(original2026Bank(k)){
   const v=await load(k);
