@@ -281,7 +281,7 @@ async function gradeLanding(){
    if(!saudi)row('موارد إضافية',null,[pair('القدرات','تدريبات واختبارات كمية ولفظية.',hub({track:'qudurat'})),pair('الموهبة','موهبة ١ و٢ و٣.',hub({track:'mawhiba'})),pair('المنهج المصري','كتب ونماذج المرحلة الإعدادية.',egRoute()),ebEntry()]);return;
  }
  const [stageName,grades]=data;trail.push([stageName,gradeRoute({stage:st})]);
- if(!valid){frame(stageName,'اختر الفصل الدراسي.',trail.slice(0,-1));row('الفصل الدراسي',null,[1,2].map(term=>pair(terms[term],null,gradeRoute({stage:st,term}))));return;}
+ if(!valid){frame(stageName,'اختر الفصل الدراسي.',trail.slice(0,-1));row('الفصل الدراسي',null,[activeSchoolTerm].map(term=>pair(terms[term],null,gradeRoute({stage:st,term}))));return;}
  trail.push([terms[t],gradeRoute({stage:st,term:t})]);
  if(!grades.includes(g)){frame(terms[t],stageName+' · اختر الصف.',trail.slice(0,-1));row('الصفوف',null,grades.map(grade=>pair(gradeLabels[grade],null,gradeRoute({stage:st,term:t,grade}))));return;}
  frame(gradeLabels[g],stageName+' · '+terms[t],trail);
@@ -1008,4 +1008,15 @@ function applyCurriculumColors(){
   });
  });
 }
-Promise.resolve().then(Object.hasOwn(views,requested)?views[requested]:gradeLanding).then(applyCurriculumColors).catch(()=>{root.append(el('p',{class:'salert',role:'alert'},'تعذّر تحميل هذا المورد. حاول مرة أخرى أو ارجع إلى المواد.'),A('العودة إلى المواد',main()));});
+function closedSchoolTerm(){
+ const st=Q.get('stage'), egypt=['egypt','egypt-chapter-review','baccalaureate'].includes(requested)||(requested==='math'&&Q.get('country')==='eg')||(requested==='quiz'&&(Q.get('bank')||'').startsWith('eg'));
+ const termOne=new URLSearchParams(Q);termOne.set('term',String(activeSchoolTerm));
+ if(requested==='egypt'&&termOne.get('section')==='past-exams'){termOne.delete('paper');termOne.delete('view');}
+ const back=['grades','egypt','math'].includes(requested)?'study.html?'+termOne:(egypt?egRoute():gradeRoute(Object.hasOwn(stages,st)?{stage:st}:{section:'saudi'}));
+ frame('هذا القسم غير متاح حاليًا','المتاح الآن هو الفصل الدراسي الأول فقط.',[[egypt?'المنهج المصري':'المنهج السعودي',egypt?egRoute():gradeRoute({section:'saudi'})]]);
+ root.append(E('div','schips',chip('ارجع إلى الفصل الدراسي الأول',back)));
+}
+const schoolTermTrack=!requested||['grades','egypt','math','egypt-chapter-review','grade8-review','secondary-review','baccalaureate','subjects'].includes(requested);
+const schoolQuiz=requested==='quiz'&&/^(?:sa|eg)/.test(Q.get('bank')||'');
+const closedTerm=(schoolTermTrack||schoolQuiz)&&Q.has('term')&&Number(Q.get('term'))===2&&activeSchoolTerm!==2;
+Promise.resolve().then(closedTerm?closedSchoolTerm:Object.hasOwn(views,requested)?views[requested]:gradeLanding).then(applyCurriculumColors).catch(()=>{root.append(el('p',{class:'salert',role:'alert'},'تعذّر تحميل هذا المورد. حاول مرة أخرى أو ارجع إلى المواد.'),A('العودة إلى المواد',main()));});
