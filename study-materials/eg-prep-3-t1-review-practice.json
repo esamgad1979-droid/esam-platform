@@ -1,0 +1,3127 @@
+{
+  "title": "تدريبات المراجعة النهائية · الثالث الإعدادي",
+  "numerals": "western",
+  "mode": "practice",
+  "note": "الفصل الدراسي الأول · نموذجان، 10 أسئلة في كل نموذج. أسئلة مختارة من أوراق المراجعة ومكيّفة للتدريب، وليست امتحانات رسمية.",
+  "models": [
+    {
+      "id": "egm3t1-review-practice-1",
+      "title": "نموذج 1 · الأسس والدوال",
+      "items": [
+        {
+          "q": [
+            [
+              "لعدد حقيقي غير صفري ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "، ما أبسط صورة للمقدار ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "(x^3)^5"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "(x^8)^2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "x"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x^31"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x^(−2)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "البسط ",
+              [
+                "ltr",
+                [
+                  "x^15"
+                ]
+              ],
+              " والمقام ",
+              [
+                "ltr",
+                [
+                  "x^16"
+                ]
+              ],
+              "؛ إذن الناتج ",
+              [
+                "ltr",
+                [
+                  "x^(−1) = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ],
+          "sourceRef": "guide:M1:I.1"
+        },
+        {
+          "q": [
+            [
+              "إذا كان ",
+              [
+                "ltr",
+                [
+                  "f(x) = 2x^2 − 8x + 7"
+                ]
+              ],
+              "، فما الإحداثي السيني لرأس المنحنى؟"
+            ],
+            [],
+            "2",
+            [
+              "بإكمال المربع ",
+              [
+                "ltr",
+                [
+                  "f(x) = 2(x − 2)^2 − 1"
+                ]
+              ],
+              ". لذلك يقع الرأس عند ",
+              [
+                "ltr",
+                [
+                  "x = 2"
+                ]
+              ],
+              "."
+            ]
+          ],
+          "sourceRef": "guide:M1:I.2"
+        },
+        {
+          "q": [
+            [
+              "إذا كان ",
+              [
+                "ltr",
+                [
+                  "3^y = 2"
+                ]
+              ],
+              "، فما قيمة ",
+              [
+                "ltr",
+                [
+                  "9^y"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "81"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "بما أن ",
+              [
+                "ltr",
+                [
+                  "9 = 3^2"
+                ]
+              ],
+              "، فإن ",
+              [
+                "ltr",
+                [
+                  "9^y = (3^y)^2 = 2^2 = 4"
+                ]
+              ],
+              "."
+            ]
+          ],
+          "sourceRef": "guide:M1:I.5"
+        },
+        {
+          "q": [
+            [
+              "أي الدوال لها مجموعة الأصفار ",
+              [
+                "ltr",
+                [
+                  "{−2, 0}"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "f(x) = x^2 + 2x"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "f(x) = x^2 − 2x"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "f(x) = x^3 + 8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "f(x) = x^2 − 4"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "تحليل ",
+              [
+                "ltr",
+                [
+                  "x^2 + 2x"
+                ]
+              ],
+              " يعطي ",
+              [
+                "ltr",
+                [
+                  "x(x + 2)"
+                ]
+              ],
+              ". ينعدم حاصل الضرب عند ",
+              [
+                "ltr",
+                [
+                  "x = 0"
+                ]
+              ],
+              " أو ",
+              [
+                "ltr",
+                [
+                  "x = −2"
+                ]
+              ],
+              " فقط."
+            ]
+          ],
+          "sourceRef": "guide:M1:I.6"
+        },
+        {
+          "q": [
+            [
+              "حل المعادلة ",
+              [
+                "ltr",
+                [
+                  "5^(2x − 1) = 125"
+                ]
+              ],
+              " في الأعداد الحقيقية."
+            ],
+            [],
+            "2",
+            [
+              "نكتب ",
+              [
+                "ltr",
+                [
+                  "125 = 5^3"
+                ]
+              ],
+              ". بمساواة الأسين ",
+              [
+                "ltr",
+                [
+                  "2x − 1 = 3"
+                ]
+              ],
+              " فينتج ",
+              [
+                "ltr",
+                [
+                  "x = 2"
+                ]
+              ],
+              "."
+            ]
+          ],
+          "sourceRef": "guide:M1:II.1"
+        },
+        {
+          "q": [
+            [
+              "مجال ",
+              [
+                "ltr",
+                [
+                  "f(x) = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "x + 6"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x^2 − ax + 36"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " هو ",
+              [
+                "ltr",
+                [
+                  "ℝ − {6}"
+                ]
+              ],
+              ". فما قيمة ",
+              [
+                "ltr",
+                [
+                  "a"
+                ]
+              ],
+              "؟"
+            ],
+            [],
+            "12",
+            [
+              "عند ",
+              [
+                "ltr",
+                [
+                  "x = 6"
+                ]
+              ],
+              " يجب أن يكون المقام صفرًا. بالتعويض ",
+              [
+                "ltr",
+                [
+                  "36 − 6a + 36 = 0"
+                ]
+              ],
+              "، فنجد ",
+              [
+                "ltr",
+                [
+                  "a = 12"
+                ]
+              ],
+              ". عندئذ المقام ",
+              [
+                "ltr",
+                [
+                  "(x − 6)^2"
+                ]
+              ],
+              "."
+            ]
+          ],
+          "sourceRef": "guide:M1:II.2"
+        },
+        {
+          "q": [
+            [
+              "اكتب ",
+              [
+                "ltr",
+                [
+                  "3^5 × (3^4)^2"
+                ]
+              ],
+              " في صورة قوة أساسها 3."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3^13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3^40"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3^9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3^11"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            "نضرب 4 في 2 للأس داخل القوة، ثم نجمع 5 و8 لأن الأساس واحد."
+          ],
+          "sourceRef": "guide:M2:I.1"
+        },
+        {
+          "q": [
+            [
+              "إذا كان ",
+              [
+                "ltr",
+                [
+                  "4^x = 8"
+                ]
+              ],
+              "، فما قيمة ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "2"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "3"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "3"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نكتب ",
+              [
+                "ltr",
+                [
+                  "4^x = 2^(2x)"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "8 = 2^3"
+                ]
+              ],
+              "؛ إذن ",
+              [
+                "ltr",
+                [
+                  "2x = 3"
+                ]
+              ],
+              " ومنه ",
+              [
+                "ltr",
+                [
+                  "x = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ],
+          "sourceRef": "guide:M2:I.2"
+        },
+        {
+          "q": [
+            "أي دالة يمثّلها المنحنى؟",
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "f(x) = (x − 4)^2 + 2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "f(x) = (x + 2)^2 + 4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "f(x) = (x + 4)^2 + 2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "f(x) = (x − 2)^2 + 4"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "رأس المنحنى هو ",
+              [
+                "ltr",
+                [
+                  "(2, 4)"
+                ]
+              ],
+              ". الصيغة ",
+              [
+                "ltr",
+                [
+                  "(x − 2)^2 + 4"
+                ]
+              ],
+              " تعطي هذا الرأس وتمر بالنقطة ",
+              [
+                "ltr",
+                [
+                  "(0, 8)"
+                ]
+              ],
+              " كما في الرسم."
+            ]
+          ],
+          "sourceRef": "guide:M2:I.3",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "-5 -9 237 199",
+              "aria-label": "قطع مكافئ مفتوح لأعلى، رأسه (2، 4) ويمر بالنقطة (0، 8).",
+              "direction": "ltr"
+            },
+            [
+              [
+                "line",
+                {
+                  "x1": 38,
+                  "y1": 26,
+                  "x2": 38,
+                  "y2": 151,
+                  "stroke": "#c8d3db",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 74,
+                  "y1": 26,
+                  "x2": 74,
+                  "y2": 151,
+                  "stroke": "#c8d3db",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 110,
+                  "y1": 26,
+                  "x2": 110,
+                  "y2": 151,
+                  "stroke": "#c8d3db",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 146,
+                  "y1": 26,
+                  "x2": 146,
+                  "y2": 151,
+                  "stroke": "#c8d3db",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 182,
+                  "y1": 26,
+                  "x2": 182,
+                  "y2": 151,
+                  "stroke": "#c8d3db",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 36,
+                  "y1": 151,
+                  "x2": 184,
+                  "y2": 151,
+                  "stroke": "#c8d3db",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 36,
+                  "y1": 136,
+                  "x2": 184,
+                  "y2": 136,
+                  "stroke": "#c8d3db",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 36,
+                  "y1": 121,
+                  "x2": 184,
+                  "y2": 121,
+                  "stroke": "#c8d3db",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 36,
+                  "y1": 106,
+                  "x2": 184,
+                  "y2": 106,
+                  "stroke": "#c8d3db",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 36,
+                  "y1": 91,
+                  "x2": 184,
+                  "y2": 91,
+                  "stroke": "#c8d3db",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 36,
+                  "y1": 76,
+                  "x2": 184,
+                  "y2": 76,
+                  "stroke": "#c8d3db",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 36,
+                  "y1": 61,
+                  "x2": 184,
+                  "y2": 61,
+                  "stroke": "#c8d3db",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 36,
+                  "y1": 46,
+                  "x2": 184,
+                  "y2": 46,
+                  "stroke": "#c8d3db",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 36,
+                  "y1": 31,
+                  "x2": 184,
+                  "y2": 31,
+                  "stroke": "#c8d3db",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "path",
+                {
+                  "d": "M38 20 V151 H198 M33 26 L38 20 L43 26 M192 146 L198 151 L192 156",
+                  "stroke": "#263b4c",
+                  "stroke-width": 2,
+                  "fill": "none",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round"
+                },
+                []
+              ],
+              [
+                "path",
+                {
+                  "d": "M38 31 Q110 151 182 31",
+                  "stroke": "#16635d",
+                  "stroke-width": 2.6,
+                  "fill": "none",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round"
+                },
+                []
+              ],
+              [
+                "circle",
+                {
+                  "cx": 110,
+                  "cy": 91,
+                  "r": 3,
+                  "fill": "#7a2864"
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 111,
+                  "y": 115,
+                  "text-anchor": "middle",
+                  "fill": "#7a2864",
+                  "direction": "ltr",
+                  "font-size": 13,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "(2, 4)"
+              ],
+              [
+                "text",
+                {
+                  "x": 29,
+                  "y": 168,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 13,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "0"
+              ],
+              [
+                "text",
+                {
+                  "x": 74,
+                  "y": 169,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 13,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "1"
+              ],
+              [
+                "text",
+                {
+                  "x": 110,
+                  "y": 169,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 13,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "2"
+              ],
+              [
+                "text",
+                {
+                  "x": 146,
+                  "y": 169,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 13,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "3"
+              ],
+              [
+                "text",
+                {
+                  "x": 182,
+                  "y": 169,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 13,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "4"
+              ],
+              [
+                "text",
+                {
+                  "x": 26,
+                  "y": 126,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 12,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "2"
+              ],
+              [
+                "text",
+                {
+                  "x": 26,
+                  "y": 96,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 12,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "4"
+              ],
+              [
+                "text",
+                {
+                  "x": 26,
+                  "y": 66,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 12,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "6"
+              ],
+              [
+                "text",
+                {
+                  "x": 26,
+                  "y": 36,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 12,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "8"
+              ],
+              [
+                "text",
+                {
+                  "x": 206,
+                  "y": 166,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "x"
+              ],
+              [
+                "text",
+                {
+                  "x": 26,
+                  "y": 21,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "y"
+              ]
+            ]
+          ]
+        },
+        {
+          "q": [
+            [
+              "ما مجال الدالة ",
+              [
+                "ltr",
+                [
+                  "f(x) = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "x^2 − x − 2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x^2 + 4"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " في الأعداد الحقيقية؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "ℝ − {−2}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "ℝ"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "ℝ − {2}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "ℝ − {4}"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "لأي ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " حقيقي يكون ",
+              [
+                "ltr",
+                [
+                  "x^2 ≥ 0"
+                ]
+              ],
+              "، ولذلك ",
+              [
+                "ltr",
+                [
+                  "x^2 + 4 > 0"
+                ]
+              ],
+              ". المقام لا ينعدم، فالمجال كل الأعداد الحقيقية."
+            ]
+          ],
+          "sourceRef": "guide:M2:I.4"
+        }
+      ]
+    },
+    {
+      "id": "egm3t1-review-practice-2",
+      "title": "نموذج 2 · التشابه والميل والإحصاء",
+      "items": [
+        {
+          "q": [
+            [
+              "تمدد مركزه نقطة الأصل حوّل ",
+              [
+                "ltr",
+                [
+                  "A(6, −2)"
+                ]
+              ],
+              " إلى ",
+              [
+                "ltr",
+                [
+                  "B(3, −1)"
+                ]
+              ],
+              ". ما معامل التمدد؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "3"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "كل إحداثي في الصورة نصف الإحداثي المناظر له في الأصل، فالمعامل ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ],
+          "sourceRef": "guide:M1:I.3"
+        },
+        {
+          "q": [
+            [
+              "في الرسم، المثلث ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              " يشابه المثلث ",
+              [
+                "ltr",
+                [
+                  "DEF"
+                ]
+              ],
+              " بالترتيب نفسه. ما محيط ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              " بالسنتيمترات؟"
+            ],
+            [],
+            "24",
+            [
+              "الضلع ",
+              [
+                "ltr",
+                [
+                  "AC = 6"
+                ]
+              ],
+              " يناظر ",
+              [
+                "ltr",
+                [
+                  "DF = 3"
+                ]
+              ],
+              "، فنسبة التشابه من ",
+              [
+                "ltr",
+                [
+                  "DEF"
+                ]
+              ],
+              " إلى ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              " تساوي 2. محيط ",
+              [
+                "ltr",
+                [
+                  "DEF"
+                ]
+              ],
+              " يساوي ",
+              [
+                "ltr",
+                [
+                  "3 + 4 + 5 = 12"
+                ]
+              ],
+              "؛ إذن محيط ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              " يساوي 24."
+            ]
+          ],
+          "sourceRef": "guide:M1:I.4",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "-5 -9 286 151",
+              "aria-label": "مثلث ABC حيث AC يساوي 6، ومثلث DEF حيث DF يساوي 3 وEF يساوي 4 وDE يساوي 5.",
+              "direction": "ltr"
+            },
+            [
+              [
+                "path",
+                {
+                  "d": "M27 103 L58 21 L148 103 Z M176 103 L192 62 L237 103 Z",
+                  "stroke": "#263b4c",
+                  "stroke-width": 2,
+                  "fill": "none",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round"
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 20,
+                  "y": 119,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "A"
+              ],
+              [
+                "text",
+                {
+                  "x": 58,
+                  "y": 17,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "C"
+              ],
+              [
+                "text",
+                {
+                  "x": 149,
+                  "y": 119,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "B"
+              ],
+              [
+                "text",
+                {
+                  "x": 174,
+                  "y": 119,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "D"
+              ],
+              [
+                "text",
+                {
+                  "x": 193,
+                  "y": 56,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "F"
+              ],
+              [
+                "text",
+                {
+                  "x": 240,
+                  "y": 119,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "E"
+              ],
+              [
+                "text",
+                {
+                  "x": 32,
+                  "y": 62,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 15,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "6"
+              ],
+              [
+                "text",
+                {
+                  "x": 172,
+                  "y": 80,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 15,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "3"
+              ],
+              [
+                "text",
+                {
+                  "x": 224,
+                  "y": 81,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 15,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "4"
+              ],
+              [
+                "text",
+                {
+                  "x": 207,
+                  "y": 125,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 15,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "5"
+              ]
+            ]
+          ]
+        },
+        {
+          "q": [
+            [
+              "إذا كان جيب الزاوية ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " يساوي ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "، وجيب تمامها ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "√3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "، فما ظلها؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "√3"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "2"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "√3"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "√3"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "الظل يساوي الجيب مقسومًا على جيب التمام: ",
+              [
+                "ltr",
+                [
+                  "(1/2) ÷ ((√3)/2) = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "√3"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ],
+          "sourceRef": "guide:M1:I.7"
+        },
+        {
+          "q": [
+            [
+              "المستقيم ",
+              [
+                "ltr",
+                [
+                  "kx + 2y = 5"
+                ]
+              ],
+              " يوازي مستقيمًا يصنع زاوية ",
+              [
+                "ltr",
+                [
+                  "45°"
+                ]
+              ],
+              " مع الاتجاه الموجب لمحور ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              ". ما قيمة ",
+              [
+                "ltr",
+                [
+                  "k"
+                ]
+              ],
+              "؟"
+            ],
+            [],
+            "−2",
+            [
+              "ميل المستقيم الأول ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "−k"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". ميل المستقيم الآخر ",
+              [
+                "ltr",
+                [
+                  "tan 45° = 1"
+                ]
+              ],
+              ". الميلان متساويان، ولذلك ",
+              [
+                "ltr",
+                [
+                  "k = −2"
+                ]
+              ],
+              "."
+            ]
+          ],
+          "sourceRef": "guide:M1:I.8"
+        },
+        {
+          "q": [
+            "من مخطط الساق والأوراق، ما مدى القيم؟",
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "19"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "23.5"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "أصغر قيمة 13 وأكبر قيمة 32، لذا المدى ",
+              [
+                "ltr",
+                [
+                  "32 − 13 = 19"
+                ]
+              ],
+              "."
+            ]
+          ],
+          "sourceRef": "guide:M1:I.9",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "-5 -9 280 156",
+              "aria-label": "الساق 1: 3، 6، 6، 7. الساق 2: 0، 0، 1، 2، 5، 5، 6، 8. الساق 3: 1، 2. المفتاح: 2 ثم 8 يعني 28.",
+              "direction": "ltr"
+            },
+            [
+              [
+                "rect",
+                {
+                  "x": 8,
+                  "y": 6,
+                  "width": 254,
+                  "height": 125,
+                  "fill": "#fff",
+                  "stroke": "#263b4c",
+                  "stroke-width": 1.35,
+                  "rx": 3
+                },
+                []
+              ],
+              [
+                "rect",
+                {
+                  "x": 9,
+                  "y": 7,
+                  "width": 252,
+                  "height": 24,
+                  "fill": "#e8eef4"
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 121.5,
+                  "y1": 6,
+                  "x2": 121.5,
+                  "y2": 131,
+                  "stroke": "#263b4c",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 58,
+                  "y": 24,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "rtl",
+                  "font-size": 12,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "الساق"
+              ],
+              [
+                "text",
+                {
+                  "x": 185,
+                  "y": 24,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "rtl",
+                  "font-size": 12,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "الأوراق"
+              ],
+              [
+                "line",
+                {
+                  "x1": 8,
+                  "y1": 31,
+                  "x2": 262,
+                  "y2": 31,
+                  "stroke": "#263b4c",
+                  "stroke-width": 0.85
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 58,
+                  "y": 49,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "1"
+              ],
+              [
+                "text",
+                {
+                  "x": 185,
+                  "y": 49,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "3  6  6  7"
+              ],
+              [
+                "line",
+                {
+                  "x1": 8,
+                  "y1": 56,
+                  "x2": 262,
+                  "y2": 56,
+                  "stroke": "#263b4c",
+                  "stroke-width": 0.85
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 58,
+                  "y": 74,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "2"
+              ],
+              [
+                "text",
+                {
+                  "x": 185,
+                  "y": 74,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "0  0  1  2  5  5  6  8"
+              ],
+              [
+                "line",
+                {
+                  "x1": 8,
+                  "y1": 81,
+                  "x2": 262,
+                  "y2": 81,
+                  "stroke": "#263b4c",
+                  "stroke-width": 0.85
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 58,
+                  "y": 99,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "3"
+              ],
+              [
+                "text",
+                {
+                  "x": 185,
+                  "y": 99,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "1  2"
+              ],
+              [
+                "line",
+                {
+                  "x1": 8,
+                  "y1": 106,
+                  "x2": 262,
+                  "y2": 106,
+                  "stroke": "#263b4c",
+                  "stroke-width": 0.85
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 58,
+                  "y": 124,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "rtl",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "المفتاح"
+              ],
+              [
+                "text",
+                {
+                  "x": 185,
+                  "y": 124,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "2 | 8 = 28"
+              ]
+            ]
+          ]
+        },
+        {
+          "q": [
+            [
+              "في المثلث الموضّح، ما قيمة جيب الزاوية ",
+              [
+                "ltr",
+                [
+                  "B"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "12"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "13"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "5"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "12"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "12"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "5"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "5"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "13"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "الارتفاع من ",
+              [
+                "ltr",
+                [
+                  "C"
+                ]
+              ],
+              " ينصّف القاعدة فيكون ",
+              [
+                "ltr",
+                [
+                  "BD = 5"
+                ]
+              ],
+              ". وفي المثلث القائم ",
+              [
+                "ltr",
+                [
+                  "BCD"
+                ]
+              ],
+              "، ",
+              [
+                "ltr",
+                [
+                  "CD = √(13^2 − 5^2) = 12"
+                ]
+              ],
+              ". جيب ",
+              [
+                "ltr",
+                [
+                  "B"
+                ]
+              ],
+              " هو المقابل على الوتر: ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "12"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "13"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ],
+          "sourceRef": "guide:M2:I.5",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "-5 -9 242 176",
+              "aria-label": "مثلث متساوي الساقين ABC؛ طول كل ساق 13، وطول القاعدة AB يساوي 10، ومن C عمود على AB عند D.",
+              "direction": "ltr"
+            },
+            [
+              [
+                "path",
+                {
+                  "d": "M39 119 L116 20 L193 119 Z M116 20 V119 M116 110 H125 V119",
+                  "stroke": "#263b4c",
+                  "stroke-width": 2,
+                  "fill": "none",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round"
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 27,
+                  "y": 125,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "A"
+              ],
+              [
+                "text",
+                {
+                  "x": 205,
+                  "y": 125,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "B"
+              ],
+              [
+                "text",
+                {
+                  "x": 116,
+                  "y": 133,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "D"
+              ],
+              [
+                "text",
+                {
+                  "x": 116,
+                  "y": 16,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "C"
+              ],
+              [
+                "text",
+                {
+                  "x": 69,
+                  "y": 61,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "13"
+              ],
+              [
+                "text",
+                {
+                  "x": 163,
+                  "y": 61,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "13"
+              ],
+              [
+                "text",
+                {
+                  "x": 116,
+                  "y": 153,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "10"
+              ]
+            ]
+          ]
+        },
+        {
+          "q": [
+            [
+              "أحد قطري المعين ميله ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". ما ميل القطر الآخر؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "4"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "3"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "3"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "4"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "−4"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "3"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "−3"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "4"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "قطرا المعين متعامدان، فحاصل ضرب ميليهما ",
+              [
+                "ltr",
+                [
+                  "−1"
+                ]
+              ],
+              ". ميل الآخر ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "−4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ],
+          "sourceRef": "guide:M2:I.7"
+        },
+        {
+          "q": [
+            "من مخطط الساق والأوراق، احسب المدى.",
+            [],
+            "23",
+            [
+              "أصغر قيمة 4 وأكبر قيمة 27. المدى ",
+              [
+                "ltr",
+                [
+                  "27 − 4 = 23"
+                ]
+              ],
+              "."
+            ]
+          ],
+          "sourceRef": "guide:M2:I.8",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "-5 -9 280 156",
+              "aria-label": "الساق 0: 4، 5. الساق 1: 2، 3، 3، 4، 9. الساق 2: 3، 4، 7. المفتاح: 2 ثم 7 يعني 27.",
+              "direction": "ltr"
+            },
+            [
+              [
+                "rect",
+                {
+                  "x": 8,
+                  "y": 6,
+                  "width": 254,
+                  "height": 125,
+                  "fill": "#fff",
+                  "stroke": "#263b4c",
+                  "stroke-width": 1.35,
+                  "rx": 3
+                },
+                []
+              ],
+              [
+                "rect",
+                {
+                  "x": 9,
+                  "y": 7,
+                  "width": 252,
+                  "height": 24,
+                  "fill": "#e8eef4"
+                },
+                []
+              ],
+              [
+                "line",
+                {
+                  "x1": 121.5,
+                  "y1": 6,
+                  "x2": 121.5,
+                  "y2": 131,
+                  "stroke": "#263b4c",
+                  "stroke-width": 1
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 58,
+                  "y": 24,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "rtl",
+                  "font-size": 12,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "الساق"
+              ],
+              [
+                "text",
+                {
+                  "x": 185,
+                  "y": 24,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "rtl",
+                  "font-size": 12,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "الأوراق"
+              ],
+              [
+                "line",
+                {
+                  "x1": 8,
+                  "y1": 31,
+                  "x2": 262,
+                  "y2": 31,
+                  "stroke": "#263b4c",
+                  "stroke-width": 0.85
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 58,
+                  "y": 49,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "0"
+              ],
+              [
+                "text",
+                {
+                  "x": 185,
+                  "y": 49,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "4  5"
+              ],
+              [
+                "line",
+                {
+                  "x1": 8,
+                  "y1": 56,
+                  "x2": 262,
+                  "y2": 56,
+                  "stroke": "#263b4c",
+                  "stroke-width": 0.85
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 58,
+                  "y": 74,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "1"
+              ],
+              [
+                "text",
+                {
+                  "x": 185,
+                  "y": 74,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "2  3  3  4  9"
+              ],
+              [
+                "line",
+                {
+                  "x1": 8,
+                  "y1": 81,
+                  "x2": 262,
+                  "y2": 81,
+                  "stroke": "#263b4c",
+                  "stroke-width": 0.85
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 58,
+                  "y": 99,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "2"
+              ],
+              [
+                "text",
+                {
+                  "x": 185,
+                  "y": 99,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "3  4  7"
+              ],
+              [
+                "line",
+                {
+                  "x1": 8,
+                  "y1": 106,
+                  "x2": 262,
+                  "y2": 106,
+                  "stroke": "#263b4c",
+                  "stroke-width": 0.85
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 58,
+                  "y": 124,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "rtl",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "المفتاح"
+              ],
+              [
+                "text",
+                {
+                  "x": 185,
+                  "y": 124,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 14,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "2 | 7 = 27"
+              ]
+            ]
+          ]
+        },
+        {
+          "q": [
+            "يمر المستقيم في الشكل بنقطة الأصل. طول الضلع الأفقي 12، وطول الضلع المائل 13. ما ميل المستقيم؟",
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "12"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "5"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "5"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "13"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "5"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "12"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "12"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "13"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "بارتفاع ",
+              [
+                "ltr",
+                [
+                  "√(13^2 − 12^2) = 5"
+                ]
+              ],
+              "، يكون الميل الارتفاع مقسومًا على الإزاحة الأفقية: ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "5"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "12"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ],
+          "sourceRef": "guide:M2:I.9",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "-5 -9 248 153",
+              "aria-label": "خط مائل صاعد من الأصل. الضلع الأفقي 12 والمائل 13.",
+              "direction": "ltr"
+            },
+            [
+              [
+                "path",
+                {
+                  "d": "M29 12 V108 H212 M24 18 L29 12 L34 18 M206 103 L212 108 L206 113",
+                  "stroke": "#263b4c",
+                  "stroke-width": 2,
+                  "fill": "none",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round"
+                },
+                []
+              ],
+              [
+                "path",
+                {
+                  "d": "M29 108 L185 43 M173 48 V108 M164 108 V99 H173",
+                  "stroke": "#16635d",
+                  "stroke-width": 2,
+                  "fill": "none",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round"
+                },
+                []
+              ],
+              [
+                "text",
+                {
+                  "x": 217,
+                  "y": 117,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "x"
+              ],
+              [
+                "text",
+                {
+                  "x": 18,
+                  "y": 21,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "y"
+              ],
+              [
+                "text",
+                {
+                  "x": 17,
+                  "y": 123,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "O"
+              ],
+              [
+                "text",
+                {
+                  "x": 110,
+                  "y": 126,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "12"
+              ],
+              [
+                "text",
+                {
+                  "x": 104,
+                  "y": 66,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "13"
+              ],
+              [
+                "text",
+                {
+                  "x": 192,
+                  "y": 45,
+                  "text-anchor": "middle",
+                  "fill": "#263b4c",
+                  "direction": "ltr",
+                  "font-size": 16,
+                  "font-family": "Cairo, sans-serif",
+                  "font-weight": 700
+                },
+                [],
+                "ℓ"
+              ]
+            ]
+          ]
+        },
+        {
+          "q": [
+            [
+              "احسب المدى الربيعي للقيم ",
+              [
+                "ltr",
+                [
+                  "58, 71, 73, 64, 66, 57, 67"
+                ]
+              ],
+              ". عند تقسيم القيم إلى نصفين استبعد الوسيط."
+            ],
+            [],
+            "13",
+            [
+              "بعد الترتيب ",
+              [
+                "ltr",
+                [
+                  "57, 58, 64, 66, 67, 71, 73"
+                ]
+              ],
+              ". الربيع الأدنى 58 والأعلى 71، فالمدى الربيعي 13."
+            ]
+          ],
+          "sourceRef": "guide:M3:I.9"
+        }
+      ]
+    }
+  ]
+}

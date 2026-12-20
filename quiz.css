@@ -250,3 +250,6 @@
 .study-page .school-sa .srpow > sup {top:-.85em; margin-inline-start:.045em;}
 .study-page .school-sa .srneg {vertical-align:baseline;}
 .study-page .school-sa .srpow > sup .sqnum,.study-page .school-sa .srneg .sqnum {font-size:1em;}
+
+/* Keep Egyptian prep review expressions in reading order on narrow screens. */
+.study-page .sq-eg-review .sltr { display:inline-block; max-width:100%; white-space:nowrap; }
