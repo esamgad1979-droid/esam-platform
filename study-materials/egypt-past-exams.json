@@ -104,6 +104,85 @@
     "pdf": "https://drive.google.com/file/d/1Lb-WmmOrPzzS6UUthbUZV0DT1E-aFAIM/view?usp=sharing"
   },
   {
+    "id": "giza-alg-2026-t2",
+    "gov": "giza",
+    "subject": "الجبر والإحصاء",
+    "source": "https://www.altfwok.com/2026/06/2026_01022985270.html",
+    "sourceName": "التفوق",
+    "corroboration": "https://www.alraeesnews.com/315671",
+    "pages": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgz5YYK3omboY_bWTqHvl3MEqAzEkgsbLRc3tXgnrfmT95hfOJ6haHbwwobw2Xy1olPjIy8WP6-rGh-BXt5Cy72lqpUULMbYO-FeAT0yYoNvW6TnKC7S29tapV5atp0RY8PkIGgetMZ2PdIo1S_qDbBA2xrcoEoZo31ni5-vvGto-fMJzhwpRecnEdl31o/s3000/11111.jpg",
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgODH_cxezTq0Oi69nW5ApeBm96dEuyJ5LnNjLnoDd4OZRrbti-ip6yvdNFc3yMDWJksu_EvBUr0aizg0Wbh4XO6WmImyPbNJnlWH4H2D9J629WECf4U4hUHqSAGn7jUnIH6cYTg_kB-Pzib4RTdKqWt5MMpVekZAeILxalfmUOpF_UYo346mBbc045bYw/s1087/22222.jpg",
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhans6HOUWZXennG0NPvhrAYGu7Ela564TA-OOyu4E9oPiO2r-Q7Kr0u45jJRrvWLlRJAwHWUqwCbnAzKjMiocZVC9Qu9wZNvy5uOIBlJbx5HIi61JJgUL1S_Oimj9W9zDzKIduc1eXICbSoRiCENPfuqSALlFVu09agfvMUDTShC-ipO8HBlqSHL1SYCM/s1016/333333.jpg",
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZzZXanEzv7Te_uTPCP34wkSqNb78b5Zy390fcquKdwuRtn-fpUw5C1m8lNPub2Uhe8pEUP5o6ubhaPvOWm6Ahz1fxuTXLfqbnzavpgCMQcPLiZ5QsoH89Y13AvMNzW0cO3pH3xINxa9n3SY4uIrkEFOW2nxGYjsJ0de7TjDBjPvNP-oLlrm1Pdrpt_R0/s3000/4444444.jpg",
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgh2iTsyMxTEYw9QIxAeYJrtCygAFw_8pJyZ92mHg_CTWo6HWRLlWxyhu2_a3EqyUlaKo0QAlvujj7ej2Qng19-Lwr_W7hc024EFB1i4uBbwNHcm5qOqtqNJG3QhBs0P_qIbXJozulE3gMr9durc8EHyZFho4Sm60TpBbGffBqQp78bjjx53kpFw-UNFhQ/s3000/555555.jpg"
+    ],
+    "pageLabels": [
+      "السؤال الأول",
+      "السؤال الثاني",
+      "السؤال الثالث",
+      "السؤال الرابع",
+      "السؤال الخامس"
+    ],
+    "groups": [
+      {
+        "title": "السؤال الأول",
+        "choices": [
+          "ب: `(−1, 1)`",
+          "ج: `±2`",
+          "أ: `2`"
+        ],
+        "written": [
+          "مميز المعادلة `3x² − 5x + 1 = 0` هو `25 − 12 = 13`. من القانون العام: `x = (5 ± √13)/6`. مجموعة الحل لأقرب منزلتين عشريتين هي `{0.23, 1.43}`."
+        ]
+      },
+      {
+        "title": "السؤال الثاني",
+        "choices": [
+          "ج: الأعداد الحقيقية عدا `3` و`4`",
+          "ب: `1/3`",
+          "د: `−3`"
+        ],
+        "written": [
+          "المقام الأول `4(x + 4)`، والبسط الثاني `x(x + 4)` ومقامه `(x + 4)²`. المجال في الحالتين هو الأعداد الحقيقية عدا `−4`، ويختصر كل من الكسرين إلى `x/(x + 4)`."
+        ]
+      },
+      {
+        "title": "السؤال الثالث",
+        "choices": [
+          "ب: `{−4}`",
+          "د: الأعداد الحقيقية عدا `0`",
+          "أ: `2`"
+        ],
+        "written": [
+          "من المعادلة الأولى `y = x`. بالتعويض في الثانية ينتج `2x² = 18`، ومنه `x = ±3`. الحلّان هما `(3, 3)` و`(−3, −3)`."
+        ]
+      },
+      {
+        "title": "السؤال الرابع",
+        "choices": [],
+        "written": [
+          "من `3x + y = 12` نحصل على `y = 12 − 3x`. بالتعويض في `x − 2y = 4` ينتج `7x = 28`، ومنه `x = 4` و`y = 0`. الحل هو `(4, 0)`.",
+          "نستبعد `−2` و`0` و`2` من المقامين الأصليين. على هذا المجال يختصر المجموع إلى `x/(x + 2) + 2/(x + 2) = 1`."
+        ]
+      },
+      {
+        "title": "السؤال الخامس",
+        "choices": [],
+        "written": [
+          "نستبعد `−1` و`1` و`5` من المقامين الأصليين. بعد التحليل يختصر الكسر الأول إلى `(x − 2)/(x + 1)` والثاني إلى `1/(x + 1)`. المقسوم عليه لا يساوي صفرًا على المجال، فالقسمة تعطي `x − 2`.",
+          "احتمال الاتحاد `0.6 + 0.5 − 0.3 = 0.8`. احتمال متممة أ `1 − 0.6 = 0.4`. احتمال ب دون أ `0.5 − 0.3 = 0.2`."
+        ]
+      }
+    ],
+    "year": "2025/2026",
+    "term": 2,
+    "month": "يونيو",
+    "calendarYear": "2026",
+    "model": "النموذج أ",
+    "scanNote": "أزرار الأسئلة الخمسة تفتح صور ورقة الامتحان فقط. ملف الإجابات في المصدر الخارجي لنموذج استرشادي مختلف؛ الحل المراجع هنا يتبع الورقة المعروضة."
+  },
+  {
     "id": "qalyubia-geo-2025-t2",
     "gov": "qalyubia",
     "subject": "الهندسة",

@@ -445,7 +445,7 @@ const egPastIsolate=(text)=>el('bdi',{dir:'ltr'},text);
 const egPastLabel=(exam)=>egPastGovs[exam.gov]+' · '+exam.subject;
 const egPastInfo=(exam)=>['الصف الثالث الإعدادي · الفصل الدراسي '+(exam.term===2?'الثاني':'الأول')+' · '+exam.month+' ',egPastIsolate(exam.calendarYear),exam?.model?' · '+exam.model:null];
 function egPastSource(exam){
- return E('p','seg-past-source','مصدر ورقة الأسئلة: ',el('a',{href:exam.source,target:'_blank',rel:'noopener noreferrer'},exam.pdf?'تعليم أونلاين':'شبابيك'),' (رابط خارجي وقد يتضمن إجابات منشورة).');
+ return E('p','seg-past-source','مصدر ورقة الأسئلة: ',el('a',{href:exam.source,target:'_blank',rel:'noopener noreferrer'},exam.sourceName||(exam.pdf?'تعليم أونلاين':'شبابيك')),' (رابط خارجي وقد يتضمن إجابات منشورة).');
 }
 async function egyptPastLanding(){
  root.classList.add('seg-past');
@@ -463,14 +463,23 @@ async function egyptPastLanding(){
   frame(title+' · '+egPastLabel(exam),egPastInfo(exam),back);
   root.append(E('div','seg-past-tools',chip(key?'ارجع إلى ورقة الامتحان':'افتح الحل المراجع',egPastRoute({paper:id,view:key?'paper':'key'})),A('كل الامتحانات',egPastRoute())));
   if(key){
-   root.append(P('حل مراجع على الورقة المرتبطة بهذه الصفحة، وليس نموذج إجابة رسميًّا.','seg-past-note'),E('h2',null,'أولًا: الاختيار من متعدد'),E('ol','seg-past-choices',exam.choices.map(a=>E('li',null,egPastMath(a)))),E('h2',null,'ثانيًا: الأسئلة المقالية'),el('ol',{class:'seg-past-written',start:exam.gov==='giza'?exam.choices.length+1:1},exam.written.map(a=>E('li',null,egPastMath(a)))));
+   const groups=exam.groups||[{choices:exam.choices,written:exam.written,start:exam.gov==='giza'?exam.choices.length+1:1}];
+   root.append(P('حل مراجع على الورقة المرتبطة بهذه الصفحة، وليس نموذج إجابة رسميًّا.','seg-past-note'));
+   for(const group of groups){
+    const level=group.title?'h3':'h2';
+    if(group.title)root.append(E('h2','seg-past-keygroup',group.title));
+    if(group.choices.length)root.append(E(level,null,'أولًا: الاختيار من متعدد'),E('ol','seg-past-choices',group.choices.map(a=>E('li',null,egPastMath(a)))));
+    root.append(E(level,null,group.choices.length?'ثانيًا: الأسئلة المقالية':'الأسئلة المقالية'),el('ol',{class:'seg-past-written',start:group.start||1},group.written.map(a=>E('li',null,egPastMath(a)))));
+   }
   }else if(exam.pdf){
    root.append(P(['ورقة الأسئلة في الصفحات ',egPastIsolate('1–5'),' فقط. الصفحات ',egPastIsolate('6–10'),' في الملف الخارجي تتضمن حلًا منشورًا.'],'seg-past-note'),external('افتح ملف ورقة الامتحان (PDF)',exam.pdf));
   }else{
    root.append(P('افتح صور الورقة بالترتيب. كل صورة تفتح في تبويب جديد ولا تعرض الحل.','seg-past-note'),E('div','seg-past-tools',exam.pages.map((url,i)=>external(exam.pageLabels?.[i]||'الصفحة '+(i+1),url))));
   }
   if(!key&&exam.scanNote)root.append(P(exam.scanNote,'seg-past-note'));
- root.append(egPastSource(exam));return;
+ root.append(egPastSource(exam));
+ if(exam.corroboration)root.append(E('p','seg-past-source','نسخة أخرى من الورقة: ',el('a',{href:exam.corroboration,target:'_blank',rel:'noopener noreferrer'},'الرئيس نيوز'),' (قد تتضمن إجابات منشورة).'));
+ return;
  }
  root.querySelector('h1').after(P('ورق امتحانات فعلية من الأرشيف. حل الورقة أولًا، ثم افتح الحل المراجع من الزر المجاور.','seg-past-intro'));
  const groupKeys=[...new Set(exams.map(exam=>exam.year+'|'+exam.term))];
