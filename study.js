@@ -53,7 +53,7 @@ const schoolVideoEighth=['الدرس ٤–٨: الكسور والنسب المئ
 const qVideoSlug=/^qudurat-(quant|verbal)-(\d{2})$/;
 const qVideoActivity=/^(qudurat-(quant|verbal)-(\d{2}))-(practice|scored)$/;
 function qVideoAvailable(slug,section,n){return n>=1&&n<=(section==='quant'?12:9)||foundationSkillVideos[section].some(([,id])=>id===slug);}
-async function qVideoActivities(section){return section==='verbal'?load('qud-video-activities-verbal'):null;}
+async function qVideoActivities(section){return section==='verbal'?load('qud-video-activities-verbal','verbal-19-20-1'):null;}
 function qVideoButtons(title,slug,bank){
  if(!bank)return null;
  const link=(label,mode,klass)=>el('a',{class:klass,href:tests(slug+'-'+mode),'aria-label':label+' · '+title},label);
