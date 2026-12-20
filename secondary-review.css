@@ -1,0 +1,23 @@
+/* Keep the Grade 8 styles untouched. New secondary paths reuse the same board. */
+.secondary-review .r8-quiz-tools .r8-board-open {
+  background:#204c39;
+  color:#fff9ea!important;
+  border-color:#204c39;
+  min-height:44px;
+}
+.secondary-review .r8-quiz-tools .r8-board-open:hover,
+.secondary-review .r8-quiz-tools .r8-board-open:focus-visible {background:#123627;color:white!important;}
+.secondary-review .r8-board .r8-board-actions [aria-pressed='true'] {color:#fff9ea;}
+.secondary-review .sr-formula {
+  display:inline-flex;
+  direction:ltr;
+  align-items:center;
+  flex-wrap:wrap;
+  max-width:100%;
+  gap:.13em;
+  vertical-align:middle;
+  unicode-bidi:isolate;
+  overflow-wrap:anywhere;
+  font-weight:inherit;
+}
+.secondary-review .sr-formula .sfrac {font-size:1em;}
