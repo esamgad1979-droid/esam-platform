@@ -452,15 +452,16 @@ function ebLanding(){
 }
 
 const egGovTitle='امتحانات المحافظات التفاعلية';
+const egGovActiveTerm=1;
 const egGovRoute=()=>egRoute({section:'governorate-interactive'});
 const egGovBank=(k)=>/^eg-gov-(9)-(practice|scored)$/.exec(k);
 const egGovBankKey=(g,mode)=>`eg-gov-${g}-${mode}`;
 const egGovGrade=(g)=>g===9?'الصف الثالث الإعدادي':'الصف السادس الابتدائي';
 const egGovEntry=(mode)=>pair(mode==='practice'?'تدريبات من امتحانات المحافظات':'اختبارات المحافظات التفاعلية',mode==='practice'?'صحّح كل إجابة بعد المحاولة.':'تظهر الدرجة والشرح بعد التسليم.',tests(egGovBankKey(9,mode)));
 function egGovLanding(){
- frame(egGovTitle,'الرياضيات · الصف الثالث الإعدادي · القاهرة والجيزة والقليوبية',[['المنهج المصري',egRoute()]]);
+ frame(egGovTitle,'الرياضيات · الصف الثالث الإعدادي · الفصل الدراسي الأول',[['المنهج المصري',egRoute()]]);
  row('اختر طريقة الحل','أسئلة من أوراق امتحانات فعلية؛ بعض الأسئلة المقالية مكيَّفة للإجابة على الشاشة. الدرجة تدريبية وليست درجة الامتحان الأصلي.',[egGovEntry('scored'),egGovEntry('practice')]);
- row('ورق الامتحانات',null,[pair('امتحانات المحافظات السابقة','الورقة الأصلية والحل المراجع للامتحانات المتاحة.',egPastRoute())]);
+ row('ورق الامتحانات',null,[pair('امتحانات المحافظات السابقة','أرشيف مستقل للفصلين: الورقة الأصلية والحل المراجع للامتحانات المتاحة.',egPastRoute())]);
 }
 const egPrimaryApplicationsBank=k=>/^egp6t1-app-(practice|scored)$/.exec(k);
 const egPrimaryApplicationsTitle='تطبيقات من كتاب الرياضيات';
@@ -533,7 +534,7 @@ async function egyptLanding(){
  const st=Q.get('stage'), section=Q.get('section'), data=Object.hasOwn(egStages,st)?egStages[st]:null,t=Number(Q.get('term')),g=Number(Q.get('grade'));
  if(!section&&!st){
   frame('المنهج المصري','اختر القسم الدراسي، ثم المرحلة والصف.',[['المراحل والموارد',gradeRoute()]]);
-  egPathCards('اختر القسم',Object.entries(egSections).map(([id,d])=>card(d.title,d.detail,E('div','seg-choice',el('span',{class:'seg-tag','aria-hidden':'true'},d.mark),el('a',{href:egPart(id),class:'sbtn primary','aria-label':'افتح '+d.short},'افتح القسم')))));row('مسارات مستقلة',null,[egOpen(egPastTitle,'الصف الثالث الإعدادي · ورقة الامتحان بجانب الحل المراجع.',egPastRoute()),egOpen(egGovTitle,'الصف الثالث الإعدادي · اختبر نفسك أو تدرّب مع التصحيح.',egGovRoute()),ebEntry()]);return;
+  egPathCards('اختر القسم',Object.entries(egSections).map(([id,d])=>card(d.title,d.detail,E('div','seg-choice',el('span',{class:'seg-tag','aria-hidden':'true'},d.mark),el('a',{href:egPart(id),class:'sbtn primary','aria-label':'افتح '+d.short},'افتح القسم')))));row('مسارات مستقلة',null,[egOpen(egPastTitle,'الصف الثالث الإعدادي · ورقة الامتحان بجانب الحل المراجع.',egPastRoute()),egOpen(egGovTitle,'الصف الثالث الإعدادي · الفصل الدراسي الأول · اختبر نفسك أو تدرّب مع التصحيح.',egGovRoute()),ebEntry()]);return;
  }
  if(st==='secondary'&&Object.hasOwn(egBookGrades.secondary,g)){if((g===3?Q.get('scope')==='annual':t!==2)&&egSecondaryRows('arabic',g).length)return egSecondaryLanding('arabic',g);return egyptBooksLanding();}
  if(st==='primary'&&g<=2&&t===2){egSectionView('arabic',st);return;}
@@ -548,8 +549,8 @@ async function egyptLanding(){
  const folder=(view)=>egPart('arabic',{stage:st,term,grade:g,view});
  const past=st==='middle'&&verifiedEgyptPrepT1.includes(g)&&term===1;
  if(gradeFolders(Q.get('view')||section,folder,egPart('arabic',{stage:st,term,grade:g}),trail,grades[g],{
-  practice:[['تدريبات الفصل',practice],['امتحانات المحافظات',st==='middle'&&g===3?[egGovEntry('practice')]:[]],['تدريبات على النماذج السابقة',past?[pair('التدريب على النماذج الشاملة السابقة','نفس النماذج · تصحيح بعد كل محاولة.',hub({track:'quiz',bank:'eg'+g,practice:1}))]:[]]],
-  interactive:[['اختبارات الفصل',scored],['امتحانات المحافظات',st==='middle'&&g===3?[egGovEntry('scored')]:[]],['اختبارات سابقة',past?[pair('اختبارات شاملة سابقة','3 نماذج · 40 سؤالًا لكل نموذج.',tests('eg'+g))]:[]]]
+  practice:[['تدريبات الفصل',practice],['امتحانات المحافظات · الفصل الأول',st==='middle'&&g===3&&term===egGovActiveTerm?[egGovEntry('practice')]:[]],['تدريبات على النماذج السابقة',past?[pair('التدريب على النماذج الشاملة السابقة','نفس النماذج · تصحيح بعد كل محاولة.',hub({track:'quiz',bank:'eg'+g,practice:1}))]:[]]],
+  interactive:[['اختبارات الفصل',scored],['امتحانات المحافظات · الفصل الأول',st==='middle'&&g===3&&term===egGovActiveTerm?[egGovEntry('scored')]:[]],['اختبارات سابقة',past?[pair('اختبارات شاملة سابقة','3 نماذج · 40 سؤالًا لكل نموذج.',tests('eg'+g))]:[]]]
  },st==='primary'&&term===1&&g<=2))return;
  if(st==='middle'&&term===1&&[1,2,3].includes(g)){
   const pdf=`al-shahd-egypt-prep${g}-math-term1-2026-27.pdf`;
@@ -816,7 +817,7 @@ async function getQuiz(k){
  const gov=egGovBank(k);
  if(gov){
   const bank=await load(`eg-governorate-interactive-${gov[1]}`),practice=gov[2]==='practice';
-  return {title:(practice?'تدريبات امتحانات المحافظات':'اختبارات المحافظات التفاعلية')+' · '+egGovGrade(bank.grade),numerals:'western',language:'ar',practice,note:'صياغة تفاعلية لأسئلة من أوراق فعلية، مع تكييف بعض الأسئلة المقالية. التصحيح على المنصة غير رسمي.',models:bank.models.map(raw=>{const m=classic(raw);return {...m,source:raw.source,note:`${raw.items.length} سؤالًا · الفصل ${raw.term===1?'الأول':'الثاني'} · ${raw.month} · العام الدراسي ${raw.year}`,items:m.items.map((q,i)=>({...q,section:'الورقة: '+raw.items[i].ref+(raw.items[i].adapted?' · مكيَّف رقميًّا':'')}))};})};
+  return {title:(practice?'تدريبات امتحانات المحافظات':'اختبارات المحافظات التفاعلية')+' · '+egGovGrade(bank.grade)+' · الفصل الأول',numerals:'western',language:'ar',practice,note:'صياغة تفاعلية لأسئلة من أوراق فعلية، مع تكييف بعض الأسئلة المقالية. التصحيح على المنصة غير رسمي.',models:bank.models.filter(raw=>raw.term===egGovActiveTerm).map(raw=>{const m=classic(raw);return {...m,source:raw.source,note:`${raw.items.length} سؤالًا · الفصل ${raw.term===1?'الأول':'الثاني'} · ${raw.month} · العام الدراسي ${raw.year}`,items:m.items.map((q,i)=>({...q,section:'الورقة: '+raw.items[i].ref+(raw.items[i].adapted?' · مكيَّف رقميًّا':'')}))};})};
  }
 
  if(k==='verbal-skills'){
