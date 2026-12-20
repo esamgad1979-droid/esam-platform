@@ -405,13 +405,65 @@ function ebLanding(){
  row('النماذج',null,[pair('تدريبات على المنهج','10 نماذج · 30 سؤالًا في النموذج · يظهر التصحيح عند التحقق.',tests(key+'-practice')),pair('اختبارات تفاعلية','10 نماذج · 30 سؤالًا في النموذج · تظهر الدرجة بعد التسليم.',tests(key+'-scored'))]);
 }
 
+const egPastTitle='امتحانات المحافظات السابقة';
+const egPastRoute=(o={})=>egRoute({section:'past-exams',...o});
+const egPastGovs={giza:'الجيزة',qalyubia:'القليوبية'};
+const egPastMath=(text)=>text.split('`').map((s,i)=>i%2?el('bdi',{class:'seg-past-math',dir:'ltr'},s):s);
+const egPastIsolate=(text)=>el('bdi',{dir:'ltr'},text);
+const egPastLabel=(exam)=>egPastGovs[exam.gov]+' · '+exam.subject;
+const egPastInfo=(exam)=>['الصف الثالث الإعدادي · الفصل الدراسي '+(exam.term===2?'الثاني':'الأول')+' · '+exam.month+' ',egPastIsolate(exam.calendarYear),exam?.model?' · '+exam.model:null];
+function egPastSource(exam){
+ return E('p','seg-past-source','مصدر ورقة الأسئلة: ',el('a',{href:exam.source,target:'_blank',rel:'noopener noreferrer'},exam.pdf?'تعليم أونلاين':'شبابيك'),' (رابط خارجي وقد يتضمن إجابات منشورة).');
+}
+async function egyptPastLanding(){
+ root.classList.add('seg-past');
+ const trail=[['المنهج المصري',egRoute()]],id=Q.get('paper'),view=Q.get('view');
+ document.title=egPastTitle+' · منصة الشهد';
+ frame(egPastTitle,'الرياضيات · الصف الثالث الإعدادي',[...trail]);
+ let exams;
+ try{exams=await load('egypt-past-exams');}catch{root.append(P('تعذّر تحميل الأرشيف. جرّب تحديث الصفحة.','snote'));return;}
+ if(id){
+  const exam=exams.find(item=>item.id===id);
+  const back=[...trail,[egPastTitle,egPastRoute()]];
+  if(!exam||!['paper','key'].includes(view)){frame('الصفحة غير موجودة','ارجع إلى الأرشيف لاختيار ورقة متاحة.',back);return;}
+  const key=view==='key', title=key?'الحل المراجع':'ورقة الامتحان';
+  document.title=title+' · '+egPastLabel(exam)+' · منصة الشهد';
+  frame(title+' · '+egPastLabel(exam),egPastInfo(exam),back);
+  root.append(E('div','seg-past-tools',chip(key?'ارجع إلى ورقة الامتحان':'افتح الحل المراجع',egPastRoute({paper:id,view:key?'paper':'key'})),A('كل الامتحانات',egPastRoute())));
+  if(key){
+   root.append(P('حل مراجع على الورقة المرتبطة بهذه الصفحة، وليس نموذج إجابة رسميًّا.','seg-past-note'),E('h2',null,'أولًا: الاختيار من متعدد'),E('ol','seg-past-choices',exam.choices.map(a=>E('li',null,egPastMath(a)))),E('h2',null,'ثانيًا: الأسئلة المقالية'),el('ol',{class:'seg-past-written',start:exam.gov==='giza'?exam.choices.length+1:1},exam.written.map(a=>E('li',null,egPastMath(a)))));
+  }else if(exam.pdf){
+   root.append(P(['ورقة الأسئلة في الصفحات ',egPastIsolate('1–5'),' فقط. الصفحات ',egPastIsolate('6–10'),' في الملف الخارجي تتضمن حلًا منشورًا.'],'seg-past-note'),external('افتح ملف ورقة الامتحان (PDF)',exam.pdf));
+  }else{
+   root.append(P('افتح صور الورقة بالترتيب. كل صورة تفتح في تبويب جديد ولا تعرض الحل.','seg-past-note'),E('div','seg-past-tools',exam.pages.map((url,i)=>external(exam.pageLabels?.[i]||'الصفحة '+(i+1),url))));
+  }
+  if(!key&&exam.scanNote)root.append(P(exam.scanNote,'seg-past-note'));
+ root.append(egPastSource(exam));return;
+ }
+ root.querySelector('h1').after(P('ورق امتحانات فعلية من الأرشيف. حل الورقة أولًا، ثم افتح الحل المراجع من الزر المجاور.','seg-past-intro'));
+ const groupKeys=[...new Set(exams.map(exam=>exam.year+'|'+exam.term))];
+ for(const group of groupKeys){
+  const groupExams=exams.filter(exam=>exam.year+'|'+exam.term===group);
+  const {year,term,month,calendarYear}=groupExams[0];
+  const season=E('section','seg-past-season',E('h2',null,'العام الدراسي ',egPastIsolate(year)),P(['الفصل الدراسي '+(term===2?'الثاني':'الأول')+' · '+month+' ',egPastIsolate(calendarYear)],'seg-past-term'));
+  for(const [gov,name] of Object.entries(egPastGovs)){
+   const papers=groupExams.filter(exam=>exam.gov===gov);
+   if(!papers.length)continue;
+   season.append(E('h3','seg-past-gov','محافظة '+name),E('div','seg-past-grid',papers.map(exam=>E('article','scell seg-past-card',E('h4',null,exam.subject),P(exam.model||'الصف الثالث الإعدادي'),E('div','seg-past-tools',el('a',{href:egPastRoute({paper:exam.id,view:'paper'}),class:'sbtn primary','aria-label':'ورقة الامتحان: '+egPastLabel(exam)+' · '+month+' '+calendarYear},'ورقة الامتحان'),el('a',{href:egPastRoute({paper:exam.id,view:'key'}),class:'sbtn','aria-label':'الحل المراجع: '+egPastLabel(exam)+' · '+month+' '+calendarYear},'الحل المراجع')),egPastSource(exam)))));
+  }
+  root.append(season);
+ }
+ root.append(E('section','seg-past-status',E('h2',null,'ما لم يُضَف بعد'),P(['هذا الإصدار يضم الأوراق المعروضة فقط. باقي أوراق الجيزة والقليوبية للفصلين في ',egPastIsolate('2025/2026'),' و',egPastIsolate('2024/2025'),' تُضاف بعد التحقق من كل ورقة وحلّها.']),P('امتحانات الصف الثالث الثانوي عامة على مستوى الجمهورية، ولا تُدرج تحت المحافظات.')));
+}
+
 async function egyptLanding(){
+ if(Q.get('section')==='past-exams')return egyptPastLanding();
  if(Q.get('section')==='languages')return egyptLanguagesLanding();
  if(Q.get('section')==='books')return egyptBooksLanding();
  const st=Q.get('stage'), section=Q.get('section'), data=Object.hasOwn(egStages,st)?egStages[st]:null,t=Number(Q.get('term')),g=Number(Q.get('grade'));
  if(!section&&!st){
   frame('المنهج المصري','اختر القسم الدراسي، ثم المرحلة والصف.',[['المراحل والموارد',gradeRoute()]]);
-  egPathCards('اختر القسم',Object.entries(egSections).map(([id,d])=>card(d.title,d.detail,E('div','seg-choice',el('span',{class:'seg-tag','aria-hidden':'true'},d.mark),el('a',{href:egPart(id),class:'sbtn primary','aria-label':'افتح '+d.short},'افتح القسم')))));row('مسار مستقل',null,[ebEntry()]);return;
+  egPathCards('اختر القسم',Object.entries(egSections).map(([id,d])=>card(d.title,d.detail,E('div','seg-choice',el('span',{class:'seg-tag','aria-hidden':'true'},d.mark),el('a',{href:egPart(id),class:'sbtn primary','aria-label':'افتح '+d.short},'افتح القسم')))));row('مسارات مستقلة',null,[egOpen(egPastTitle,'الصف الثالث الإعدادي · ورقة الامتحان بجانب الحل المراجع.',egPastRoute()),ebEntry()]);return;
  }
  if(st==='secondary'&&Object.hasOwn(egBookGrades.secondary,g)){if((g===3?Q.get('scope')==='annual':t!==2)&&egSecondaryRows('arabic',g).length)return egSecondaryLanding('arabic',g);return egyptBooksLanding();}
  if(st==='primary'&&g<=2&&t===2){egSectionView('arabic',st);return;}
