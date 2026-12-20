@@ -116,3 +116,7 @@
 .seg-past-written li{padding:.4rem .25rem .4rem 0;border-bottom:1px solid #cfdfdf}
 .seg-past-math{display:inline-block;max-width:100%;direction:ltr;unicode-bidi:isolate;font-family:system-ui,sans-serif;font-weight:650;overflow-wrap:anywhere}
 .seg-past-choices li::marker,.seg-past-written li::marker{font-family:system-ui,sans-serif;color:#31575b;font-weight:650}
+
+/* Keep Grade 8 central powers aligned with the surrounding equation. */
+.study-page .school-sa .central8-power {vertical-align:baseline;padding-block-start:0;}
+.study-page .school-sa .central8-power > sup {top:-1.12em;}
