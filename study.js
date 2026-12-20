@@ -91,7 +91,7 @@ function mawPrepLanding(trail){
   pair('تدريب لفظي إضافي','١٠ أسئلة أصلية في التناظر والإكمال والخطأ السياقي وفهم المقروء. هذا التدريب منفصل عن درجة النموذجين.',tests('m3-prep10-verbal')),
  ]);
  row('تسريبات 2026','تدريب مبني على روايات طلاب غير موثقة، وليس أسئلة رسمية من المقياس.',[
-  pair('تسريبات 2026','٢٣ سؤالًا في مجموعتين: صياغة من روايات الطلاب وتدريبات جديدة على الأفكار. يظهر التصحيح والشرح فور اختيار الإجابة.',tests('m3-prep10-tasribat-2026')),
+  pair('تسريبات 2026','٥٦ سؤالًا في خمس مجموعات: أسئلة أُعيدت صياغتها من روايات الطلاب وتدريبات جديدة على أفكارهم. التصحيح والشرح فوريّان.',tests('m3-prep10-tasribat-2026')),
  ]);
  row('خطة الأيام العشرة','يكفي في معظم الأيام ٢٠ إلى ٣٠ دقيقة. الوقت مقترح للتدريب، ولا يمثّل زمن المقياس.',[
   card('اليوم ١ · قياس البداية','حلّ النموذج أ دون مساعدة. بعد التسليم، سجّل درجات المجالات وأسباب الأخطاء.'),
@@ -690,7 +690,7 @@ if(k==='m3-full'||k==='m1-full'||k==='m2-full'){const d=await load('mawhiba-leve
  m=k.match(/^sa(10|[1-9])$/);if(m){const v=await load('sa-grade-'+m[1]);return{title:v.title,note:['4','5'].includes(m[1])?'٢٠ نموذجًا سابقًا · ٤٠ سؤالًا لكل نموذج.':v.note,numerals:m[1]==='10'?v.numerals:undefined,models:v.models.map(classic)};}
  m=k.match(/^c([3-9])legacy$/);if(m){const v=(await load('central-existing')).find(x=>x.grade===Number(m[1])).track;return{title:v.title,note:v.note,models:v.models.map(classic)};}
  if(k==='m3-prep10-tasribat-2026'){
-  const d=await load('mawhiba-level-3-tasribat-2026');
+  const d=await load('mawhiba-level-3-tasribat-2026-expanded');
   return {title:d.title,note:d.notice,practice:true,auto:true,instant:true,models:d.sets.map(z=>({id:z.id,title:z.title,note:z.note,items:z.items.map(y=>({stem:y.prompt,options:y.choices,key:y.correctIndex,exp:y.explanation,points:1,section:y.domain,figure:y.figure}))}))};
  }
  m=k.match(/^m3-prep10-(practice|scored|verbal)$/);if(m){
