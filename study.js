@@ -426,18 +426,130 @@ const g8tags={sup:'sup',sub:'sub',tahmath:'bdi',tahwide:'bdi',ltr:'bdi',frac:'sp
 const rtlMathTokens=new Set(['rtlm','rneg','rpow','ratom','rpar']);
 function rtlMath([tag,children]){return el('span',{class:'s'+tag,dir:'rtl'},children.map(x=>typeof x==='string'?el('bdi',{dir:'ltr'},x):rich([x])));}
 function rich(v){if(Array.isArray(v))return v.map(x=>typeof x==='string'?x:rtlMathTokens.has(x[0])?rtlMath(x):el(g8tags[x[0]]||'span',{class:'s'+x[0],dir:['ltr','tahmath','tahwide'].includes(x[0])?'ltr':null},rich(x[1])));const s=String(v??'');return s.split(/([٠-٩0-9]+)<sup>([٠-٩0-9−-]+)<\/sup>/g).flatMap((z,i,ls)=>i%3===1?[el('bdi',{dir:'ltr'},z,el('sup',{},ls[i+1]))]:i%3===2?[]:[z]);}
-// Opt-in quiz layout: format text for display, never for scoring.
-function egyptMath(value){
- if(Array.isArray(value))return value.flatMap(token=>typeof token==='string'?egyptMath(token):rich([token]));
- const text=String(value??''), nodes=[];let end=0;
- const pattern=/(?<![A-Za-z])(?:[+−-]?[√∛]?\(?[+−-]?(?:[0-9.]+|[A-Za-z](?![A-Za-z])))(?:(?:<sup>[0-9A-Za-z+−/ -]+<\/sup>)|[0-9⁰¹²³⁴⁵⁶⁷⁸⁹().°%×÷+−*/=<>≤≥√∛–-]|[A-Za-z](?![A-Za-z])|[ \t]+(?=[+−*/=<>≤≥×÷√∛A-Za-z0-9(]))*/gu;
- for(const match of text.matchAll(pattern)){
-  if(match.index>end)nodes.push(...pilotRich(text.slice(end,match.index),false));
-  const expr=match[0];nodes.push(el('bdi',{class:'sq-eg-expression',dir:'ltr'},pilotRich(expr,false,false,true)));
-  end=match.index+expr.length;
+// Presentation only. The runner still grades the original bank values.
+const schoolDigits='0-9٠-٩۰-۹';
+const schoolNumber=new RegExp(`^[${schoolDigits}]+(?:[.,٫][${schoolDigits}]+)*`,'u');
+function schoolParen(text,start,direction=1){
+ let depth=0;const square=text[start]==='['||text[start]===']';
+ const open=direction===1?(square?'[':'('):(square?']':')'),close=direction===1?(square?']':')'):(square?'[':'(');
+ for(let i=start;i>=0&&i<text.length;i+=direction){if(text[i]===open)depth++;else if(text[i]===close&&--depth===0)return i;}
+ return -1;
+}
+function schoolPowerAt(text,i){
+ const s=text.slice(i);
+ let m=s.match(/^<sup>([0-9٠-٩۰-۹A-Za-z+−/ \t-]+)<\/sup>/u);if(m)return [m[1],i+m[0].length];
+ if(s[0]==='^'){
+  if(s[1]==='('){const end=schoolParen(text,i+1);return end<0?null:[text.slice(i+2,end),end+1];}
+  m=s.match(/^\^([+−-]?(?:[0-9٠-٩۰-۹]+|[a-zA-Z](?![a-zA-Z])))/u);if(m)return [m[1],i+m[0].length];
  }
- if(end<text.length)nodes.push(...pilotRich(text.slice(end),false));
- return nodes;
+ return null;
+}
+function schoolRoot(mark,inside,rtl=false){
+ const index=mark==='∛'?'3':mark==='∜'?'4':'';
+ return el('span',{class:'school-root'+(rtl?' school-root-rtl':''),dir:rtl?'rtl':'ltr'},
+   el('span',{class:'school-root-read'},mark),
+   el('span',{class:'school-root-hook','aria-hidden':'true'},index&&el('span',{class:'school-root-index'},index)),
+   el('span',{class:'school-root-body'},inside));
+}
+function egyptPlain(text){
+ // The old numeric-only formatter recurses on unsupported <sup> syntax.
+ // Plain fallback must always render as text without re-entering that formatter.
+ return text.includes('<sup>')?[text]:pilotRich(text,false);
+}
+function egyptInline(text){
+ const terms=[];
+ for(let i=0;i<text.length;i++){
+  if(/[√∛∜]/u.test(text[i])){
+   const start=i+1;let end=start,inside='';
+   if(text[start]==='('){const close=schoolParen(text,start);if(close>=0){end=close+1;inside=text.slice(start+1,close);}}
+   else{inside=text.slice(start).match(schoolNumber)?.[0]??text.slice(start).match(/^[a-zA-Zα-ω](?![a-zA-Zα-ω])/u)?.[0]??'';end=start+inside.length;}
+   if(!inside)continue;
+   const coefficient=text.slice(0,i).match(/(?:[+−-]?[0-9]+(?:\.[0-9]+)?|[+−-])$/u)?.[0]??'';
+   terms.push([i-coefficient.length,end,()=>{
+    const root=schoolRoot(text[start-1],egyptInline(inside));
+    return coefficient?el('span',{class:'school-root-term'},egyptInline(coefficient),root):root;
+   }]);
+   continue;
+  }
+  if(text[i]!=='^'&&text[i]!=='<')continue;
+  const power=schoolPowerAt(text,i);if(!power||i===0)continue;
+  const stop=i,baseAt=/[)\]]/u.test(text[stop-1])?schoolParen(text,stop-1,-1):stop-(text.slice(0,stop).match(/[0-9٠-٩۰-۹]+(?:[.٫][0-9٠-٩۰-۹]+)?$|[a-zA-Zα-ω]$/u)?.[0].length??0);
+  if(baseAt<0||baseAt===stop)continue;
+  terms.push([baseAt,power[1],()=>el('span',{class:'school-power',dir:'ltr'},egyptInline(text.slice(baseAt,stop)),el('sup',null,egyptInline(power[0])))]);
+ }
+ // Render outer groups first, so nested powers and radicals stay attached to their bases.
+ terms.sort((a,b)=>a[0]-b[0]||b[1]-a[1]);
+ const result=[];let begin=0;
+ for(const [start,end,make] of terms){
+  if(start<begin)continue;
+  if(start>begin)result.push(...egyptPlain(text.slice(begin,start)));
+  result.push(make());begin=end;
+ }
+ if(begin<text.length)result.push(...egyptPlain(text.slice(begin)));return result;
+}
+function egyptMixedInline(text){
+ // Arabic instructions, with Western notation grouped in its intended LTR order.
+ // Only isolate formula runs; keep ordinary words and punctuation on their original side.
+ const pattern=/(?<![A-Za-z])(?:[0-9]|[A-Za-z](?![A-Za-z])|[√∛∜]|\|(?=[0-9A-Za-z+−-])|[+−-](?=[0-9A-Za-z√∛∜(])|\((?=[+−-]?[0-9A-Za-z√∛∜(]))(?:(?:<sup>[0-9A-Za-z+−/ \t-]+<\/sup>)|[0-9⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿˣ(),.°%×÷+−*/=<>≤≥≠≈√∛∜|^→–-]|[A-Za-z](?![A-Za-z])|[ \t]+(?=[+−*/=<>≤≥≠≈×÷√∛∜A-Za-z0-9(]))*/gu;
+ const result=[];let at=0;
+ for(const match of text.matchAll(pattern)){
+  const expr=match[0].trimEnd().replace(/[,.]+$/u,'');if(!expr)continue;
+  if(match.index>at)result.push(...egyptPlain(text.slice(at,match.index)));
+  result.push(el('bdi',{class:'sq-eg-expression',dir:'ltr'},egyptInline(expr)));at=match.index+expr.length;
+ }
+ if(at<text.length)result.push(...egyptPlain(text.slice(at)));return result;
+}
+function egyptMath(value,outerLtr=false){
+ function draw(v,ltr){
+  if(!Array.isArray(v))return (ltr?egyptInline:egyptMixedInline)(String(v??''));
+  return v.flatMap(token=>{
+   if(typeof token==='string')return draw(token,ltr);
+   const [tag,children]=token;
+   if(tag==='ltr')return [el('bdi',{class:'sltr',dir:'ltr'},draw(children,true))];
+   if(tag==='rad'&&typeof children[0]==='string'&&children[1]?.[0]==='radicand')return [schoolRoot(children[0],draw(children[1][1],true))];
+   if(tag==='sup'||tag==='sub')return [el(tag,{class:'s'+tag},draw(children,true))];
+   if(['frac','top','bot'].includes(tag))return [el('span',{class:'s'+tag},draw(children,true))];
+   return rich([token]);
+  });
+ }
+ return draw(value,outerLtr);
+}
+const saSchoolCompare=new Set(['<','>','≤','≥']);
+const saSchoolNumber=`[${schoolDigits}]+(?:[.٫][${schoolDigits}]+)?`;
+const saSchoolSigned=new RegExp(`^[+−-]${saSchoolNumber}(?:/${saSchoolNumber})?$`,'u');
+function saSchoolSign(text){return el('span',{class:'srneg',dir:'rtl'},el('bdi',{dir:'ltr'},text[0]==='-'?'−':text[0]),pilotRich(text.slice(1),false));}
+function saSchoolPlain(text,nested=false){
+ const result=[];let at=0;const plain=s=>nested?[s]:pilotRich(s,false);
+ const exponents=`(${saSchoolNumber})(?:<sup>([+−-]?${saSchoolNumber})<\\/sup>|[ \\t]+أس[ \\t]+([+−-]?${saSchoolNumber}))`;
+ const sig=`([+−-]${saSchoolNumber}(?:/${saSchoolNumber})?)`;
+ for(const match of text.matchAll(new RegExp(exponents+'|'+sig,'gu'))){
+  const [full,base,tag,word,sign]=match,i=match.index;
+  // A sign after another operand (as in ٥−٣) is binary subtraction, not a signed number.
+  if(sign&&/[0-9٠-٩۰-۹)\]]\s*$/u.test(text.slice(at,i)))continue;
+  if(i>at)result.push(...plain(text.slice(at,i)));
+  if(base){const p=tag??word;result.push(el('span',{class:'srpow',dir:'rtl'},pilotRich(base,false),el('sup',null,saSchoolSigned.test(p)?saSchoolSign(p):p)));}
+  else result.push(saSchoolSign(sign));
+  at=i+full.length;
+ }
+ if(at<text.length)result.push(...plain(text.slice(at)));return result;
+}
+function saSchoolMath(value,nested=false){
+ if(!Array.isArray(value))return saSchoolPlain(String(value??''),nested);
+ return value.flatMap(token=>{
+  if(typeof token==='string')return saSchoolPlain(token,nested);
+  const [tag,parts]=token;
+  if(tag==='rsqrt'&&parts[0]?.[0]==='sqrtn')return [schoolRoot('√',saSchoolMath(parts[0][1],true),true)];
+  if(tag==='rad'&&typeof parts[0]==='string'&&parts[1]?.[0]==='radicand')return [schoolRoot(parts[0],saSchoolMath(parts[1][1],true),true)];
+  if(rtlMathTokens.has(tag))return [el('span',{class:'s'+tag,dir:'rtl'},parts.map(t=>{
+   if(typeof t!=='string')return saSchoolMath([t],true);
+   if(saSchoolSigned.test(t))return saSchoolSign(t);
+   // Let Unicode mirror angle/inequality glyphs in the RTL math sequence.
+   return el('bdi',{dir:tag==='rtlm'&&saSchoolCompare.has(t.trim())?'rtl':'ltr'},t);
+  }))];
+  if(tag==='ltr'&&parts.length===1&&typeof parts[0]==='string'&&saSchoolSigned.test(parts[0]))return [saSchoolSign(parts[0])];
+  if(['sup','sub','frac','top','bot'].includes(tag))return [el(g8tags[tag],{class:'s'+tag},saSchoolMath(parts,true))];
+  return rich([token]);
+ });
 }
 function pilotRich(value,words=true,tokenNumbers=false,extendedPowers=false){
  if(Array.isArray(value))return tokenNumbers?value.flatMap(token=>typeof token==='string'?pilotRich(token,words):rich([token])):rich(value);
@@ -460,10 +572,6 @@ function pilotRich(value,words=true,tokenNumbers=false,extendedPowers=false){
  }
  if(end<text.length)nodes.push(text.slice(end));
  return nodes;
-}
-function englishQuizMath(v){
- if(!Array.isArray(v))return pilotRich(v,false);
- return v.flatMap(token=>typeof token==='string'?pilotRich(token,false):token[0]==='ltr'?[el('bdi',{class:'sltr',dir:'ltr'},englishQuizMath(token[1]))]:rich([token]));
 }
 function pilotStem(v,words=true,dottedComparison=false,tokenNumbers=false){
  if(typeof v!=='string')return pilotRich(v,words,tokenNumbers);
@@ -500,7 +608,7 @@ const norm=s=>String(s??'').trim().replace(/[٠-٩]/g,c=>'٠١٢٣٤٥٦٧٨٩'.
 function frac(x){const y=x.replace(/^([\d./]+)-$/,'-$1');if(!/^[-+]?(?:\d+(?:\.\d+)?|\.\d+)(?:\/\d+)?$/.test(y))return null;const [a,b='1']=y.split('/'),[u,z='']=a.replace(/^[+\-]/,'').split('.');const d=BigInt(b)*10n**BigInt(z.length);return d===0n?null:[BigInt((a.startsWith('-')?'-':'')+(u||'0')+z),d];}
 function scalar(x,y){const a=frac(x),b=frac(y);return a&&b?a[0]*b[1]===b[0]*a[1]:x===y;}
 function same(q,v){if(q.options)return v===q.key;if(!v?.trim()||q.size&&q.size!==q.which)return false;const a=norm(v).split(',');return String(q.key).split('|').some(k=>{const b=norm(k).split(',');return a.length===b.length&&a.every((x,i)=>scalar(x,b[i]));});}
-function fig(q){if(q.figure){const ns='http://www.w3.org/2000/svg';function svg([tag,attrs,cs,t]){const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))if(!['width','height'].includes(k)||tag!=='svg')e.setAttribute(k,k==='marker-end'?'url(#study-arr)':v);if(tag==='svg'){e.setAttribute('role','img');e.setAttribute('aria-label',e.getAttribute('aria-label')||'الرسم المرفق بالسؤال');const d=document.createElementNS(ns,'defs'),m=document.createElementNS(ns,'marker'),a=document.createElementNS(ns,'path');for(const [k,v] of Object.entries({id:'study-arr',markerWidth:'7',markerHeight:'7',refX:'5',refY:'3.5',orient:'auto'}))m.setAttribute(k,v);a.setAttribute('d','M0 0 L7 3.5 L0 7 z');m.append(a);d.append(m);e.append(d);}if(t)e.append(t);e.append(...cs.map(svg));return e;}return E('figure','sfig',svg(q.figure));}if(q.diagram?.type==='comparison')return E('div','scomp',ar(q.diagram.left)+'   □   '+ar(q.diagram.right));if(q.diagram?.type==='dot_array'){const {rows,columns}=q.diagram;return el('div',{class:'sarray',role:'img','aria-label':ar(rows)+' صفوف ونقاط كل صف '+ar(columns),style:`grid-template-columns:repeat(${columns},1fr)`},Array.from({length:rows*columns},()=>el('span',{'aria-hidden':true})));}if(q.vertical)return E('div','svert',E('div',null,ar(q.vertical.top)),E('div',null,E('span',null,q.vertical.operator),ar(q.vertical.bottom)));if(q.gears){const count=q.gears.length;return el('div',{class:'schips',dir:'ltr','aria-label':'الأسنان لكل ترس، بالترتيب'},q.gears.map((n,i)=>E('span','sbtn',`${'ABCDE'[i]}: ${ar(n)} ⚙`)));}if(q.visual?.kind==='cubes')return el('div',{class:'scomp','aria-label':ar(q.visual.value)+' مكعبات'},'■ '.repeat(q.visual.value));if(q.visual?.kind==='compass')return el('div',{class:'scomp','aria-label':'بوصلة'},['↑','→','↓','←'][q.visual.value%4]+' 🧭');return null;}
+function fig(q,signedFigureDir){if(q.figure){const ns='http://www.w3.org/2000/svg';function svg([tag,attrs,cs,t]){const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))if(!['width','height'].includes(k)||tag!=='svg')e.setAttribute(k,k==='marker-end'?'url(#study-arr)':v);if(tag==='svg'){e.setAttribute('role','img');e.setAttribute('aria-label',e.getAttribute('aria-label')||'الرسم المرفق بالسؤال');const d=document.createElementNS(ns,'defs'),m=document.createElementNS(ns,'marker'),a=document.createElementNS(ns,'path');for(const [k,v] of Object.entries({id:'study-arr',markerWidth:'7',markerHeight:'7',refX:'5',refY:'3.5',orient:'auto'}))m.setAttribute(k,v);a.setAttribute('d','M0 0 L7 3.5 L0 7 z');m.append(a);d.append(m);e.append(d);}if(tag==='text'&&signedFigureDir&&/^[−-][0-9٠-٩۰-۹]+(?:[.٫][0-9٠-٩۰-۹]+)?$/u.test(t??'')&&attrs['text-anchor']==='middle')e.setAttribute('direction',signedFigureDir);if(t)e.append(t);e.append(...cs.map(svg));return e;}return E('figure','sfig',svg(q.figure));}if(q.diagram?.type==='comparison')return E('div','scomp',ar(q.diagram.left)+'   □   '+ar(q.diagram.right));if(q.diagram?.type==='dot_array'){const {rows,columns}=q.diagram;return el('div',{class:'sarray',role:'img','aria-label':ar(rows)+' صفوف ونقاط كل صف '+ar(columns),style:`grid-template-columns:repeat(${columns},1fr)`},Array.from({length:rows*columns},()=>el('span',{'aria-hidden':true})));}if(q.vertical)return E('div','svert',E('div',null,ar(q.vertical.top)),E('div',null,E('span',null,q.vertical.operator),ar(q.vertical.bottom)));if(q.gears){const count=q.gears.length;return el('div',{class:'schips',dir:'ltr','aria-label':'الأسنان لكل ترس، بالترتيب'},q.gears.map((n,i)=>E('span','sbtn',`${'ABCDE'[i]}: ${ar(n)} ⚙`)));}if(q.visual?.kind==='cubes')return el('div',{class:'scomp','aria-label':ar(q.visual.value)+' مكعبات'},'■ '.repeat(q.visual.value));if(q.visual?.kind==='compass')return el('div',{class:'scomp','aria-label':'بوصلة'},['↑','→','↓','←'][q.visual.value%4]+' 🧭');return null;}
 const classic=x=>({id:x.id,title:x.title,note:x.note,items:x.items.map(y=>({stem:y.q[0],options:y.q[1].length?y.q[1]:null,key:y.q[2],exp:y.q[3],points:1,gears:y.gears,visual:y.visual,figure:y.figure,display:y.display}))});
 const tahs=Object.freeze({math:'الرياضيات',physics:'الفيزياء',chemistry:'الكيمياء',biology:'الأحياء'});
 function tahseeli(){
@@ -563,7 +671,7 @@ if(k==='m3-full'||k==='m1-full'||k==='m2-full'){const d=await load('mawhiba-leve
  m=k.match(/^c([38])(practice|scored)$/);if(!m)throw Error('quiz');const practice=m[2]==='practice',d=await load(`central-math-grade${m[1]}-${practice?'practice':'self-check'}`);const title=practice?'تدريب على الاختبار المركزي':'اختبار مركزي تجريبي';
  if(m[1]==='3'){const models=d[m[2]].map(f=>({id:f.id,title:f.title,items:f.items.map(y=>{const o=y.options??y.inputOptions?.map(z=>({id:z,text:z}));const k=practice?(y.correctOptionId??y.answer):y.check;return{stem:y.prompt,options:o?.map(x=>x.text),key:o?o.findIndex(x=>x.id===k):k,points:y.points,exp:y.explanation,diagram:y.diagram,vertical:y.vertical,symbol:y.type==='symbol'};})}));return{title,practice,models};}
  return{title,practice,models:d.forms.map(f=>({id:f.id,title:f.title,items:f.items.map(y=>({stem:y.stem,options:y.options,key:y.check,points:y.points,exp:y.explanation,display:y.display,size:y.size,figure:y.figure,label:y.label}))}))};}
-async function quiz(){const k=Q.get('bank')||'',r8=grade8ReviewBank(k)?await grade8ReviewLoad():null;if(r8)await r8.ready();const d=r8?await r8.bank(k):await getQuiz(k),egyptArabic=/^eg(?:p[1-6]t1-(?:practice|scored)|m[1-3]t1-(?:practice|scored)|[1-3])$/.test(k),egyptEnglish=Boolean(egLangBank(k)),mawQuiz=/^(?:m[1-3](?:-full|new-(?:practice|scored)|p[1-4])|maw1|m3-prep10-(?:practice|scored|verbal))$/.test(k),tahQuiz=/^tahseeli-(?:math|mixed|(?:drills|instant)-(?:math|physics|chemistry|biology))$/.test(k),egyptSecondaryOrBac=Boolean(egSecondaryBank(k)||ebBank(k)),schoolTerm=Boolean(r8)||/^sa(?:[1-689]|1[012])t1-(practice|scored)$/.test(k)||Boolean(grade7LessonBank(k)||grade7ChapterBank(k)||/^sa7-review-t1-(?:practice|scored)$/.test(k))||/^sa(?:(?:10|[1-9])|[345689]-wizari-t1)$|^c(?:[38](?:practice|scored)|[3-9]legacy)$/.test(k),structured=k==='qud-full'||schoolTerm||egyptArabic||egyptEnglish||egyptSecondaryOrBac||mawQuiz||tahQuiz,western=d.numerals==='western',quizNum=western?String:ar,english=d.language==='en',pilot=(decemberBank(k)||original2026Bank(k)||k==='verbal'||k==='latest'||k==='shahd'||k==='shahd-original'||k==='red'||structured),wordFractions=k!=='red'&&!structured,renderQuizText=egyptArabic?egyptMath:(egyptEnglish||egyptSecondaryOrBac)?englishQuizMath:pilot?value=>pilotRich(value,wordFractions,structured):rich,renderExplanation=k==='shahd-original'?value=>pilotRich(value,false):renderQuizText,modelTitle=m=>english?el('span',{class:'sen-title',lang:'en',dir:'ltr'},m.title):m.title;if(/^(sa(10|[1-9])|eg[1-3]|shahd|latest|verbal)$/.test(k)&&Q.get('practice')==='1')d.practice=true;const sec=egSecondaryBank(k)?.[1],eb=ebBank(k);const context=eb?ebPartRoute(eb.part,eb.lang):sec?egSecondaryRoute(sec.part,sec.grade):r8?r8.home():decemberBank(k)?decemberRoute():original2026Bank(k)?original2026Route():english?egLangGrade(...egLangBankContext(k)):k.startsWith('tahseeli-')?hub({track:'tahseeli'}):/^sa(?:[123456]t1-|[4635]-wizari-t1$)/.test(k)?gradeRoute({stage:'primary',term:1,grade:Number(k[2])}):/^sa[89](t1-|-wizari-t1$)/.test(k)?gradeRoute({stage:'middle',term:1,grade:Number(k[2])}):/^sa1[012]t1-/.test(k)?gradeRoute({stage:'secondary',term:1,grade:Number(k.slice(2,4))}):grade7ChapterBank(k)?grade7TermOne():grade7LessonBank(k)?grade7Folder(k.endsWith('-practice')?'practice':'interactive'):/^sa7-review-t1-/.test(k)?grade7TermOne():k.startsWith('c')?hub({track:'central',grade:k[1]}):k.startsWith('m3-prep10-')?mawPrepRoute():k.startsWith('m')?mawRoute(k==='maw1'?1:Number(k[1])):/^egp[1-6]t1-/.test(k)?egTermOne('arabic','primary',Number(k[3])):k.startsWith('eg')?egTermOne('arabic','middle',k.startsWith('egm')?k[3]:k[2]):k.startsWith('sa')?gradeRoute({stage:Object.keys(stages).find(st=>stages[st][1].includes(Number(k.slice(2)))),term:1,grade:Number(k.slice(2))}):qRoute(Q.get('practice')==='1'?'practice':'interactive');const base=[[r8?'مراجعة ثاني متوسط':decemberBank(k)?decemberTitle:eb?'العودة إلى '+ebTitle+' · '+ebParts[eb.part][0]:sec?'العودة إلى '+egBookGrades.secondary[sec.grade]+' · '+egSections[sec.part].short:english?'العودة إلى '+egStages[egLangBankContext(k)[0]][1][egLangBankContext(k)[1]]+' · قسم اللغات':'رجوع إلى المسار',context]];
+async function quiz(){const k=Q.get('bank')||'',r8=grade8ReviewBank(k)?await grade8ReviewLoad():null;if(r8)await r8.ready();const d=r8?await r8.bank(k):await getQuiz(k),egyptArabic=/^eg(?:p[1-6]t1-(?:practice|scored)|m[1-3]t1-(?:practice|scored)|[1-3])$/.test(k),egyptEnglish=Boolean(egLangBank(k)),mawQuiz=/^(?:m[1-3](?:-full|new-(?:practice|scored)|p[1-4])|maw1|m3-prep10-(?:practice|scored|verbal))$/.test(k),tahQuiz=/^tahseeli-(?:math|mixed|(?:drills|instant)-(?:math|physics|chemistry|biology))$/.test(k),egyptSecondaryOrBac=Boolean(egSecondaryBank(k)||ebBank(k)),schoolTerm=Boolean(r8)||/^sa(?:[1-689]|1[012])t1-(practice|scored)$/.test(k)||Boolean(grade7LessonBank(k)||grade7ChapterBank(k)||/^sa7-review-t1-(?:practice|scored)$/.test(k))||/^sa(?:(?:10|[1-9])|[345689]-wizari-t1)$|^c(?:[38](?:practice|scored)|[3-9]legacy)$/.test(k),structured=k==='qud-full'||schoolTerm||egyptArabic||egyptEnglish||egyptSecondaryOrBac||mawQuiz||tahQuiz,western=d.numerals==='western',quizNum=western?String:ar,english=d.language==='en',pilot=(decemberBank(k)||original2026Bank(k)||k==='verbal'||k==='latest'||k==='shahd'||k==='shahd-original'||k==='red'||structured),wordFractions=k!=='red'&&!structured,renderQuizText=(egyptArabic||egyptEnglish||egyptSecondaryOrBac)?value=>egyptMath(value,english):schoolTerm?value=>saSchoolMath(value):pilot?value=>pilotRich(value,wordFractions,structured):rich,renderExplanation=k==='shahd-original'?value=>pilotRich(value,false):renderQuizText,modelTitle=m=>english?el('span',{class:'sen-title',lang:'en',dir:'ltr'},m.title):m.title;if(/^(sa(10|[1-9])|eg[1-3]|shahd|latest|verbal)$/.test(k)&&Q.get('practice')==='1')d.practice=true;const sec=egSecondaryBank(k)?.[1],eb=ebBank(k);const context=eb?ebPartRoute(eb.part,eb.lang):sec?egSecondaryRoute(sec.part,sec.grade):r8?r8.home():decemberBank(k)?decemberRoute():original2026Bank(k)?original2026Route():english?egLangGrade(...egLangBankContext(k)):k.startsWith('tahseeli-')?hub({track:'tahseeli'}):/^sa(?:[123456]t1-|[4635]-wizari-t1$)/.test(k)?gradeRoute({stage:'primary',term:1,grade:Number(k[2])}):/^sa[89](t1-|-wizari-t1$)/.test(k)?gradeRoute({stage:'middle',term:1,grade:Number(k[2])}):/^sa1[012]t1-/.test(k)?gradeRoute({stage:'secondary',term:1,grade:Number(k.slice(2,4))}):grade7ChapterBank(k)?grade7TermOne():grade7LessonBank(k)?grade7Folder(k.endsWith('-practice')?'practice':'interactive'):/^sa7-review-t1-/.test(k)?grade7TermOne():k.startsWith('c')?hub({track:'central',grade:k[1]}):k.startsWith('m3-prep10-')?mawPrepRoute():k.startsWith('m')?mawRoute(k==='maw1'?1:Number(k[1])):/^egp[1-6]t1-/.test(k)?egTermOne('arabic','primary',Number(k[3])):k.startsWith('eg')?egTermOne('arabic','middle',k.startsWith('egm')?k[3]:k[2]):k.startsWith('sa')?gradeRoute({stage:Object.keys(stages).find(st=>stages[st][1].includes(Number(k.slice(2)))),term:1,grade:Number(k.slice(2))}):qRoute(Q.get('practice')==='1'?'practice':'interactive');const base=[[r8?'مراجعة ثاني متوسط':decemberBank(k)?decemberTitle:eb?'العودة إلى '+ebTitle+' · '+ebParts[eb.part][0]:sec?'العودة إلى '+egBookGrades.secondary[sec.grade]+' · '+egSections[sec.part].short:english?'العودة إلى '+egStages[egLangBankContext(k)[0]][1][egLangBankContext(k)[1]]+' · قسم اللغات':'رجوع إلى المسار',context]];
  const sa7VideoLesson=grade7LessonBank(k),sa7VideoUrl=sa7VideoLesson&&grade7LessonWatchUrls[`${sa7VideoLesson[1]}-${sa7VideoLesson[2]}`];
  if(!mawQuiz)root.classList.add('study-colors');
  function list(){if(mawQuiz){root.classList.remove('maw-run');root.classList.add('study-colors','maw-selector');}frame(eb&&english?el('span',{dir:'ltr',lang:'en'},d.title):d.title,sec?.source.volumeScope==='annual-volume'?egAnnualLabel(sec.part)+' · '+(d.practice?'جرب إجابتك قبل عرض التصحيح. لا تُحسب درجة اختبار.':'تقييم ذاتي من غير مراقبة. تظهر الدرجة بعد التسليم.'):d.practice?'جرب إجابتك قبل عرض التصحيح. لا تُحسب درجة اختبار.':'تقييم ذاتي من غير مراقبة. تظهر الدرجة بعد التسليم. التصحيح بحسب الإجابة النهائية في متصفحك.',base);if(r8)root.append(r8.top());if(sa7VideoUrl)root.append(P(grade7Watch(sa7VideoUrl)));if(d.note)root.append(P(d.note,'snote'));if(d.duration)root.append(P('يبدأ المؤقت عند فتح النموذج. التنقل بين المجالات مسموح. تُسلّم الإجابات عند انتهاء الوقت؛ إعادة تحميل الصفحة تبدأ محاولة جديدة.','snote'));row(d.practice?'المجموعات':'النماذج',null,d.models.map((m,i)=>{
@@ -574,15 +682,15 @@ async function quiz(){const k=Q.get('bank')||'',r8=grade8ReviewBank(k)?await gra
   }
   return tile;
  }));}
- function run(model){if(mawQuiz){root.classList.remove('maw-selector');root.classList.add('study-colors','maw-run');}let at=0,submitted=false,confirm=false,feedback=false,timedOut=false,timerId=null;const deadline=d.duration?Date.now()+d.duration*60000:0;const reps=[],kinds=[];frame(modelTitle(model),d.blocks?'نموذج تدريبي · لا تظهر الإجابات قبل التسليم.':d.instant?'تظهر الإجابة والشرح بمجرد اختيارك.':d.practice?'صحّح بعد كل محاولة.':'لا تظهر الإجابات قبل التسليم.',base);if(r8)root.append(r8.top());const area=E('section',['sqbox',english?'senglish':'',sec||eb?'seg-secondary-quiz':'',eb?'seb-quiz':'',pilot?'sq-pilot':'',structured?'sq-structured':'',tahQuiz?'sq-tah-quiz':'',(egyptArabic||schoolTerm&&(r8||Number(k.match(/^sa(\d+)/)?.[1])>=7))?'sq-midsen':''].filter(Boolean).join(' ')),timer=deadline&&el('p',{id:'maw-clock',class:'snote',role:'timer','aria-live':'off',style:'position:sticky;top:0;z-index:2;background:#f9f3e1;border:1px solid #b0a78b;border-radius:.5rem;margin:.55rem 0;padding:.55rem .75rem;color:#26341e;font-weight:700' },'الوقت المتبقي: ',el('bdi',{dir:'ltr'}));let fitObserver;root.append(B('كل النماذج',()=>{if(deadline&&!submitted&&!window.confirm('هل تريد الخروج؟ لن تُحفظ هذه المحاولة.'))return;clearInterval(timerId);fitObserver?.disconnect();list();}),timer||'',area);
+ function run(model){if(mawQuiz){root.classList.remove('maw-selector');root.classList.add('study-colors','maw-run');}let at=0,submitted=false,confirm=false,feedback=false,timedOut=false,timerId=null;const deadline=d.duration?Date.now()+d.duration*60000:0;const reps=[],kinds=[];frame(modelTitle(model),d.blocks?'نموذج تدريبي · لا تظهر الإجابات قبل التسليم.':d.instant?'تظهر الإجابة والشرح بمجرد اختيارك.':d.practice?'صحّح بعد كل محاولة.':'لا تظهر الإجابات قبل التسليم.',base);if(r8)root.append(r8.top());const area=E('section',['sqbox',english?'senglish':'',sec||eb?'seg-secondary-quiz':'',eb?'seb-quiz':'',pilot?'sq-pilot':'',structured?'sq-structured':'',schoolTerm?'school-sa':'',tahQuiz?'sq-tah-quiz':'',(egyptArabic||schoolTerm&&(r8||Number(k.match(/^sa(\d+)/)?.[1])>=7))?'sq-midsen':''].filter(Boolean).join(' ')),timer=deadline&&el('p',{id:'maw-clock',class:'snote',role:'timer','aria-live':'off',style:'position:sticky;top:0;z-index:2;background:#f9f3e1;border:1px solid #b0a78b;border-radius:.5rem;margin:.55rem 0;padding:.55rem .75rem;color:#26341e;font-weight:700' },'الوقت المتبقي: ',el('bdi',{dir:'ltr'}));let fitObserver;root.append(B('كل النماذج',()=>{if(deadline&&!submitted&&!window.confirm('هل تريد الخروج؟ لن تُحفظ هذه المحاولة.'))return;clearInterval(timerId);fitObserver?.disconnect();list();}),timer||'',area);
  if(pilot){let lastWidth=0;const refit=()=>fitPilotQuestion(area.querySelector('.sqtitle'));if(typeof ResizeObserver==='function'){fitObserver=new ResizeObserver(([entry])=>{const width=entry.contentRect.width;if(width!==lastWidth){lastWidth=width;refit();}});fitObserver.observe(area);}document.fonts?.ready.then(refit);}
  const expire=()=>{if(deadline&&!submitted&&Date.now()>=deadline){timedOut=true;submitted=true;clearInterval(timerId);timer.hidden=true;move(0);return true;}return false;};
  const tick=()=>{if(!timer||submitted)return;const sec=Math.max(0,Math.ceil((deadline-Date.now())/1000));timer.querySelector('bdi').textContent=quizNum(Math.floor(sec/60))+':'+quizNum(String(sec%60).padStart(2,'0'));expire();};const total=model.items.length,possible=model.items.reduce((s,q)=>s+q.points,0);const marks=(i)=>same({...model.items[i],which:kinds[i]},reps[i]);const answered=(i)=>reps[i]!=null&&String(reps[i]).trim()!==''&&(!model.items[i].size||!!kinds[i]);
  function move(i){at=i;confirm=false;feedback=!!d.instant&&answered(i);draw(true);}function choose(v){if(submitted||expire())return;reps[at]=v;confirm=false;feedback=!!(d.auto||d.instant);draw(false);if(d.instant)area.querySelectorAll('.sopts button')[v]?.focus({preventScroll:true});}function submit(){if(submitted||expire())return;if(!confirm&&model.items.some((_,i)=>!answered(i))){confirm=true;draw(false);return;}submitted=true;clearInterval(timerId);if(timer)timer.hidden=true;move(0);}
- function draw(focus){const q=model.items[at],head=el('h2',{class:'sqtitle',tabindex:'-1',dir:english?'ltr':null,lang:english?'en':null,'data-question-tone':mawQuiz?['black','blue','purple','teal','red'][at%5]:headingTones[at%headingTones.length]},(egyptArabic?egyptMath(q.stem):(egyptEnglish||egyptSecondaryOrBac)?englishQuizMath(q.stem):pilot?pilotStem(q.stem,wordFractions,k==='red',structured):rich(q.stem)));const okay=marks(at), blockSize=d.blockSize??20, group=Math.floor(at/blockSize);
+ function draw(focus){const q=model.items[at],head=el('h2',{class:'sqtitle',tabindex:'-1',dir:english?'ltr':null,lang:english?'en':null,'data-question-tone':mawQuiz?['black','blue','purple','teal','red'][at%5]:headingTones[at%headingTones.length]},((egyptArabic||egyptEnglish||egyptSecondaryOrBac||schoolTerm)?renderQuizText(q.stem):pilot?pilotStem(q.stem,wordFractions,k==='red',structured):rich(q.stem)));const okay=marks(at), blockSize=d.blockSize??20, group=Math.floor(at/blockSize);
 const groups=d.blocks&&el('nav',{class:'schips',id:'qud-blocks','aria-label':'أقسام النموذج'},Array.from({length:d.blocks},(_,j)=>B(d.domainNames?.[j]??('القسم '+quizNum(j+1)),()=>{if(!expire())move(j*blockSize);},{'aria-current':group===j?'step':false})));const indexes=d.blocks?model.items.slice(group*blockSize,(group+1)*blockSize).map((_,j)=>group*blockSize+j):model.items.map((_,j)=>j);
 const passage=q.passage&&el('section',{'aria-label':'القطعة المقروءة',tabindex:'-1',style:'margin: 1rem 0; padding: .8rem; border: 1px solid #9ba98a; border-radius: .65rem; line-height: 1.8;' },el('h3',{style:'margin:.2rem 0;'},q.passage.title),...q.passage.paragraphs.map(t=>el('p',{},t)));
-const parts=[timedOut&&el('p',{role:'status',class:'snote'},'انتهت مدة النموذج وسُلّمت الإجابات المحددة.'),submitted&&el('p',{role:'status',class:'sfeedback'},'الدرجة: '+quizNum(model.items.reduce((s,x,i)=>s+(marks(i)?x.points:0),0))+' من '+quizNum(possible)),submitted&&d.domainNames&&el('ul',{id:'maw-domain-results',class:'snote','aria-label':'الدرجة بحسب المجال'},d.domainNames.map((name,j)=>{const first=j*blockSize,n=model.items.slice(first,first+blockSize).filter((_,i)=>marks(first+i)).length;return el('li',{},name+'، ',el('span',{style:'white-space:nowrap'},quizNum(n)+' من '+quizNum(blockSize)));})),groups,!d.practice&&el('nav',{class:'sqnav','aria-label':'أرقام الأسئلة'},indexes.map(i=>B(quizNum(i+1),()=>move(i),{'data-quiz-item':d.blocks?String(i):null,'aria-label':'السؤال '+quizNum(i+1),'aria-current':i===at?'step':false,'data-mark':submitted?(marks(i)?'good':'bad'):null}))),P('السؤال '+quizNum(at+1)+' من '+quizNum(total)+(!d.practice?' · '+quizNum(q.points)+' درجة':''),'snote'),q.section?P(q.section,'snote'):null,passage,head,fig(q)];
+const parts=[timedOut&&el('p',{role:'status',class:'snote'},'انتهت مدة النموذج وسُلّمت الإجابات المحددة.'),submitted&&el('p',{role:'status',class:'sfeedback'},'الدرجة: '+quizNum(model.items.reduce((s,x,i)=>s+(marks(i)?x.points:0),0))+' من '+quizNum(possible)),submitted&&d.domainNames&&el('ul',{id:'maw-domain-results',class:'snote','aria-label':'الدرجة بحسب المجال'},d.domainNames.map((name,j)=>{const first=j*blockSize,n=model.items.slice(first,first+blockSize).filter((_,i)=>marks(first+i)).length;return el('li',{},name+'، ',el('span',{style:'white-space:nowrap'},quizNum(n)+' من '+quizNum(blockSize)));})),groups,!d.practice&&el('nav',{class:'sqnav','aria-label':'أرقام الأسئلة'},indexes.map(i=>B(quizNum(i+1),()=>move(i),{'data-quiz-item':d.blocks?String(i):null,'aria-label':'السؤال '+quizNum(i+1),'aria-current':i===at?'step':false,'data-mark':submitted?(marks(i)?'good':'bad'):null}))),P('السؤال '+quizNum(at+1)+' من '+quizNum(total)+(!d.practice?' · '+quizNum(q.points)+' درجة':''),'snote'),q.section?P(q.section,'snote'):null,passage,head,fig(q,schoolTerm?'rtl':egyptSecondaryOrBac?'ltr':null)];
  if(q.options)parts.push(el('div',{class:pilot&&q.options.every(o=>typeof o==='string'&&/^[0-9٠-٩۰-۹+−.,٫٪%⁄∕/ \t-]{1,14}$|^[0-9٠-٩]{1,4} على [0-9٠-٩]{1,4}$/u.test(o))?'sopts sopts-compact':'sopts',role:'group',dir:english?'ltr':null,lang:english?'en':null,'aria-label':english?'Answer choices':'الاختيارات'},q.options.map((o,i)=>B([E('b',null,(english?['A','B','C','D']:['أ','ب','ج','د'])[i]),q.symbol?el('bdi',{dir:'ltr'},o):E('span',null,renderQuizText(o))],()=>choose(i),{'aria-pressed':reps[at]===i?'true':'false',disabled:submitted,'data-mark':(submitted||(d.instant||pilot&&d.practice)&&feedback)?(q.key===i?'good':reps[at]===i?'bad':null):null}))));
  let checkBtn=null;if(!q.options){const input=el('input',{type:'text',dir:/^sa7-review-t1-/.test(k)?'rtl':'ltr',maxlength:'70',value:reps[at]??'',disabled:submitted,oninput:e=>{reps[at]=e.target.value;feedback=false;confirm=false;area.querySelector('.salert')?.remove();const sub=area.querySelector('#study-submit');if(sub)sub.textContent='سلّم الاختبار';area.querySelector('#sq-feedback')?.remove();if(checkBtn)checkBtn.disabled=!answered(at);}});parts.push(el('label',{},q.label??'الإجابة',input));if(q.size){const select=el('select',{disabled:submitted,onchange:e=>{kinds[at]=e.target.value;if(checkBtn)checkBtn.disabled=!answered(at);}},['','تكبير','تصغير'].map(t=>el('option',{value:t,selected:t===(kinds[at]??'')},t||'اختر نوع التمدد')));parts.push(el('label',{},'نوع التمدد',select));}}
  if(feedback||submitted){const val=q.display??(q.options?q.options[q.key]:String(q.key).replace(/\|.*/,'').replace(/[0-9]/g,x=>western?x:'٠١٢٣٤٥٦٧٨٩'[x]).replace(western?/\/1(?=,|$)/g:/\/١(?=,|$)/g,'')+(q.size?'، '+q.size:''));parts.push(el('div',{id:'sq-feedback',class:'sfeedback',role:d.practice?'status':null,'data-mark':okay?'good':'bad'},E('strong',null,okay?'إجابة صحيحة.':answered(at)?'إجابة غير صحيحة.':'لم تجب عن السؤال.'),E('p',null,'الإجابة الصحيحة: ',english?el('bdi',{dir:'ltr',lang:'en'},renderQuizText(val)):renderQuizText(val)),q.exp&&(english?el('p',{class:'sen-expl',dir:'ltr',lang:'en'},renderExplanation(q.exp)):E('p',null,renderExplanation(q.exp)))));}
