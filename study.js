@@ -464,12 +464,13 @@ const egGovEntry=(mode)=>pair(mode==='practice'?'تدريبات من امتحا�
 function egGovLanding(){
  frame(egGovTitle,'الرياضيات · الصف الثالث الإعدادي · الفصل الدراسي الأول',[['المنهج المصري',egRoute()]]);
  row('اختر طريقة الحل','أسئلة من أوراق امتحانات فعلية؛ بعض الأسئلة المقالية مكيَّفة للإجابة على الشاشة. الدرجة تدريبية وليست درجة الامتحان الأصلي.',[egGovEntry('scored'),egGovEntry('practice')]);
- row('ورق الامتحانات',null,[pair('امتحانات المحافظات السابقة','أرشيف مستقل للفصلين: الورقة الأصلية والحل المراجع للامتحانات المتاحة.',egPastRoute())]);
+ row('ورق الامتحانات',null,[pair('امتحانات المحافظات السابقة','أرشيف الفصل الدراسي الأول: الورقة الأصلية والحل المراجع للامتحانات المتاحة.',egPastRoute())]);
 }
 const egPrimaryApplicationsBank=k=>/^egp6t1-app-(practice|scored)$/.exec(k);
 const egPrimaryApplicationsTitle='تطبيقات من كتاب الرياضيات';
 const egPrimaryApplicationsEntry=mode=>pair(egPrimaryApplicationsTitle,mode==='practice'?'3 مواقف حياتية · تحقّق من الإجابة بعد كل محاولة.':'3 اختبارات قصيرة · 6 أسئلة لكل اختبار · تصحيح بعد التسليم.',tests(`egp6t1-app-${mode}`));
 const egPastTitle='امتحانات المحافظات السابقة';
+const egPastActiveTerm=egGovActiveTerm;
 const egPastRoute=(o={})=>egRoute({section:'past-exams',...o});
 const egPastGovs={giza:'الجيزة',qalyubia:'القليوبية'};
 const egPastMath=(text)=>text.split('`').map((s,i)=>i%2?el('bdi',{class:'seg-past-math',dir:'ltr'},s):s);
@@ -483,9 +484,9 @@ async function egyptPastLanding(){
  root.classList.add('seg-past');
  const trail=[['المنهج المصري',egRoute()]],id=Q.get('paper'),view=Q.get('view');
  document.title=egPastTitle+' · منصة الشهد';
- frame(egPastTitle,'الرياضيات · الصف الثالث الإعدادي',[...trail]);
+ frame(egPastTitle,'الرياضيات · الصف الثالث الإعدادي · '+terms[egPastActiveTerm],[...trail]);
  let exams;
- try{exams=await load('egypt-past-exams');}catch{root.append(P('تعذّر تحميل الأرشيف. جرّب تحديث الصفحة.','snote'));return;}
+ try{exams=(await load('egypt-past-exams')).filter(exam=>exam.term===egPastActiveTerm);}catch{root.append(P('تعذّر تحميل الأرشيف. جرّب تحديث الصفحة.','snote'));return;}
  if(id){
   const exam=exams.find(item=>item.id===id);
   const back=[...trail,[egPastTitle,egPastRoute()]];
@@ -526,7 +527,7 @@ async function egyptPastLanding(){
   }
   root.append(season);
  }
- root.append(E('section','seg-past-status',E('h2',null,'ما لم يُضَف بعد'),P(['هذا الإصدار يضم الأوراق المعروضة فقط. باقي أوراق الجيزة والقليوبية للفصلين في ',egPastIsolate('2025/2026'),' و',egPastIsolate('2024/2025'),' تُضاف بعد التحقق من كل ورقة وحلّها.']),P('امتحانات الصف الثالث الثانوي عامة على مستوى الجمهورية، ولا تُدرج تحت المحافظات.')));
+ root.append(E('section','seg-past-status',E('h2',null,'ما لم يُضَف بعد'),P(['يعرض الأرشيف أوراق الفصل الدراسي الأول المتاحة. أوراق الجيزة والقليوبية الأخرى لهذا الفصل في ',egPastIsolate('2025/2026'),' و',egPastIsolate('2024/2025'),' تُضاف بعد التحقق من كل ورقة وحلّها.']),P('امتحانات الصف الثالث الثانوي عامة على مستوى الجمهورية، ولا تُدرج تحت المحافظات.')));
 }
 
 async function egyptLanding(){
@@ -537,7 +538,7 @@ async function egyptLanding(){
  const st=Q.get('stage'), section=Q.get('section'), data=Object.hasOwn(egStages,st)?egStages[st]:null,t=Number(Q.get('term')),g=Number(Q.get('grade'));
  if(!section&&!st){
   frame('المنهج المصري','اختر القسم الدراسي، ثم المرحلة والصف.',[['المراحل والموارد',gradeRoute()]]);
-  egPathCards('اختر القسم',Object.entries(egSections).map(([id,d])=>card(d.title,d.detail,E('div','seg-choice',el('span',{class:'seg-tag','aria-hidden':'true'},d.mark),el('a',{href:egPart(id),class:'sbtn primary','aria-label':'افتح '+d.short},'افتح القسم')))));row('مسارات مستقلة',null,[egOpen(egPastTitle,'الصف الثالث الإعدادي · ورقة الامتحان بجانب الحل المراجع.',egPastRoute()),egOpen(egGovTitle,'الصف الثالث الإعدادي · الفصل الدراسي الأول · اختبر نفسك أو تدرّب مع التصحيح.',egGovRoute()),ebEntry()]);return;
+  egPathCards('اختر القسم',Object.entries(egSections).map(([id,d])=>card(d.title,d.detail,E('div','seg-choice',el('span',{class:'seg-tag','aria-hidden':'true'},d.mark),el('a',{href:egPart(id),class:'sbtn primary','aria-label':'افتح '+d.short},'افتح القسم')))));row('مسارات مستقلة',null,[egOpen(egPastTitle,'الصف الثالث الإعدادي · الفصل الدراسي الأول · ورقة الامتحان بجانب الحل المراجع.',egPastRoute()),egOpen(egGovTitle,'الصف الثالث الإعدادي · الفصل الدراسي الأول · اختبر نفسك أو تدرّب مع التصحيح.',egGovRoute()),ebEntry()]);return;
  }
  if(st==='secondary'&&Object.hasOwn(egBookGrades.secondary,g)){if((g===3?Q.get('scope')==='annual':t!==2)&&egSecondaryRows('arabic',g).length)return egSecondaryLanding('arabic',g);return egyptBooksLanding();}
  if(st==='primary'&&g<=2&&t===2){egSectionView('arabic',st);return;}
@@ -824,8 +825,9 @@ async function getQuiz(k){
  }
  const gov=egGovBank(k);
  if(gov){
-  const bank=await load(`eg-governorate-interactive-${gov[1]}`),practice=gov[2]==='practice';
-  return {title:(practice?'تدريبات امتحانات المحافظات':'اختبارات المحافظات التفاعلية')+' · '+egGovGrade(bank.grade)+' · الفصل الأول',numerals:'western',language:'ar',practice,note:'صياغة تفاعلية لأسئلة من أوراق فعلية، مع تكييف بعض الأسئلة المقالية. التصحيح على المنصة غير رسمي.',models:bank.models.filter(raw=>raw.term===egGovActiveTerm).map(raw=>{const m=classic(raw);return {...m,source:raw.source,note:`${raw.items.length} سؤالًا · الفصل ${raw.term===1?'الأول':'الثاني'} · ${raw.month} · العام الدراسي ${raw.year}`,items:m.items.map((q,i)=>({...q,section:'الورقة: '+raw.items[i].ref+(raw.items[i].adapted?' · مكيَّف رقميًّا':'')}))};})};
+  const response=await fetch(`${mu}eg-governorate-interactive-${gov[1]}.json?v=jan-2026-term1-models`);if(!response.ok)throw Error('material');
+  const bank=await response.json(),practice=gov[2]==='practice';
+  return {title:(practice?'تدريبات امتحانات المحافظات':'اختبارات المحافظات التفاعلية')+' · '+egGovGrade(bank.grade)+' · الفصل الأول',numerals:'western',language:'ar',practice,note:'صياغة تفاعلية لأسئلة من أوراق فعلية، مع تكييف بعض الأسئلة المقالية. التصحيح على المنصة غير رسمي.',models:bank.models.filter(raw=>raw.term===egGovActiveTerm).map(raw=>{const m=classic(raw);return {...m,source:raw.source,sourceSupplement:raw.sourceSupplement,note:`${raw.items.length} سؤالًا · الفصل ${raw.term===1?'الأول':'الثاني'} · ${raw.month} · العام الدراسي ${raw.year}`,items:m.items.map((q,i)=>({...q,section:'الورقة: '+raw.items[i].ref+(raw.items[i].adapted?' · مكيَّف رقميًّا':'')}))};})};
  }
 
  if(k==='verbal-skills'){
@@ -909,7 +911,7 @@ async function quiz(){const k=Q.get('bank')||'',sa9Chapter=grade9ChapterBank(k),
  if(!mawQuiz)root.classList.add('study-colors');
  function list(){if(mawQuiz){root.classList.remove('maw-run');root.classList.add('study-colors','maw-selector');}frame(eb&&english?el('span',{dir:'ltr',lang:'en'},d.title):d.title,sec?.source.volumeScope==='annual-volume'?egAnnualLabel(sec.part)+' · '+(d.practice?'جرب إجابتك قبل عرض التصحيح. لا تُحسب درجة اختبار.':'تقييم ذاتي من غير مراقبة. تظهر الدرجة بعد التسليم.'):d.practice?'جرب إجابتك قبل عرض التصحيح. لا تُحسب درجة اختبار.':'تقييم ذاتي من غير مراقبة. تظهر الدرجة بعد التسليم. التصحيح بحسب الإجابة النهائية في متصفحك.',base);if(r8)root.append(boardTop());if(sa7VideoUrl)root.append(P(grade7Watch(sa7VideoUrl)));if(d.note&&!d.reviewCount)root.append(P(d.note,'snote'));if(d.sourceBook)root.append(E('div','schips',external('افتح كتاب الوزارة',d.sourceBook)));if(d.duration)root.append(P('يبدأ المؤقت عند فتح النموذج. التنقل بين المجالات مسموح. تُسلّم الإجابات عند انتهاء الوقت؛ إعادة تحميل الصفحة تبدأ محاولة جديدة.','snote'));const tiles=d.models.map((m,i)=>{
   const start=B(d.practice?'ابدأ التدريب':'ابدأ الاختبار',()=>run(m));
-  const tile=card(modelTitle(m),m.note??(quizNum(m.items.length)+' سؤالًا'),egGovBank(k)&&m.source?E('div','schips',start,external('مصدر ورقة الامتحان',m.source)):start);
+  const tile=card(modelTitle(m),m.note??(quizNum(m.items.length)+' سؤالًا'),egGovBank(k)&&m.source?E('div','schips',start,external('مصدر ورقة الامتحان',m.source),m.sourceSupplement?external('الصفحة الأخيرة',m.sourceSupplement):null):start);
   if(d.practice||mawQuiz){
    tile.classList.add(mawQuiz?'maw-model':'practice-model');
    tile.dataset.palette=['sky','mint','violet','sun','rose'][i%5];
