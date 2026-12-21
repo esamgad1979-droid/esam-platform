@@ -39,7 +39,72 @@
         },
         {
           "q": [
-            "The tangent from an external point has length 60. A secant from the same point has external segment 6. Find the length of the segment inside the circle.",
+            [
+              "From the external point ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              " is tangent at ",
+              [
+                "ltr",
+                [
+                  "T"
+                ]
+              ],
+              ". A secant meets the circle at ",
+              [
+                "ltr",
+                [
+                  "Q"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "R"
+                ]
+              ],
+              ", in that order from ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "PT = 60"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "PQ = 6"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "QR"
+                ]
+              ],
+              "."
+            ],
             [
               "600",
               "60",
@@ -47,13 +112,127 @@
               "594"
             ],
             3,
-            "Divide the square of the tangent by 6 to get the whole secant, 600, then subtract the external segment."
+            [
+              "By the tangent–secant theorem, ",
+              [
+                "ltr",
+                [
+                  "PR = (60 × 60) ÷ 6 = 600"
+                ]
+              ],
+              ". Then ",
+              [
+                "ltr",
+                [
+                  "QR = PR − PQ = 600 − 6 = 594"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
           "lesson": "Similarity in the circle",
           "questionType": "mcq",
-          "template": "s1.9.2"
+          "template": "s1.9.2",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 300 150",
+              "aria-label": "Tangent PT and secant PQR start at P outside the circle. Q is the nearer intersection. Not to scale.",
+              "dir": "ltr"
+            },
+            [
+              [
+                "circle",
+                {
+                  "cx": "115",
+                  "cy": "78",
+                  "r": "47",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "68.0000",
+                  "y2": "78.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "131.9923",
+                  "y2": "34.1792",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "258.000",
+                  "y": "82.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "P"
+              ],
+              [
+                "text",
+                {
+                  "x": "172.000",
+                  "y": "96.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "Q"
+              ],
+              [
+                "text",
+                {
+                  "x": "55.000",
+                  "y": "83.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "R"
+              ],
+              [
+                "text",
+                {
+                  "x": "132.992",
+                  "y": "27.179",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "T"
+              ]
+            ],
+            null
+          ]
         },
         {
           "q": [
@@ -276,13 +455,135 @@
         },
         {
           "q": [
-            "True or false: Points D, E lie on sides AB, AC respectively. If AD = 2, DB = 7, AE = 14, EC = 50, then DE ∥ BC.",
+            [
+              "True or false: In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AD = 2"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "DB = 7"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "AE = 14"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "EC = 50"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "DE ∥ BC"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "By the converse theorem, parallelism requires the two ratios 2/7 and 7/25 to be equal."
+            [
+              "The two part ratios are ",
+              [
+                "ltr",
+                [
+                  "AD/DB = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "7"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AE/EC = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "7"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "25"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". They differ, so the segments are not parallel."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -935,13 +1236,59 @@
         },
         {
           "q": [
-            "True or false: Two secants leave one external point. External and whole lengths are 8, 240 for the first and 12, 160 for the second. These satisfy the secant product relation.",
+            [
+              "True or false: Two secants from the same external point can have external and whole lengths ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "240"
+                ]
+              ],
+              " on one secant, and ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "160"
+                ]
+              ],
+              " on the other, respectively."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "Compare products 1920 and 1920; they must match."
+            [
+              "The products of external and whole lengths are ",
+              [
+                "ltr",
+                [
+                  "8 × 240 = 1920"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "12 × 160 = 1920"
+                ]
+              ],
+              ". They are equal, as required."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
@@ -1574,7 +1921,72 @@
         },
         {
           "q": [
-            "A secant from outside a circle has external segment 9 and whole length 144. Find the tangent length from the same point.",
+            [
+              "From the external point ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              " is tangent at ",
+              [
+                "ltr",
+                [
+                  "T"
+                ]
+              ],
+              ". A secant meets the circle at ",
+              [
+                "ltr",
+                [
+                  "Q"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "R"
+                ]
+              ],
+              ", in that order from ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "PQ = 9"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "PR = 144"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              "."
+            ],
             [
               "9",
               "144",
@@ -1582,20 +1994,254 @@
               "135"
             ],
             2,
-            "Tangent length squared equals external times whole: 9 × 144 = 1296. Take the positive square root."
+            [
+              "By the tangent–secant theorem, ",
+              [
+                "ltr",
+                [
+                  "PT × PT = PQ × PR = 9 × 144 = 1296"
+                ]
+              ],
+              ". The positive length is ",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
           "lesson": "Similarity in the circle",
           "questionType": "mcq",
-          "template": "s1.9.6"
+          "template": "s1.9.6",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 300 150",
+              "aria-label": "Tangent PT and secant PQR start at P outside the circle. Q is the nearer intersection. Not to scale.",
+              "dir": "ltr"
+            },
+            [
+              [
+                "circle",
+                {
+                  "cx": "115",
+                  "cy": "78",
+                  "r": "47",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "68.0000",
+                  "y2": "78.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "131.9923",
+                  "y2": "34.1792",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "258.000",
+                  "y": "82.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "P"
+              ],
+              [
+                "text",
+                {
+                  "x": "172.000",
+                  "y": "96.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "Q"
+              ],
+              [
+                "text",
+                {
+                  "x": "55.000",
+                  "y": "83.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "R"
+              ],
+              [
+                "text",
+                {
+                  "x": "132.992",
+                  "y": "27.179",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "T"
+              ]
+            ],
+            null
+          ]
         },
         {
           "q": [
-            "In the diagram, DE ∥ BC and AD = 6, DB = 8, AE = 24. Find EC.",
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". Segment ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              " is parallel to ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AD = 6"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "DB = 8"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AE = 24"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "EC"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "32",
-            "Parallel segments imply AD/DB = AE/EC. The segment ratio from left side to right side is 4."
+            [
+              "Because ",
+              [
+                "ltr",
+                [
+                  "DE ∥ BC"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "DB/AD = EC/AE"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "EC = 24 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 32"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -1605,17 +2251,31 @@
           "figure": [
             "svg",
             {
-              "viewBox": "0 0 300 142",
-              "aria-label": "A triangle with segment DE parallel to base BC"
+              "viewBox": "0 0 300 150",
+              "aria-label": "Schematic triangle ABC, with D on AB and E on AC. DE is parallel to BC.",
+              "dir": "ltr"
             },
             [
               [
                 "polygon",
                 {
-                  "points": "150,16 45,120 255,120",
-                  "fill": "#e1edf7",
+                  "points": "146.000,20.000 42.000,123.000 256.000,123.000",
+                  "fill": "#eaf3f9",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "101.4286",
+                  "y1": "64.1429",
+                  "x2": "193.1429",
+                  "y2": "64.1429",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -1623,10 +2283,10 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "12",
+                  "x": "146.000",
+                  "y": "14.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -1635,10 +2295,10 @@
               [
                 "text",
                 {
-                  "x": "36",
-                  "y": "132",
+                  "x": "32.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -1647,35 +2307,22 @@
               [
                 "text",
                 {
-                  "x": "264",
-                  "y": "132",
+                  "x": "266.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
                 "C"
               ],
               [
-                "line",
-                {
-                  "x1": "99",
-                  "y1": "66",
-                  "x2": "201",
-                  "y2": "66",
-                  "stroke": "#126858",
-                  "stroke-width": "2"
-                },
-                [],
-                null
-              ],
-              [
                 "text",
                 {
-                  "x": "90",
-                  "y": "64",
+                  "x": "86.429",
+                  "y": "67.143",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -1684,10 +2331,10 @@
               [
                 "text",
                 {
-                  "x": "210",
-                  "y": "64",
+                  "x": "208.143",
+                  "y": "67.143",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -1700,7 +2347,86 @@
         },
         {
           "q": [
-            "In triangle ABC, D ∈ AB, E ∈ AC, DE ∥ BC and AD = 4, AB = 11, BC = 88. Find DE.",
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". Segment ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              " is parallel to ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AD = 4"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "AB = 11"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "BC = 88"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              "."
+            ],
             [
               "56",
               "32",
@@ -1708,7 +2434,55 @@
               "88"
             ],
             1,
-            "By similarity, DE/BC = AD/AB. Multiply the base by 4/11."
+            [
+              "Triangles ",
+              [
+                "ltr",
+                [
+                  "ADE"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              " are similar, so ",
+              [
+                "ltr",
+                [
+                  "DE/BC = AD/AB"
+                ]
+              ],
+              ". Therefore ",
+              [
+                "ltr",
+                [
+                  "DE = 88 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "11"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 32"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -1718,17 +2492,31 @@
           "figure": [
             "svg",
             {
-              "viewBox": "0 0 300 142",
-              "aria-label": "A triangle with segment DE parallel to base BC"
+              "viewBox": "0 0 300 150",
+              "aria-label": "Schematic triangle ABC, with D on AB and E on AC. DE is parallel to BC.",
+              "dir": "ltr"
             },
             [
               [
                 "polygon",
                 {
-                  "points": "150,16 45,120 255,120",
-                  "fill": "#e1edf7",
+                  "points": "146.000,20.000 42.000,123.000 256.000,123.000",
+                  "fill": "#eaf3f9",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "108.1818",
+                  "y1": "57.4545",
+                  "x2": "186.0000",
+                  "y2": "57.4545",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -1736,10 +2524,10 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "12",
+                  "x": "146.000",
+                  "y": "14.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -1748,10 +2536,10 @@
               [
                 "text",
                 {
-                  "x": "36",
-                  "y": "132",
+                  "x": "32.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -1760,35 +2548,22 @@
               [
                 "text",
                 {
-                  "x": "264",
-                  "y": "132",
+                  "x": "266.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
                 "C"
               ],
               [
-                "line",
-                {
-                  "x1": "99",
-                  "y1": "66",
-                  "x2": "201",
-                  "y2": "66",
-                  "stroke": "#126858",
-                  "stroke-width": "2"
-                },
-                [],
-                null
-              ],
-              [
                 "text",
                 {
-                  "x": "90",
-                  "y": "64",
+                  "x": "93.182",
+                  "y": "60.455",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -1797,10 +2572,10 @@
               [
                 "text",
                 {
-                  "x": "210",
-                  "y": "64",
+                  "x": "201.000",
+                  "y": "60.455",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -2331,10 +3106,77 @@
         },
         {
           "q": [
-            "Two chords meet at P. Their segment lengths on the first chord are 6 and 36, and one segment on the second is 3. How long is the other segment?",
+            [
+              "In the circle, chords ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "CD"
+                ]
+              ],
+              " meet at ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AP = 6"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "PB = 36"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "CP = 3"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "PD"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "72",
-            "Equate the products of the segments on each chord: (6 × 36) ÷ 3 = 72."
+            [
+              "The intersecting-chords theorem gives ",
+              [
+                "ltr",
+                [
+                  "AP × PB = CP × PD"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "PD = (6 × 36) ÷ 3 = 72"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
@@ -2345,18 +3187,19 @@
             "svg",
             {
               "viewBox": "0 0 300 150",
-              "aria-label": "Two intersecting chords; measurements are in the question"
+              "aria-label": "Schematic circle with chords AB and CD intersecting at P. Not to scale.",
+              "dir": "ltr"
             },
             [
               [
                 "circle",
                 {
                   "cx": "148",
-                  "cy": "72",
-                  "r": "57",
-                  "fill": "#e0edf8",
-                  "stroke": "#244967",
-                  "stroke-width": "2"
+                  "cy": "74",
+                  "r": "55",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -2364,12 +3207,12 @@
               [
                 "line",
                 {
-                  "x1": "93",
-                  "y1": "65",
-                  "x2": "204",
-                  "y2": "84",
+                  "x1": "93.9848",
+                  "y1": "63.6388",
+                  "x2": "202.9755",
+                  "y2": "72.3580",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -2377,12 +3220,12 @@
               [
                 "line",
                 {
-                  "x1": "117",
-                  "y1": "24",
-                  "x2": "181",
-                  "y2": "119",
-                  "stroke": "#284564",
-                  "stroke-width": "2"
+                  "x1": "118.6216",
+                  "y1": "27.5037",
+                  "x2": "162.4320",
+                  "y2": "127.0728",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -2390,10 +3233,58 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "57",
+                  "x": "81.985",
+                  "y": "67.639",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "A"
+              ],
+              [
+                "text",
+                {
+                  "x": "215.975",
+                  "y": "77.358",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "B"
+              ],
+              [
+                "text",
+                {
+                  "x": "105.622",
+                  "y": "27.504",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "C"
+              ],
+              [
+                "text",
+                {
+                  "x": "175.432",
+                  "y": "138.073",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "D"
+              ],
+              [
+                "text",
+                {
+                  "x": "121.000",
+                  "y": "85.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -2640,10 +3531,130 @@
         },
         {
           "q": [
-            "In the diagram, DE ∥ BC and AD = 4, DB = 5, AE = 32. Find EC.",
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". Segment ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              " is parallel to ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AD = 4"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "DB = 5"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AE = 32"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "EC"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "40",
-            "Parallel segments imply AD/DB = AE/EC. The segment ratio from left side to right side is 8."
+            [
+              "Because ",
+              [
+                "ltr",
+                [
+                  "DE ∥ BC"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "DB/AD = EC/AE"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "EC = 32 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "5"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 40"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -2653,17 +3664,31 @@
           "figure": [
             "svg",
             {
-              "viewBox": "0 0 300 142",
-              "aria-label": "A triangle with segment DE parallel to base BC"
+              "viewBox": "0 0 300 150",
+              "aria-label": "Schematic triangle ABC, with D on AB and E on AC. DE is parallel to BC.",
+              "dir": "ltr"
             },
             [
               [
                 "polygon",
                 {
-                  "points": "150,16 45,120 255,120",
-                  "fill": "#e1edf7",
+                  "points": "146.000,20.000 42.000,123.000 256.000,123.000",
+                  "fill": "#eaf3f9",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "99.7778",
+                  "y1": "65.7778",
+                  "x2": "194.8889",
+                  "y2": "65.7778",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -2671,10 +3696,10 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "12",
+                  "x": "146.000",
+                  "y": "14.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -2683,10 +3708,10 @@
               [
                 "text",
                 {
-                  "x": "36",
-                  "y": "132",
+                  "x": "32.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -2695,35 +3720,22 @@
               [
                 "text",
                 {
-                  "x": "264",
-                  "y": "132",
+                  "x": "266.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
                 "C"
               ],
               [
-                "line",
-                {
-                  "x1": "99",
-                  "y1": "66",
-                  "x2": "201",
-                  "y2": "66",
-                  "stroke": "#126858",
-                  "stroke-width": "2"
-                },
-                [],
-                null
-              ],
-              [
                 "text",
                 {
-                  "x": "90",
-                  "y": "64",
+                  "x": "84.778",
+                  "y": "68.778",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -2732,10 +3744,10 @@
               [
                 "text",
                 {
-                  "x": "210",
-                  "y": "64",
+                  "x": "209.889",
+                  "y": "68.778",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -2982,7 +3994,86 @@
         },
         {
           "q": [
-            "In the figure, DE ∥ BC and AE = 30, EC = 54, AB = 14. Find DB/AB.",
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". Segment ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              " is parallel to ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AE = 30"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "EC = 54"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AB = 14"
+                ]
+              ],
+              ", find the fraction ",
+              [
+                "ltr",
+                [
+                  "DB/AB"
+                ]
+              ],
+              "."
+            ],
             [
               "5/14",
               "9/14",
@@ -2990,7 +4081,51 @@
               "9/5"
             ],
             1,
-            "The remaining segments correspond, so DB/AB = EC/AC, which equals 9/14."
+            [
+              "The corresponding remaining parts have the same ratio to the whole sides: ",
+              [
+                "ltr",
+                [
+                  "DB/AB = EC/AC = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "54"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "84"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "9"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "14"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -3000,17 +4135,31 @@
           "figure": [
             "svg",
             {
-              "viewBox": "0 0 300 142",
-              "aria-label": "A triangle with segment DE parallel to base BC"
+              "viewBox": "0 0 300 150",
+              "aria-label": "Schematic triangle ABC, with D on AB and E on AC. DE is parallel to BC.",
+              "dir": "ltr"
             },
             [
               [
                 "polygon",
                 {
-                  "points": "150,16 45,120 255,120",
-                  "fill": "#e1edf7",
+                  "points": "146.000,20.000 42.000,123.000 256.000,123.000",
+                  "fill": "#eaf3f9",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "108.8571",
+                  "y1": "56.7857",
+                  "x2": "185.2857",
+                  "y2": "56.7857",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -3018,10 +4167,10 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "12",
+                  "x": "146.000",
+                  "y": "14.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -3030,10 +4179,10 @@
               [
                 "text",
                 {
-                  "x": "36",
-                  "y": "132",
+                  "x": "32.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -3042,35 +4191,22 @@
               [
                 "text",
                 {
-                  "x": "264",
-                  "y": "132",
+                  "x": "266.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
                 "C"
               ],
               [
-                "line",
-                {
-                  "x1": "99",
-                  "y1": "66",
-                  "x2": "201",
-                  "y2": "66",
-                  "stroke": "#126858",
-                  "stroke-width": "2"
-                },
-                [],
-                null
-              ],
-              [
                 "text",
                 {
-                  "x": "90",
-                  "y": "64",
+                  "x": "93.857",
+                  "y": "59.786",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -3079,10 +4215,10 @@
               [
                 "text",
                 {
-                  "x": "210",
-                  "y": "64",
+                  "x": "200.286",
+                  "y": "59.786",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -3898,10 +5034,77 @@
         },
         {
           "q": [
-            "Two chords meet at P. Their segment lengths on the first chord are 8 and 156, and one segment on the second is 13. How long is the other segment?",
+            [
+              "In the circle, chords ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "CD"
+                ]
+              ],
+              " meet at ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AP = 8"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "PB = 156"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "CP = 13"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "PD"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "96",
-            "Equate the products of the segments on each chord: (8 × 156) ÷ 13 = 96."
+            [
+              "The intersecting-chords theorem gives ",
+              [
+                "ltr",
+                [
+                  "AP × PB = CP × PD"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "PD = (8 × 156) ÷ 13 = 96"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
@@ -3912,18 +5115,19 @@
             "svg",
             {
               "viewBox": "0 0 300 150",
-              "aria-label": "Two intersecting chords; measurements are in the question"
+              "aria-label": "Schematic circle with chords AB and CD intersecting at P. Not to scale.",
+              "dir": "ltr"
             },
             [
               [
                 "circle",
                 {
                   "cx": "148",
-                  "cy": "72",
-                  "r": "57",
-                  "fill": "#e0edf8",
-                  "stroke": "#244967",
-                  "stroke-width": "2"
+                  "cy": "74",
+                  "r": "55",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -3931,12 +5135,12 @@
               [
                 "line",
                 {
-                  "x1": "93",
-                  "y1": "65",
-                  "x2": "204",
-                  "y2": "84",
+                  "x1": "93.9848",
+                  "y1": "63.6388",
+                  "x2": "202.9755",
+                  "y2": "72.3580",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -3944,12 +5148,12 @@
               [
                 "line",
                 {
-                  "x1": "117",
-                  "y1": "24",
-                  "x2": "181",
-                  "y2": "119",
-                  "stroke": "#284564",
-                  "stroke-width": "2"
+                  "x1": "118.6216",
+                  "y1": "27.5037",
+                  "x2": "162.4320",
+                  "y2": "127.0728",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -3957,10 +5161,58 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "57",
+                  "x": "81.985",
+                  "y": "67.639",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "A"
+              ],
+              [
+                "text",
+                {
+                  "x": "215.975",
+                  "y": "77.358",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "B"
+              ],
+              [
+                "text",
+                {
+                  "x": "105.622",
+                  "y": "27.504",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "C"
+              ],
+              [
+                "text",
+                {
+                  "x": "175.432",
+                  "y": "138.073",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "D"
+              ],
+              [
+                "text",
+                {
+                  "x": "121.000",
+                  "y": "85.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -4424,13 +5676,135 @@
         },
         {
           "q": [
-            "True or false: Points D, E lie on sides AB, AC respectively. If AD = 3, DB = 6, AE = 27, EC = 55, then DE ∥ BC.",
+            [
+              "True or false: In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AD = 3"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "DB = 6"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "AE = 27"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "EC = 55"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "DE ∥ BC"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "By the converse theorem, parallelism requires the two ratios 1/2 and 27/55 to be equal."
+            [
+              "The two part ratios are ",
+              [
+                "ltr",
+                [
+                  "AD/DB = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AE/EC = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "27"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "55"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". They differ, so the segments are not parallel."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -4776,7 +6150,37 @@
         },
         {
           "q": [
-            "Three parallel lines cut two transversals. Consecutive segments on the first have lengths 7, 8. The segment corresponding to 7 on the second has length 14. Find the total length of both segments on the second.",
+            [
+              "Three parallel lines cut two transversals. Two consecutive segments on the first transversal measure ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              ". On the second, the segment corresponding to the one of length ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " measures ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              ". Find the combined length of the two consecutive segments on the second transversal."
+            ],
             [
               "30",
               "15",
@@ -4784,7 +6188,46 @@
               "14"
             ],
             0,
-            "The scale factor is 2; the second transversal total is (7 + 8) × 2."
+            [
+              "The corresponding lengths are in the ratio ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "14"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "7"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " from first transversal to second. The other segment has length ",
+              [
+                "ltr",
+                [
+                  "8 × 2 = 16"
+                ]
+              ],
+              ", giving a total of ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -4844,13 +6287,59 @@
         },
         {
           "q": [
-            "True or false: Two secants leave one external point. External and whole lengths are 3, 128 for the first and 8, 48 for the second. These satisfy the secant product relation.",
+            [
+              "True or false: Two secants from the same external point can have external and whole lengths ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "128"
+                ]
+              ],
+              " on one secant, and ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "48"
+                ]
+              ],
+              " on the other, respectively."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "Compare products 384 and 384; they must match."
+            [
+              "The products of external and whole lengths are ",
+              [
+                "ltr",
+                [
+                  "3 × 128 = 384"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "8 × 48 = 384"
+                ]
+              ],
+              ". They are equal, as required."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
@@ -4908,7 +6397,72 @@
         },
         {
           "q": [
-            "The tangent from an external point has length 35. A secant from the same point has external segment 5. Find the length of the segment inside the circle.",
+            [
+              "From the external point ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              " is tangent at ",
+              [
+                "ltr",
+                [
+                  "T"
+                ]
+              ],
+              ". A secant meets the circle at ",
+              [
+                "ltr",
+                [
+                  "Q"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "R"
+                ]
+              ],
+              ", in that order from ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "PT = 35"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "PQ = 5"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "QR"
+                ]
+              ],
+              "."
+            ],
             [
               "245",
               "35",
@@ -4916,13 +6470,127 @@
               "240"
             ],
             3,
-            "Divide the square of the tangent by 5 to get the whole secant, 245, then subtract the external segment."
+            [
+              "By the tangent–secant theorem, ",
+              [
+                "ltr",
+                [
+                  "PR = (35 × 35) ÷ 5 = 245"
+                ]
+              ],
+              ". Then ",
+              [
+                "ltr",
+                [
+                  "QR = PR − PQ = 245 − 5 = 240"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
           "lesson": "Similarity in the circle",
           "questionType": "mcq",
-          "template": "s1.9.12"
+          "template": "s1.9.12",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 300 150",
+              "aria-label": "Tangent PT and secant PQR start at P outside the circle. Q is the nearer intersection. Not to scale.",
+              "dir": "ltr"
+            },
+            [
+              [
+                "circle",
+                {
+                  "cx": "115",
+                  "cy": "78",
+                  "r": "47",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "68.0000",
+                  "y2": "78.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "131.9923",
+                  "y2": "34.1792",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "258.000",
+                  "y": "82.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "P"
+              ],
+              [
+                "text",
+                {
+                  "x": "172.000",
+                  "y": "96.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "Q"
+              ],
+              [
+                "text",
+                {
+                  "x": "55.000",
+                  "y": "83.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "R"
+              ],
+              [
+                "text",
+                {
+                  "x": "132.992",
+                  "y": "27.179",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "T"
+              ]
+            ],
+            null
+          ]
         },
         {
           "q": [
@@ -5538,13 +7206,135 @@
         },
         {
           "q": [
-            "True or false: Points D, E lie on sides AB, AC respectively. If AD = 5, DB = 9, AE = 20, EC = 36, then DE ∥ BC.",
+            [
+              "True or false: In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AD = 5"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "DB = 9"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "AE = 20"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "EC = 36"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "DE ∥ BC"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "By the converse theorem, parallelism requires the two ratios 5/9 and 5/9 to be equal."
+            [
+              "The two part ratios are ",
+              [
+                "ltr",
+                [
+                  "AD/DB = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "5"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "9"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AE/EC = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "5"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "9"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". They match, so the segments are parallel."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -5727,7 +7517,72 @@
         },
         {
           "q": [
-            "A secant from outside a circle has external segment 15 and whole length 2160. Find the tangent length from the same point.",
+            [
+              "From the external point ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              " is tangent at ",
+              [
+                "ltr",
+                [
+                  "T"
+                ]
+              ],
+              ". A secant meets the circle at ",
+              [
+                "ltr",
+                [
+                  "Q"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "R"
+                ]
+              ],
+              ", in that order from ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "PQ = 15"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "PR = 2160"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              "."
+            ],
             [
               "2160",
               "2145",
@@ -5735,13 +7590,127 @@
               "180"
             ],
             3,
-            "Tangent length squared equals external times whole: 15 × 2160 = 32400. Take the positive square root."
+            [
+              "By the tangent–secant theorem, ",
+              [
+                "ltr",
+                [
+                  "PT × PT = PQ × PR = 15 × 2160 = 32400"
+                ]
+              ],
+              ". The positive length is ",
+              [
+                "ltr",
+                [
+                  "180"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
           "lesson": "Similarity in the circle",
           "questionType": "mcq",
-          "template": "s1.9.16"
+          "template": "s1.9.16",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 300 150",
+              "aria-label": "Tangent PT and secant PQR start at P outside the circle. Q is the nearer intersection. Not to scale.",
+              "dir": "ltr"
+            },
+            [
+              [
+                "circle",
+                {
+                  "cx": "115",
+                  "cy": "78",
+                  "r": "47",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "68.0000",
+                  "y2": "78.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "131.9923",
+                  "y2": "34.1792",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "258.000",
+                  "y": "82.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "P"
+              ],
+              [
+                "text",
+                {
+                  "x": "172.000",
+                  "y": "96.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "Q"
+              ],
+              [
+                "text",
+                {
+                  "x": "55.000",
+                  "y": "83.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "R"
+              ],
+              [
+                "text",
+                {
+                  "x": "132.992",
+                  "y": "27.179",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "T"
+              ]
+            ],
+            null
+          ]
         },
         {
           "q": [
@@ -5842,7 +7811,72 @@
         },
         {
           "q": [
-            "The tangent from an external point has length 8. A secant from the same point has external segment 2. Find the length of the segment inside the circle.",
+            [
+              "From the external point ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              " is tangent at ",
+              [
+                "ltr",
+                [
+                  "T"
+                ]
+              ],
+              ". A secant meets the circle at ",
+              [
+                "ltr",
+                [
+                  "Q"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "R"
+                ]
+              ],
+              ", in that order from ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "PT = 8"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "PQ = 2"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "QR"
+                ]
+              ],
+              "."
+            ],
             [
               "2",
               "8",
@@ -5850,13 +7884,127 @@
               "30"
             ],
             3,
-            "Divide the square of the tangent by 2 to get the whole secant, 32, then subtract the external segment."
+            [
+              "By the tangent–secant theorem, ",
+              [
+                "ltr",
+                [
+                  "PR = (8 × 8) ÷ 2 = 32"
+                ]
+              ],
+              ". Then ",
+              [
+                "ltr",
+                [
+                  "QR = PR − PQ = 32 − 2 = 30"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
           "lesson": "Similarity in the circle",
           "questionType": "mcq",
-          "template": "s1.9.17"
+          "template": "s1.9.17",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 300 150",
+              "aria-label": "Tangent PT and secant PQR start at P outside the circle. Q is the nearer intersection. Not to scale.",
+              "dir": "ltr"
+            },
+            [
+              [
+                "circle",
+                {
+                  "cx": "115",
+                  "cy": "78",
+                  "r": "47",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "68.0000",
+                  "y2": "78.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "131.9923",
+                  "y2": "34.1792",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "258.000",
+                  "y": "82.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "P"
+              ],
+              [
+                "text",
+                {
+                  "x": "172.000",
+                  "y": "96.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "Q"
+              ],
+              [
+                "text",
+                {
+                  "x": "55.000",
+                  "y": "83.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "R"
+              ],
+              [
+                "text",
+                {
+                  "x": "132.992",
+                  "y": "27.179",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "T"
+              ]
+            ],
+            null
+          ]
         },
         {
           "q": [
@@ -6137,7 +8285,86 @@
         },
         {
           "q": [
-            "In triangle ABC, D ∈ AB, E ∈ AC, DE ∥ BC and AD = 6, AB = 16, BC = 48. Find DE.",
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". Segment ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              " is parallel to ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AD = 6"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "AB = 16"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "BC = 48"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              "."
+            ],
             [
               "9",
               "30",
@@ -6145,7 +8372,55 @@
               "18"
             ],
             3,
-            "By similarity, DE/BC = AD/AB. Multiply the base by 3/8."
+            [
+              "Triangles ",
+              [
+                "ltr",
+                [
+                  "ADE"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              " are similar, so ",
+              [
+                "ltr",
+                [
+                  "DE/BC = AD/AB"
+                ]
+              ],
+              ". Therefore ",
+              [
+                "ltr",
+                [
+                  "DE = 48 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 18"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -6155,17 +8430,31 @@
           "figure": [
             "svg",
             {
-              "viewBox": "0 0 300 142",
-              "aria-label": "A triangle with segment DE parallel to base BC"
+              "viewBox": "0 0 300 150",
+              "aria-label": "Schematic triangle ABC, with D on AB and E on AC. DE is parallel to BC.",
+              "dir": "ltr"
             },
             [
               [
                 "polygon",
                 {
-                  "points": "150,16 45,120 255,120",
-                  "fill": "#e1edf7",
+                  "points": "146.000,20.000 42.000,123.000 256.000,123.000",
+                  "fill": "#eaf3f9",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "107.0000",
+                  "y1": "58.6250",
+                  "x2": "187.2500",
+                  "y2": "58.6250",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -6173,10 +8462,10 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "12",
+                  "x": "146.000",
+                  "y": "14.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -6185,10 +8474,10 @@
               [
                 "text",
                 {
-                  "x": "36",
-                  "y": "132",
+                  "x": "32.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -6197,35 +8486,22 @@
               [
                 "text",
                 {
-                  "x": "264",
-                  "y": "132",
+                  "x": "266.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
                 "C"
               ],
               [
-                "line",
-                {
-                  "x1": "99",
-                  "y1": "66",
-                  "x2": "201",
-                  "y2": "66",
-                  "stroke": "#126858",
-                  "stroke-width": "2"
-                },
-                [],
-                null
-              ],
-              [
                 "text",
                 {
-                  "x": "90",
-                  "y": "64",
+                  "x": "92.000",
+                  "y": "61.625",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -6234,10 +8510,10 @@
               [
                 "text",
                 {
-                  "x": "210",
-                  "y": "64",
+                  "x": "202.250",
+                  "y": "61.625",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -7543,7 +9819,86 @@
         },
         {
           "q": [
-            "In the figure, DE ∥ BC and AE = 28, EC = 56, AB = 12. Find DB/AB.",
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". Segment ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              " is parallel to ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AE = 28"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "EC = 56"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AB = 12"
+                ]
+              ],
+              ", find the fraction ",
+              [
+                "ltr",
+                [
+                  "DB/AB"
+                ]
+              ],
+              "."
+            ],
             [
               "1/2",
               "2/3",
@@ -7551,7 +9906,51 @@
               "2"
             ],
             1,
-            "The remaining segments correspond, so DB/AB = EC/AC, which equals 2/3."
+            [
+              "The corresponding remaining parts have the same ratio to the whole sides: ",
+              [
+                "ltr",
+                [
+                  "DB/AB = EC/AC = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "56"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "84"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -7561,17 +9960,31 @@
           "figure": [
             "svg",
             {
-              "viewBox": "0 0 300 142",
-              "aria-label": "A triangle with segment DE parallel to base BC"
+              "viewBox": "0 0 300 150",
+              "aria-label": "Schematic triangle ABC, with D on AB and E on AC. DE is parallel to BC.",
+              "dir": "ltr"
             },
             [
               [
                 "polygon",
                 {
-                  "points": "150,16 45,120 255,120",
-                  "fill": "#e1edf7",
+                  "points": "146.000,20.000 42.000,123.000 256.000,123.000",
+                  "fill": "#eaf3f9",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "111.3333",
+                  "y1": "54.3333",
+                  "x2": "182.6667",
+                  "y2": "54.3333",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -7579,10 +9992,10 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "12",
+                  "x": "146.000",
+                  "y": "14.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -7591,10 +10004,10 @@
               [
                 "text",
                 {
-                  "x": "36",
-                  "y": "132",
+                  "x": "32.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -7603,35 +10016,22 @@
               [
                 "text",
                 {
-                  "x": "264",
-                  "y": "132",
+                  "x": "266.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
                 "C"
               ],
               [
-                "line",
-                {
-                  "x1": "99",
-                  "y1": "66",
-                  "x2": "201",
-                  "y2": "66",
-                  "stroke": "#126858",
-                  "stroke-width": "2"
-                },
-                [],
-                null
-              ],
-              [
                 "text",
                 {
-                  "x": "90",
-                  "y": "64",
+                  "x": "96.333",
+                  "y": "57.333",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -7640,10 +10040,10 @@
               [
                 "text",
                 {
-                  "x": "210",
-                  "y": "64",
+                  "x": "197.667",
+                  "y": "57.333",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -7701,10 +10101,77 @@
         },
         {
           "q": [
-            "Two chords meet at P. Their segment lengths on the first chord are 2 and 42, and one segment on the second is 14. How long is the other segment?",
+            [
+              "In the circle, chords ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "CD"
+                ]
+              ],
+              " meet at ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AP = 2"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "PB = 42"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "CP = 14"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "PD"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "6",
-            "Equate the products of the segments on each chord: (2 × 42) ÷ 14 = 6."
+            [
+              "The intersecting-chords theorem gives ",
+              [
+                "ltr",
+                [
+                  "AP × PB = CP × PD"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "PD = (2 × 42) ÷ 14 = 6"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
@@ -7715,18 +10182,19 @@
             "svg",
             {
               "viewBox": "0 0 300 150",
-              "aria-label": "Two intersecting chords; measurements are in the question"
+              "aria-label": "Schematic circle with chords AB and CD intersecting at P. Not to scale.",
+              "dir": "ltr"
             },
             [
               [
                 "circle",
                 {
                   "cx": "148",
-                  "cy": "72",
-                  "r": "57",
-                  "fill": "#e0edf8",
-                  "stroke": "#244967",
-                  "stroke-width": "2"
+                  "cy": "74",
+                  "r": "55",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -7734,12 +10202,12 @@
               [
                 "line",
                 {
-                  "x1": "93",
-                  "y1": "65",
-                  "x2": "204",
-                  "y2": "84",
+                  "x1": "93.9848",
+                  "y1": "63.6388",
+                  "x2": "202.9755",
+                  "y2": "72.3580",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -7747,12 +10215,12 @@
               [
                 "line",
                 {
-                  "x1": "117",
-                  "y1": "24",
-                  "x2": "181",
-                  "y2": "119",
-                  "stroke": "#284564",
-                  "stroke-width": "2"
+                  "x1": "118.6216",
+                  "y1": "27.5037",
+                  "x2": "162.4320",
+                  "y2": "127.0728",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -7760,10 +10228,58 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "57",
+                  "x": "81.985",
+                  "y": "67.639",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "A"
+              ],
+              [
+                "text",
+                {
+                  "x": "215.975",
+                  "y": "77.358",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "B"
+              ],
+              [
+                "text",
+                {
+                  "x": "105.622",
+                  "y": "27.504",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "C"
+              ],
+              [
+                "text",
+                {
+                  "x": "175.432",
+                  "y": "138.073",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "D"
+              ],
+              [
+                "text",
+                {
+                  "x": "121.000",
+                  "y": "85.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -8032,10 +10548,130 @@
         },
         {
           "q": [
-            "In the diagram, DE ∥ BC and AD = 9, DB = 10, AE = 54. Find EC.",
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". Segment ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              " is parallel to ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AD = 9"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "DB = 10"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AE = 54"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "EC"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "60",
-            "Parallel segments imply AD/DB = AE/EC. The segment ratio from left side to right side is 6."
+            [
+              "Because ",
+              [
+                "ltr",
+                [
+                  "DE ∥ BC"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "DB/AD = EC/AE"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "EC = 54 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "10"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "9"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 60"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -8045,17 +10681,31 @@
           "figure": [
             "svg",
             {
-              "viewBox": "0 0 300 142",
-              "aria-label": "A triangle with segment DE parallel to base BC"
+              "viewBox": "0 0 300 150",
+              "aria-label": "Schematic triangle ABC, with D on AB and E on AC. DE is parallel to BC.",
+              "dir": "ltr"
             },
             [
               [
                 "polygon",
                 {
-                  "points": "150,16 45,120 255,120",
-                  "fill": "#e1edf7",
+                  "points": "146.000,20.000 42.000,123.000 256.000,123.000",
+                  "fill": "#eaf3f9",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "96.7368",
+                  "y1": "68.7895",
+                  "x2": "198.1053",
+                  "y2": "68.7895",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -8063,10 +10713,10 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "12",
+                  "x": "146.000",
+                  "y": "14.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -8075,10 +10725,10 @@
               [
                 "text",
                 {
-                  "x": "36",
-                  "y": "132",
+                  "x": "32.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -8087,35 +10737,22 @@
               [
                 "text",
                 {
-                  "x": "264",
-                  "y": "132",
+                  "x": "266.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
                 "C"
               ],
               [
-                "line",
-                {
-                  "x1": "99",
-                  "y1": "66",
-                  "x2": "201",
-                  "y2": "66",
-                  "stroke": "#126858",
-                  "stroke-width": "2"
-                },
-                [],
-                null
-              ],
-              [
                 "text",
                 {
-                  "x": "90",
-                  "y": "64",
+                  "x": "81.737",
+                  "y": "71.789",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -8124,10 +10761,10 @@
               [
                 "text",
                 {
-                  "x": "210",
-                  "y": "64",
+                  "x": "213.105",
+                  "y": "71.789",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -8499,7 +11136,86 @@
         },
         {
           "q": [
-            "In the figure, DE ∥ BC and AE = 8, EC = 22, AB = 15. Find DB/AB.",
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". Segment ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              " is parallel to ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AE = 8"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "EC = 22"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AB = 15"
+                ]
+              ],
+              ", find the fraction ",
+              [
+                "ltr",
+                [
+                  "DB/AB"
+                ]
+              ],
+              "."
+            ],
             [
               "4/11",
               "4/15",
@@ -8507,7 +11223,51 @@
               "11/15"
             ],
             3,
-            "The remaining segments correspond, so DB/AB = EC/AC, which equals 11/15."
+            [
+              "The corresponding remaining parts have the same ratio to the whole sides: ",
+              [
+                "ltr",
+                [
+                  "DB/AB = EC/AC = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "22"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "30"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "11"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "15"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -8517,17 +11277,31 @@
           "figure": [
             "svg",
             {
-              "viewBox": "0 0 300 142",
-              "aria-label": "A triangle with segment DE parallel to base BC"
+              "viewBox": "0 0 300 150",
+              "aria-label": "Schematic triangle ABC, with D on AB and E on AC. DE is parallel to BC.",
+              "dir": "ltr"
             },
             [
               [
                 "polygon",
                 {
-                  "points": "150,16 45,120 255,120",
-                  "fill": "#e1edf7",
+                  "points": "146.000,20.000 42.000,123.000 256.000,123.000",
+                  "fill": "#eaf3f9",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "118.2667",
+                  "y1": "47.4667",
+                  "x2": "175.3333",
+                  "y2": "47.4667",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -8535,10 +11309,10 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "12",
+                  "x": "146.000",
+                  "y": "14.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -8547,10 +11321,10 @@
               [
                 "text",
                 {
-                  "x": "36",
-                  "y": "132",
+                  "x": "32.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -8559,35 +11333,22 @@
               [
                 "text",
                 {
-                  "x": "264",
-                  "y": "132",
+                  "x": "266.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
                 "C"
               ],
               [
-                "line",
-                {
-                  "x1": "99",
-                  "y1": "66",
-                  "x2": "201",
-                  "y2": "66",
-                  "stroke": "#126858",
-                  "stroke-width": "2"
-                },
-                [],
-                null
-              ],
-              [
                 "text",
                 {
-                  "x": "90",
-                  "y": "64",
+                  "x": "103.267",
+                  "y": "50.467",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -8596,10 +11357,10 @@
               [
                 "text",
                 {
-                  "x": "210",
-                  "y": "64",
+                  "x": "190.333",
+                  "y": "50.467",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -8727,7 +11488,37 @@
         },
         {
           "q": [
-            "Three parallel lines cut two transversals. Consecutive segments on the first have lengths 5, 6. The segment corresponding to 5 on the second has length 20. Find the total length of both segments on the second.",
+            [
+              "Three parallel lines cut two transversals. Two consecutive segments on the first transversal measure ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ". On the second, the segment corresponding to the one of length ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " measures ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              ". Find the combined length of the two consecutive segments on the second transversal."
+            ],
             [
               "24",
               "20",
@@ -8735,7 +11526,46 @@
               "44"
             ],
             3,
-            "The scale factor is 4; the second transversal total is (5 + 6) × 4."
+            [
+              "The corresponding lengths are in the ratio ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "20"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " from first transversal to second. The other segment has length ",
+              [
+                "ltr",
+                [
+                  "6 × 4 = 24"
+                ]
+              ],
+              ", giving a total of ",
+              [
+                "ltr",
+                [
+                  "44"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -9000,13 +11830,59 @@
         },
         {
           "q": [
-            "True or false: Two secants leave one external point. External and whole lengths are 8, 39 for the first and 3, 104 for the second. These satisfy the secant product relation.",
+            [
+              "True or false: Two secants from the same external point can have external and whole lengths ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "39"
+                ]
+              ],
+              " on one secant, and ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "104"
+                ]
+              ],
+              " on the other, respectively."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "Compare products 312 and 312; they must match."
+            [
+              "The products of external and whole lengths are ",
+              [
+                "ltr",
+                [
+                  "8 × 39 = 312"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "3 × 104 = 312"
+                ]
+              ],
+              ". They are equal, as required."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
@@ -9611,13 +12487,135 @@
         },
         {
           "q": [
-            "True or false: Points D, E lie on sides AB, AC respectively. If AD = 3, DB = 10, AE = 15, EC = 50, then DE ∥ BC.",
+            [
+              "True or false: In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AD = 3"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "DB = 10"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "AE = 15"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "EC = 50"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "DE ∥ BC"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "By the converse theorem, parallelism requires the two ratios 3/10 and 3/10 to be equal."
+            [
+              "The two part ratios are ",
+              [
+                "ltr",
+                [
+                  "AD/DB = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "10"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AE/EC = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "10"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". They match, so the segments are parallel."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -9645,7 +12643,86 @@
         },
         {
           "q": [
-            "In triangle ABC, D ∈ AB, E ∈ AC, DE ∥ BC and AD = 2, AB = 12, BC = 108. Find DE.",
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". Segment ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              " is parallel to ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AD = 2"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "AB = 12"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "BC = 108"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              "."
+            ],
             [
               "18",
               "11",
@@ -9653,7 +12730,55 @@
               "108"
             ],
             0,
-            "By similarity, DE/BC = AD/AB. Multiply the base by 1/6."
+            [
+              "Triangles ",
+              [
+                "ltr",
+                [
+                  "ADE"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              " are similar, so ",
+              [
+                "ltr",
+                [
+                  "DE/BC = AD/AB"
+                ]
+              ],
+              ". Therefore ",
+              [
+                "ltr",
+                [
+                  "DE = 108 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "6"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 18"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -9663,17 +12788,31 @@
           "figure": [
             "svg",
             {
-              "viewBox": "0 0 300 142",
-              "aria-label": "A triangle with segment DE parallel to base BC"
+              "viewBox": "0 0 300 150",
+              "aria-label": "Schematic triangle ABC, with D on AB and E on AC. DE is parallel to BC.",
+              "dir": "ltr"
             },
             [
               [
                 "polygon",
                 {
-                  "points": "150,16 45,120 255,120",
-                  "fill": "#e1edf7",
+                  "points": "146.000,20.000 42.000,123.000 256.000,123.000",
+                  "fill": "#eaf3f9",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "128.6667",
+                  "y1": "37.1667",
+                  "x2": "164.3333",
+                  "y2": "37.1667",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -9681,10 +12820,10 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "12",
+                  "x": "146.000",
+                  "y": "14.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -9693,10 +12832,10 @@
               [
                 "text",
                 {
-                  "x": "36",
-                  "y": "132",
+                  "x": "32.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -9705,35 +12844,22 @@
               [
                 "text",
                 {
-                  "x": "264",
-                  "y": "132",
+                  "x": "266.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
                 "C"
               ],
               [
-                "line",
-                {
-                  "x1": "99",
-                  "y1": "66",
-                  "x2": "201",
-                  "y2": "66",
-                  "stroke": "#126858",
-                  "stroke-width": "2"
-                },
-                [],
-                null
-              ],
-              [
                 "text",
                 {
-                  "x": "90",
-                  "y": "64",
+                  "x": "113.667",
+                  "y": "40.167",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -9742,10 +12868,10 @@
               [
                 "text",
                 {
-                  "x": "210",
-                  "y": "64",
+                  "x": "179.333",
+                  "y": "40.167",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -10048,7 +13174,72 @@
         },
         {
           "q": [
-            "A secant from outside a circle has external segment 14 and whole length 126. Find the tangent length from the same point.",
+            [
+              "From the external point ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              " is tangent at ",
+              [
+                "ltr",
+                [
+                  "T"
+                ]
+              ],
+              ". A secant meets the circle at ",
+              [
+                "ltr",
+                [
+                  "Q"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "R"
+                ]
+              ],
+              ", in that order from ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "PQ = 14"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "PR = 126"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              "."
+            ],
             [
               "42",
               "14",
@@ -10056,13 +13247,127 @@
               "126"
             ],
             0,
-            "Tangent length squared equals external times whole: 14 × 126 = 1764. Take the positive square root."
+            [
+              "By the tangent–secant theorem, ",
+              [
+                "ltr",
+                [
+                  "PT × PT = PQ × PR = 14 × 126 = 1764"
+                ]
+              ],
+              ". The positive length is ",
+              [
+                "ltr",
+                [
+                  "42"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
           "lesson": "Similarity in the circle",
           "questionType": "mcq",
-          "template": "s1.9.26"
+          "template": "s1.9.26",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 300 150",
+              "aria-label": "Tangent PT and secant PQR start at P outside the circle. Q is the nearer intersection. Not to scale.",
+              "dir": "ltr"
+            },
+            [
+              [
+                "circle",
+                {
+                  "cx": "115",
+                  "cy": "78",
+                  "r": "47",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "68.0000",
+                  "y2": "78.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "131.9923",
+                  "y2": "34.1792",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "258.000",
+                  "y": "82.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "P"
+              ],
+              [
+                "text",
+                {
+                  "x": "172.000",
+                  "y": "96.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "Q"
+              ],
+              [
+                "text",
+                {
+                  "x": "55.000",
+                  "y": "83.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "R"
+              ],
+              [
+                "text",
+                {
+                  "x": "132.992",
+                  "y": "27.179",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "T"
+              ]
+            ],
+            null
+          ]
         },
         {
           "q": [
@@ -10538,7 +13843,72 @@
         },
         {
           "q": [
-            "The tangent from an external point has length 36. A secant from the same point has external segment 4. Find the length of the segment inside the circle.",
+            [
+              "From the external point ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              " is tangent at ",
+              [
+                "ltr",
+                [
+                  "T"
+                ]
+              ],
+              ". A secant meets the circle at ",
+              [
+                "ltr",
+                [
+                  "Q"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "R"
+                ]
+              ],
+              ", in that order from ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "PT = 36"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "PQ = 4"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "QR"
+                ]
+              ],
+              "."
+            ],
             [
               "4",
               "320",
@@ -10546,13 +13916,127 @@
               "324"
             ],
             1,
-            "Divide the square of the tangent by 4 to get the whole secant, 324, then subtract the external segment."
+            [
+              "By the tangent–secant theorem, ",
+              [
+                "ltr",
+                [
+                  "PR = (36 × 36) ÷ 4 = 324"
+                ]
+              ],
+              ". Then ",
+              [
+                "ltr",
+                [
+                  "QR = PR − PQ = 324 − 4 = 320"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
           "lesson": "Similarity in the circle",
           "questionType": "mcq",
-          "template": "s1.9.27"
+          "template": "s1.9.27",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 300 150",
+              "aria-label": "Tangent PT and secant PQR start at P outside the circle. Q is the nearer intersection. Not to scale.",
+              "dir": "ltr"
+            },
+            [
+              [
+                "circle",
+                {
+                  "cx": "115",
+                  "cy": "78",
+                  "r": "47",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "68.0000",
+                  "y2": "78.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "131.9923",
+                  "y2": "34.1792",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "258.000",
+                  "y": "82.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "P"
+              ],
+              [
+                "text",
+                {
+                  "x": "172.000",
+                  "y": "96.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "Q"
+              ],
+              [
+                "text",
+                {
+                  "x": "55.000",
+                  "y": "83.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "R"
+              ],
+              [
+                "text",
+                {
+                  "x": "132.992",
+                  "y": "27.179",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "T"
+              ]
+            ],
+            null
+          ]
         },
         {
           "q": [
@@ -11277,10 +14761,77 @@
         },
         {
           "q": [
-            "Two chords meet at P. Their segment lengths on the first chord are 14 and 60, and one segment on the second is 6. How long is the other segment?",
+            [
+              "In the circle, chords ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "CD"
+                ]
+              ],
+              " meet at ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AP = 14"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "PB = 60"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "CP = 6"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "PD"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "140",
-            "Equate the products of the segments on each chord: (14 × 60) ÷ 6 = 140."
+            [
+              "The intersecting-chords theorem gives ",
+              [
+                "ltr",
+                [
+                  "AP × PB = CP × PD"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "PD = (14 × 60) ÷ 6 = 140"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
@@ -11291,18 +14842,19 @@
             "svg",
             {
               "viewBox": "0 0 300 150",
-              "aria-label": "Two intersecting chords; measurements are in the question"
+              "aria-label": "Schematic circle with chords AB and CD intersecting at P. Not to scale.",
+              "dir": "ltr"
             },
             [
               [
                 "circle",
                 {
                   "cx": "148",
-                  "cy": "72",
-                  "r": "57",
-                  "fill": "#e0edf8",
-                  "stroke": "#244967",
-                  "stroke-width": "2"
+                  "cy": "74",
+                  "r": "55",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -11310,12 +14862,12 @@
               [
                 "line",
                 {
-                  "x1": "93",
-                  "y1": "65",
-                  "x2": "204",
-                  "y2": "84",
+                  "x1": "93.9848",
+                  "y1": "63.6388",
+                  "x2": "202.9755",
+                  "y2": "72.3580",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -11323,12 +14875,12 @@
               [
                 "line",
                 {
-                  "x1": "117",
-                  "y1": "24",
-                  "x2": "181",
-                  "y2": "119",
-                  "stroke": "#284564",
-                  "stroke-width": "2"
+                  "x1": "118.6216",
+                  "y1": "27.5037",
+                  "x2": "162.4320",
+                  "y2": "127.0728",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -11336,10 +14888,58 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "57",
+                  "x": "81.985",
+                  "y": "67.639",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "A"
+              ],
+              [
+                "text",
+                {
+                  "x": "215.975",
+                  "y": "77.358",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "B"
+              ],
+              [
+                "text",
+                {
+                  "x": "105.622",
+                  "y": "27.504",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "C"
+              ],
+              [
+                "text",
+                {
+                  "x": "175.432",
+                  "y": "138.073",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "D"
+              ],
+              [
+                "text",
+                {
+                  "x": "121.000",
+                  "y": "85.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -11716,7 +15316,86 @@
         },
         {
           "q": [
-            "In triangle ABC, D ∈ AB, E ∈ AC, DE ∥ BC and AD = 9, AB = 19, BC = 133. Find DE.",
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". Segment ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              " is parallel to ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AD = 9"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "AB = 19"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "BC = 133"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              "."
+            ],
             [
               "70",
               "133",
@@ -11724,7 +15403,55 @@
               "16"
             ],
             2,
-            "By similarity, DE/BC = AD/AB. Multiply the base by 9/19."
+            [
+              "Triangles ",
+              [
+                "ltr",
+                [
+                  "ADE"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              " are similar, so ",
+              [
+                "ltr",
+                [
+                  "DE/BC = AD/AB"
+                ]
+              ],
+              ". Therefore ",
+              [
+                "ltr",
+                [
+                  "DE = 133 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "9"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "19"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 63"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -11734,17 +15461,31 @@
           "figure": [
             "svg",
             {
-              "viewBox": "0 0 300 142",
-              "aria-label": "A triangle with segment DE parallel to base BC"
+              "viewBox": "0 0 300 150",
+              "aria-label": "Schematic triangle ABC, with D on AB and E on AC. DE is parallel to BC.",
+              "dir": "ltr"
             },
             [
               [
                 "polygon",
                 {
-                  "points": "150,16 45,120 255,120",
-                  "fill": "#e1edf7",
+                  "points": "146.000,20.000 42.000,123.000 256.000,123.000",
+                  "fill": "#eaf3f9",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "96.7368",
+                  "y1": "68.7895",
+                  "x2": "198.1053",
+                  "y2": "68.7895",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -11752,10 +15493,10 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "12",
+                  "x": "146.000",
+                  "y": "14.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -11764,10 +15505,10 @@
               [
                 "text",
                 {
-                  "x": "36",
-                  "y": "132",
+                  "x": "32.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -11776,35 +15517,22 @@
               [
                 "text",
                 {
-                  "x": "264",
-                  "y": "132",
+                  "x": "266.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
                 "C"
               ],
               [
-                "line",
-                {
-                  "x1": "99",
-                  "y1": "66",
-                  "x2": "201",
-                  "y2": "66",
-                  "stroke": "#126858",
-                  "stroke-width": "2"
-                },
-                [],
-                null
-              ],
-              [
                 "text",
                 {
-                  "x": "90",
-                  "y": "64",
+                  "x": "81.737",
+                  "y": "71.789",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -11813,10 +15541,10 @@
               [
                 "text",
                 {
-                  "x": "210",
-                  "y": "64",
+                  "x": "213.105",
+                  "y": "71.789",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -12034,7 +15762,72 @@
         },
         {
           "q": [
-            "A secant from outside a circle has external segment 12 and whole length 2028. Find the tangent length from the same point.",
+            [
+              "From the external point ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              " is tangent at ",
+              [
+                "ltr",
+                [
+                  "T"
+                ]
+              ],
+              ". A secant meets the circle at ",
+              [
+                "ltr",
+                [
+                  "Q"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "R"
+                ]
+              ],
+              ", in that order from ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "PQ = 12"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "PR = 2028"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              "."
+            ],
             [
               "156",
               "2028",
@@ -12042,13 +15835,127 @@
               "12"
             ],
             0,
-            "Tangent length squared equals external times whole: 12 × 2028 = 24336. Take the positive square root."
+            [
+              "By the tangent–secant theorem, ",
+              [
+                "ltr",
+                [
+                  "PT × PT = PQ × PR = 12 × 2028 = 24336"
+                ]
+              ],
+              ". The positive length is ",
+              [
+                "ltr",
+                [
+                  "156"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
           "lesson": "Similarity in the circle",
           "questionType": "mcq",
-          "template": "s1.9.31"
+          "template": "s1.9.31",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 300 150",
+              "aria-label": "Tangent PT and secant PQR start at P outside the circle. Q is the nearer intersection. Not to scale.",
+              "dir": "ltr"
+            },
+            [
+              [
+                "circle",
+                {
+                  "cx": "115",
+                  "cy": "78",
+                  "r": "47",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "68.0000",
+                  "y2": "78.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "245.0000",
+                  "y1": "78.0000",
+                  "x2": "131.9923",
+                  "y2": "34.1792",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "258.000",
+                  "y": "82.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "P"
+              ],
+              [
+                "text",
+                {
+                  "x": "172.000",
+                  "y": "96.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "Q"
+              ],
+              [
+                "text",
+                {
+                  "x": "55.000",
+                  "y": "83.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "R"
+              ],
+              [
+                "text",
+                {
+                  "x": "132.992",
+                  "y": "27.179",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "T"
+              ]
+            ],
+            null
+          ]
         },
         {
           "q": [
@@ -12377,10 +16284,130 @@
         },
         {
           "q": [
-            "In the diagram, DE ∥ BC and AD = 5, DB = 11, AE = 35. Find EC.",
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". Segment ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              " is parallel to ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AD = 5"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "DB = 11"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AE = 35"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "EC"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "77",
-            "Parallel segments imply AD/DB = AE/EC. The segment ratio from left side to right side is 7."
+            [
+              "Because ",
+              [
+                "ltr",
+                [
+                  "DE ∥ BC"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "DB/AD = EC/AE"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "EC = 35 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "11"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 77"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -12390,17 +16417,31 @@
           "figure": [
             "svg",
             {
-              "viewBox": "0 0 300 142",
-              "aria-label": "A triangle with segment DE parallel to base BC"
+              "viewBox": "0 0 300 150",
+              "aria-label": "Schematic triangle ABC, with D on AB and E on AC. DE is parallel to BC.",
+              "dir": "ltr"
             },
             [
               [
                 "polygon",
                 {
-                  "points": "150,16 45,120 255,120",
-                  "fill": "#e1edf7",
+                  "points": "146.000,20.000 42.000,123.000 256.000,123.000",
+                  "fill": "#eaf3f9",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "113.5000",
+                  "y1": "52.1875",
+                  "x2": "180.3750",
+                  "y2": "52.1875",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -12408,10 +16449,10 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "12",
+                  "x": "146.000",
+                  "y": "14.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -12420,10 +16461,10 @@
               [
                 "text",
                 {
-                  "x": "36",
-                  "y": "132",
+                  "x": "32.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -12432,35 +16473,22 @@
               [
                 "text",
                 {
-                  "x": "264",
-                  "y": "132",
+                  "x": "266.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
                 "C"
               ],
               [
-                "line",
-                {
-                  "x1": "99",
-                  "y1": "66",
-                  "x2": "201",
-                  "y2": "66",
-                  "stroke": "#126858",
-                  "stroke-width": "2"
-                },
-                [],
-                null
-              ],
-              [
                 "text",
                 {
-                  "x": "90",
-                  "y": "64",
+                  "x": "98.500",
+                  "y": "55.188",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -12469,10 +16497,10 @@
               [
                 "text",
                 {
-                  "x": "210",
-                  "y": "64",
+                  "x": "195.375",
+                  "y": "55.188",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -12677,7 +16705,86 @@
         },
         {
           "q": [
-            "In the figure, DE ∥ BC and AE = 6, EC = 9, AB = 5. Find DB/AB.",
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", point ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and point ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " is on side ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". Segment ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              " is parallel to ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AE = 6"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "EC = 9"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AB = 5"
+                ]
+              ],
+              ", find the fraction ",
+              [
+                "ltr",
+                [
+                  "DB/AB"
+                ]
+              ],
+              "."
+            ],
             [
               "2/5",
               "3/5",
@@ -12685,7 +16792,51 @@
               "2/3"
             ],
             1,
-            "The remaining segments correspond, so DB/AB = EC/AC, which equals 3/5."
+            [
+              "The corresponding remaining parts have the same ratio to the whole sides: ",
+              [
+                "ltr",
+                [
+                  "DB/AB = EC/AC = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "9"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "15"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
@@ -12695,17 +16846,31 @@
           "figure": [
             "svg",
             {
-              "viewBox": "0 0 300 142",
-              "aria-label": "A triangle with segment DE parallel to base BC"
+              "viewBox": "0 0 300 150",
+              "aria-label": "Schematic triangle ABC, with D on AB and E on AC. DE is parallel to BC.",
+              "dir": "ltr"
             },
             [
               [
                 "polygon",
                 {
-                  "points": "150,16 45,120 255,120",
-                  "fill": "#e1edf7",
+                  "points": "146.000,20.000 42.000,123.000 256.000,123.000",
+                  "fill": "#eaf3f9",
                   "stroke": "#284564",
-                  "stroke-width": "2"
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "104.4000",
+                  "y1": "61.2000",
+                  "x2": "190.0000",
+                  "y2": "61.2000",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
                 },
                 [],
                 null
@@ -12713,10 +16878,10 @@
               [
                 "text",
                 {
-                  "x": "150",
-                  "y": "12",
+                  "x": "146.000",
+                  "y": "14.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -12725,10 +16890,10 @@
               [
                 "text",
                 {
-                  "x": "36",
-                  "y": "132",
+                  "x": "32.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -12737,35 +16902,22 @@
               [
                 "text",
                 {
-                  "x": "264",
-                  "y": "132",
+                  "x": "266.000",
+                  "y": "137.000",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
                 "C"
               ],
               [
-                "line",
-                {
-                  "x1": "99",
-                  "y1": "66",
-                  "x2": "201",
-                  "y2": "66",
-                  "stroke": "#126858",
-                  "stroke-width": "2"
-                },
-                [],
-                null
-              ],
-              [
                 "text",
                 {
-                  "x": "90",
-                  "y": "64",
+                  "x": "89.400",
+                  "y": "64.200",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -12774,10 +16926,10 @@
               [
                 "text",
                 {
-                  "x": "210",
-                  "y": "64",
+                  "x": "205.000",
+                  "y": "64.200",
                   "text-anchor": "middle",
-                  "font-size": "13",
+                  "font-size": "14",
                   "fill": "#19334d"
                 },
                 [],
@@ -13305,7 +17457,37 @@
         },
         {
           "q": [
-            "Three parallel lines cut two transversals. Consecutive segments on the first have lengths 3, 6. The segment corresponding to 3 on the second has length 15. Find the total length of both segments on the second.",
+            [
+              "Three parallel lines cut two transversals. Two consecutive segments on the first transversal measure ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ". On the second, the segment corresponding to the one of length ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " measures ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              ". Find the combined length of the two consecutive segments on the second transversal."
+            ],
             [
               "45",
               "30",
@@ -13313,7 +17495,46 @@
               "9"
             ],
             0,
-            "The scale factor is 5; the second transversal total is (3 + 6) × 5."
+            [
+              "The corresponding lengths are in the ratio ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "15"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " from first transversal to second. The other segment has length ",
+              [
+                "ltr",
+                [
+                  "6 × 5 = 30"
+                ]
+              ],
+              ", giving a total of ",
+              [
+                "ltr",
+                [
+                  "45"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 62,
           "unit": 3,
