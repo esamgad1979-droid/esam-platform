@@ -851,6 +851,7 @@ function frac(x){const y=x.replace(/^([\d./]+)-$/,'-$1');if(!/^[-+]?(?:\d+(?:\.\
 function scalar(x,y){const a=frac(x),b=frac(y);return a&&b?a[0]*b[1]===b[0]*a[1]:x===y;}
 function same(q,v){if(q.options)return v===q.key;if(!v?.trim()||q.size&&q.size!==q.which)return false;const a=norm(v).split(',');return String(q.key).split('|').some(k=>{const b=norm(k).split(',');return a.length===b.length&&a.every((x,i)=>scalar(x,b[i]));});}
 function saFractionForm(k,q){
+ if(k==='c5legacy'&&!q.options&&q.stem==='اكتب الكسر العشري ٠٫٢٥ على صورة كسر اعتيادي في أبسط صورة.')return 'fraction';
  if(q.options||!Array.isArray(q.stem))return '';
  const tail=q.stem.at(-1);
  if(/^sa12t1-(?:practice|scored)$/.test(k)&&tail===' اكتب الناتج ككسر في أبسط صورة.')return 'fraction';
