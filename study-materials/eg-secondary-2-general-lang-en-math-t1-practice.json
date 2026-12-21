@@ -220,21 +220,78 @@
         },
         {
           "q": [
-            "Solve |x + 12| < 13.",
             [
-              "(−25, 1)",
-              "(−∞, −25] ∪ [1, ∞)",
-              "(−∞, −25) ∪ (1, ∞)",
-              "[−25, 1]"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠1⁠2⁠|⁠ ⁠<⁠ ⁠1⁠3"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠2⁠5⁠,⁠ ⁠1⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠2⁠5⁠]⁠ ⁠∪⁠ ⁠[⁠1⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠2⁠5⁠[⁠ ⁠∪⁠ ⁠]⁠1⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠2⁠5⁠,⁠ ⁠1⁠]"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The distance from −12 is less than 13, so take the values between the endpoints, excluding them."
+            [
+              "The inequality is equivalent to ",
+              [
+                "ltr",
+                [
+                  "−⁠2⁠5⁠ ⁠<⁠ ⁠x⁠ ⁠<⁠ ⁠1"
+                ]
+              ],
+              ". Neither endpoint is included, so the solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠2⁠5⁠,⁠ ⁠1⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.1"
+          "template": "s2-general.5.1",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q5"
         },
         {
           "q": [
@@ -781,21 +838,106 @@
         },
         {
           "q": [
-            "Solve |x + 12| = 8.",
             [
-              "[−20, −4]",
-              "{−20}",
-              "{−20, −4}",
-              "{−4}"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠1⁠2⁠|⁠ ⁠=⁠ ⁠8"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠2⁠0⁠,⁠ ⁠−⁠4⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠2⁠0⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠2⁠0⁠,⁠ ⁠−⁠4⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠4⁠}"
+                  ]
+                ]
+              ]
             ],
             2,
-            "The value of x lies 8 units from −12 in either direction, so the solutions are −20, −4."
+            [
+              "The expression inside the absolute value equals ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "−⁠8"
+                ]
+              ],
+              ". The two resulting values of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "−⁠2⁠0"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−⁠4"
+                ]
+              ],
+              ". The solution set is ",
+              [
+                "ltr",
+                [
+                  "{⁠−⁠2⁠0⁠,⁠ ⁠−⁠4⁠}"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.0"
+          "template": "s2-general.5.0",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q4"
         },
         {
           "q": [
@@ -1512,21 +1654,78 @@
         },
         {
           "q": [
-            "Solve |x − 7| < 10.",
             [
-              "(−3, 17)",
-              "(−∞, −3) ∪ (17, ∞)",
-              "(−∞, −3] ∪ [17, ∞)",
-              "[−3, 17]"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠7⁠|⁠ ⁠<⁠ ⁠1⁠0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠3⁠,⁠ ⁠1⁠7⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠3⁠[⁠ ⁠∪⁠ ⁠]⁠1⁠7⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠3⁠]⁠ ⁠∪⁠ ⁠[⁠1⁠7⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠3⁠,⁠ ⁠1⁠7⁠]"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The distance from 7 is less than 10, so take the values between the endpoints, excluding them."
+            [
+              "The inequality is equivalent to ",
+              [
+                "ltr",
+                [
+                  "−⁠3⁠ ⁠<⁠ ⁠x⁠ ⁠<⁠ ⁠1⁠7"
+                ]
+              ],
+              ". Neither endpoint is included, so the solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠3⁠,⁠ ⁠1⁠7⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.5"
+          "template": "s2-general.5.5",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q5"
         },
         {
           "q": [
@@ -1893,21 +2092,106 @@
         },
         {
           "q": [
-            "Solve |x − 13| = 12.",
             [
-              "[1, 25]",
-              "{1, 25}",
-              "{25}",
-              "{1}"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠1⁠3⁠|⁠ ⁠=⁠ ⁠1⁠2"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠1⁠,⁠ ⁠2⁠5⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠1⁠,⁠ ⁠2⁠5⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠2⁠5⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠1⁠}"
+                  ]
+                ]
+              ]
             ],
             1,
-            "The value of x lies 12 units from 13 in either direction, so the solutions are 1, 25."
+            [
+              "The expression inside the absolute value equals ",
+              [
+                "ltr",
+                [
+                  "1⁠2"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠2"
+                ]
+              ],
+              ". The two resulting values of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "2⁠5"
+                ]
+              ],
+              ". The solution set is ",
+              [
+                "ltr",
+                [
+                  "{⁠1⁠,⁠ ⁠2⁠5⁠}"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.4"
+          "template": "s2-general.5.4",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q4"
         },
         {
           "q": [
@@ -2431,21 +2715,106 @@
         },
         {
           "q": [
-            "Solve |x + 5| = 9.",
             [
-              "{−14}",
-              "[−14, 4]",
-              "{4}",
-              "{−14, 4}"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠5⁠|⁠ ⁠=⁠ ⁠9"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠1⁠4⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠1⁠4⁠,⁠ ⁠4⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠4⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠1⁠4⁠,⁠ ⁠4⁠}"
+                  ]
+                ]
+              ]
             ],
             3,
-            "The value of x lies 9 units from −5 in either direction, so the solutions are −14, 4."
+            [
+              "The expression inside the absolute value equals ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "−⁠9"
+                ]
+              ],
+              ". The two resulting values of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠4"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". The solution set is ",
+              [
+                "ltr",
+                [
+                  "{⁠−⁠1⁠4⁠,⁠ ⁠4⁠}"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.8"
+          "template": "s2-general.5.8",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q4"
         },
         {
           "q": [
@@ -2540,21 +2909,78 @@
         },
         {
           "q": [
-            "Solve |x + 9| < 6.",
             [
-              "(−∞, −15) ∪ (−3, ∞)",
-              "(−∞, −15] ∪ [−3, ∞)",
-              "(−15, −3)",
-              "[−15, −3]"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠9⁠|⁠ ⁠<⁠ ⁠6"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠5⁠[⁠ ⁠∪⁠ ⁠]⁠−⁠3⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠5⁠]⁠ ⁠∪⁠ ⁠[⁠−⁠3⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠1⁠5⁠,⁠ ⁠−⁠3⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠1⁠5⁠,⁠ ⁠−⁠3⁠]"
+                  ]
+                ]
+              ]
             ],
             2,
-            "The distance from −9 is less than 6, so take the values between the endpoints, excluding them."
+            [
+              "The inequality is equivalent to ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠5⁠ ⁠<⁠ ⁠x⁠ ⁠<⁠ ⁠−⁠3"
+                ]
+              ],
+              ". Neither endpoint is included, so the solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠1⁠5⁠,⁠ ⁠−⁠3⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.9"
+          "template": "s2-general.5.9",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q5"
         },
         {
           "q": [
@@ -3404,21 +3830,106 @@
         },
         {
           "q": [
-            "Solve |x + 6| = 10.",
             [
-              "{4}",
-              "[−16, 4]",
-              "{−16, 4}",
-              "{−16}"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠6⁠|⁠ ⁠=⁠ ⁠1⁠0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠4⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠1⁠6⁠,⁠ ⁠4⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠1⁠6⁠,⁠ ⁠4⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠1⁠6⁠}"
+                  ]
+                ]
+              ]
             ],
             2,
-            "The value of x lies 10 units from −6 in either direction, so the solutions are −16, 4."
+            [
+              "The expression inside the absolute value equals ",
+              [
+                "ltr",
+                [
+                  "1⁠0"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠0"
+                ]
+              ],
+              ". The two resulting values of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠6"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". The solution set is ",
+              [
+                "ltr",
+                [
+                  "{⁠−⁠1⁠6⁠,⁠ ⁠4⁠}"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.12"
+          "template": "s2-general.5.12",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q4"
         },
         {
           "q": [
@@ -3458,21 +3969,78 @@
         },
         {
           "q": [
-            "Solve |x + 8| < 11.",
             [
-              "(−∞, −19) ∪ (3, ∞)",
-              "(−∞, −19] ∪ [3, ∞)",
-              "(−19, 3)",
-              "[−19, 3]"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠8⁠|⁠ ⁠<⁠ ⁠1⁠1"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠9⁠[⁠ ⁠∪⁠ ⁠]⁠3⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠9⁠]⁠ ⁠∪⁠ ⁠[⁠3⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠1⁠9⁠,⁠ ⁠3⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠1⁠9⁠,⁠ ⁠3⁠]"
+                  ]
+                ]
+              ]
             ],
             2,
-            "The distance from −8 is less than 11, so take the values between the endpoints, excluding them."
+            [
+              "The inequality is equivalent to ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠9⁠ ⁠<⁠ ⁠x⁠ ⁠<⁠ ⁠3"
+                ]
+              ],
+              ". Neither endpoint is included, so the solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠1⁠9⁠,⁠ ⁠3⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.13"
+          "template": "s2-general.5.13",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q5"
         },
         {
           "q": [
@@ -4826,21 +5394,106 @@
         },
         {
           "q": [
-            "Solve |x − 5| = 2.",
             [
-              "[3, 7]",
-              "{3}",
-              "{7}",
-              "{3, 7}"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠5⁠|⁠ ⁠=⁠ ⁠2"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠3⁠,⁠ ⁠7⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠3⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠7⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠3⁠,⁠ ⁠7⁠}"
+                  ]
+                ]
+              ]
             ],
             3,
-            "The value of x lies 2 units from 5 in either direction, so the solutions are 3, 7."
+            [
+              "The expression inside the absolute value equals ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "−⁠2"
+                ]
+              ],
+              ". The two resulting values of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              ". The solution set is ",
+              [
+                "ltr",
+                [
+                  "{⁠3⁠,⁠ ⁠7⁠}"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.16"
+          "template": "s2-general.5.16",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q4"
         },
         {
           "q": [
@@ -5056,21 +5709,78 @@
         },
         {
           "q": [
-            "Solve |x − 4| < 3.",
             [
-              "(−∞, 1) ∪ (7, ∞)",
-              "[1, 7]",
-              "(1, 7)",
-              "(−∞, 1] ∪ [7, ∞)"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠4⁠|⁠ ⁠<⁠ ⁠3"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠1⁠[⁠ ⁠∪⁠ ⁠]⁠7⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠1⁠,⁠ ⁠7⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠1⁠,⁠ ⁠7⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠1⁠]⁠ ⁠∪⁠ ⁠[⁠7⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ]
             ],
             2,
-            "The distance from 4 is less than 3, so take the values between the endpoints, excluding them."
+            [
+              "The inequality is equivalent to ",
+              [
+                "ltr",
+                [
+                  "1⁠ ⁠<⁠ ⁠x⁠ ⁠<⁠ ⁠7"
+                ]
+              ],
+              ". Neither endpoint is included, so the solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠1⁠,⁠ ⁠7⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.17"
+          "template": "s2-general.5.17",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q5"
         },
         {
           "q": [
@@ -5369,21 +6079,106 @@
         },
         {
           "q": [
-            "Solve |x + 7| = 9.",
             [
-              "{−16}",
-              "[−16, 2]",
-              "{2}",
-              "{−16, 2}"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠7⁠|⁠ ⁠=⁠ ⁠9"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠1⁠6⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠1⁠6⁠,⁠ ⁠2⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠2⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠1⁠6⁠,⁠ ⁠2⁠}"
+                  ]
+                ]
+              ]
             ],
             3,
-            "The value of x lies 9 units from −7 in either direction, so the solutions are −16, 2."
+            [
+              "The expression inside the absolute value equals ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "−⁠9"
+                ]
+              ],
+              ". The two resulting values of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠6"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ". The solution set is ",
+              [
+                "ltr",
+                [
+                  "{⁠−⁠1⁠6⁠,⁠ ⁠2⁠}"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.20"
+          "template": "s2-general.5.20",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q4"
         },
         {
           "q": [
@@ -6140,21 +6935,78 @@
         },
         {
           "q": [
-            "Solve |x + 3| < 13.",
             [
-              "[−16, 10]",
-              "(−∞, −16) ∪ (10, ∞)",
-              "(−∞, −16] ∪ [10, ∞)",
-              "(−16, 10)"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠3⁠|⁠ ⁠<⁠ ⁠1⁠3"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠1⁠6⁠,⁠ ⁠1⁠0⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠6⁠[⁠ ⁠∪⁠ ⁠]⁠1⁠0⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠6⁠]⁠ ⁠∪⁠ ⁠[⁠1⁠0⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠1⁠6⁠,⁠ ⁠1⁠0⁠["
+                  ]
+                ]
+              ]
             ],
             3,
-            "The distance from −3 is less than 13, so take the values between the endpoints, excluding them."
+            [
+              "The inequality is equivalent to ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠6⁠ ⁠<⁠ ⁠x⁠ ⁠<⁠ ⁠1⁠0"
+                ]
+              ],
+              ". Neither endpoint is included, so the solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠1⁠6⁠,⁠ ⁠1⁠0⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.21"
+          "template": "s2-general.5.21",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q5"
         },
         {
           "q": [
@@ -6418,21 +7270,78 @@
         },
         {
           "q": [
-            "Solve |x + 5| < 12.",
             [
-              "(−∞, −17) ∪ (7, ∞)",
-              "(−17, 7)",
-              "[−17, 7]",
-              "(−∞, −17] ∪ [7, ∞)"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠5⁠|⁠ ⁠<⁠ ⁠1⁠2"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠7⁠[⁠ ⁠∪⁠ ⁠]⁠7⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠1⁠7⁠,⁠ ⁠7⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠1⁠7⁠,⁠ ⁠7⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠7⁠]⁠ ⁠∪⁠ ⁠[⁠7⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ]
             ],
             1,
-            "The distance from −5 is less than 12, so take the values between the endpoints, excluding them."
+            [
+              "The inequality is equivalent to ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠7⁠ ⁠<⁠ ⁠x⁠ ⁠<⁠ ⁠7"
+                ]
+              ],
+              ". Neither endpoint is included, so the solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠1⁠7⁠,⁠ ⁠7⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.25"
+          "template": "s2-general.5.25",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q5"
         },
         {
           "q": [
@@ -7058,21 +7967,106 @@
         },
         {
           "q": [
-            "Solve |x − 13| = 13.",
             [
-              "{0}",
-              "{0, 26}",
-              "{26}",
-              "[0, 26]"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠1⁠3⁠|⁠ ⁠=⁠ ⁠1⁠3"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠0⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠0⁠,⁠ ⁠2⁠6⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠2⁠6⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠0⁠,⁠ ⁠2⁠6⁠]"
+                  ]
+                ]
+              ]
             ],
             1,
-            "The value of x lies 13 units from 13 in either direction, so the solutions are 0, 26."
+            [
+              "The expression inside the absolute value equals ",
+              [
+                "ltr",
+                [
+                  "1⁠3"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠3"
+                ]
+              ],
+              ". The two resulting values of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "2⁠6"
+                ]
+              ],
+              ". The solution set is ",
+              [
+                "ltr",
+                [
+                  "{⁠0⁠,⁠ ⁠2⁠6⁠}"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.24"
+          "template": "s2-general.5.24",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q4"
         },
         {
           "q": [
@@ -7447,21 +8441,106 @@
         },
         {
           "q": [
-            "Solve |x − 11| = 13.",
             [
-              "{24}",
-              "{−2, 24}",
-              "{−2}",
-              "[−2, 24]"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠1⁠1⁠|⁠ ⁠=⁠ ⁠1⁠3"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠2⁠4⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠2⁠,⁠ ⁠2⁠4⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠2⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠2⁠,⁠ ⁠2⁠4⁠]"
+                  ]
+                ]
+              ]
             ],
             1,
-            "The value of x lies 13 units from 11 in either direction, so the solutions are −2, 24."
+            [
+              "The expression inside the absolute value equals ",
+              [
+                "ltr",
+                [
+                  "1⁠3"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠3"
+                ]
+              ],
+              ". The two resulting values of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "−⁠2"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "2⁠4"
+                ]
+              ],
+              ". The solution set is ",
+              [
+                "ltr",
+                [
+                  "{⁠−⁠2⁠,⁠ ⁠2⁠4⁠}"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.28"
+          "template": "s2-general.5.28",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q4"
         },
         {
           "q": [
@@ -8049,21 +9128,78 @@
         },
         {
           "q": [
-            "Solve |x + 12| < 5.",
             [
-              "[−17, −7]",
-              "(−∞, −17] ∪ [−7, ∞)",
-              "(−17, −7)",
-              "(−∞, −17) ∪ (−7, ∞)"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠1⁠2⁠|⁠ ⁠<⁠ ⁠5"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠1⁠7⁠,⁠ ⁠−⁠7⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠7⁠]⁠ ⁠∪⁠ ⁠[⁠−⁠7⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠1⁠7⁠,⁠ ⁠−⁠7⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠7⁠[⁠ ⁠∪⁠ ⁠]⁠−⁠7⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ]
             ],
             2,
-            "The distance from −12 is less than 5, so take the values between the endpoints, excluding them."
+            [
+              "The inequality is equivalent to ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠7⁠ ⁠<⁠ ⁠x⁠ ⁠<⁠ ⁠−⁠7"
+                ]
+              ],
+              ". Neither endpoint is included, so the solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠1⁠7⁠,⁠ ⁠−⁠7⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.29"
+          "template": "s2-general.5.29",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q5"
         },
         {
           "q": [
@@ -8538,21 +9674,78 @@
         },
         {
           "q": [
-            "Solve |x − 3| < 12.",
             [
-              "(−∞, −9] ∪ [15, ∞)",
-              "[−9, 15]",
-              "(−9, 15)",
-              "(−∞, −9) ∪ (15, ∞)"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠3⁠|⁠ ⁠<⁠ ⁠1⁠2"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠9⁠]⁠ ⁠∪⁠ ⁠[⁠1⁠5⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠9⁠,⁠ ⁠1⁠5⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠9⁠,⁠ ⁠1⁠5⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠9⁠[⁠ ⁠∪⁠ ⁠]⁠1⁠5⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ]
             ],
             2,
-            "The distance from 3 is less than 12, so take the values between the endpoints, excluding them."
+            [
+              "The inequality is equivalent to ",
+              [
+                "ltr",
+                [
+                  "−⁠9⁠ ⁠<⁠ ⁠x⁠ ⁠<⁠ ⁠1⁠5"
+                ]
+              ],
+              ". Neither endpoint is included, so the solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠9⁠,⁠ ⁠1⁠5⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.33"
+          "template": "s2-general.5.33",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q5"
         },
         {
           "q": [
@@ -8829,21 +10022,106 @@
         },
         {
           "q": [
-            "Solve |x − 8| = 10.",
             [
-              "{−2, 18}",
-              "[−2, 18]",
-              "{18}",
-              "{−2}"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠8⁠|⁠ ⁠=⁠ ⁠1⁠0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠2⁠,⁠ ⁠1⁠8⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠2⁠,⁠ ⁠1⁠8⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠1⁠8⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠2⁠}"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The value of x lies 10 units from 8 in either direction, so the solutions are −2, 18."
+            [
+              "The expression inside the absolute value equals ",
+              [
+                "ltr",
+                [
+                  "1⁠0"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠0"
+                ]
+              ],
+              ". The two resulting values of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "−⁠2"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "1⁠8"
+                ]
+              ],
+              ". The solution set is ",
+              [
+                "ltr",
+                [
+                  "{⁠−⁠2⁠,⁠ ⁠1⁠8⁠}"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.32"
+          "template": "s2-general.5.32",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q4"
         },
         {
           "q": [
@@ -9555,21 +10833,106 @@
         },
         {
           "q": [
-            "Solve |x + 13| = 4.",
             [
-              "{−17, −9}",
-              "{−17}",
-              "{−9}",
-              "[−17, −9]"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠1⁠3⁠|⁠ ⁠=⁠ ⁠4"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠1⁠7⁠,⁠ ⁠−⁠9⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠1⁠7⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{⁠−⁠9⁠}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠1⁠7⁠,⁠ ⁠−⁠9⁠]"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The value of x lies 4 units from −13 in either direction, so the solutions are −17, −9."
+            [
+              "The expression inside the absolute value equals ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "−⁠4"
+                ]
+              ],
+              ". The two resulting values of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠7"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−⁠9"
+                ]
+              ],
+              ". The solution set is ",
+              [
+                "ltr",
+                [
+                  "{⁠−⁠1⁠7⁠,⁠ ⁠−⁠9⁠}"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.36"
+          "template": "s2-general.5.36",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q4"
         },
         {
           "q": [
@@ -10412,21 +11775,78 @@
         },
         {
           "q": [
-            "Solve |x + 9| < 10.",
             [
-              "(−19, 1)",
-              "(−∞, −19) ∪ (1, ∞)",
-              "[−19, 1]",
-              "(−∞, −19] ∪ [1, ∞)"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠9⁠|⁠ ⁠<⁠ ⁠1⁠0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠1⁠9⁠,⁠ ⁠1⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠9⁠[⁠ ⁠∪⁠ ⁠]⁠1⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠1⁠9⁠,⁠ ⁠1⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠9⁠]⁠ ⁠∪⁠ ⁠[⁠1⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ]
             ],
             0,
-            "The distance from −9 is less than 10, so take the values between the endpoints, excluding them."
+            [
+              "The inequality is equivalent to ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠9⁠ ⁠<⁠ ⁠x⁠ ⁠<⁠ ⁠1"
+                ]
+              ],
+              ". Neither endpoint is included, so the solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠1⁠9⁠,⁠ ⁠1⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.37"
+          "template": "s2-general.5.37",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q5"
         },
         {
           "q": [
