@@ -269,3 +269,8 @@
 }
 #study.eg-prep2-review-activities .school-root-index {position:absolute; inset-inline-start:0; top:0; font-size:.48em; line-height:1;}
 #study.eg-prep2-review-activities .school-root-body {border-block-start:.085em solid currentColor; line-height:1.16; padding:.09em .10em .06em; margin-inline-start:-.045em;}
+
+.study-page .sq-qud-reviewed .sqtitle .sltr:has(.sfrac) { display:inline-block; max-inline-size:100%; vertical-align:middle; }
+.study-page .sq-qud-reviewed :is(.sq-qud-percent,.sq-qud-power) { display:inline-block; white-space:nowrap; unicode-bidi:isolate; }
+.study-page .sq-qud-reviewed :is(.sq-qud-power sup,.sq-qud-root-index) { font-size:.64em; line-height:0; vertical-align:super; }
+.study-page .sq-qud-reviewed .sqtitle .srtlm { flex-wrap:wrap; justify-content:center; row-gap:.08em; }
