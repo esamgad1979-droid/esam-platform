@@ -643,21 +643,77 @@
         },
         {
           "q": [
-            "On which interval is f(x) = (x − 8)² + 13 increasing throughout?",
             [
-              "(−∞, 8]",
-              "(−∞, ∞)",
-              "(7, 9)",
-              "[8, ∞)"
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠−⁠ ⁠8⁠)⁠²⁠ ⁠+⁠ ⁠1⁠3"
+                ]
+              ],
+              ". Choose the open interval on which the function is increasing."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠8⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠7⁠,⁠ ⁠9⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠8⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ]
             ],
             3,
-            "The upward-opening parabola has vertex at 8 and increases to the right of its vertex."
+            [
+              "The parabola opens upward, and its vertex has ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠8"
+                ]
+              ],
+              ". To the right of the vertex the function is increasing, on ",
+              [
+                "ltr",
+                [
+                  "]⁠8⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "mcq",
-          "template": "s2-general.2.1"
+          "template": "s2-general.2.1",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -782,19 +838,55 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = 13x + 10 is increasing on ℝ.",
+            [
+              "True or false: The function ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠1⁠3⁠x⁠ ⁠+⁠ ⁠1⁠0"
+                ]
+              ],
+              " is increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The slope is 13, which determines the direction of change."
+            [
+              "The graph is a line with slope ",
+              [
+                "ltr",
+                [
+                  "1⁠3"
+                ]
+              ],
+              ", which is positive. The function is therefore increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "true-false",
-          "template": "s2-general.2.0"
+          "template": "s2-general.2.0",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -905,21 +997,77 @@
         },
         {
           "q": [
-            "On which interval is f(x) = (x + 7)² + 11 increasing throughout?",
             [
-              "(−8, −6)",
-              "(−∞, ∞)",
-              "[−7, ∞)",
-              "(−∞, −7]"
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠+⁠ ⁠7⁠)⁠²⁠ ⁠+⁠ ⁠1⁠1"
+                ]
+              ],
+              ". Choose the open interval on which the function is increasing."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠8⁠,⁠ ⁠−⁠6⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠7⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠7⁠["
+                  ]
+                ]
+              ]
             ],
             2,
-            "The upward-opening parabola has vertex at −7 and increases to the right of its vertex."
+            [
+              "The parabola opens upward, and its vertex has ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠7"
+                ]
+              ],
+              ". To the right of the vertex the function is increasing, on ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠7⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "mcq",
-          "template": "s2-general.2.5"
+          "template": "s2-general.2.5",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -1323,19 +1471,55 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = 3x + 6 is increasing on ℝ.",
+            [
+              "True or false: The function ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠3⁠x⁠ ⁠+⁠ ⁠6"
+                ]
+              ],
+              " is increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "The slope is 3, which determines the direction of change."
+            [
+              "The graph is a line with slope ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ", which is positive. The function is therefore increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "true-false",
-          "template": "s2-general.2.4"
+          "template": "s2-general.2.4",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -1779,19 +1963,55 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = −12x + 6 is increasing on ℝ.",
+            [
+              "True or false: The function ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠−⁠1⁠2⁠x⁠ ⁠+⁠ ⁠6"
+                ]
+              ],
+              " is increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "The slope is −12, which determines the direction of change."
+            [
+              "The graph is a line with slope ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠2"
+                ]
+              ],
+              ", which is negative. The function is therefore decreasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "true-false",
-          "template": "s2-general.2.8"
+          "template": "s2-general.2.8",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -2090,21 +2310,77 @@
         },
         {
           "q": [
-            "On which interval is f(x) = (x + 6)² + 6 increasing throughout?",
             [
-              "(−∞, ∞)",
-              "(−∞, −6]",
-              "(−7, −5)",
-              "[−6, ∞)"
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠+⁠ ⁠6⁠)⁠²⁠ ⁠+⁠ ⁠6"
+                ]
+              ],
+              ". Choose the open interval on which the function is increasing."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠6⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠7⁠,⁠ ⁠−⁠5⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠6⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ]
             ],
             3,
-            "The upward-opening parabola has vertex at −6 and increases to the right of its vertex."
+            [
+              "The parabola opens upward, and its vertex has ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠6"
+                ]
+              ],
+              ". To the right of the vertex the function is increasing, on ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠6⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "mcq",
-          "template": "s2-general.2.9"
+          "template": "s2-general.2.9",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -2628,21 +2904,77 @@
         },
         {
           "q": [
-            "On which interval is f(x) = (x − 13)² + 5 increasing throughout?",
             [
-              "(12, 14)",
-              "(−∞, 13]",
-              "(−∞, ∞)",
-              "[13, ∞)"
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠−⁠ ⁠1⁠3⁠)⁠²⁠ ⁠+⁠ ⁠5"
+                ]
+              ],
+              ". Choose the open interval on which the function is increasing."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠1⁠2⁠,⁠ ⁠1⁠4⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠1⁠3⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠1⁠3⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ]
             ],
             3,
-            "The upward-opening parabola has vertex at 13 and increases to the right of its vertex."
+            [
+              "The parabola opens upward, and its vertex has ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠1⁠3"
+                ]
+              ],
+              ". To the right of the vertex the function is increasing, on ",
+              [
+                "ltr",
+                [
+                  "]⁠1⁠3⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "mcq",
-          "template": "s2-general.2.13"
+          "template": "s2-general.2.13",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -2879,19 +3211,55 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = 8x + 12 is increasing on ℝ.",
+            [
+              "True or false: The function ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠8⁠x⁠ ⁠+⁠ ⁠1⁠2"
+                ]
+              ],
+              " is increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "The slope is 8, which determines the direction of change."
+            [
+              "The graph is a line with slope ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              ", which is positive. The function is therefore increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "true-false",
-          "template": "s2-general.2.12"
+          "template": "s2-general.2.12",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -3450,37 +3818,129 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = 6x + 3 is increasing on ℝ.",
+            [
+              "True or false: The function ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠6⁠x⁠ ⁠+⁠ ⁠3"
+                ]
+              ],
+              " is increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The slope is 6, which determines the direction of change."
+            [
+              "The graph is a line with slope ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ", which is positive. The function is therefore increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "true-false",
-          "template": "s2-general.2.16"
+          "template": "s2-general.2.16",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
-            "On which interval is f(x) = (x + 9)² + 12 increasing throughout?",
             [
-              "(−∞, −9]",
-              "(−∞, ∞)",
-              "(−10, −8)",
-              "[−9, ∞)"
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠+⁠ ⁠9⁠)⁠²⁠ ⁠+⁠ ⁠1⁠2"
+                ]
+              ],
+              ". Choose the open interval on which the function is increasing."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠9⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠1⁠0⁠,⁠ ⁠−⁠8⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠9⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ]
             ],
             3,
-            "The upward-opening parabola has vertex at −9 and increases to the right of its vertex."
+            [
+              "The parabola opens upward, and its vertex has ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠9"
+                ]
+              ],
+              ". To the right of the vertex the function is increasing, on ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠9⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "mcq",
-          "template": "s2-general.2.17"
+          "template": "s2-general.2.17",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -4111,21 +4571,77 @@
         },
         {
           "q": [
-            "On which interval is f(x) = (x + 9)² + 2 increasing throughout?",
             [
-              "(−10, −8)",
-              "[−9, ∞)",
-              "(−∞, ∞)",
-              "(−∞, −9]"
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠+⁠ ⁠9⁠)⁠²⁠ ⁠+⁠ ⁠2"
+                ]
+              ],
+              ". Choose the open interval on which the function is increasing."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠1⁠0⁠,⁠ ⁠−⁠8⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠9⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠9⁠["
+                  ]
+                ]
+              ]
             ],
             1,
-            "The upward-opening parabola has vertex at −9 and increases to the right of its vertex."
+            [
+              "The parabola opens upward, and its vertex has ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠9"
+                ]
+              ],
+              ". To the right of the vertex the function is increasing, on ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠9⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "mcq",
-          "template": "s2-general.2.21"
+          "template": "s2-general.2.21",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -4179,19 +4695,55 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = 5x + 9 is increasing on ℝ.",
+            [
+              "True or false: The function ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠5⁠x⁠ ⁠+⁠ ⁠9"
+                ]
+              ],
+              " is increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "The slope is 5, which determines the direction of change."
+            [
+              "The graph is a line with slope ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              ", which is positive. The function is therefore increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "true-false",
-          "template": "s2-general.2.20"
+          "template": "s2-general.2.20",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -5050,21 +5602,77 @@
         },
         {
           "q": [
-            "On which interval is f(x) = (x + 4)² + 2 increasing throughout?",
             [
-              "(−∞, −4]",
-              "(−∞, ∞)",
-              "[−4, ∞)",
-              "(−5, −3)"
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠+⁠ ⁠4⁠)⁠²⁠ ⁠+⁠ ⁠2"
+                ]
+              ],
+              ". Choose the open interval on which the function is increasing."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠4⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠4⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠5⁠,⁠ ⁠−⁠3⁠["
+                  ]
+                ]
+              ]
             ],
             2,
-            "The upward-opening parabola has vertex at −4 and increases to the right of its vertex."
+            [
+              "The parabola opens upward, and its vertex has ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠4"
+                ]
+              ],
+              ". To the right of the vertex the function is increasing, on ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠4⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "mcq",
-          "template": "s2-general.2.25"
+          "template": "s2-general.2.25",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -5468,19 +6076,55 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = −2x + 7 is increasing on ℝ.",
+            [
+              "True or false: The function ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠−⁠2⁠x⁠ ⁠+⁠ ⁠7"
+                ]
+              ],
+              " is increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "The slope is −2, which determines the direction of change."
+            [
+              "The graph is a line with slope ",
+              [
+                "ltr",
+                [
+                  "−⁠2"
+                ]
+              ],
+              ", which is negative. The function is therefore decreasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "true-false",
-          "template": "s2-general.2.24"
+          "template": "s2-general.2.24",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -6116,21 +6760,77 @@
         },
         {
           "q": [
-            "On which interval is f(x) = (x − 13)² + 10 increasing throughout?",
             [
-              "[13, ∞)",
-              "(−∞, 13]",
-              "(−∞, ∞)",
-              "(12, 14)"
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠−⁠ ⁠1⁠3⁠)⁠²⁠ ⁠+⁠ ⁠1⁠0"
+                ]
+              ],
+              ". Choose the open interval on which the function is increasing."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠1⁠3⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠1⁠3⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠1⁠2⁠,⁠ ⁠1⁠4⁠["
+                  ]
+                ]
+              ]
             ],
             0,
-            "The upward-opening parabola has vertex at 13 and increases to the right of its vertex."
+            [
+              "The parabola opens upward, and its vertex has ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠1⁠3"
+                ]
+              ],
+              ". To the right of the vertex the function is increasing, on ",
+              [
+                "ltr",
+                [
+                  "]⁠1⁠3⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "mcq",
-          "template": "s2-general.2.29"
+          "template": "s2-general.2.29",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -6438,19 +7138,55 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = 7x + 4 is increasing on ℝ.",
+            [
+              "True or false: The function ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠7⁠x⁠ ⁠+⁠ ⁠4"
+                ]
+              ],
+              " is increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "The slope is 7, which determines the direction of change."
+            [
+              "The graph is a line with slope ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              ", which is positive. The function is therefore increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "true-false",
-          "template": "s2-general.2.28"
+          "template": "s2-general.2.28",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         }
       ]
     },
@@ -6853,21 +7589,77 @@
         },
         {
           "q": [
-            "On which interval is f(x) = (x + 13)² + 2 increasing throughout?",
             [
-              "(−∞, −13]",
-              "(−∞, ∞)",
-              "(−14, −12)",
-              "[−13, ∞)"
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠+⁠ ⁠1⁠3⁠)⁠²⁠ ⁠+⁠ ⁠2"
+                ]
+              ],
+              ". Choose the open interval on which the function is increasing."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠3⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠1⁠4⁠,⁠ ⁠−⁠1⁠2⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠1⁠3⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ]
             ],
             3,
-            "The upward-opening parabola has vertex at −13 and increases to the right of its vertex."
+            [
+              "The parabola opens upward, and its vertex has ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠1⁠3"
+                ]
+              ],
+              ". To the right of the vertex the function is increasing, on ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠1⁠3⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "mcq",
-          "template": "s2-general.2.33"
+          "template": "s2-general.2.33",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -7159,19 +7951,55 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = −5x + 11 is increasing on ℝ.",
+            [
+              "True or false: The function ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠−⁠5⁠x⁠ ⁠+⁠ ⁠1⁠1"
+                ]
+              ],
+              " is increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "The slope is −5, which determines the direction of change."
+            [
+              "The graph is a line with slope ",
+              [
+                "ltr",
+                [
+                  "−⁠5"
+                ]
+              ],
+              ", which is negative. The function is therefore decreasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "true-false",
-          "template": "s2-general.2.32"
+          "template": "s2-general.2.32",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -7343,21 +8171,77 @@
         },
         {
           "q": [
-            "On which interval is f(x) = (x − 5)² + 11 increasing throughout?",
             [
-              "(4, 6)",
-              "[5, ∞)",
-              "(−∞, ∞)",
-              "(−∞, 5]"
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠−⁠ ⁠5⁠)⁠²⁠ ⁠+⁠ ⁠1⁠1"
+                ]
+              ],
+              ". Choose the open interval on which the function is increasing."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠4⁠,⁠ ⁠6⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠5⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠5⁠["
+                  ]
+                ]
+              ]
             ],
             1,
-            "The upward-opening parabola has vertex at 5 and increases to the right of its vertex."
+            [
+              "The parabola opens upward, and its vertex has ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠5"
+                ]
+              ],
+              ". To the right of the vertex the function is increasing, on ",
+              [
+                "ltr",
+                [
+                  "]⁠5⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "mcq",
-          "template": "s2-general.2.37"
+          "template": "s2-general.2.37",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
@@ -7536,19 +8420,55 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = −9x + 11 is increasing on ℝ.",
+            [
+              "True or false: The function ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠−⁠9⁠x⁠ ⁠+⁠ ⁠1⁠1"
+                ]
+              ],
+              " is increasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "The slope is −9, which determines the direction of change."
+            [
+              "The graph is a line with slope ",
+              [
+                "ltr",
+                [
+                  "−⁠9"
+                ]
+              ],
+              ", which is negative. The function is therefore decreasing on ",
+              [
+                "ltr",
+                [
+                  "ℝ"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 11,
           "unit": 1,
           "lesson": "Monotonicity",
           "questionType": "true-false",
-          "template": "s2-general.2.36"
+          "template": "s2-general.2.36",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 13,
+          "bookPdfPage": 17,
+          "bookExercise": "Exercise 1-2 Q1"
         },
         {
           "q": [
