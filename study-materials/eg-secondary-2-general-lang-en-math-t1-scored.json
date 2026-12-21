@@ -37,19 +37,62 @@
         },
         {
           "q": [
-            "True or false: The value −14 satisfies |x + 6| ≤ 8.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠4"
+                ]
+              ],
+              " belongs to the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠6⁠|⁠ ⁠≤⁠ ⁠8"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The left side becomes 8, which we compare with 8."
+            [
+              "Substituting ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠1⁠4"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "|⁠−⁠1⁠4⁠ ⁠+⁠ ⁠6⁠|⁠ ⁠=⁠ ⁠8"
+                ]
+              ],
+              ". Since ",
+              [
+                "ltr",
+                [
+                  "8⁠ ⁠≤⁠ ⁠8"
+                ]
+              ],
+              ", the value does satisfy the inequality."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "true-false",
-          "template": "s2-general.5.3"
+          "template": "s2-general.5.3",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q7"
         },
         {
           "q": [
@@ -694,21 +737,85 @@
         },
         {
           "q": [
-            "Solve |x + 8| ≥ 13.",
             [
-              "(−∞, −21] ∪ [5, ∞)",
-              "[−21, 5]",
-              "(−∞, −21) ∪ (5, ∞)",
-              "(−21, 5)"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠8⁠|⁠ ⁠≥⁠ ⁠1⁠3"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠2⁠1⁠]⁠ ⁠∪⁠ ⁠[⁠5⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠2⁠1⁠,⁠ ⁠5⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠2⁠1⁠[⁠ ⁠∪⁠ ⁠]⁠5⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠2⁠1⁠,⁠ ⁠5⁠["
+                  ]
+                ]
+              ]
             ],
             0,
-            "The distance from −8 is at least 13; take the outside intervals including both endpoints."
+            [
+              "The inequality holds when ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≤⁠ ⁠−⁠2⁠1"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≥⁠ ⁠5"
+                ]
+              ],
+              ". Both endpoints are included. The solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠∞⁠,⁠ ⁠−⁠2⁠1⁠]⁠ ⁠∪⁠ ⁠[⁠5⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.2"
+          "template": "s2-general.5.2",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q8"
         },
         {
           "q": [
@@ -2058,21 +2165,85 @@
         },
         {
           "q": [
-            "Solve |x + 11| ≥ 2.",
             [
-              "(−13, −9)",
-              "[−13, −9]",
-              "(−∞, −13] ∪ [−9, ∞)",
-              "(−∞, −13) ∪ (−9, ∞)"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠1⁠1⁠|⁠ ⁠≥⁠ ⁠2"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠1⁠3⁠,⁠ ⁠−⁠9⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠1⁠3⁠,⁠ ⁠−⁠9⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠3⁠]⁠ ⁠∪⁠ ⁠[⁠−⁠9⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠3⁠[⁠ ⁠∪⁠ ⁠]⁠−⁠9⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ]
             ],
             2,
-            "The distance from −11 is at least 2; take the outside intervals including both endpoints."
+            [
+              "The inequality holds when ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≤⁠ ⁠−⁠1⁠3"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≥⁠ ⁠−⁠9"
+                ]
+              ],
+              ". Both endpoints are included. The solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠3⁠]⁠ ⁠∪⁠ ⁠[⁠−⁠9⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.6"
+          "template": "s2-general.5.6",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q8"
         },
         {
           "q": [
@@ -2110,19 +2281,62 @@
         },
         {
           "q": [
-            "True or false: The value −21 satisfies |x + 10| ≤ 11.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "−⁠2⁠1"
+                ]
+              ],
+              " belongs to the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠1⁠0⁠|⁠ ⁠≤⁠ ⁠1⁠1"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The left side becomes 11, which we compare with 11."
+            [
+              "Substituting ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠2⁠1"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "|⁠−⁠2⁠1⁠ ⁠+⁠ ⁠1⁠0⁠|⁠ ⁠=⁠ ⁠1⁠1"
+                ]
+              ],
+              ". Since ",
+              [
+                "ltr",
+                [
+                  "1⁠1⁠ ⁠≤⁠ ⁠1⁠1"
+                ]
+              ],
+              ", the value does satisfy the inequality."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "true-false",
-          "template": "s2-general.5.7"
+          "template": "s2-general.5.7",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q7"
         },
         {
           "q": [
@@ -2312,19 +2526,62 @@
         },
         {
           "q": [
-            "True or false: The value −14 satisfies |x + 8| ≤ 5.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠4"
+                ]
+              ],
+              " belongs to the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠8⁠|⁠ ⁠≤⁠ ⁠5"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "The left side becomes 6, which we compare with 5."
+            [
+              "Substituting ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠1⁠4"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "|⁠−⁠1⁠4⁠ ⁠+⁠ ⁠8⁠|⁠ ⁠=⁠ ⁠6"
+                ]
+              ],
+              ". Since ",
+              [
+                "ltr",
+                [
+                  "6⁠ ⁠>⁠ ⁠5"
+                ]
+              ],
+              ", the value does not satisfy the inequality."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "true-false",
-          "template": "s2-general.5.11"
+          "template": "s2-general.5.11",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q7"
         },
         {
           "q": [
@@ -2539,21 +2796,85 @@
         },
         {
           "q": [
-            "Solve |x + 5| ≥ 5.",
             [
-              "(−∞, −10) ∪ (0, ∞)",
-              "(−∞, −10] ∪ [0, ∞)",
-              "[−10, 0]",
-              "(−10, 0)"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠5⁠|⁠ ⁠≥⁠ ⁠5"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠0⁠[⁠ ⁠∪⁠ ⁠]⁠0⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠0⁠]⁠ ⁠∪⁠ ⁠[⁠0⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠1⁠0⁠,⁠ ⁠0⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠1⁠0⁠,⁠ ⁠0⁠["
+                  ]
+                ]
+              ]
             ],
             1,
-            "The distance from −5 is at least 5; take the outside intervals including both endpoints."
+            [
+              "The inequality holds when ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≤⁠ ⁠−⁠1⁠0"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≥⁠ ⁠0"
+                ]
+              ],
+              ". Both endpoints are included. The solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠0⁠]⁠ ⁠∪⁠ ⁠[⁠0⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.10"
+          "template": "s2-general.5.10",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q8"
         },
         {
           "q": [
@@ -3179,37 +3500,144 @@
         },
         {
           "q": [
-            "True or false: The value 5 satisfies |x − 12| ≤ 7.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " belongs to the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠1⁠2⁠|⁠ ⁠≤⁠ ⁠7"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "The left side becomes 7, which we compare with 7."
+            [
+              "Substituting ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠5"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "|⁠5⁠ ⁠−⁠ ⁠1⁠2⁠|⁠ ⁠=⁠ ⁠7"
+                ]
+              ],
+              ". Since ",
+              [
+                "ltr",
+                [
+                  "7⁠ ⁠≤⁠ ⁠7"
+                ]
+              ],
+              ", the value does satisfy the inequality."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "true-false",
-          "template": "s2-general.5.15"
+          "template": "s2-general.5.15",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q7"
         },
         {
           "q": [
-            "Solve |x + 13| ≥ 7.",
             [
-              "[−20, −6]",
-              "(−∞, −20) ∪ (−6, ∞)",
-              "(−∞, −20] ∪ [−6, ∞)",
-              "(−20, −6)"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠1⁠3⁠|⁠ ⁠≥⁠ ⁠7"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠2⁠0⁠,⁠ ⁠−⁠6⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠2⁠0⁠[⁠ ⁠∪⁠ ⁠]⁠−⁠6⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠2⁠0⁠]⁠ ⁠∪⁠ ⁠[⁠−⁠6⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠2⁠0⁠,⁠ ⁠−⁠6⁠["
+                  ]
+                ]
+              ]
             ],
             2,
-            "The distance from −13 is at least 7; take the outside intervals including both endpoints."
+            [
+              "The inequality holds when ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≤⁠ ⁠−⁠2⁠0"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≥⁠ ⁠−⁠6"
+                ]
+              ],
+              ". Both endpoints are included. The solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠∞⁠,⁠ ⁠−⁠2⁠0⁠]⁠ ⁠∪⁠ ⁠[⁠−⁠6⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.14"
+          "template": "s2-general.5.14",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q8"
         },
         {
           "q": [
@@ -4605,19 +5033,62 @@
         },
         {
           "q": [
-            "True or false: The value 2 satisfies |x − 10| ≤ 8.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " belongs to the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠1⁠0⁠|⁠ ⁠≤⁠ ⁠8"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "The left side becomes 8, which we compare with 8."
+            [
+              "Substituting ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠2"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "|⁠2⁠ ⁠−⁠ ⁠1⁠0⁠|⁠ ⁠=⁠ ⁠8"
+                ]
+              ],
+              ". Since ",
+              [
+                "ltr",
+                [
+                  "8⁠ ⁠≤⁠ ⁠8"
+                ]
+              ],
+              ", the value does satisfy the inequality."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "true-false",
-          "template": "s2-general.5.19"
+          "template": "s2-general.5.19",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q7"
         },
         {
           "q": [
@@ -4938,21 +5409,85 @@
         },
         {
           "q": [
-            "Solve |x + 8| ≥ 8.",
             [
-              "(−∞, −16] ∪ [0, ∞)",
-              "[−16, 0]",
-              "(−∞, −16) ∪ (0, ∞)",
-              "(−16, 0)"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠8⁠|⁠ ⁠≥⁠ ⁠8"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠6⁠]⁠ ⁠∪⁠ ⁠[⁠0⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠1⁠6⁠,⁠ ⁠0⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠6⁠[⁠ ⁠∪⁠ ⁠]⁠0⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠1⁠6⁠,⁠ ⁠0⁠["
+                  ]
+                ]
+              ]
             ],
             0,
-            "The distance from −8 is at least 8; take the outside intervals including both endpoints."
+            [
+              "The inequality holds when ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≤⁠ ⁠−⁠1⁠6"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≥⁠ ⁠0"
+                ]
+              ],
+              ". Both endpoints are included. The solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠6⁠]⁠ ⁠∪⁠ ⁠[⁠0⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.18"
+          "template": "s2-general.5.18",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q8"
         },
         {
           "q": [
@@ -5193,19 +5728,62 @@
         },
         {
           "q": [
-            "True or false: The value −12 satisfies |x + 3| ≤ 8.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠2"
+                ]
+              ],
+              " belongs to the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠3⁠|⁠ ⁠≤⁠ ⁠8"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "The left side becomes 9, which we compare with 8."
+            [
+              "Substituting ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠1⁠2"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "|⁠−⁠1⁠2⁠ ⁠+⁠ ⁠3⁠|⁠ ⁠=⁠ ⁠9"
+                ]
+              ],
+              ". Since ",
+              [
+                "ltr",
+                [
+                  "9⁠ ⁠>⁠ ⁠8"
+                ]
+              ],
+              ", the value does not satisfy the inequality."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "true-false",
-          "template": "s2-general.5.23"
+          "template": "s2-general.5.23",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q7"
         },
         {
           "q": [
@@ -5582,21 +6160,85 @@
         },
         {
           "q": [
-            "Solve |x + 9| ≥ 4.",
             [
-              "(−∞, −13] ∪ [−5, ∞)",
-              "(−13, −5)",
-              "(−∞, −13) ∪ (−5, ∞)",
-              "[−13, −5]"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠9⁠|⁠ ⁠≥⁠ ⁠4"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠3⁠]⁠ ⁠∪⁠ ⁠[⁠−⁠5⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠1⁠3⁠,⁠ ⁠−⁠5⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠3⁠[⁠ ⁠∪⁠ ⁠]⁠−⁠5⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠1⁠3⁠,⁠ ⁠−⁠5⁠]"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The distance from −9 is at least 4; take the outside intervals including both endpoints."
+            [
+              "The inequality holds when ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≤⁠ ⁠−⁠1⁠3"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≥⁠ ⁠−⁠5"
+                ]
+              ],
+              ". Both endpoints are included. The solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠3⁠]⁠ ⁠∪⁠ ⁠[⁠−⁠5⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.22"
+          "template": "s2-general.5.22",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q8"
         },
         {
           "q": [
@@ -6509,19 +7151,62 @@
         },
         {
           "q": [
-            "True or false: The value 4 satisfies |x − 10| ≤ 6.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " belongs to the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠1⁠0⁠|⁠ ⁠≤⁠ ⁠6"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "The left side becomes 6, which we compare with 6."
+            [
+              "Substituting ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠4"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "|⁠4⁠ ⁠−⁠ ⁠1⁠0⁠|⁠ ⁠=⁠ ⁠6"
+                ]
+              ],
+              ". Since ",
+              [
+                "ltr",
+                [
+                  "6⁠ ⁠≤⁠ ⁠6"
+                ]
+              ],
+              ", the value does satisfy the inequality."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "true-false",
-          "template": "s2-general.5.27"
+          "template": "s2-general.5.27",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q7"
         },
         {
           "q": [
@@ -6998,21 +7683,85 @@
         },
         {
           "q": [
-            "Solve |x − 8| ≥ 6.",
             [
-              "(2, 14)",
-              "(−∞, 2) ∪ (14, ∞)",
-              "(−∞, 2] ∪ [14, ∞)",
-              "[2, 14]"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠8⁠|⁠ ⁠≥⁠ ⁠6"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠2⁠,⁠ ⁠1⁠4⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠2⁠[⁠ ⁠∪⁠ ⁠]⁠1⁠4⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠2⁠]⁠ ⁠∪⁠ ⁠[⁠1⁠4⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠2⁠,⁠ ⁠1⁠4⁠]"
+                  ]
+                ]
+              ]
             ],
             2,
-            "The distance from 8 is at least 6; take the outside intervals including both endpoints."
+            [
+              "The inequality holds when ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≤⁠ ⁠2"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≥⁠ ⁠1⁠4"
+                ]
+              ],
+              ". Both endpoints are included. The solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠∞⁠,⁠ ⁠2⁠]⁠ ⁠∪⁠ ⁠[⁠1⁠4⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.26"
+          "template": "s2-general.5.26",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q8"
         },
         {
           "q": [
@@ -7326,19 +8075,62 @@
         },
         {
           "q": [
-            "True or false: The value −3 satisfies |x − 4| ≤ 7.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "−⁠3"
+                ]
+              ],
+              " belongs to the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠4⁠|⁠ ⁠≤⁠ ⁠7"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "The left side becomes 7, which we compare with 7."
+            [
+              "Substituting ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠3"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "|⁠−⁠3⁠ ⁠−⁠ ⁠4⁠|⁠ ⁠=⁠ ⁠7"
+                ]
+              ],
+              ". Since ",
+              [
+                "ltr",
+                [
+                  "7⁠ ⁠≤⁠ ⁠7"
+                ]
+              ],
+              ", the value does satisfy the inequality."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "true-false",
-          "template": "s2-general.5.31"
+          "template": "s2-general.5.31",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q7"
         },
         {
           "q": [
@@ -7494,21 +8286,85 @@
         },
         {
           "q": [
-            "Solve |x + 7| ≥ 4.",
             [
-              "(−∞, −11) ∪ (−3, ∞)",
-              "(−11, −3)",
-              "[−11, −3]",
-              "(−∞, −11] ∪ [−3, ∞)"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠7⁠|⁠ ⁠≥⁠ ⁠4"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠1⁠[⁠ ⁠∪⁠ ⁠]⁠−⁠3⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠1⁠1⁠,⁠ ⁠−⁠3⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠1⁠1⁠,⁠ ⁠−⁠3⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠1⁠]⁠ ⁠∪⁠ ⁠[⁠−⁠3⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ]
             ],
             3,
-            "The distance from −7 is at least 4; take the outside intervals including both endpoints."
+            [
+              "The inequality holds when ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≤⁠ ⁠−⁠1⁠1"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≥⁠ ⁠−⁠3"
+                ]
+              ],
+              ". Both endpoints are included. The solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠∞⁠,⁠ ⁠−⁠1⁠1⁠]⁠ ⁠∪⁠ ⁠[⁠−⁠3⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.30"
+          "template": "s2-general.5.30",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q8"
         },
         {
           "q": [
@@ -8215,19 +9071,62 @@
         },
         {
           "q": [
-            "True or false: The value −17 satisfies |x + 4| ≤ 13.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠7"
+                ]
+              ],
+              " belongs to the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠+⁠ ⁠4⁠|⁠ ⁠≤⁠ ⁠1⁠3"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The left side becomes 13, which we compare with 13."
+            [
+              "Substituting ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠1⁠7"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "|⁠−⁠1⁠7⁠ ⁠+⁠ ⁠4⁠|⁠ ⁠=⁠ ⁠1⁠3"
+                ]
+              ],
+              ". Since ",
+              [
+                "ltr",
+                [
+                  "1⁠3⁠ ⁠≤⁠ ⁠1⁠3"
+                ]
+              ],
+              ", the value does satisfy the inequality."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "true-false",
-          "template": "s2-general.5.35"
+          "template": "s2-general.5.35",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q7"
         },
         {
           "q": [
@@ -8986,21 +9885,85 @@
         },
         {
           "q": [
-            "Solve |x − 4| ≥ 11.",
             [
-              "(−7, 15)",
-              "[−7, 15]",
-              "(−∞, −7] ∪ [15, ∞)",
-              "(−∞, −7) ∪ (15, ∞)"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠4⁠|⁠ ⁠≥⁠ ⁠1⁠1"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠7⁠,⁠ ⁠1⁠5⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠−⁠7⁠,⁠ ⁠1⁠5⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠7⁠]⁠ ⁠∪⁠ ⁠[⁠1⁠5⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠−⁠7⁠[⁠ ⁠∪⁠ ⁠]⁠1⁠5⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ]
             ],
             2,
-            "The distance from 4 is at least 11; take the outside intervals including both endpoints."
+            [
+              "The inequality holds when ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≤⁠ ⁠−⁠7"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≥⁠ ⁠1⁠5"
+                ]
+              ],
+              ". Both endpoints are included. The solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠∞⁠,⁠ ⁠−⁠7⁠]⁠ ⁠∪⁠ ⁠[⁠1⁠5⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.34"
+          "template": "s2-general.5.34",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q8"
         },
         {
           "q": [
@@ -9093,21 +10056,85 @@
       "items": [
         {
           "q": [
-            "Solve |x − 12| ≥ 10.",
             [
-              "[2, 22]",
-              "(−∞, 2) ∪ (22, ∞)",
-              "(2, 22)",
-              "(−∞, 2] ∪ [22, ∞)"
+              "Choose the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠1⁠2⁠|⁠ ⁠≥⁠ ⁠1⁠0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[⁠2⁠,⁠ ⁠2⁠2⁠]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠2⁠[⁠ ⁠∪⁠ ⁠]⁠2⁠2⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠2⁠,⁠ ⁠2⁠2⁠["
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "]⁠−⁠∞⁠,⁠ ⁠2⁠]⁠ ⁠∪⁠ ⁠[⁠2⁠2⁠,⁠ ⁠∞⁠["
+                  ]
+                ]
+              ]
             ],
             3,
-            "The distance from 12 is at least 10; take the outside intervals including both endpoints."
+            [
+              "The inequality holds when ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≤⁠ ⁠2"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠≥⁠ ⁠2⁠2"
+                ]
+              ],
+              ". Both endpoints are included. The solution set is ",
+              [
+                "ltr",
+                [
+                  "]⁠−⁠∞⁠,⁠ ⁠2⁠]⁠ ⁠∪⁠ ⁠[⁠2⁠2⁠,⁠ ⁠∞⁠["
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "mcq",
-          "template": "s2-general.5.38"
+          "template": "s2-general.5.38",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q8"
         },
         {
           "q": [
@@ -10001,19 +11028,62 @@
         },
         {
           "q": [
-            "True or false: The value −3 satisfies |x − 5| ≤ 7.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "−⁠3"
+                ]
+              ],
+              " belongs to the solution set of ",
+              [
+                "ltr",
+                [
+                  "|⁠x⁠ ⁠−⁠ ⁠5⁠|⁠ ⁠≤⁠ ⁠7"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "The left side becomes 8, which we compare with 7."
+            [
+              "Substituting ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠3"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "|⁠−⁠3⁠ ⁠−⁠ ⁠5⁠|⁠ ⁠=⁠ ⁠8"
+                ]
+              ],
+              ". Since ",
+              [
+                "ltr",
+                [
+                  "8⁠ ⁠>⁠ ⁠7"
+                ]
+              ],
+              ", the value does not satisfy the inequality."
+            ]
           ],
           "bookPage": 31,
           "unit": 1,
           "lesson": "Absolute value equations and inequalities",
           "questionType": "true-false",
-          "template": "s2-general.5.39"
+          "template": "s2-general.5.39",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 35,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise 1-5 Q7"
         },
         {
           "q": [
