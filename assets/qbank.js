@@ -2,7 +2,7 @@
    so a question and its answer can never drift apart between the two pages. */
 window.QB = [
     { course: 'النسب والتناسب',
-      q: 'لو <span class="num">6</span> عمال خلصوا شغل في <span class="num">12</span> يوم، نفس الشغل يتعمل في <span class="num">8</span> أيام بمين؟',
+      q: 'لو <span class="num">6</span> عمال خلصوا شغل في <span class="num">12</span> يوم، نفس الشغل يتعمل في <span class="num">8</span> أيام بكام عامل؟',
       eq: '6 × 12 = 8 × س',
       opts: ['<span class="num">9</span> عمال', '<span class="num">8</span> عمال', '<span class="num">12</span> عامل', '<span class="num">16</span> عامل'],
       a: 0 },
@@ -19,7 +19,7 @@ window.QB = [
     { course: 'الكسور المتكافئة',
       q: 'كام يساوي <span class="num">2/3</span> + <span class="num">1/6</span>؟',
       eq: null,
-      opts: ['<span class="num">3/9</span>', '<span class="num">1/2</span>', '<span class="num">3/6</span>', '<span class="num">5/6</span>'],
+      opts: ['<span class="num">3/9</span>', '<span class="num">1/2</span>', '<span class="num">3/5</span>', '<span class="num">5/6</span>'],
       a: 3 },
     { course: 'التناسب العكسي',
       q: 'لو <span class="num">4</span> حنفيات ملاوا حوض في <span class="num">9</span> دقايق، <span class="num">6</span> حنفيات هيملوه في كام دقيقة؟',
@@ -55,7 +55,7 @@ window.QB = [
 
 /* why the correct answer is correct, in the same order as QB */
 window.QWHY = [
-  "الشغل كله ثابت: <span class=\"num\">6 × 12 = 72</span> يوم شغل، وعلى <span class=\"num\">8</span> أيام يبقى <span class=\"num\">72 ÷ 8 = 9</span> عمال.",
+  "الشغل كله ثابت: <span class=\"num\">6 × 12 = 72</span> يوم عمل لعامل واحد، وعلى <span class=\"num\">8</span> أيام يبقى <span class=\"num\">72 ÷ 8 = 9</span> عمال.",
   "نقسم الطرفين على <span class=\"num\">6</span>: <span class=\"num\">12 : 18 = 2 : 3</span>.",
   "اضرب البسط والمقام في <span class=\"num\">2</span>: <span class=\"num\">3/4 = 6/8</span>.",
   "نوحّد المقام على <span class=\"num\">6</span>: <span class=\"num\">4/6 + 1/6 = 5/6</span>.",
@@ -64,5 +64,5 @@ window.QWHY = [
   "سعر الكشكول <span class=\"num\">40 ÷ 5 = 8</span> جنيه، و<span class=\"num\">8</span> كشاكيل <span class=\"num\">8 × 8 = 64</span> جنيه.",
   "كل حد بيتضرب في <span class=\"num\">2</span>، فالحد اللي بعد <span class=\"num\">24</span> هو <span class=\"num\">48</span>.",
   "<span class=\"num\">10</span> أيام = أسبوع كامل + <span class=\"num\">3</span> أيام، والتلات + <span class=\"num\">3</span> = الجمعة.",
-  "<span class=\"num\">8 × 15 = 120</span> يوم شغل، وعلى <span class=\"num\">10</span> عمال يبقى <span class=\"num\">120 ÷ 10 = 12</span> يوم."
+  "<span class=\"num\">8 × 15 = 120</span> يوم عمل لعامل واحد، وعلى <span class=\"num\">10</span> عمال يبقى <span class=\"num\">120 ÷ 10 = 12</span> يوم."
 ];
