@@ -23,7 +23,7 @@ const qFolderTitles={[qQuantFolder]:'قدرات كمي',[qVerbalFolder]:'قدر�
 const qMixed='mixed';
 const qPracticeLink=(k,label=banks[k])=>pair(label,'تحقّق من إجابتك واقرأ الشرح بعد كل محاولة.',hub({track:'quiz',bank:k,practice:1}));
 const qVerbalSkills=()=>pair('تدريبات لفظية حسب المهارة','٥ تدريبات جديدة · ٦٠ سؤالًا أصليًا مع شرح لكل إجابة.',tests('verbal-skills'));
-const qQuantTests=()=>['shahd-original','red','shahd','latest'].map(k=>pair(banks[k],k==='shahd-original'?'من ٣٨ إلى ٤٠ سؤالًا حسب النموذج. تظهر الدرجة بعد التسليم.':k==='red'?'١٠ نماذج × ٤٠ سؤالًا بأرقام جديدة. تظهر الدرجة بعد التسليم.':null,tests(k)));
+const qQuantTests=()=>['shahd-original','red','shahd','latest'].map(k=>pair(banks[k],k==='shahd-original'?'من ٣٨ إلى ٤٠ سؤالًا حسب النموذج. تظهر الدرجة بعد التسليم.':k==='red'?'١٠ نماذج، من ٣٦ إلى ٤٠ سؤالًا بأرقام جديدة لكل نموذج. تظهر الدرجة بعد التسليم.':null,tests(k)));
 const qMixedTests=()=>[pair(original2026Title,original2026Notice,original2026Route()),pair('اختبار مطابق للاختبار الكمي واللفظي','نماذج تدريبية · ٢٠ نموذجًا × ١٠٠ سؤال، ٥٠ كميًا و٥٠ لفظيًا.',tests('qud-full'))];
 const qLegacyTests=()=>pair('اختبارات المنصة السابقة',null,'exam.html');
 const decemberRoute=()=>qRoute('december-quant');
