@@ -272,10 +272,69 @@
         },
         {
           "q": [
-            "A central angle of 2/7 radians subtends an arc in a circle of radius 28 cm. Find the arc length in centimetres.",
+            [
+              "A central angle of ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "7"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " radians in a circle of radius ",
+              [
+                "ltr",
+                [
+                  "28 cm"
+                ]
+              ],
+              " subtends an arc. Find the length of the arc in centimetres. Enter the number only."
+            ],
             [],
             "8",
-            "Use arc length s = rθ for radians. This gives 8."
+            [
+              "The arc length is ",
+              [
+                "ltr",
+                [
+                  "s = rθ = 28 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "7"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 8 cm"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
@@ -593,7 +652,23 @@
         },
         {
           "q": [
-            "An arrow starts on the positive x-axis and makes 8 full clockwise turns, then another 73° clockwise. Find the directed angle.",
+            [
+              "An angle is formed by rotating from the positive ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis through 8 full turns and another ",
+              [
+                "ltr",
+                [
+                  "73°"
+                ]
+              ],
+              " clockwise. Find the directed angle."
+            ],
             [
               "−2953°",
               "−73°",
@@ -601,7 +676,16 @@
               "2953°"
             ],
             0,
-            "Clockwise rotation is negative. Add the turn amounts and negate the total."
+            [
+              "Clockwise is negative, so the measure is ",
+              [
+                "ltr",
+                [
+                  "−2953°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -1722,7 +1806,23 @@
         },
         {
           "q": [
-            "Convert 560° to radians.",
+            [
+              "In terms of ",
+              [
+                "ltr",
+                [
+                  "π"
+                ]
+              ],
+              ", find the radian measure of ",
+              [
+                "ltr",
+                [
+                  "560°"
+                ]
+              ],
+              "."
+            ],
             [
               "37π/9",
               "−28π/9",
@@ -1730,7 +1830,15 @@
               "28π/9"
             ],
             3,
-            "Multiply degrees by π/180 and simplify."
+            [
+              [
+                "ltr",
+                [
+                  "560 × π/180 = 28π/9"
+                ]
+              ],
+              " radians."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
@@ -2605,7 +2713,16 @@
         },
         {
           "q": [
-            "In which quadrant does the terminal side of the standard-position angle −2641° lie?",
+            [
+              "Determine the quadrant in which the terminal side of the standard-position angle ",
+              [
+                "ltr",
+                [
+                  "−2641°"
+                ]
+              ],
+              " lies."
+            ],
             [
               "IV",
               "III",
@@ -2613,7 +2730,16 @@
               "I"
             ],
             1,
-            "Add full turns to get 239°, in Quadrant III."
+            [
+              "The equivalent angle in one turn is ",
+              [
+                "ltr",
+                [
+                  "239°"
+                ]
+              ],
+              ", in quadrant III."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -3020,7 +3146,16 @@
         },
         {
           "q": [
-            "Find the least nonnegative angle coterminal with 1819°.",
+            [
+              "Determine the smallest positive measure equivalent to ",
+              [
+                "ltr",
+                [
+                  "1819°"
+                ]
+              ],
+              " in standard position."
+            ],
             [
               "341°",
               "379°",
@@ -3028,7 +3163,16 @@
               "19°"
             ],
             3,
-            "Subtract 1800° from 1819°."
+            [
+              "Reduce by whole turns to get ",
+              [
+                "ltr",
+                [
+                  "19°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -3074,7 +3218,32 @@
         },
         {
           "q": [
-            "Convert 19π/12 radians to degrees.",
+            [
+              "Find the degree measure of ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "19π"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "12"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " radians."
+            ],
             [
               "−285°",
               "570°",
@@ -3082,7 +3251,15 @@
               "465°"
             ],
             2,
-            "Multiply radians by 180/π. The result is 285°."
+            [
+              [
+                "ltr",
+                [
+                  "19π/12 × 180°/π = 285°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
@@ -4381,7 +4558,30 @@
         },
         {
           "q": [
-            "Which negative angle between −360° and 0° is coterminal with 356°?",
+            [
+              "Find the negative measure between ",
+              [
+                "ltr",
+                [
+                  "−360°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "0°"
+                ]
+              ],
+              " equivalent to ",
+              [
+                "ltr",
+                [
+                  "356°"
+                ]
+              ],
+              " in standard position."
+            ],
             [
               "356°",
               "−364°",
@@ -4389,7 +4589,16 @@
               "−356°"
             ],
             2,
-            "Subtract one full turn: 356° − 360° = −4°."
+            [
+              "Subtract whole turns to get ",
+              [
+                "ltr",
+                [
+                  "−4°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -4702,13 +4911,54 @@
         },
         {
           "q": [
-            "True or false: The angle −50° equals −5π/18 radians.",
+            [
+              "True or false: The radian measure of ",
+              [
+                "ltr",
+                [
+                  "−50°"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "−5π"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "18"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " radians."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "Converting the given radians to degrees gives −50°."
+            [
+              "Converting the stated radian measure gives ",
+              [
+                "ltr",
+                [
+                  "−5π/18 × 180°/π = −50°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
@@ -5848,13 +6098,45 @@
         },
         {
           "q": [
-            "True or false: The standard-position angles 54° and 2574° have the same terminal side.",
+            [
+              "True or false: In standard position, the angles ",
+              [
+                "ltr",
+                [
+                  "54°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "2574°"
+                ]
+              ],
+              " are equivalent."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "The difference is 2520°. It must be an integer multiple of 360°."
+            [
+              "The difference is ",
+              [
+                "ltr",
+                [
+                  "2520°"
+                ]
+              ],
+              ". It is a multiple of ",
+              [
+                "ltr",
+                [
+                  "360°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -6594,7 +6876,23 @@
         },
         {
           "q": [
-            "An arrow starts on the positive x-axis and makes 9 full clockwise turns, then another 151° clockwise. Find the directed angle.",
+            [
+              "An angle is formed by rotating from the positive ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis through 9 full turns and another ",
+              [
+                "ltr",
+                [
+                  "151°"
+                ]
+              ],
+              " clockwise. Find the directed angle."
+            ],
             [
               "−3391°",
               "3391°",
@@ -6602,7 +6900,16 @@
               "−3089°"
             ],
             0,
-            "Clockwise rotation is negative. Add the turn amounts and negate the total."
+            [
+              "Clockwise is negative, so the measure is ",
+              [
+                "ltr",
+                [
+                  "−3391°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -6612,10 +6919,42 @@
         },
         {
           "q": [
-            "An arc of length 36 cm lies in a circle of radius 18 cm. Find its central angle in radians.",
+            [
+              "Find the radian measure of the central angle subtending an arc of length ",
+              [
+                "ltr",
+                [
+                  "36 cm"
+                ]
+              ],
+              " in a circle of radius ",
+              [
+                "ltr",
+                [
+                  "18 cm"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "2",
-            "Divide the arc length by the radius: 36 ÷ 18 = 2."
+            [
+              "By ",
+              [
+                "ltr",
+                [
+                  "s = rθ"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "θ = 36 ÷ 18 = 2"
+                ]
+              ],
+              " radians."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
@@ -6991,10 +7330,69 @@
         },
         {
           "q": [
-            "A central angle of 1/2 radians subtends an arc in a circle of radius 16 cm. Find the arc length in centimetres.",
+            [
+              "A central angle of ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " radians in a circle of radius ",
+              [
+                "ltr",
+                [
+                  "16 cm"
+                ]
+              ],
+              " subtends an arc. Find the length of the arc in centimetres. Enter the number only."
+            ],
             [],
             "8",
-            "Use arc length s = rθ for radians. This gives 8."
+            [
+              "The arc length is ",
+              [
+                "ltr",
+                [
+                  "s = rθ = 16 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 8 cm"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
@@ -8122,7 +8520,16 @@
         },
         {
           "q": [
-            "In which quadrant does the terminal side of the standard-position angle −789° lie?",
+            [
+              "Determine the quadrant in which the terminal side of the standard-position angle ",
+              [
+                "ltr",
+                [
+                  "−789°"
+                ]
+              ],
+              " lies."
+            ],
             [
               "III",
               "II",
@@ -8130,7 +8537,16 @@
               "IV"
             ],
             3,
-            "Add full turns to get 291°, in Quadrant IV."
+            [
+              "The equivalent angle in one turn is ",
+              [
+                "ltr",
+                [
+                  "291°"
+                ]
+              ],
+              ", in quadrant IV."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -8984,7 +9400,23 @@
         },
         {
           "q": [
-            "Convert 1140° to radians.",
+            [
+              "In terms of ",
+              [
+                "ltr",
+                [
+                  "π"
+                ]
+              ],
+              ", find the radian measure of ",
+              [
+                "ltr",
+                [
+                  "1140°"
+                ]
+              ],
+              "."
+            ],
             [
               "22π/3",
               "19π/3",
@@ -8992,7 +9424,15 @@
               "−19π/3"
             ],
             1,
-            "Multiply degrees by π/180 and simplify."
+            [
+              [
+                "ltr",
+                [
+                  "1140 × π/180 = 19π/3"
+                ]
+              ],
+              " radians."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
@@ -9107,7 +9547,30 @@
         },
         {
           "q": [
-            "Which negative angle between −360° and 0° is coterminal with 186°?",
+            [
+              "Find the negative measure between ",
+              [
+                "ltr",
+                [
+                  "−360°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "0°"
+                ]
+              ],
+              " equivalent to ",
+              [
+                "ltr",
+                [
+                  "186°"
+                ]
+              ],
+              " in standard position."
+            ],
             [
               "−186°",
               "−534°",
@@ -9115,7 +9578,16 @@
               "−174°"
             ],
             3,
-            "Subtract one full turn: 186° − 360° = −174°."
+            [
+              "Subtract whole turns to get ",
+              [
+                "ltr",
+                [
+                  "−174°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -9194,7 +9666,16 @@
         },
         {
           "q": [
-            "Find the least nonnegative angle coterminal with 1051°.",
+            [
+              "Determine the smallest positive measure equivalent to ",
+              [
+                "ltr",
+                [
+                  "1051°"
+                ]
+              ],
+              " in standard position."
+            ],
             [
               "29°",
               "331°",
@@ -9202,7 +9683,16 @@
               "691°"
             ],
             1,
-            "Subtract 720° from 1051°."
+            [
+              "Reduce by whole turns to get ",
+              [
+                "ltr",
+                [
+                  "331°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -9212,7 +9702,32 @@
         },
         {
           "q": [
-            "Convert 17π/12 radians to degrees.",
+            [
+              "Find the degree measure of ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "17π"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "12"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " radians."
+            ],
             [
               "255°",
               "−255°",
@@ -9220,7 +9735,15 @@
               "510°"
             ],
             0,
-            "Multiply radians by 180/π. The result is 255°."
+            [
+              [
+                "ltr",
+                [
+                  "17π/12 × 180°/π = 255°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
@@ -9519,13 +10042,54 @@
         },
         {
           "q": [
-            "True or false: The angle 30° equals π/6 radians.",
+            [
+              "True or false: The radian measure of ",
+              [
+                "ltr",
+                [
+                  "30°"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "π"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "6"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " radians."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "Converting the given radians to degrees gives 30°."
+            [
+              "Converting the stated radian measure gives ",
+              [
+                "ltr",
+                [
+                  "π/6 × 180°/π = 30°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
@@ -11636,13 +12200,45 @@
         },
         {
           "q": [
-            "True or false: The standard-position angles 310° and 2110° have the same terminal side.",
+            [
+              "True or false: In standard position, the angles ",
+              [
+                "ltr",
+                [
+                  "310°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "2110°"
+                ]
+              ],
+              " are equivalent."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The difference is 1800°. It must be an integer multiple of 360°."
+            [
+              "The difference is ",
+              [
+                "ltr",
+                [
+                  "1800°"
+                ]
+              ],
+              ". It is a multiple of ",
+              [
+                "ltr",
+                [
+                  "360°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -11816,10 +12412,42 @@
         },
         {
           "q": [
-            "An arc of length 27 cm lies in a circle of radius 9 cm. Find the measure of its central angle in radians.",
+            [
+              "Find the radian measure of the central angle subtending an arc of length ",
+              [
+                "ltr",
+                [
+                  "27 cm"
+                ]
+              ],
+              " in a circle of radius ",
+              [
+                "ltr",
+                [
+                  "9 cm"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "3",
-            "Using s = rθ, divide the arc length by the radius: 27 ÷ 9 = 3 radians."
+            [
+              "By ",
+              [
+                "ltr",
+                [
+                  "s = rθ"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "θ = 27 ÷ 9 = 3"
+                ]
+              ],
+              " radians."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
@@ -11910,7 +12538,30 @@
         },
         {
           "q": [
-            "Which negative angle between −360° and 0° is coterminal with 326°?",
+            [
+              "Find the negative measure between ",
+              [
+                "ltr",
+                [
+                  "−360°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "0°"
+                ]
+              ],
+              " equivalent to ",
+              [
+                "ltr",
+                [
+                  "326°"
+                ]
+              ],
+              " in standard position."
+            ],
             [
               "326°",
               "−326°",
@@ -11918,7 +12569,16 @@
               "−394°"
             ],
             2,
-            "Subtract one full turn: 326° − 360° = −34°."
+            [
+              "Subtract whole turns to get ",
+              [
+                "ltr",
+                [
+                  "−34°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -12469,7 +13129,23 @@
         },
         {
           "q": [
-            "An arrow starts on the positive x-axis and makes 2 full clockwise turns, then another 48° clockwise. Find the directed angle.",
+            [
+              "An angle is formed by rotating from the positive ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis through 2 full turns and another ",
+              [
+                "ltr",
+                [
+                  "48°"
+                ]
+              ],
+              " clockwise. Find the directed angle."
+            ],
             [
               "−48°",
               "−768°",
@@ -12477,7 +13153,16 @@
               "−672°"
             ],
             1,
-            "Clockwise rotation is negative. Add the turn amounts and negate the total."
+            [
+              "Clockwise is negative, so the measure is ",
+              [
+                "ltr",
+                [
+                  "−768°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -12919,7 +13604,23 @@
         },
         {
           "q": [
-            "Convert 162° to radians.",
+            [
+              "In terms of ",
+              [
+                "ltr",
+                [
+                  "π"
+                ]
+              ],
+              ", find the radian measure of ",
+              [
+                "ltr",
+                [
+                  "162°"
+                ]
+              ],
+              "."
+            ],
             [
               "9π/5",
               "19π/10",
@@ -12927,7 +13628,15 @@
               "9π/10"
             ],
             3,
-            "Multiply degrees by π/180 and simplify."
+            [
+              [
+                "ltr",
+                [
+                  "162 × π/180 = 9π/10"
+                ]
+              ],
+              " radians."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
@@ -14056,7 +14765,16 @@
         },
         {
           "q": [
-            "In which quadrant does the terminal side of the standard-position angle −2910° lie?",
+            [
+              "Determine the quadrant in which the terminal side of the standard-position angle ",
+              [
+                "ltr",
+                [
+                  "−2910°"
+                ]
+              ],
+              " lies."
+            ],
             [
               "II",
               "III",
@@ -14064,7 +14782,16 @@
               "IV"
             ],
             3,
-            "Add full turns to get 330°, in Quadrant IV."
+            [
+              "The equivalent angle in one turn is ",
+              [
+                "ltr",
+                [
+                  "330°"
+                ]
+              ],
+              ", in quadrant IV."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -14363,10 +15090,69 @@
         },
         {
           "q": [
-            "A central angle of 1/2 radians subtends an arc in a circle of radius 8 cm. Find the arc length in centimetres.",
+            [
+              "A central angle of ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " radians in a circle of radius ",
+              [
+                "ltr",
+                [
+                  "8 cm"
+                ]
+              ],
+              " subtends an arc. Find the length of the arc in centimetres. Enter the number only."
+            ],
             [],
             "4",
-            "Use arc length s = rθ for radians. This gives 4."
+            [
+              "The arc length is ",
+              [
+                "ltr",
+                [
+                  "s = rθ = 8 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 4 cm"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
@@ -14575,7 +15361,32 @@
         },
         {
           "q": [
-            "Convert −19π/2 radians to degrees.",
+            [
+              "Find the degree measure of ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "−19π"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " radians."
+            ],
             [
               "1710°",
               "−1710°",
@@ -14583,7 +15394,15 @@
               "−3420°"
             ],
             1,
-            "Multiply radians by 180/π. The result is −1710°."
+            [
+              [
+                "ltr",
+                [
+                  "−19π/2 × 180°/π = −1710°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
@@ -14743,7 +15562,23 @@
         },
         {
           "q": [
-            "Convert 500° to radians.",
+            [
+              "In terms of ",
+              [
+                "ltr",
+                [
+                  "π"
+                ]
+              ],
+              ", find the radian measure of ",
+              [
+                "ltr",
+                [
+                  "500°"
+                ]
+              ],
+              "."
+            ],
             [
               "34π/9",
               "50π/9",
@@ -14751,7 +15586,15 @@
               "25π/9"
             ],
             3,
-            "Multiply degrees by π/180 and simplify."
+            [
+              [
+                "ltr",
+                [
+                  "500 × π/180 = 25π/9"
+                ]
+              ],
+              " radians."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
@@ -15977,7 +16820,16 @@
         },
         {
           "q": [
-            "Find the least nonnegative angle coterminal with 3265°.",
+            [
+              "Determine the smallest positive measure equivalent to ",
+              [
+                "ltr",
+                [
+                  "3265°"
+                ]
+              ],
+              " in standard position."
+            ],
             [
               "335°",
               "385°",
@@ -15985,7 +16837,16 @@
               "25°"
             ],
             3,
-            "Subtract 3240° from 3265°."
+            [
+              "Reduce by whole turns to get ",
+              [
+                "ltr",
+                [
+                  "25°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -15995,7 +16856,16 @@
         },
         {
           "q": [
-            "In which quadrant does the terminal side of the standard-position angle −1625° lie?",
+            [
+              "Determine the quadrant in which the terminal side of the standard-position angle ",
+              [
+                "ltr",
+                [
+                  "−1625°"
+                ]
+              ],
+              " lies."
+            ],
             [
               "IV",
               "I",
@@ -16003,7 +16873,16 @@
               "III"
             ],
             2,
-            "Add full turns to get 175°, in Quadrant II."
+            [
+              "The equivalent angle in one turn is ",
+              [
+                "ltr",
+                [
+                  "175°"
+                ]
+              ],
+              ", in quadrant II."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -16552,13 +17431,45 @@
         },
         {
           "q": [
-            "True or false: The standard-position angles 155° and 1235° have the same terminal side.",
+            [
+              "True or false: In standard position, the angles ",
+              [
+                "ltr",
+                [
+                  "155°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "1235°"
+                ]
+              ],
+              " are equivalent."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The difference is 1080°. It must be an integer multiple of 360°."
+            [
+              "The difference is ",
+              [
+                "ltr",
+                [
+                  "1080°"
+                ]
+              ],
+              ". It is a multiple of ",
+              [
+                "ltr",
+                [
+                  "360°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -16691,10 +17602,42 @@
         },
         {
           "q": [
-            "An arc of length 120 cm lies in a circle of radius 20 cm. Find the measure of its central angle in radians.",
+            [
+              "Find the radian measure of the central angle subtending an arc of length ",
+              [
+                "ltr",
+                [
+                  "120 cm"
+                ]
+              ],
+              " in a circle of radius ",
+              [
+                "ltr",
+                [
+                  "20 cm"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "6",
-            "Using s = rθ, divide the arc length by the radius: 120 ÷ 20 = 6 radians."
+            [
+              "By ",
+              [
+                "ltr",
+                [
+                  "s = rθ"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "θ = 120 ÷ 20 = 6"
+                ]
+              ],
+              " radians."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
@@ -16941,7 +17884,30 @@
         },
         {
           "q": [
-            "Which negative angle between −360° and 0° is coterminal with 125°?",
+            [
+              "Find the negative measure between ",
+              [
+                "ltr",
+                [
+                  "−360°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "0°"
+                ]
+              ],
+              " equivalent to ",
+              [
+                "ltr",
+                [
+                  "125°"
+                ]
+              ],
+              " in standard position."
+            ],
             [
               "−595°",
               "−235°",
@@ -16949,7 +17915,16 @@
               "−125°"
             ],
             1,
-            "Subtract one full turn: 125° − 360° = −235°."
+            [
+              "Subtract whole turns to get ",
+              [
+                "ltr",
+                [
+                  "−235°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 82,
           "unit": 4,
@@ -17854,13 +18829,54 @@
         },
         {
           "q": [
-            "True or false: The angle 300° equals 19π/12 radians.",
+            [
+              "True or false: The radian measure of ",
+              [
+                "ltr",
+                [
+                  "300°"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "19π"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "12"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " radians."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "Converting the given radians to degrees gives 285°."
+            [
+              "Converting the stated radian measure gives ",
+              [
+                "ltr",
+                [
+                  "19π/12 × 180°/π = 285°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 90,
           "unit": 4,
