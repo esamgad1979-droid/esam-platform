@@ -470,19 +470,69 @@
         },
         {
           "q": [
-            "True or false: If (9, 4) is on the graph of f, then (9, −4) lies on y = −f(x).",
+            [
+              "True or false: If ",
+              [
+                "ltr",
+                [
+                  "(⁠9⁠,⁠ ⁠4⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "(⁠9⁠,⁠ ⁠−⁠4⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠−⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "Reflection in the x-axis changes only the sign of the vertical coordinate."
+            [
+              "Reflection in the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis leaves the horizontal coordinate unchanged and reverses the sign of the vertical coordinate. The reflected point is ",
+              [
+                "ltr",
+                [
+                  "(⁠9⁠,⁠ ⁠−⁠4⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "true-false",
-          "template": "s2-general.4.2"
+          "template": "s2-general.4.2",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 28,
+          "bookPdfPage": 32,
+          "bookExercise": "x-axis reflection; Example 5"
         },
         {
           "q": [
@@ -834,21 +884,120 @@
         },
         {
           "q": [
-            "Which equation shifts y = f(x) right by 5 and down by 6?",
             [
-              "y = f(x − 5) + 6",
-              "y = f(x + 5) − 6",
-              "y = f(x + 5) + 6",
-              "y = f(x − 5) − 6"
+              "The curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              " is translated ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " units in the positive direction of the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis and ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " units in the negative direction of the ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              "-axis. What is the equation of the resulting curve?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠5⁠)⁠ ⁠+⁠ ⁠6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠5⁠)⁠ ⁠−⁠ ⁠6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠5⁠)⁠ ⁠+⁠ ⁠6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠5⁠)⁠ ⁠−⁠ ⁠6"
+                  ]
+                ]
+              ]
             ],
             3,
-            "For a right shift, replace x by x − 5. For a downward shift, subtract 6 outside the function."
+            [
+              "A translation ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " units right changes the input to ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠−⁠ ⁠5"
+                ]
+              ],
+              ". A translation ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " units down subtracts ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " from the function value."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.3"
+          "template": "s2-general.4.3",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation"
         },
         {
           "q": [
@@ -1450,37 +1599,186 @@
         },
         {
           "q": [
-            "True or false: If (5, 7) is on the graph of f, then (5, 7) lies on y = −f(x).",
+            [
+              "True or false: If ",
+              [
+                "ltr",
+                [
+                  "(⁠5⁠,⁠ ⁠7⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "(⁠5⁠,⁠ ⁠7⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠−⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "Reflection in the x-axis changes only the sign of the vertical coordinate."
+            [
+              "Reflection in the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis leaves the horizontal coordinate unchanged and reverses the sign of the vertical coordinate. The reflected point is ",
+              [
+                "ltr",
+                [
+                  "(⁠5⁠,⁠ ⁠−⁠7⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "true-false",
-          "template": "s2-general.4.6"
+          "template": "s2-general.4.6",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 28,
+          "bookPdfPage": 32,
+          "bookExercise": "x-axis reflection; Example 5"
         },
         {
           "q": [
-            "Which equation shifts y = f(x) right by 9 and down by 2?",
             [
-              "y = f(x + 9) − 2",
-              "y = f(x + 9) + 2",
-              "y = f(x − 9) + 2",
-              "y = f(x − 9) − 2"
+              "The curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              " is translated ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " units in the positive direction of the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis and ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " units in the negative direction of the ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              "-axis. What is the equation of the resulting curve?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠9⁠)⁠ ⁠−⁠ ⁠2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠9⁠)⁠ ⁠+⁠ ⁠2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠9⁠)⁠ ⁠+⁠ ⁠2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠9⁠)⁠ ⁠−⁠ ⁠2"
+                  ]
+                ]
+              ]
             ],
             3,
-            "For a right shift, replace x by x − 9. For a downward shift, subtract 2 outside the function."
+            [
+              "A translation ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " units right changes the input to ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠−⁠ ⁠9"
+                ]
+              ],
+              ". A translation ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " units down subtracts ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " from the function value."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.7"
+          "template": "s2-general.4.7",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation"
         },
         {
           "q": [
@@ -2141,19 +2439,69 @@
         },
         {
           "q": [
-            "True or false: If (6, 5) is on the graph of f, then (6, 5) lies on y = −f(x).",
+            [
+              "True or false: If ",
+              [
+                "ltr",
+                [
+                  "(⁠6⁠,⁠ ⁠5⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "(⁠6⁠,⁠ ⁠5⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠−⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "Reflection in the x-axis changes only the sign of the vertical coordinate."
+            [
+              "Reflection in the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis leaves the horizontal coordinate unchanged and reverses the sign of the vertical coordinate. The reflected point is ",
+              [
+                "ltr",
+                [
+                  "(⁠6⁠,⁠ ⁠−⁠5⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "true-false",
-          "template": "s2-general.4.10"
+          "template": "s2-general.4.10",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 28,
+          "bookPdfPage": 32,
+          "bookExercise": "x-axis reflection; Example 5"
         },
         {
           "q": [
@@ -2429,21 +2777,120 @@
         },
         {
           "q": [
-            "Which equation shifts y = f(x) right by 13 and down by 3?",
             [
-              "y = f(x − 13) − 3",
-              "y = f(x − 13) + 3",
-              "y = f(x + 13) − 3",
-              "y = f(x + 13) + 3"
+              "The curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              " is translated ",
+              [
+                "ltr",
+                [
+                  "1⁠3"
+                ]
+              ],
+              " units in the positive direction of the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis and ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " units in the negative direction of the ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              "-axis. What is the equation of the resulting curve?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠1⁠3⁠)⁠ ⁠−⁠ ⁠3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠1⁠3⁠)⁠ ⁠+⁠ ⁠3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠1⁠3⁠)⁠ ⁠−⁠ ⁠3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠1⁠3⁠)⁠ ⁠+⁠ ⁠3"
+                  ]
+                ]
+              ]
             ],
             0,
-            "For a right shift, replace x by x − 13. For a downward shift, subtract 3 outside the function."
+            [
+              "A translation ",
+              [
+                "ltr",
+                [
+                  "1⁠3"
+                ]
+              ],
+              " units right changes the input to ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠−⁠ ⁠1⁠3"
+                ]
+              ],
+              ". A translation ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " units down subtracts ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " from the function value."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.11"
+          "template": "s2-general.4.11",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation"
         },
         {
           "q": [
@@ -3024,21 +3471,120 @@
         },
         {
           "q": [
-            "Which equation shifts y = f(x) right by 6 and down by 11?",
             [
-              "y = f(x + 6) − 11",
-              "y = f(x − 6) + 11",
-              "y = f(x − 6) − 11",
-              "y = f(x + 6) + 11"
+              "The curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              " is translated ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " units in the positive direction of the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis and ",
+              [
+                "ltr",
+                [
+                  "1⁠1"
+                ]
+              ],
+              " units in the negative direction of the ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              "-axis. What is the equation of the resulting curve?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠6⁠)⁠ ⁠−⁠ ⁠1⁠1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠6⁠)⁠ ⁠+⁠ ⁠1⁠1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠6⁠)⁠ ⁠−⁠ ⁠1⁠1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠6⁠)⁠ ⁠+⁠ ⁠1⁠1"
+                  ]
+                ]
+              ]
             ],
             2,
-            "For a right shift, replace x by x − 6. For a downward shift, subtract 11 outside the function."
+            [
+              "A translation ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " units right changes the input to ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠−⁠ ⁠6"
+                ]
+              ],
+              ". A translation ",
+              [
+                "ltr",
+                [
+                  "1⁠1"
+                ]
+              ],
+              " units down subtracts ",
+              [
+                "ltr",
+                [
+                  "1⁠1"
+                ]
+              ],
+              " from the function value."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.15"
+          "template": "s2-general.4.15",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation"
         },
         {
           "q": [
@@ -3153,19 +3699,69 @@
         },
         {
           "q": [
-            "True or false: If (−4, 4) is on the graph of f, then (−4, 4) lies on y = −f(x).",
+            [
+              "True or false: If ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠4⁠,⁠ ⁠4⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠4⁠,⁠ ⁠4⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠−⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "Reflection in the x-axis changes only the sign of the vertical coordinate."
+            [
+              "Reflection in the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis leaves the horizontal coordinate unchanged and reverses the sign of the vertical coordinate. The reflected point is ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠4⁠,⁠ ⁠−⁠4⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "true-false",
-          "template": "s2-general.4.14"
+          "template": "s2-general.4.14",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 28,
+          "bookPdfPage": 32,
+          "bookExercise": "x-axis reflection; Example 5"
         },
         {
           "q": [
@@ -3545,19 +4141,69 @@
         },
         {
           "q": [
-            "True or false: If (−5, 10) is on the graph of f, then (−5, −10) lies on y = −f(x).",
+            [
+              "True or false: If ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠5⁠,⁠ ⁠1⁠0⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠5⁠,⁠ ⁠−⁠1⁠0⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠−⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "Reflection in the x-axis changes only the sign of the vertical coordinate."
+            [
+              "Reflection in the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis leaves the horizontal coordinate unchanged and reverses the sign of the vertical coordinate. The reflected point is ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠5⁠,⁠ ⁠−⁠1⁠0⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "true-false",
-          "template": "s2-general.4.18"
+          "template": "s2-general.4.18",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 28,
+          "bookPdfPage": 32,
+          "bookExercise": "x-axis reflection; Example 5"
         },
         {
           "q": [
@@ -4310,21 +4956,120 @@
         },
         {
           "q": [
-            "Which equation shifts y = f(x) right by 12 and down by 10?",
             [
-              "y = f(x + 12) + 10",
-              "y = f(x − 12) + 10",
-              "y = f(x + 12) − 10",
-              "y = f(x − 12) − 10"
+              "The curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              " is translated ",
+              [
+                "ltr",
+                [
+                  "1⁠2"
+                ]
+              ],
+              " units in the positive direction of the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis and ",
+              [
+                "ltr",
+                [
+                  "1⁠0"
+                ]
+              ],
+              " units in the negative direction of the ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              "-axis. What is the equation of the resulting curve?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠1⁠2⁠)⁠ ⁠+⁠ ⁠1⁠0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠1⁠2⁠)⁠ ⁠+⁠ ⁠1⁠0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠1⁠2⁠)⁠ ⁠−⁠ ⁠1⁠0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠1⁠2⁠)⁠ ⁠−⁠ ⁠1⁠0"
+                  ]
+                ]
+              ]
             ],
             3,
-            "For a right shift, replace x by x − 12. For a downward shift, subtract 10 outside the function."
+            [
+              "A translation ",
+              [
+                "ltr",
+                [
+                  "1⁠2"
+                ]
+              ],
+              " units right changes the input to ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠−⁠ ⁠1⁠2"
+                ]
+              ],
+              ". A translation ",
+              [
+                "ltr",
+                [
+                  "1⁠0"
+                ]
+              ],
+              " units down subtracts ",
+              [
+                "ltr",
+                [
+                  "1⁠0"
+                ]
+              ],
+              " from the function value."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.19"
+          "template": "s2-general.4.19",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation"
         },
         {
           "q": [
@@ -4889,21 +5634,120 @@
         },
         {
           "q": [
-            "Which equation shifts y = f(x) right by 8 and down by 2?",
             [
-              "y = f(x + 8) + 2",
-              "y = f(x − 8) + 2",
-              "y = f(x + 8) − 2",
-              "y = f(x − 8) − 2"
+              "The curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              " is translated ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " units in the positive direction of the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis and ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " units in the negative direction of the ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              "-axis. What is the equation of the resulting curve?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠8⁠)⁠ ⁠+⁠ ⁠2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠8⁠)⁠ ⁠+⁠ ⁠2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠8⁠)⁠ ⁠−⁠ ⁠2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠8⁠)⁠ ⁠−⁠ ⁠2"
+                  ]
+                ]
+              ]
             ],
             3,
-            "For a right shift, replace x by x − 8. For a downward shift, subtract 2 outside the function."
+            [
+              "A translation ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " units right changes the input to ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠−⁠ ⁠8"
+                ]
+              ],
+              ". A translation ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " units down subtracts ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " from the function value."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.23"
+          "template": "s2-general.4.23",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation"
         },
         {
           "q": [
@@ -5152,19 +5996,69 @@
         },
         {
           "q": [
-            "True or false: If (−10, 12) is on the graph of f, then (−10, 12) lies on y = −f(x).",
+            [
+              "True or false: If ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠1⁠0⁠,⁠ ⁠1⁠2⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠1⁠0⁠,⁠ ⁠1⁠2⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠−⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "Reflection in the x-axis changes only the sign of the vertical coordinate."
+            [
+              "Reflection in the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis leaves the horizontal coordinate unchanged and reverses the sign of the vertical coordinate. The reflected point is ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠1⁠0⁠,⁠ ⁠−⁠1⁠2⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "true-false",
-          "template": "s2-general.4.22"
+          "template": "s2-general.4.22",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 28,
+          "bookPdfPage": 32,
+          "bookExercise": "x-axis reflection; Example 5"
         }
       ]
     },
@@ -5282,19 +6176,69 @@
         },
         {
           "q": [
-            "True or false: If (−5, 13) is on the graph of f, then (−5, −13) lies on y = −f(x).",
+            [
+              "True or false: If ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠5⁠,⁠ ⁠1⁠3⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠5⁠,⁠ ⁠−⁠1⁠3⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠−⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "Reflection in the x-axis changes only the sign of the vertical coordinate."
+            [
+              "Reflection in the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis leaves the horizontal coordinate unchanged and reverses the sign of the vertical coordinate. The reflected point is ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠5⁠,⁠ ⁠−⁠1⁠3⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "true-false",
-          "template": "s2-general.4.26"
+          "template": "s2-general.4.26",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 28,
+          "bookPdfPage": 32,
+          "bookExercise": "x-axis reflection; Example 5"
         },
         {
           "q": [
@@ -5756,21 +6700,120 @@
         },
         {
           "q": [
-            "Which equation shifts y = f(x) right by 8 and down by 5?",
             [
-              "y = f(x + 8) + 5",
-              "y = f(x − 8) − 5",
-              "y = f(x − 8) + 5",
-              "y = f(x + 8) − 5"
+              "The curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              " is translated ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " units in the positive direction of the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis and ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " units in the negative direction of the ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              "-axis. What is the equation of the resulting curve?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠8⁠)⁠ ⁠+⁠ ⁠5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠8⁠)⁠ ⁠−⁠ ⁠5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠8⁠)⁠ ⁠+⁠ ⁠5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠8⁠)⁠ ⁠−⁠ ⁠5"
+                  ]
+                ]
+              ]
             ],
             1,
-            "For a right shift, replace x by x − 8. For a downward shift, subtract 5 outside the function."
+            [
+              "A translation ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " units right changes the input to ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠−⁠ ⁠8"
+                ]
+              ],
+              ". A translation ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " units down subtracts ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " from the function value."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.27"
+          "template": "s2-general.4.27",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation"
         },
         {
           "q": [
@@ -6124,19 +7167,69 @@
         },
         {
           "q": [
-            "True or false: If (−4, 13) is on the graph of f, then (−4, −13) lies on y = −f(x).",
+            [
+              "True or false: If ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠4⁠,⁠ ⁠1⁠3⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠4⁠,⁠ ⁠−⁠1⁠3⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠−⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "Reflection in the x-axis changes only the sign of the vertical coordinate."
+            [
+              "Reflection in the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis leaves the horizontal coordinate unchanged and reverses the sign of the vertical coordinate. The reflected point is ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠4⁠,⁠ ⁠−⁠1⁠3⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "true-false",
-          "template": "s2-general.4.30"
+          "template": "s2-general.4.30",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 28,
+          "bookPdfPage": 32,
+          "bookExercise": "x-axis reflection; Example 5"
         },
         {
           "q": [
@@ -6435,21 +7528,120 @@
         },
         {
           "q": [
-            "Which equation shifts y = f(x) right by 8 and down by 8?",
             [
-              "y = f(x − 8) − 8",
-              "y = f(x + 8) + 8",
-              "y = f(x − 8) + 8",
-              "y = f(x + 8) − 8"
+              "The curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              " is translated ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " units in the positive direction of the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis and ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " units in the negative direction of the ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              "-axis. What is the equation of the resulting curve?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠8⁠)⁠ ⁠−⁠ ⁠8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠8⁠)⁠ ⁠+⁠ ⁠8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠8⁠)⁠ ⁠+⁠ ⁠8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠8⁠)⁠ ⁠−⁠ ⁠8"
+                  ]
+                ]
+              ]
             ],
             0,
-            "For a right shift, replace x by x − 8. For a downward shift, subtract 8 outside the function."
+            [
+              "A translation ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " units right changes the input to ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠−⁠ ⁠8"
+                ]
+              ],
+              ". A translation ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " units down subtracts ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " from the function value."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.31"
+          "template": "s2-general.4.31",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation"
         },
         {
           "q": [
@@ -7168,21 +8360,120 @@
         },
         {
           "q": [
-            "Which equation shifts y = f(x) right by 9 and down by 11?",
             [
-              "y = f(x + 9) − 11",
-              "y = f(x − 9) − 11",
-              "y = f(x + 9) + 11",
-              "y = f(x − 9) + 11"
+              "The curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              " is translated ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " units in the positive direction of the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis and ",
+              [
+                "ltr",
+                [
+                  "1⁠1"
+                ]
+              ],
+              " units in the negative direction of the ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              "-axis. What is the equation of the resulting curve?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠9⁠)⁠ ⁠−⁠ ⁠1⁠1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠9⁠)⁠ ⁠−⁠ ⁠1⁠1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠9⁠)⁠ ⁠+⁠ ⁠1⁠1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠9⁠)⁠ ⁠+⁠ ⁠1⁠1"
+                  ]
+                ]
+              ]
             ],
             1,
-            "For a right shift, replace x by x − 9. For a downward shift, subtract 11 outside the function."
+            [
+              "A translation ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " units right changes the input to ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠−⁠ ⁠9"
+                ]
+              ],
+              ". A translation ",
+              [
+                "ltr",
+                [
+                  "1⁠1"
+                ]
+              ],
+              " units down subtracts ",
+              [
+                "ltr",
+                [
+                  "1⁠1"
+                ]
+              ],
+              " from the function value."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.35"
+          "template": "s2-general.4.35",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation"
         },
         {
           "q": [
@@ -7713,19 +9004,69 @@
         },
         {
           "q": [
-            "True or false: If (2, 7) is on the graph of f, then (2, −7) lies on y = −f(x).",
+            [
+              "True or false: If ",
+              [
+                "ltr",
+                [
+                  "(⁠2⁠,⁠ ⁠7⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "(⁠2⁠,⁠ ⁠−⁠7⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠−⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "Reflection in the x-axis changes only the sign of the vertical coordinate."
+            [
+              "Reflection in the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis leaves the horizontal coordinate unchanged and reverses the sign of the vertical coordinate. The reflected point is ",
+              [
+                "ltr",
+                [
+                  "(⁠2⁠,⁠ ⁠−⁠7⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "true-false",
-          "template": "s2-general.4.34"
+          "template": "s2-general.4.34",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 28,
+          "bookPdfPage": 32,
+          "bookExercise": "x-axis reflection; Example 5"
         },
         {
           "q": [
@@ -8417,19 +9758,69 @@
         },
         {
           "q": [
-            "True or false: If (5, 13) is on the graph of f, then (5, 13) lies on y = −f(x).",
+            [
+              "True or false: If ",
+              [
+                "ltr",
+                [
+                  "(⁠5⁠,⁠ ⁠1⁠3⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "(⁠5⁠,⁠ ⁠1⁠3⁠)"
+                ]
+              ],
+              " lies on ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠−⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "Reflection in the x-axis changes only the sign of the vertical coordinate."
+            [
+              "Reflection in the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis leaves the horizontal coordinate unchanged and reverses the sign of the vertical coordinate. The reflected point is ",
+              [
+                "ltr",
+                [
+                  "(⁠5⁠,⁠ ⁠−⁠1⁠3⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "true-false",
-          "template": "s2-general.4.38"
+          "template": "s2-general.4.38",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 28,
+          "bookPdfPage": 32,
+          "bookExercise": "x-axis reflection; Example 5"
         },
         {
           "q": [
@@ -8642,21 +10033,120 @@
         },
         {
           "q": [
-            "Which equation shifts y = f(x) right by 12 and down by 5?",
             [
-              "y = f(x + 12) − 5",
-              "y = f(x − 12) − 5",
-              "y = f(x − 12) + 5",
-              "y = f(x + 12) + 5"
+              "The curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              " is translated ",
+              [
+                "ltr",
+                [
+                  "1⁠2"
+                ]
+              ],
+              " units in the positive direction of the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis and ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " units in the negative direction of the ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              "-axis. What is the equation of the resulting curve?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠1⁠2⁠)⁠ ⁠−⁠ ⁠5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠1⁠2⁠)⁠ ⁠−⁠ ⁠5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠1⁠2⁠)⁠ ⁠+⁠ ⁠5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠1⁠2⁠)⁠ ⁠+⁠ ⁠5"
+                  ]
+                ]
+              ]
             ],
             1,
-            "For a right shift, replace x by x − 12. For a downward shift, subtract 5 outside the function."
+            [
+              "A translation ",
+              [
+                "ltr",
+                [
+                  "1⁠2"
+                ]
+              ],
+              " units right changes the input to ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠−⁠ ⁠1⁠2"
+                ]
+              ],
+              ". A translation ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " units down subtracts ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " from the function value."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.39"
+          "template": "s2-general.4.39",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation"
         }
       ]
     }

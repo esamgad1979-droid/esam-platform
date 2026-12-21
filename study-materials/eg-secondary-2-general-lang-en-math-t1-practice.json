@@ -35,21 +35,85 @@
         },
         {
           "q": [
-            "Find the vertex of y = (x + 5)² + 5.",
             [
-              "(−5, 5)",
-              "(5, −5)",
-              "(5, 5)",
-              "(−5, −5)"
+              "The vertex of the curve ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠+⁠ ⁠5⁠)⁠²⁠ ⁠+⁠ ⁠5"
+                ]
+              ],
+              " is:"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠5⁠,⁠ ⁠5⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠5⁠,⁠ ⁠−⁠5⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠5⁠,⁠ ⁠5⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠5⁠,⁠ ⁠−⁠5⁠)"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The squared term is zero at −5, giving vertical value 5."
+            [
+              "The squared term is zero at ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠5"
+                ]
+              ],
+              ". At that point, ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠5"
+                ]
+              ],
+              ", so the vertex is ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠5⁠,⁠ ⁠5⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.1"
+          "template": "s2-general.4.1",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 30,
+          "bookPdfPage": 34,
+          "bookExercise": "Exercise 1-4 Q4"
         },
         {
           "q": [
@@ -958,21 +1022,99 @@
         },
         {
           "q": [
-            "Point (−3, 4) is on y = f(x). What is its image on y = f(x + 3) − 12?",
             [
-              "(0, 16)",
-              "(−6, 16)",
-              "(0, −8)",
-              "(−6, −8)"
+              "The point ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠3⁠,⁠ ⁠4⁠)"
+                ]
+              ],
+              " lies on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ". Find the corresponding point on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠3⁠)⁠ ⁠−⁠ ⁠1⁠2"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠0⁠,⁠ ⁠1⁠6⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠6⁠,⁠ ⁠1⁠6⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠0⁠,⁠ ⁠−⁠8⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠6⁠,⁠ ⁠−⁠8⁠)"
+                  ]
+                ]
+              ]
             ],
             3,
-            "The horizontal shift is −3 and the vertical shift is −12. Add them to the coordinates."
+            [
+              "The horizontal change is ",
+              [
+                "ltr",
+                [
+                  "−⁠3"
+                ]
+              ],
+              " and the vertical change is ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠2"
+                ]
+              ],
+              ". Applying these changes gives ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠6⁠,⁠ ⁠−⁠8⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.0"
+          "template": "s2-general.4.0",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation; Example 4"
         }
       ]
     },
@@ -1190,21 +1332,85 @@
         },
         {
           "q": [
-            "Find the vertex of y = (x − 12)² + 2.",
             [
-              "(−12, 2)",
-              "(−12, −2)",
-              "(12, −2)",
-              "(12, 2)"
+              "The vertex of the curve ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠−⁠ ⁠1⁠2⁠)⁠²⁠ ⁠+⁠ ⁠2"
+                ]
+              ],
+              " is:"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠1⁠2⁠,⁠ ⁠2⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠1⁠2⁠,⁠ ⁠−⁠2⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠1⁠2⁠,⁠ ⁠−⁠2⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠1⁠2⁠,⁠ ⁠2⁠)"
+                  ]
+                ]
+              ]
             ],
             3,
-            "The squared term is zero at 12, giving vertical value 2."
+            [
+              "The squared term is zero at ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠1⁠2"
+                ]
+              ],
+              ". At that point, ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠2"
+                ]
+              ],
+              ", so the vertex is ",
+              [
+                "ltr",
+                [
+                  "(⁠1⁠2⁠,⁠ ⁠2⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.5"
+          "template": "s2-general.4.5",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 30,
+          "bookPdfPage": 34,
+          "bookExercise": "Exercise 1-4 Q4"
         },
         {
           "q": [
@@ -1523,21 +1729,99 @@
         },
         {
           "q": [
-            "Point (3, 3) is on y = f(x). What is its image on y = f(x + 7) + 4?",
             [
-              "(−4, 7)",
-              "(−4, −1)",
-              "(10, −1)",
-              "(10, 7)"
+              "The point ",
+              [
+                "ltr",
+                [
+                  "(⁠3⁠,⁠ ⁠3⁠)"
+                ]
+              ],
+              " lies on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ". Find the corresponding point on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠7⁠)⁠ ⁠+⁠ ⁠4"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠4⁠,⁠ ⁠7⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠4⁠,⁠ ⁠−⁠1⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠1⁠0⁠,⁠ ⁠−⁠1⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠1⁠0⁠,⁠ ⁠7⁠)"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The horizontal shift is −7 and the vertical shift is 4. Add them to the coordinates."
+            [
+              "The horizontal change is ",
+              [
+                "ltr",
+                [
+                  "−⁠7"
+                ]
+              ],
+              " and the vertical change is ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". Applying these changes gives ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠4⁠,⁠ ⁠7⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.4"
+          "template": "s2-general.4.4",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation; Example 4"
         },
         {
           "q": [
@@ -2274,39 +2558,181 @@
         },
         {
           "q": [
-            "Find the vertex of y = (x − 12)² − 7.",
             [
-              "(12, −7)",
-              "(−12, 7)",
-              "(−12, −7)",
-              "(12, 7)"
+              "The vertex of the curve ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠−⁠ ⁠1⁠2⁠)⁠²⁠ ⁠−⁠ ⁠7"
+                ]
+              ],
+              " is:"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠1⁠2⁠,⁠ ⁠−⁠7⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠1⁠2⁠,⁠ ⁠7⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠1⁠2⁠,⁠ ⁠−⁠7⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠1⁠2⁠,⁠ ⁠7⁠)"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The squared term is zero at 12, giving vertical value −7."
+            [
+              "The squared term is zero at ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠1⁠2"
+                ]
+              ],
+              ". At that point, ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠−⁠7"
+                ]
+              ],
+              ", so the vertex is ",
+              [
+                "ltr",
+                [
+                  "(⁠1⁠2⁠,⁠ ⁠−⁠7⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.9"
+          "template": "s2-general.4.9",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 30,
+          "bookPdfPage": 34,
+          "bookExercise": "Exercise 1-4 Q4"
         },
         {
           "q": [
-            "Point (−1, 6) is on y = f(x). What is its image on y = f(x − 8) − 11?",
             [
-              "(7, 17)",
-              "(7, −5)",
-              "(−9, 17)",
-              "(−9, −5)"
+              "The point ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠1⁠,⁠ ⁠6⁠)"
+                ]
+              ],
+              " lies on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ". Find the corresponding point on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠8⁠)⁠ ⁠−⁠ ⁠1⁠1"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠7⁠,⁠ ⁠1⁠7⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠7⁠,⁠ ⁠−⁠5⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠9⁠,⁠ ⁠1⁠7⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠9⁠,⁠ ⁠−⁠5⁠)"
+                  ]
+                ]
+              ]
             ],
             1,
-            "The horizontal shift is 8 and the vertical shift is −11. Add them to the coordinates."
+            [
+              "The horizontal change is ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " and the vertical change is ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠1"
+                ]
+              ],
+              ". Applying these changes gives ",
+              [
+                "ltr",
+                [
+                  "(⁠7⁠,⁠ ⁠−⁠5⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.8"
+          "template": "s2-general.4.8",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation; Example 4"
         },
         {
           "q": [
@@ -3068,21 +3494,85 @@
         },
         {
           "q": [
-            "Find the vertex of y = (x + 4)² − 4.",
             [
-              "(−4, 4)",
-              "(4, −4)",
-              "(4, 4)",
-              "(−4, −4)"
+              "The vertex of the curve ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠+⁠ ⁠4⁠)⁠²⁠ ⁠−⁠ ⁠4"
+                ]
+              ],
+              " is:"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠4⁠,⁠ ⁠4⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠4⁠,⁠ ⁠−⁠4⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠4⁠,⁠ ⁠4⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠4⁠,⁠ ⁠−⁠4⁠)"
+                  ]
+                ]
+              ]
             ],
             3,
-            "The squared term is zero at −4, giving vertical value −4."
+            [
+              "The squared term is zero at ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠4"
+                ]
+              ],
+              ". At that point, ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠−⁠4"
+                ]
+              ],
+              ", so the vertex is ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠4⁠,⁠ ⁠−⁠4⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.13"
+          "template": "s2-general.4.13",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 30,
+          "bookPdfPage": 34,
+          "bookExercise": "Exercise 1-4 Q4"
         },
         {
           "q": [
@@ -3122,21 +3612,99 @@
         },
         {
           "q": [
-            "Point (13, 2) is on y = f(x). What is its image on y = f(x − 7) + 8?",
             [
-              "(20, 10)",
-              "(6, 10)",
-              "(6, −6)",
-              "(20, −6)"
+              "The point ",
+              [
+                "ltr",
+                [
+                  "(⁠1⁠3⁠,⁠ ⁠2⁠)"
+                ]
+              ],
+              " lies on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ". Find the corresponding point on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠7⁠)⁠ ⁠+⁠ ⁠8"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠2⁠0⁠,⁠ ⁠1⁠0⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠6⁠,⁠ ⁠1⁠0⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠6⁠,⁠ ⁠−⁠6⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠2⁠0⁠,⁠ ⁠−⁠6⁠)"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The horizontal shift is 7 and the vertical shift is 8. Add them to the coordinates."
+            [
+              "The horizontal change is ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " and the vertical change is ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              ". Applying these changes gives ",
+              [
+                "ltr",
+                [
+                  "(⁠2⁠0⁠,⁠ ⁠1⁠0⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.12"
+          "template": "s2-general.4.12",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation; Example 4"
         },
         {
           "q": [
@@ -3962,21 +4530,85 @@
         },
         {
           "q": [
-            "Find the vertex of y = (x − 4)² − 8.",
             [
-              "(−4, −8)",
-              "(−4, 8)",
-              "(4, 8)",
-              "(4, −8)"
+              "The vertex of the curve ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠−⁠ ⁠4⁠)⁠²⁠ ⁠−⁠ ⁠8"
+                ]
+              ],
+              " is:"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠4⁠,⁠ ⁠−⁠8⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠4⁠,⁠ ⁠8⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠4⁠,⁠ ⁠8⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠4⁠,⁠ ⁠−⁠8⁠)"
+                  ]
+                ]
+              ]
             ],
             3,
-            "The squared term is zero at 4, giving vertical value −8."
+            [
+              "The squared term is zero at ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠4"
+                ]
+              ],
+              ". At that point, ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠−⁠8"
+                ]
+              ],
+              ", so the vertex is ",
+              [
+                "ltr",
+                [
+                  "(⁠4⁠,⁠ ⁠−⁠8⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.17"
+          "template": "s2-general.4.17",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 30,
+          "bookPdfPage": 34,
+          "bookExercise": "Exercise 1-4 Q4"
         },
         {
           "q": [
@@ -4460,21 +5092,99 @@
         },
         {
           "q": [
-            "Point (1, 12) is on y = f(x). What is its image on y = f(x + 7) + 9?",
             [
-              "(8, 3)",
-              "(8, 21)",
-              "(−6, 21)",
-              "(−6, 3)"
+              "The point ",
+              [
+                "ltr",
+                [
+                  "(⁠1⁠,⁠ ⁠1⁠2⁠)"
+                ]
+              ],
+              " lies on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ". Find the corresponding point on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠7⁠)⁠ ⁠+⁠ ⁠9"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠8⁠,⁠ ⁠3⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠8⁠,⁠ ⁠2⁠1⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠6⁠,⁠ ⁠2⁠1⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠6⁠,⁠ ⁠3⁠)"
+                  ]
+                ]
+              ]
             ],
             2,
-            "The horizontal shift is −7 and the vertical shift is 9. Add them to the coordinates."
+            [
+              "The horizontal change is ",
+              [
+                "ltr",
+                [
+                  "−⁠7"
+                ]
+              ],
+              " and the vertical change is ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              ". Applying these changes gives ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠6⁠,⁠ ⁠2⁠1⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.16"
+          "template": "s2-general.4.16",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation; Example 4"
         }
       ]
     },
@@ -5026,21 +5736,85 @@
         },
         {
           "q": [
-            "Find the vertex of y = (x − 6)² − 7.",
             [
-              "(−6, −7)",
-              "(6, −7)",
-              "(−6, 7)",
-              "(6, 7)"
+              "The vertex of the curve ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠−⁠ ⁠6⁠)⁠²⁠ ⁠−⁠ ⁠7"
+                ]
+              ],
+              " is:"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠6⁠,⁠ ⁠−⁠7⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠6⁠,⁠ ⁠−⁠7⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠6⁠,⁠ ⁠7⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠6⁠,⁠ ⁠7⁠)"
+                  ]
+                ]
+              ]
             ],
             1,
-            "The squared term is zero at 6, giving vertical value −7."
+            [
+              "The squared term is zero at ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠6"
+                ]
+              ],
+              ". At that point, ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠−⁠7"
+                ]
+              ],
+              ", so the vertex is ",
+              [
+                "ltr",
+                [
+                  "(⁠6⁠,⁠ ⁠−⁠7⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.21"
+          "template": "s2-general.4.21",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 30,
+          "bookPdfPage": 34,
+          "bookExercise": "Exercise 1-4 Q4"
         },
         {
           "q": [
@@ -5402,21 +6176,99 @@
         },
         {
           "q": [
-            "Point (1, 4) is on y = f(x). What is its image on y = f(x − 6) − 8?",
             [
-              "(7, −4)",
-              "(−5, 12)",
-              "(7, 12)",
-              "(−5, −4)"
+              "The point ",
+              [
+                "ltr",
+                [
+                  "(⁠1⁠,⁠ ⁠4⁠)"
+                ]
+              ],
+              " lies on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ". Find the corresponding point on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠6⁠)⁠ ⁠−⁠ ⁠8"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠7⁠,⁠ ⁠−⁠4⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠5⁠,⁠ ⁠1⁠2⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠7⁠,⁠ ⁠1⁠2⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠5⁠,⁠ ⁠−⁠4⁠)"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The horizontal shift is 6 and the vertical shift is −8. Add them to the coordinates."
+            [
+              "The horizontal change is ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " and the vertical change is ",
+              [
+                "ltr",
+                [
+                  "−⁠8"
+                ]
+              ],
+              ". Applying these changes gives ",
+              [
+                "ltr",
+                [
+                  "(⁠7⁠,⁠ ⁠−⁠4⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.20"
+          "template": "s2-general.4.20",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation; Example 4"
         },
         {
           "q": [
@@ -5694,21 +6546,85 @@
         },
         {
           "q": [
-            "Find the vertex of y = (x − 11)² − 8.",
             [
-              "(−11, −8)",
-              "(11, 8)",
-              "(−11, 8)",
-              "(11, −8)"
+              "The vertex of the curve ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠−⁠ ⁠1⁠1⁠)⁠²⁠ ⁠−⁠ ⁠8"
+                ]
+              ],
+              " is:"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠1⁠1⁠,⁠ ⁠−⁠8⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠1⁠1⁠,⁠ ⁠8⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠1⁠1⁠,⁠ ⁠8⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠1⁠1⁠,⁠ ⁠−⁠8⁠)"
+                  ]
+                ]
+              ]
             ],
             3,
-            "The squared term is zero at 11, giving vertical value −8."
+            [
+              "The squared term is zero at ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠1⁠1"
+                ]
+              ],
+              ". At that point, ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠−⁠8"
+                ]
+              ],
+              ", so the vertex is ",
+              [
+                "ltr",
+                [
+                  "(⁠1⁠1⁠,⁠ ⁠−⁠8⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.25"
+          "template": "s2-general.4.25",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 30,
+          "bookPdfPage": 34,
+          "bookExercise": "Exercise 1-4 Q4"
         },
         {
           "q": [
@@ -6174,21 +7090,99 @@
         },
         {
           "q": [
-            "Point (14, 2) is on y = f(x). What is its image on y = f(x + 5) + 8?",
             [
-              "(9, 10)",
-              "(9, −6)",
-              "(19, −6)",
-              "(19, 10)"
+              "The point ",
+              [
+                "ltr",
+                [
+                  "(⁠1⁠4⁠,⁠ ⁠2⁠)"
+                ]
+              ],
+              " lies on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ". Find the corresponding point on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠5⁠)⁠ ⁠+⁠ ⁠8"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠9⁠,⁠ ⁠1⁠0⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠9⁠,⁠ ⁠−⁠6⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠1⁠9⁠,⁠ ⁠−⁠6⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠1⁠9⁠,⁠ ⁠1⁠0⁠)"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The horizontal shift is −5 and the vertical shift is 8. Add them to the coordinates."
+            [
+              "The horizontal change is ",
+              [
+                "ltr",
+                [
+                  "−⁠5"
+                ]
+              ],
+              " and the vertical change is ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              ". Applying these changes gives ",
+              [
+                "ltr",
+                [
+                  "(⁠9⁠,⁠ ⁠1⁠0⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.24"
+          "template": "s2-general.4.24",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation; Example 4"
         },
         {
           "q": [
@@ -6600,21 +7594,99 @@
         },
         {
           "q": [
-            "Point (3, 5) is on y = f(x). What is its image on y = f(x − 3) − 4?",
             [
-              "(6, 9)",
-              "(0, 1)",
-              "(0, 9)",
-              "(6, 1)"
+              "The point ",
+              [
+                "ltr",
+                [
+                  "(⁠3⁠,⁠ ⁠5⁠)"
+                ]
+              ],
+              " lies on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ". Find the corresponding point on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠3⁠)⁠ ⁠−⁠ ⁠4"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠6⁠,⁠ ⁠9⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠0⁠,⁠ ⁠1⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠0⁠,⁠ ⁠9⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠6⁠,⁠ ⁠1⁠)"
+                  ]
+                ]
+              ]
             ],
             3,
-            "The horizontal shift is 3 and the vertical shift is −4. Add them to the coordinates."
+            [
+              "The horizontal change is ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and the vertical change is ",
+              [
+                "ltr",
+                [
+                  "−⁠4"
+                ]
+              ],
+              ". Applying these changes gives ",
+              [
+                "ltr",
+                [
+                  "(⁠6⁠,⁠ ⁠1⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.28"
+          "template": "s2-general.4.28",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation; Example 4"
         },
         {
           "q": [
@@ -6742,21 +7814,85 @@
         },
         {
           "q": [
-            "Find the vertex of y = (x − 10)² + 9.",
             [
-              "(−10, 9)",
-              "(10, 9)",
-              "(−10, −9)",
-              "(10, −9)"
+              "The vertex of the curve ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠−⁠ ⁠1⁠0⁠)⁠²⁠ ⁠+⁠ ⁠9"
+                ]
+              ],
+              " is:"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠1⁠0⁠,⁠ ⁠9⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠1⁠0⁠,⁠ ⁠9⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠1⁠0⁠,⁠ ⁠−⁠9⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠1⁠0⁠,⁠ ⁠−⁠9⁠)"
+                  ]
+                ]
+              ]
             ],
             1,
-            "The squared term is zero at 10, giving vertical value 9."
+            [
+              "The squared term is zero at ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠1⁠0"
+                ]
+              ],
+              ". At that point, ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠9"
+                ]
+              ],
+              ", so the vertex is ",
+              [
+                "ltr",
+                [
+                  "(⁠1⁠0⁠,⁠ ⁠9⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.29"
+          "template": "s2-general.4.29",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 30,
+          "bookPdfPage": 34,
+          "bookExercise": "Exercise 1-4 Q4"
         },
         {
           "q": [
@@ -7933,21 +9069,99 @@
         },
         {
           "q": [
-            "Point (14, 13) is on y = f(x). What is its image on y = f(x + 10) − 11?",
             [
-              "(24, 2)",
-              "(24, 24)",
-              "(4, 2)",
-              "(4, 24)"
+              "The point ",
+              [
+                "ltr",
+                [
+                  "(⁠1⁠4⁠,⁠ ⁠1⁠3⁠)"
+                ]
+              ],
+              " lies on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ". Find the corresponding point on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠+⁠ ⁠1⁠0⁠)⁠ ⁠−⁠ ⁠1⁠1"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠2⁠4⁠,⁠ ⁠2⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠2⁠4⁠,⁠ ⁠2⁠4⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠4⁠,⁠ ⁠2⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠4⁠,⁠ ⁠2⁠4⁠)"
+                  ]
+                ]
+              ]
             ],
             2,
-            "The horizontal shift is −10 and the vertical shift is −11. Add them to the coordinates."
+            [
+              "The horizontal change is ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠0"
+                ]
+              ],
+              " and the vertical change is ",
+              [
+                "ltr",
+                [
+                  "−⁠1⁠1"
+                ]
+              ],
+              ". Applying these changes gives ",
+              [
+                "ltr",
+                [
+                  "(⁠4⁠,⁠ ⁠2⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.32"
+          "template": "s2-general.4.32",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation; Example 4"
         },
         {
           "q": [
@@ -8132,21 +9346,85 @@
         },
         {
           "q": [
-            "Find the vertex of y = (x + 5)² − 10.",
             [
-              "(−5, 10)",
-              "(5, −10)",
-              "(5, 10)",
-              "(−5, −10)"
+              "The vertex of the curve ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠+⁠ ⁠5⁠)⁠²⁠ ⁠−⁠ ⁠1⁠0"
+                ]
+              ],
+              " is:"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠5⁠,⁠ ⁠1⁠0⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠5⁠,⁠ ⁠−⁠1⁠0⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠5⁠,⁠ ⁠1⁠0⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠5⁠,⁠ ⁠−⁠1⁠0⁠)"
+                  ]
+                ]
+              ]
             ],
             3,
-            "The squared term is zero at −5, giving vertical value −10."
+            [
+              "The squared term is zero at ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠−⁠5"
+                ]
+              ],
+              ". At that point, ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠−⁠1⁠0"
+                ]
+              ],
+              ", so the vertex is ",
+              [
+                "ltr",
+                [
+                  "(⁠−⁠5⁠,⁠ ⁠−⁠1⁠0⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.33"
+          "template": "s2-general.4.33",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 30,
+          "bookPdfPage": 34,
+          "bookExercise": "Exercise 1-4 Q4"
         }
       ]
     },
@@ -8331,21 +9609,85 @@
         },
         {
           "q": [
-            "Find the vertex of y = (x − 8)² + 11.",
             [
-              "(8, 11)",
-              "(−8, −11)",
-              "(−8, 11)",
-              "(8, −11)"
+              "The vertex of the curve ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠(⁠x⁠ ⁠−⁠ ⁠8⁠)⁠²⁠ ⁠+⁠ ⁠1⁠1"
+                ]
+              ],
+              " is:"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠8⁠,⁠ ⁠1⁠1⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠8⁠,⁠ ⁠−⁠1⁠1⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠−⁠8⁠,⁠ ⁠1⁠1⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠8⁠,⁠ ⁠−⁠1⁠1⁠)"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The squared term is zero at 8, giving vertical value 11."
+            [
+              "The squared term is zero at ",
+              [
+                "ltr",
+                [
+                  "x⁠ ⁠=⁠ ⁠8"
+                ]
+              ],
+              ". At that point, ",
+              [
+                "ltr",
+                [
+                  "f⁠(⁠x⁠)⁠ ⁠=⁠ ⁠1⁠1"
+                ]
+              ],
+              ", so the vertex is ",
+              [
+                "ltr",
+                [
+                  "(⁠8⁠,⁠ ⁠1⁠1⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.37"
+          "template": "s2-general.4.37",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 30,
+          "bookPdfPage": 34,
+          "bookExercise": "Exercise 1-4 Q4"
         },
         {
           "q": [
@@ -8784,21 +10126,99 @@
         },
         {
           "q": [
-            "Point (5, 7) is on y = f(x). What is its image on y = f(x − 5) + 3?",
             [
-              "(0, 10)",
-              "(0, 4)",
-              "(10, 4)",
-              "(10, 10)"
+              "The point ",
+              [
+                "ltr",
+                [
+                  "(⁠5⁠,⁠ ⁠7⁠)"
+                ]
+              ],
+              " lies on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠)"
+                ]
+              ],
+              ". Find the corresponding point on the curve ",
+              [
+                "ltr",
+                [
+                  "y⁠ ⁠=⁠ ⁠f⁠(⁠x⁠ ⁠−⁠ ⁠5⁠)⁠ ⁠+⁠ ⁠3"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠0⁠,⁠ ⁠1⁠0⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠0⁠,⁠ ⁠4⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠1⁠0⁠,⁠ ⁠4⁠)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(⁠1⁠0⁠,⁠ ⁠1⁠0⁠)"
+                  ]
+                ]
+              ]
             ],
             3,
-            "The horizontal shift is 5 and the vertical shift is 3. Add them to the coordinates."
+            [
+              "The horizontal change is ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " and the vertical change is ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". Applying these changes gives ",
+              [
+                "ltr",
+                [
+                  "(⁠1⁠0⁠,⁠ ⁠1⁠0⁠)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 21,
           "unit": 1,
           "lesson": "Graphs and transformations",
           "questionType": "mcq",
-          "template": "s2-general.4.36"
+          "template": "s2-general.4.36",
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 26,
+          "bookPdfPage": 30,
+          "bookExercise": "Combination of horizontal and vertical translation; Example 4"
         },
         {
           "q": [
