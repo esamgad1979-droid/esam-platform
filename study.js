@@ -664,8 +664,37 @@ function egyptPlain(text){
  // Plain fallback must always render as text without re-entering that formatter.
  return text.includes('<sup>')?[text]:pilotRich(text,false);
 }
-function egyptInline(text){
+// Recognize complete operands around a fraction slash, without absorbing prose,
+// surrounding sums, or multiplication. This applies only in Baccalaureate banks.
+const baccSlash=/[/⁄∕]/u;
+const baccAtom=String.raw`(?:sin|cos|tan|cot|sec|csc)[²³]?[ \t\u00a0]*[θπαβa-z]|[√∛∜]?(?:[0-9٠-٩۰-۹]+(?:[.٫][0-9٠-٩۰-۹]+)?)(?:°|[a-zα-ω](?![a-zα-ω]))?[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻]*|[√∛∜]?[a-zα-ω](?![a-zα-ω])[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻]*|[A-Z]{1,3}`;
+const baccLeft=new RegExp(`(?<![A-Za-z0-9α-ω])(?:${baccAtom})$`,'u');
+const baccRight=new RegExp(`^(?:${baccAtom})(?![A-Za-z0-9α-ω])`,'u');
+const baccCoefficient=/(?<![A-Za-z0-9α-ω])[0-9]+(?:\.[0-9]+)?$/u;
+function baccFractionRanges(text){
  const terms=[];
+ for(let i=0;i<text.length;i++){
+  if(!baccSlash.test(text[i]))continue;
+  let l=i,r=i+1;while(l>0&&/\s/u.test(text[l-1]))l--;while(r<text.length&&/\s/u.test(text[r]))r++;
+  const signed=/[+−-]/u.test(text[r]??'');let after=signed?r+1:r;
+  let a=-1,b=-1;
+  if(/[)\]]/u.test(text[l-1]??'')){
+   a=schoolParen(text,l-1,-1);
+   if(a>=0)a-=text.slice(0,a).match(baccCoefficient)?.[0].length??0;
+  }else{const m=baccLeft.exec(text.slice(0,l));if(m)a=m.index;}
+  if(/[([]/u.test(text[after]??'')){
+   const close=schoolParen(text,after);if(close>=0)b=close+1;
+  }else{const m=baccRight.exec(text.slice(after));if(m)b=after+m[0].length;}
+  if(a>=0&&b>=0)terms.push([a,b,text.slice(a,l),text.slice(r,b)]);
+ }
+ return terms;
+}
+function baccStack(top,bot){
+ return el('span',{class:'sfrac sq-bacc-frac',dir:'ltr',role:'math','aria-label':`${top} over ${bot}`},
+  el('span',{class:'stop'},egyptInline(top,true)),el('span',{class:'sbot'},egyptInline(bot,true)));
+}
+function egyptInline(text,bacc=false){
+ const terms=bacc?baccFractionRanges(text).map(([a,b,top,bot])=>[a,b,()=>baccStack(top,bot)]):[];
  for(let i=0;i<text.length;i++){
   if(/[√∛∜]/u.test(text[i])){
    const start=i+1;let end=start,inside='';
@@ -674,8 +703,8 @@ function egyptInline(text){
    if(!inside)continue;
    const coefficient=text.slice(0,i).match(/(?:[+−-]?[0-9]+(?:\.[0-9]+)?|[+−-])$/u)?.[0]??'';
    terms.push([i-coefficient.length,end,()=>{
-    const root=schoolRoot(text[start-1],egyptInline(inside));
-    return coefficient?el('span',{class:'school-root-term'},egyptInline(coefficient),root):root;
+    const root=schoolRoot(text[start-1],egyptInline(inside,bacc));
+    return coefficient?el('span',{class:'school-root-term'},egyptInline(coefficient,bacc),root):root;
    }]);
    continue;
   }
@@ -683,7 +712,11 @@ function egyptInline(text){
   const power=schoolPowerAt(text,i);if(!power||i===0)continue;
   const stop=i,baseAt=/[)\]]/u.test(text[stop-1])?schoolParen(text,stop-1,-1):stop-(text.slice(0,stop).match(/[0-9٠-٩۰-۹]+(?:[.٫][0-9٠-٩۰-۹]+)?$|[a-zA-Zα-ω]$/u)?.[0].length??0);
   if(baseAt<0||baseAt===stop)continue;
-  terms.push([baseAt,power[1],()=>el('span',{class:'school-power',dir:'ltr'},egyptInline(text.slice(baseAt,stop)),el('sup',null,egyptInline(power[0])))]);
+  terms.push([baseAt,power[1],()=>el('span',{class:'school-power',dir:'ltr'},egyptInline(text.slice(baseAt,stop),bacc),el('sup',null,egyptInline(power[0],bacc)))]);
+ }
+ if(bacc){
+  const fractions=baccFractionRanges(text);
+  for(let j=terms.length-1;j>=fractions.length;j--){const [a,b]=terms[j];if(fractions.some(([l,r])=>a<l&&l<b&&b<r))terms.splice(j,1);}
  }
  // Render outer groups first, so nested powers and radicals stay attached to their bases.
  terms.sort((a,b)=>a[0]-b[0]||b[1]-a[1]);
@@ -695,7 +728,7 @@ function egyptInline(text){
  }
  if(begin<text.length)result.push(...egyptPlain(text.slice(begin)));return result;
 }
-function egyptMixedInline(text){
+function egyptMixedInline(text,bacc=false){
  // Arabic instructions, with Western notation grouped in its intended LTR order.
  // Only isolate formula runs; keep ordinary words and punctuation on their original side.
  const pattern=/(?<![A-Za-z])(?:[0-9]|[A-Za-z](?![A-Za-z])|[√∛∜]|\|(?=[0-9A-Za-z+−-])|[+−-](?=[0-9A-Za-z√∛∜(])|\((?=[+−-]?[0-9A-Za-z√∛∜(]))(?:(?:<sup>[0-9A-Za-z+−/ \t-]+<\/sup>)|[0-9⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿˣ(),.°%×÷+−*/=<>≤≥≠≈√∛∜|^→–-]|[A-Za-z](?![A-Za-z])|[ \t]+(?=[+−*/=<>≤≥≠≈×÷√∛∜A-Za-z0-9(]))*/gu;
@@ -703,18 +736,38 @@ function egyptMixedInline(text){
  for(const match of text.matchAll(pattern)){
   const expr=match[0].trimEnd().replace(/[,.]+$/u,'');if(!expr)continue;
   if(match.index>at)result.push(...egyptPlain(text.slice(at,match.index)));
-  result.push(el('bdi',{class:'sq-eg-expression',dir:'ltr'},egyptInline(expr)));at=match.index+expr.length;
+  result.push(el('bdi',{class:'sq-eg-expression',dir:'ltr'},egyptInline(expr,bacc)));at=match.index+expr.length;
  }
  if(at<text.length)result.push(...egyptPlain(text.slice(at)));return result;
 }
-function egyptMath(value,outerLtr=false,groupStemMath=false){
+function egyptMath(value,outerLtr=false,groupStemMath=false,bacc=false){
  function draw(v,ltr){
-  if(!Array.isArray(v))return (ltr?egyptInline:egyptMixedInline)(String(v??''));
+  if(!Array.isArray(v))return (ltr?egyptInline:egyptMixedInline)(String(v??''),bacc);
+  if(bacc){
+   v=v.reduce((a,x)=>{if(typeof x==='string'&&typeof a.at(-1)==='string')a[a.length-1]+=x;else a.push(x);return a;},[]);
+   const grouped=[];
+   for(let i=0;i<v.length;i++){
+    const term=v[i],sub=v[i+1],next=v[i+2];
+    const label=typeof term==='string'&&term.match(/(?<![A-Za-z])log$/u);
+    if(label&&Array.isArray(sub)&&sub[0]==='sub'&&typeof next==='string'&&next.startsWith('\u2060(')){
+     const close=schoolParen(next,1);
+     if(close>=0){
+      if(label.index)grouped.push(term.slice(0,label.index));
+      grouped.push(['bacc-log',['log',sub,next.slice(0,close+1)]]);
+      if(close+1<next.length){v[i+2]=next.slice(close+1);i+=1;}else i+=2;
+      continue;
+     }
+    }
+    grouped.push(term);
+   }
+   v=grouped;
+  }
   return v.flatMap(token=>{
    if(typeof token==='string')return draw(token,ltr);
    const [tag,children]=token;
    if(tag==='ltr')return [el('bdi',{class:'sltr',dir:'ltr',style:groupStemMath?'display:inline-block;max-width:100%;overflow-wrap:break-word':null},draw(children,true))];
    if(tag==='rad'&&typeof children[0]==='string'&&children[1]?.[0]==='radicand')return [schoolRoot(children[0],draw(children[1][1],true))];
+   if(tag==='bacc-log'){const [name,base,arg]=children;return [el('span',{class:'sq-bacc-log',dir:'ltr',style:'display:inline-block;white-space:nowrap'},name,el('sub',{class:'ssub'},draw(base[1],true)),draw(arg,true))];}
    if(tag==='sup'||tag==='sub')return [el(tag,{class:'s'+tag},draw(children,true))];
    if(['frac','top','bot'].includes(tag))return [el('span',{class:'s'+tag},draw(children,true))];
    return rich([token]);
@@ -1067,7 +1120,7 @@ async function quiz(){const k=Q.get('bank')||'';
  if(qRetiredCompactKeys.has(k)){
   location.replace(hub({track:'quiz',bank:Q.get('practice')==='1'?qCompactPractice:qCompactScored,from:k}));return;
  }
- const egChapter=egChapterBank(k),egChapterEn=egChapter?.[1]==='en',tr=(ar,en)=>egChapterEn?en:ar,chapterBoard=egChapter?await grade8ReviewLoad():null,sa9Chapter=grade9ChapterBank(k),sr=secondaryReviewBank(k)?await secondaryReviewLoad():null,r8=sr||(grade8ReviewBank(k)||sa9Chapter?await grade8ReviewLoad():null);if(r8)await r8.ready();if(chapterBoard)await chapterBoard.boardReady();egChapterEnglish(egChapterEn);const d=r8&&!sa9Chapter?await r8.bank(k):await getQuiz(k),egyptArabic=egChapter?.[1]==='ar'||Boolean(egPrimaryApplicationsBank(k))||Boolean(egGovBank(k))||/^eg(?:p[1-6]t1-(?:practice|scored)|p[56]t1-review-book-(?:practice|scored)|p6t1-notes-review-(?:practice|scored)|m[1-3]t1-(?:practice|scored)|m2t1-review-activities-(?:practice|scored)|[1-3])$/.test(k),egyptEnglish=egChapterEn||Boolean(egLangBank(k)),mawQuiz=/^(?:m[1-3](?:-full|new-(?:practice|scored)|p[1-4])|maw1|m3-prep10-(?:practice|scored|verbal(?:-b)?|tasribat-2026))$/.test(k),tahQuiz=/^tahseeli-(?:math|mixed|(?:drills|instant)-(?:math|physics|chemistry|biology))$/.test(k),egyptSecondaryOrBac=Boolean(egSecondaryBank(k)||ebBank(k)),schoolTerm=Boolean(r8)||/^sa(?:[1-689]|1[012])t1-(practice|scored)$/.test(k)||Boolean(grade7LessonBank(k)||grade7ChapterBank(k)||/^sa7-review-t1-(?:practice|scored)$/.test(k))||/^sa(?:(?:10|[1-9])|[345689]-wizari-t1)$|^c(?:[38](?:practice|scored)|[3-9]legacy)$/.test(k),structured=k==='qud-full'||schoolTerm||egyptArabic||egyptEnglish||egyptSecondaryOrBac||mawQuiz||tahQuiz,western=d.numerals==='western',quizNum=western?String:ar,english=d.language==='en',pilot=(Boolean(d.lessonHref)||decemberBank(k)||december20Bank(k)||original2026Bank(k)||k==='verbal'||k==='verbal-skills'||k==='latest'||k==='shahd'||k==='shahd-original'||k==='red'||qReviewedPresentation(k)||structured),wordFractions=k!=='red'&&!structured,renderQuizText=qReviewedPresentation(k)?value=>qudReadable(value,wordFractions):(egyptArabic||egyptEnglish||egyptSecondaryOrBac)?value=>egyptMath(value,english):/^c8(?:practice|scored)$/.test(k)?central8Math:schoolTerm?value=>saSchoolMath(value):pilot?value=>pilotRich(value,wordFractions,structured):rich,renderExplanation=qReviewedPresentation(k)?value=>qudReadable(value,false):k==='shahd-original'?value=>pilotRich(value,false):renderQuizText,modelTitle=m=>english?el('span',{class:'sen-title',lang:'en',dir:'ltr'},m.title):m.title;if(/^(sa(10|[1-9])|eg[1-3]|shahd|latest|verbal)$/.test(k)&&Q.get('practice')==='1')d.practice=true;const sec=egSecondaryBank(k)?.[1],eb=ebBank(k);const context=d.lessonHref?d.lessonHref:egChapter?egChapterHome(egChapter[1]):egGovBank(k)?egGovRoute():eb?ebPartRoute(eb.part,eb.lang):sec?egSecondaryRoute(sec.part,sec.grade):sr?sr.home(k.slice(8,10)):sa9Chapter?gradeRoute({stage:'middle',term:1,grade:9,section:d.practice?'practice':'interactive'}):r8?r8.home():december20Bank(k)?december20Route():decemberBank(k)?decemberRoute():original2026Bank(k)?original2026Route():english?egLangGrade(...egLangBankContext(k)):k.startsWith('tahseeli-')?hub({track:'tahseeli'}):/^sa(?:[123456]t1-|[4635]-wizari-t1$)/.test(k)?gradeRoute({stage:'primary',term:1,grade:Number(k[2])}):/^sa[89](t1-|-wizari-t1$)/.test(k)?gradeRoute({stage:'middle',term:1,grade:Number(k[2])}):/^sa1[012]t1-/.test(k)?gradeRoute({stage:'secondary',term:1,grade:Number(k.slice(2,4))}):grade7ChapterBank(k)?grade7TermOne():grade7LessonBank(k)?grade7Folder(k.endsWith('-practice')?'practice':'interactive'):/^sa7-review-t1-/.test(k)?grade7TermOne():k.startsWith('c')?hub({track:'central',grade:k[1]}):k.startsWith('m3-prep10-')?mawPrepRoute():k.startsWith('m')?mawRoute(k==='maw1'?1:Number(k[1])):/^egp[1-6]t1-/.test(k)?egTermOne('arabic','primary',Number(k[3])):k.startsWith('eg')?egTermOne('arabic','middle',k.startsWith('egm')?k[3]:k[2]):k.startsWith('sa')?gradeRoute({stage:Object.keys(stages).find(st=>stages[st][1].includes(Number(k.slice(2)))),term:1,grade:Number(k.slice(2))}):k==='verbal'||k==='verbal-skills'?qRoute(qVerbalFolder):k==='qud-full'?qRoute(qMixed):(qNewSectionsBank(k)||Object.hasOwn(files,k)||qCompactMode(k))?qRoute(qQuantFolder):qRoute(Q.get('practice')==='1'?'practice':'interactive');const base=[[d.lessonHref?'العودة إلى الفيديو':egChapter?tr('العودة إلى مراجعة الفصل','Back to chapter review'):sr?'مراجعة الرياضيات للثانوي':sa9Chapter?'الثالث المتوسط · الفصل الدراسي الأول':r8?'مراجعة ثاني متوسط':december20Bank(k)?december20Title:decemberBank(k)?decemberTitle:k==='verbal'||k==='verbal-skills'?qFolderTitles[qVerbalFolder]:eb?'العودة إلى '+ebTitle+' · '+ebParts[eb.part][0]:sec?'العودة إلى '+egBookGrades.secondary[sec.grade]+' · '+egSections[sec.part].short:english?'العودة إلى '+egStages[egLangBankContext(k)[0]][1][egLangBankContext(k)[1]]+' · قسم اللغات':'رجوع إلى المسار',context]];
+ const egChapter=egChapterBank(k),egChapterEn=egChapter?.[1]==='en',tr=(ar,en)=>egChapterEn?en:ar,chapterBoard=egChapter?await grade8ReviewLoad():null,sa9Chapter=grade9ChapterBank(k),sr=secondaryReviewBank(k)?await secondaryReviewLoad():null,r8=sr||(grade8ReviewBank(k)||sa9Chapter?await grade8ReviewLoad():null);if(r8)await r8.ready();if(chapterBoard)await chapterBoard.boardReady();egChapterEnglish(egChapterEn);const d=r8&&!sa9Chapter?await r8.bank(k):await getQuiz(k),egyptArabic=egChapter?.[1]==='ar'||Boolean(egPrimaryApplicationsBank(k))||Boolean(egGovBank(k))||/^eg(?:p[1-6]t1-(?:practice|scored)|p[56]t1-review-book-(?:practice|scored)|p6t1-notes-review-(?:practice|scored)|m[1-3]t1-(?:practice|scored)|m2t1-review-activities-(?:practice|scored)|[1-3])$/.test(k),egyptEnglish=egChapterEn||Boolean(egLangBank(k)),mawQuiz=/^(?:m[1-3](?:-full|new-(?:practice|scored)|p[1-4])|maw1|m3-prep10-(?:practice|scored|verbal(?:-b)?|tasribat-2026))$/.test(k),tahQuiz=/^tahseeli-(?:math|mixed|(?:drills|instant)-(?:math|physics|chemistry|biology))$/.test(k),egyptSecondaryOrBac=Boolean(egSecondaryBank(k)||ebBank(k)),schoolTerm=Boolean(r8)||/^sa(?:[1-689]|1[012])t1-(practice|scored)$/.test(k)||Boolean(grade7LessonBank(k)||grade7ChapterBank(k)||/^sa7-review-t1-(?:practice|scored)$/.test(k))||/^sa(?:(?:10|[1-9])|[345689]-wizari-t1)$|^c(?:[38](?:practice|scored)|[3-9]legacy)$/.test(k),structured=k==='qud-full'||schoolTerm||egyptArabic||egyptEnglish||egyptSecondaryOrBac||mawQuiz||tahQuiz,western=d.numerals==='western',quizNum=western?String:ar,english=d.language==='en',pilot=(Boolean(d.lessonHref)||decemberBank(k)||december20Bank(k)||original2026Bank(k)||k==='verbal'||k==='verbal-skills'||k==='latest'||k==='shahd'||k==='shahd-original'||k==='red'||qReviewedPresentation(k)||structured),wordFractions=k!=='red'&&!structured,renderQuizText=qReviewedPresentation(k)?value=>qudReadable(value,wordFractions):(egyptArabic||egyptEnglish||egyptSecondaryOrBac)?value=>egyptMath(value,english,false,Boolean(ebBank(k)||/^eg-secondary-1-(?:lang-en-math-)?t1-(?:practice|scored)$/.test(k))):/^c8(?:practice|scored)$/.test(k)?central8Math:schoolTerm?value=>saSchoolMath(value):pilot?value=>pilotRich(value,wordFractions,structured):rich,renderExplanation=qReviewedPresentation(k)?value=>qudReadable(value,false):k==='shahd-original'?value=>pilotRich(value,false):renderQuizText,modelTitle=m=>english?el('span',{class:'sen-title',lang:'en',dir:'ltr'},m.title):m.title;if(/^(sa(10|[1-9])|eg[1-3]|shahd|latest|verbal)$/.test(k)&&Q.get('practice')==='1')d.practice=true;const sec=egSecondaryBank(k)?.[1],eb=ebBank(k);const context=d.lessonHref?d.lessonHref:egChapter?egChapterHome(egChapter[1]):egGovBank(k)?egGovRoute():eb?ebPartRoute(eb.part,eb.lang):sec?egSecondaryRoute(sec.part,sec.grade):sr?sr.home(k.slice(8,10)):sa9Chapter?gradeRoute({stage:'middle',term:1,grade:9,section:d.practice?'practice':'interactive'}):r8?r8.home():december20Bank(k)?december20Route():decemberBank(k)?decemberRoute():original2026Bank(k)?original2026Route():english?egLangGrade(...egLangBankContext(k)):k.startsWith('tahseeli-')?hub({track:'tahseeli'}):/^sa(?:[123456]t1-|[4635]-wizari-t1$)/.test(k)?gradeRoute({stage:'primary',term:1,grade:Number(k[2])}):/^sa[89](t1-|-wizari-t1$)/.test(k)?gradeRoute({stage:'middle',term:1,grade:Number(k[2])}):/^sa1[012]t1-/.test(k)?gradeRoute({stage:'secondary',term:1,grade:Number(k.slice(2,4))}):grade7ChapterBank(k)?grade7TermOne():grade7LessonBank(k)?grade7Folder(k.endsWith('-practice')?'practice':'interactive'):/^sa7-review-t1-/.test(k)?grade7TermOne():k.startsWith('c')?hub({track:'central',grade:k[1]}):k.startsWith('m3-prep10-')?mawPrepRoute():k.startsWith('m')?mawRoute(k==='maw1'?1:Number(k[1])):/^egp[1-6]t1-/.test(k)?egTermOne('arabic','primary',Number(k[3])):k.startsWith('eg')?egTermOne('arabic','middle',k.startsWith('egm')?k[3]:k[2]):k.startsWith('sa')?gradeRoute({stage:Object.keys(stages).find(st=>stages[st][1].includes(Number(k.slice(2)))),term:1,grade:Number(k.slice(2))}):k==='verbal'||k==='verbal-skills'?qRoute(qVerbalFolder):k==='qud-full'?qRoute(qMixed):(qNewSectionsBank(k)||Object.hasOwn(files,k)||qCompactMode(k))?qRoute(qQuantFolder):qRoute(Q.get('practice')==='1'?'practice':'interactive');const base=[[d.lessonHref?'العودة إلى الفيديو':egChapter?tr('العودة إلى مراجعة الفصل','Back to chapter review'):sr?'مراجعة الرياضيات للثانوي':sa9Chapter?'الثالث المتوسط · الفصل الدراسي الأول':r8?'مراجعة ثاني متوسط':december20Bank(k)?december20Title:decemberBank(k)?decemberTitle:k==='verbal'||k==='verbal-skills'?qFolderTitles[qVerbalFolder]:eb?'العودة إلى '+ebTitle+' · '+ebParts[eb.part][0]:sec?'العودة إلى '+egBookGrades.secondary[sec.grade]+' · '+egSections[sec.part].short:english?'العودة إلى '+egStages[egLangBankContext(k)[0]][1][egLangBankContext(k)[1]]+' · قسم اللغات':'رجوع إلى المسار',context]];
  const boardTop=()=>{const toolbar=r8.top();if(sa9Chapter)toolbar.querySelector('.r8-board-open').classList.add('primary');return toolbar;};
  const sa7VideoLesson=grade7LessonBank(k),sa7VideoUrl=sa7VideoLesson&&grade7LessonWatchUrls[`${sa7VideoLesson[1]}-${sa7VideoLesson[2]}`];
  if(!mawQuiz)root.classList.add('study-colors');
