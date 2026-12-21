@@ -399,7 +399,46 @@
         },
         {
           "q": [
-            "A rectangle has side lengths 28 and 44. What is the perimeter of its image under a scale factor of 3/4?",
+            [
+              "A rectangle has dimensions ",
+              [
+                "ltr",
+                [
+                  "28"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "44"
+                ]
+              ],
+              ". Find the perimeter of a similar rectangle with scale factor ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " from the original to the new rectangle."
+            ],
             [
               "36",
               "108",
@@ -407,7 +446,41 @@
               "144"
             ],
             1,
-            "The scaled sides are 21 and 33. Double their sum for the perimeter."
+            [
+              "The original perimeter is ",
+              [
+                "ltr",
+                [
+                  "2 × (28 + 44) = 144"
+                ]
+              ],
+              ". The new perimeter is ",
+              [
+                "ltr",
+                [
+                  "144 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 108"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -431,10 +504,65 @@
         },
         {
           "q": [
-            "Two polygons are similar. A side of length 17 in the first corresponds to length 34 in the second. What corresponds to length 11 in the first?",
+            [
+              "Two polygons are similar. A side of length ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              " in the first corresponds to a side of length ",
+              [
+                "ltr",
+                [
+                  "34"
+                ]
+              ],
+              " in the second. Find the length of the side in the second polygon that corresponds to the side of length ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " in the first. Enter the number only."
+            ],
             [],
             "22",
-            "The scale factor from first to second is 2. Multiply 11 by that factor."
+            [
+              "From the first polygon to the second, each length is multiplied by ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "34"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "17"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". The required length is ",
+              [
+                "ltr",
+                [
+                  "11 × 2 = 22"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -445,10 +573,80 @@
         },
         {
           "q": [
-            "If △ABC ∼ △DEF in that order and AB = 8, BC = 15, DE = 40, find EF.",
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "△ABC ∼ △DEF"
+                ]
+              ],
+              ", with ",
+              [
+                "ltr",
+                [
+                  "AB = 8"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "BC = 15"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "DE = 40"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "EF"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "75",
-            "BC corresponds to EF. The scale factor is 5."
+            [
+              "From the corresponding vertices, ",
+              [
+                "ltr",
+                [
+                  "EF/BC = DE/AB = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "40"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "EF = 15 × 5 = 75"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -581,7 +779,23 @@
         },
         {
           "q": [
-            "Two triangles have side lengths 3, 4, 6 and 12, 16, 24. Which criterion follows directly from the given data?",
+            [
+              "Two triangles have side lengths ",
+              [
+                "ltr",
+                [
+                  "3, 4, 6"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "12, 16, 24"
+                ]
+              ],
+              ", respectively. Which result from these data proves they are similar?"
+            ],
             [
               "Angle-angle similarity",
               "Side-side-side similarity",
@@ -589,7 +803,30 @@
               "Equal perimeters"
             ],
             1,
-            "Each ratio of corresponding sides is 4, using only the given side lengths."
+            [
+              "The corresponding side ratios are ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". They are all equal, so the triangles are similar."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -689,10 +926,35 @@
         },
         {
           "q": [
-            "The side-length ratio from a smaller polygon to a similar larger polygon is 1/3. The smaller area is 52. Find the larger area.",
+            [
+              "Two similar polygons have corresponding side lengths in the ratio ",
+              [
+                "ltr",
+                [
+                  "1 : 3"
+                ]
+              ],
+              ", from the smaller to the larger. The smaller has area ",
+              [
+                "ltr",
+                [
+                  "52"
+                ]
+              ],
+              ". Find the area of the larger polygon. Enter the number only."
+            ],
             [],
             "468",
-            "The area ratio is the square of the length ratio. The larger area is 468."
+            [
+              "The area ratio is the square of the length ratio. The larger area is ",
+              [
+                "ltr",
+                [
+                  "52 × 9 = 468"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -981,7 +1243,30 @@
         },
         {
           "q": [
-            "Two similar figures have areas 80 and 180. A side in the first has length 20. Find its corresponding length in the second.",
+            [
+              "Two similar figures have areas ",
+              [
+                "ltr",
+                [
+                  "80"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "180"
+                ]
+              ],
+              ", respectively. A side of the first has length ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              ". Find the length of its corresponding side in the second."
+            ],
             [
               "120",
               "20",
@@ -989,7 +1274,80 @@
               "30"
             ],
             3,
-            "The length scale is the square root of the area scale: 3/2. Multiply the known length by it."
+            [
+              "The area scale from the first figure to the second is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "9"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Its positive square root gives the length scale ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Thus the required length is ",
+              [
+                "ltr",
+                [
+                  "20 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 30"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -1631,7 +1989,23 @@
         },
         {
           "q": [
-            "The ratio of corresponding side lengths from first to second is 11/10. The second polygon has perimeter 190. What is the perimeter of the first?",
+            [
+              "Two polygons are similar. A side of the first and the corresponding side of the second are in the ratio ",
+              [
+                "ltr",
+                [
+                  "11 : 10"
+                ]
+              ],
+              ". The second perimeter is ",
+              [
+                "ltr",
+                [
+                  "190"
+                ]
+              ],
+              ". Find the first perimeter."
+            ],
             [
               "21",
               "110",
@@ -1639,7 +2013,34 @@
               "190"
             ],
             2,
-            "Perimeters scale by the side ratio. Multiply 190 by 11/10."
+            [
+              "The perimeters are in the same ratio as corresponding side lengths, so the first perimeter is ",
+              [
+                "ltr",
+                [
+                  "190 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "11"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "10"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 209"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -1713,7 +2114,23 @@
         },
         {
           "q": [
-            "A model field is similar to a real field. The model-to-real length ratio is 1/5 and the actual area is 300. Find the model area.",
+            [
+              "A model field is similar to the actual field. The ratio of corresponding lengths from the model to the actual field is ",
+              [
+                "ltr",
+                [
+                  "1 : 5"
+                ]
+              ],
+              ". The actual field has area ",
+              [
+                "ltr",
+                [
+                  "300"
+                ]
+              ],
+              ". Find the model area."
+            ],
             [
               "12",
               "60",
@@ -1721,7 +2138,34 @@
               "300"
             ],
             0,
-            "Divide the actual area by the square of 5 to get 12."
+            [
+              "The area of the model is ",
+              [
+                "ltr",
+                [
+                  "300 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "25"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 12"
+                ]
+              ],
+              ", because the area ratio is the square of the length ratio."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -2175,13 +2619,68 @@
         },
         {
           "q": [
-            "True or false: A triangle with sides 11, 18, 21 is similar to one with sides 33, 54, 62.",
+            [
+              "True or false: A triangle with side lengths ",
+              [
+                "ltr",
+                [
+                  "11, 18, 21"
+                ]
+              ],
+              " is similar to one with side lengths ",
+              [
+                "ltr",
+                [
+                  "33, 54, 62"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "The first two ratios are 3, while the third is 62/21. All three ratios must match."
+            [
+              "The corresponding side ratios are ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "62"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "21"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". They are not all equal, so the triangles are not similar."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -2230,7 +2729,30 @@
       "items": [
         {
           "q": [
-            "Two quadrilaterals are similar. Three angles in the first measure 67°, 137°, 90°. What is the angle corresponding to its fourth angle in the second?",
+            [
+              "Two quadrilaterals are similar. Three angles of the first measure ",
+              [
+                "ltr",
+                [
+                  "67°"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "137°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "90°"
+                ]
+              ],
+              ". Find the measure of the angle in the second quadrilateral that corresponds to the fourth angle of the first."
+            ],
             [
               "66°",
               "67°",
@@ -2238,7 +2760,16 @@
               "114°"
             ],
             0,
-            "Quadrilateral angles sum to 360°, and corresponding angles are equal; the missing angle is 66°."
+            [
+              "The fourth angle of the first quadrilateral is ",
+              [
+                "ltr",
+                [
+                  "360° − (67° + 137° + 90°) = 66°"
+                ]
+              ],
+              ". Corresponding angles are equal."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -2609,7 +3140,23 @@
         },
         {
           "q": [
-            "What is the ratio of the areas of similar polygons with perimeters 55 and 88, in that order?",
+            [
+              "Two similar polygons have perimeters ",
+              [
+                "ltr",
+                [
+                  "55"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "88"
+                ]
+              ],
+              ", respectively. Find the ratio of the area of the first polygon to the area of the second."
+            ],
             [
               "64/25",
               "8/5",
@@ -2617,7 +3164,55 @@
               "25/64"
             ],
             3,
-            "The perimeter ratio is the length scale. Squaring 5/8 gives 25/64."
+            [
+              "The corresponding side-length ratio is the perimeter ratio ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "5"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". The area ratio is its square, ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "25"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "64"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -2821,7 +3416,37 @@
         },
         {
           "q": [
-            "The sides 8, 10 of one triangle are proportional to 16, 20 in another. What extra information proves similarity by SAS?",
+            [
+              "In one triangle, two sides measure ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              ". The corresponding sides in another triangle measure ",
+              [
+                "ltr",
+                [
+                  "16"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              ". Which additional fact is sufficient to prove the triangles are similar?"
+            ],
             [
               "The included angles are equal",
               "The third sides are equal",
@@ -2829,7 +3454,9 @@
               "The perimeters are equal"
             ],
             0,
-            "SAS similarity uses the equal angles included between the proportional sides."
+            [
+              "The two pairs of sides are proportional. Equality of the angles between those sides gives side-angle-side similarity."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -2857,7 +3484,23 @@
         },
         {
           "q": [
-            "Two triangles are similar. In the first, two angles measure 41° and 70°. What is the angle corresponding to the third angle?",
+            [
+              "Two triangles are similar. Two angles in the first measure ",
+              [
+                "ltr",
+                [
+                  "41°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "70°"
+                ]
+              ],
+              ". Find the angle in the second triangle that corresponds to the remaining angle in the first."
+            ],
             [
               "69°",
               "70°",
@@ -2865,7 +3508,16 @@
               "41°"
             ],
             0,
-            "Subtract both angles from 180° to get 69°. Its corresponding angle is equal."
+            [
+              "The third angle of the first triangle is ",
+              [
+                "ltr",
+                [
+                  "180° − 41° − 70° = 69°"
+                ]
+              ],
+              ". Its corresponding angle has the same measure."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -2959,13 +3611,91 @@
         },
         {
           "q": [
-            "True or false: The rectangle with sides 11, 23 is similar to the rectangle with sides 33, 70.",
+            [
+              "True or false: The rectangle with dimensions ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "23"
+                ]
+              ],
+              " is similar to the rectangle with dimensions ",
+              [
+                "ltr",
+                [
+                  "33"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "70"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "The right angles match; compare the corresponding side ratios 3 and 70/23."
+            [
+              "The ratios of shorter to longer sides are ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "11"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "23"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "33"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "70"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". They differ, so the rectangles are not similar."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -2975,13 +3705,52 @@
         },
         {
           "q": [
-            "True or false: A polygon of area 12 is scaled by factor 7. Its new area is 84.",
+            [
+              "True or false: A polygon of area ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " has area ",
+              [
+                "ltr",
+                [
+                  "84"
+                ]
+              ],
+              " after scaling by a factor of ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "The new area is 12 × 7² = 588."
+            [
+              "The area is multiplied by ",
+              [
+                "ltr",
+                [
+                  "7 × 7"
+                ]
+              ],
+              ", so the new area is ",
+              [
+                "ltr",
+                [
+                  "12 × 49 = 588"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -3062,7 +3831,30 @@
         },
         {
           "q": [
-            "Two similar figures have areas 108 and 243. A side in the first has length 18. Find its corresponding length in the second.",
+            [
+              "Two similar figures have areas ",
+              [
+                "ltr",
+                [
+                  "108"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "243"
+                ]
+              ],
+              ", respectively. A side of the first has length ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              ". Find the length of its corresponding side in the second."
+            ],
             [
               "18",
               "81/2",
@@ -3070,7 +3862,80 @@
               "27"
             ],
             3,
-            "The length scale is the square root of the area scale: 3/2. Multiply the known length by it."
+            [
+              "The area scale from the first figure to the second is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "9"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Its positive square root gives the length scale ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Thus the required length is ",
+              [
+                "ltr",
+                [
+                  "18 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 27"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -3206,7 +4071,23 @@
         },
         {
           "q": [
-            "Two triangles have side lengths 13, 18, 27 and 26, 36, 54. Which criterion follows directly from the given data?",
+            [
+              "Two triangles have side lengths ",
+              [
+                "ltr",
+                [
+                  "13, 18, 27"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "26, 36, 54"
+                ]
+              ],
+              ", respectively. Which result from these data proves they are similar?"
+            ],
             [
               "Equal perimeters",
               "Angle-angle similarity",
@@ -3214,7 +4095,30 @@
               "Side-side-side similarity"
             ],
             3,
-            "Each ratio of corresponding sides is 2, using only the given side lengths."
+            [
+              "The corresponding side ratios are ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ". They are all equal, so the triangles are similar."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -3380,7 +4284,46 @@
         },
         {
           "q": [
-            "A rectangle has side lengths 63 and 12. What is the perimeter of its image under a scale factor of 2/3?",
+            [
+              "A rectangle has dimensions ",
+              [
+                "ltr",
+                [
+                  "63"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              ". Find the perimeter of a similar rectangle with scale factor ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " from the original to the new rectangle."
+            ],
             [
               "336",
               "150",
@@ -3388,7 +4331,41 @@
               "100"
             ],
             3,
-            "The scaled sides are 42 and 8. Double their sum for the perimeter."
+            [
+              "The original perimeter is ",
+              [
+                "ltr",
+                [
+                  "2 × (63 + 12) = 150"
+                ]
+              ],
+              ". The new perimeter is ",
+              [
+                "ltr",
+                [
+                  "150 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 100"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -3622,7 +4599,30 @@
         },
         {
           "q": [
-            "Two quadrilaterals are similar. Three angles in the first measure 36°, 103°, 90°. What is the angle corresponding to its fourth angle in the second?",
+            [
+              "Two quadrilaterals are similar. Three angles of the first measure ",
+              [
+                "ltr",
+                [
+                  "36°"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "103°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "90°"
+                ]
+              ],
+              ". Find the measure of the angle in the second quadrilateral that corresponds to the fourth angle of the first."
+            ],
             [
               "49°",
               "131°",
@@ -3630,7 +4630,16 @@
               "36°"
             ],
             1,
-            "Quadrilateral angles sum to 360°, and corresponding angles are equal; the missing angle is 131°."
+            [
+              "The fourth angle of the first quadrilateral is ",
+              [
+                "ltr",
+                [
+                  "360° − (36° + 103° + 90°) = 131°"
+                ]
+              ],
+              ". Corresponding angles are equal."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -3974,7 +4983,23 @@
         },
         {
           "q": [
-            "A model field is similar to a real field. The model-to-real length ratio is 1/9 and the actual area is 972. Find the model area.",
+            [
+              "A model field is similar to the actual field. The ratio of corresponding lengths from the model to the actual field is ",
+              [
+                "ltr",
+                [
+                  "1 : 9"
+                ]
+              ],
+              ". The actual field has area ",
+              [
+                "ltr",
+                [
+                  "972"
+                ]
+              ],
+              ". Find the model area."
+            ],
             [
               "12",
               "972",
@@ -3982,7 +5007,34 @@
               "13"
             ],
             0,
-            "Divide the actual area by the square of 9 to get 12."
+            [
+              "The area of the model is ",
+              [
+                "ltr",
+                [
+                  "972 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "81"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 12"
+                ]
+              ],
+              ", because the area ratio is the square of the length ratio."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -4214,10 +5266,65 @@
         },
         {
           "q": [
-            "Two polygons are similar. A side of length 14 in the first corresponds to length 70 in the second. What corresponds to length 12 in the first?",
+            [
+              "Two polygons are similar. A side of length ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              " in the first corresponds to a side of length ",
+              [
+                "ltr",
+                [
+                  "70"
+                ]
+              ],
+              " in the second. Find the length of the side in the second polygon that corresponds to the side of length ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " in the first. Enter the number only."
+            ],
             [],
             "60",
-            "The scale factor from first to second is 5. Multiply 12 by that factor."
+            [
+              "From the first polygon to the second, each length is multiplied by ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "70"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "14"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". The required length is ",
+              [
+                "ltr",
+                [
+                  "12 × 5 = 60"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -5019,10 +6126,53 @@
         },
         {
           "q": [
-            "The side-length ratio from a smaller polygon to a similar larger polygon is 3/5. The smaller area is 468. Find the larger area.",
+            [
+              "Two similar polygons have corresponding side lengths in the ratio ",
+              [
+                "ltr",
+                [
+                  "3 : 5"
+                ]
+              ],
+              ", from the smaller to the larger. The smaller has area ",
+              [
+                "ltr",
+                [
+                  "468"
+                ]
+              ],
+              ". Find the area of the larger polygon. Enter the number only."
+            ],
             [],
             "1300",
-            "The area ratio is the square of the length ratio. The larger area is 1300."
+            [
+              "The area ratio is the square of the length ratio. The larger area is ",
+              [
+                "ltr",
+                [
+                  "468 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "25"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "9"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 1300"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -5178,10 +6328,80 @@
         },
         {
           "q": [
-            "If △ABC ∼ △DEF in that order and AB = 5, BC = 9, DE = 25, find EF.",
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "△ABC ∼ △DEF"
+                ]
+              ],
+              ", with ",
+              [
+                "ltr",
+                [
+                  "AB = 5"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "BC = 9"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "DE = 25"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "EF"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "45",
-            "BC corresponds to EF. The scale factor is 5."
+            [
+              "From the corresponding vertices, ",
+              [
+                "ltr",
+                [
+                  "EF/BC = DE/AB = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "25"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "EF = 9 × 5 = 45"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -5192,13 +6412,68 @@
         },
         {
           "q": [
-            "True or false: A triangle with sides 12, 20, 25 is similar to one with sides 24, 40, 49.",
+            [
+              "True or false: A triangle with side lengths ",
+              [
+                "ltr",
+                [
+                  "12, 20, 25"
+                ]
+              ],
+              " is similar to one with side lengths ",
+              [
+                "ltr",
+                [
+                  "24, 40, 49"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "The first two ratios are 2, while the third is 49/25. All three ratios must match."
+            [
+              "The corresponding side ratios are ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "49"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "25"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". They are not all equal, so the triangles are not similar."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -5274,7 +6549,23 @@
         },
         {
           "q": [
-            "The ratio of corresponding side lengths from first to second is 3/7. The second polygon has perimeter 42. What is the perimeter of the first?",
+            [
+              "Two polygons are similar. A side of the first and the corresponding side of the second are in the ratio ",
+              [
+                "ltr",
+                [
+                  "3 : 7"
+                ]
+              ],
+              ". The second perimeter is ",
+              [
+                "ltr",
+                [
+                  "42"
+                ]
+              ],
+              ". Find the first perimeter."
+            ],
             [
               "18",
               "84",
@@ -5282,7 +6573,34 @@
               "20"
             ],
             0,
-            "Perimeters scale by the side ratio. Multiply 42 by 3/7."
+            [
+              "The perimeters are in the same ratio as corresponding side lengths, so the first perimeter is ",
+              [
+                "ltr",
+                [
+                  "42 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "7"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 18"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -5317,13 +6635,52 @@
       "items": [
         {
           "q": [
-            "True or false: A triangle with sides 11, 18, 26 is similar to one with sides 33, 54, 78.",
+            [
+              "True or false: A triangle with side lengths ",
+              [
+                "ltr",
+                [
+                  "11, 18, 26"
+                ]
+              ],
+              " is similar to one with side lengths ",
+              [
+                "ltr",
+                [
+                  "33, 54, 78"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "The first two ratios are 3, while the third is 3. All three ratios must match."
+            [
+              "The corresponding side ratios are ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". They are all equal, so the triangles are similar."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -5592,7 +6949,37 @@
         },
         {
           "q": [
-            "The sides 9, 16 of one triangle are proportional to 27, 48 in another. What extra information proves similarity by SAS?",
+            [
+              "In one triangle, two sides measure ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "16"
+                ]
+              ],
+              ". The corresponding sides in another triangle measure ",
+              [
+                "ltr",
+                [
+                  "27"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "48"
+                ]
+              ],
+              ". Which additional fact is sufficient to prove the triangles are similar?"
+            ],
             [
               "The third sides are equal",
               "The included angles are equal",
@@ -5600,7 +6987,9 @@
               "Both triangles must be right triangles"
             ],
             1,
-            "SAS similarity uses the equal angles included between the proportional sides."
+            [
+              "The two pairs of sides are proportional. Equality of the angles between those sides gives side-angle-side similarity."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -5628,13 +7017,91 @@
         },
         {
           "q": [
-            "True or false: The rectangle with sides 17, 30 is similar to the rectangle with sides 34, 61.",
+            [
+              "True or false: The rectangle with dimensions ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " is similar to the rectangle with dimensions ",
+              [
+                "ltr",
+                [
+                  "34"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "61"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "The right angles match; compare the corresponding side ratios 2 and 61/30."
+            [
+              "The ratios of shorter to longer sides are ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "17"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "30"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "34"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "61"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". They differ, so the rectangles are not similar."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -5772,7 +7239,23 @@
         },
         {
           "q": [
-            "The ratio of corresponding side lengths from first to second is 19/12. The second polygon has perimeter 252. What is the perimeter of the first?",
+            [
+              "Two polygons are similar. A side of the first and the corresponding side of the second are in the ratio ",
+              [
+                "ltr",
+                [
+                  "19 : 12"
+                ]
+              ],
+              ". The second perimeter is ",
+              [
+                "ltr",
+                [
+                  "252"
+                ]
+              ],
+              ". Find the first perimeter."
+            ],
             [
               "399",
               "228",
@@ -5780,7 +7263,34 @@
               "252"
             ],
             0,
-            "Perimeters scale by the side ratio. Multiply 252 by 19/12."
+            [
+              "The perimeters are in the same ratio as corresponding side lengths, so the first perimeter is ",
+              [
+                "ltr",
+                [
+                  "252 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "19"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "12"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 399"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -5896,13 +7406,52 @@
         },
         {
           "q": [
-            "True or false: A polygon of area 4 is scaled by factor 5. Its new area is 100.",
+            [
+              "True or false: A polygon of area ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " has area ",
+              [
+                "ltr",
+                [
+                  "100"
+                ]
+              ],
+              " after scaling by a factor of ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "The new area is 4 × 5² = 100."
+            [
+              "The area is multiplied by ",
+              [
+                "ltr",
+                [
+                  "5 × 5"
+                ]
+              ],
+              ", so the new area is ",
+              [
+                "ltr",
+                [
+                  "4 × 25 = 100"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -6186,7 +7735,30 @@
         },
         {
           "q": [
-            "Two quadrilaterals are similar. Three angles in the first measure 39°, 121°, 90°. What is the angle corresponding to its fourth angle in the second?",
+            [
+              "Two quadrilaterals are similar. Three angles of the first measure ",
+              [
+                "ltr",
+                [
+                  "39°"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "121°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "90°"
+                ]
+              ],
+              ". Find the measure of the angle in the second quadrilateral that corresponds to the fourth angle of the first."
+            ],
             [
               "110°",
               "121°",
@@ -6194,7 +7766,16 @@
               "39°"
             ],
             0,
-            "Quadrilateral angles sum to 360°, and corresponding angles are equal; the missing angle is 110°."
+            [
+              "The fourth angle of the first quadrilateral is ",
+              [
+                "ltr",
+                [
+                  "360° − (39° + 121° + 90°) = 110°"
+                ]
+              ],
+              ". Corresponding angles are equal."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -6204,7 +7785,23 @@
         },
         {
           "q": [
-            "What is the ratio of the areas of similar polygons with perimeters 33 and 88, in that order?",
+            [
+              "Two similar polygons have perimeters ",
+              [
+                "ltr",
+                [
+                  "33"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "88"
+                ]
+              ],
+              ", respectively. Find the ratio of the area of the first polygon to the area of the second."
+            ],
             [
               "64/9",
               "9/64",
@@ -6212,7 +7809,55 @@
               "8/3"
             ],
             1,
-            "The perimeter ratio is the length scale. Squaring 3/8 gives 9/64."
+            [
+              "The corresponding side-length ratio is the perimeter ratio ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". The area ratio is its square, ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "9"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "64"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -6556,7 +8201,30 @@
         },
         {
           "q": [
-            "Two similar figures have areas 160 and 490. A side in the first has length 40. Find its corresponding length in the second.",
+            [
+              "Two similar figures have areas ",
+              [
+                "ltr",
+                [
+                  "160"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "490"
+                ]
+              ],
+              ", respectively. A side of the first has length ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              ". Find the length of its corresponding side in the second."
+            ],
             [
               "40",
               "280",
@@ -6564,7 +8232,80 @@
               "70"
             ],
             3,
-            "The length scale is the square root of the area scale: 7/4. Multiply the known length by it."
+            [
+              "The area scale from the first figure to the second is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "49"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "16"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Its positive square root gives the length scale ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "7"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Thus the required length is ",
+              [
+                "ltr",
+                [
+                  "40 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "7"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 70"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -6814,7 +8555,23 @@
         },
         {
           "q": [
-            "Two triangles have side lengths 12, 23, 26 and 36, 69, 78. Which criterion follows directly from the given data?",
+            [
+              "Two triangles have side lengths ",
+              [
+                "ltr",
+                [
+                  "12, 23, 26"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "36, 69, 78"
+                ]
+              ],
+              ", respectively. Which result from these data proves they are similar?"
+            ],
             [
               "Angle-angle similarity",
               "Side-side-side similarity",
@@ -6822,7 +8579,30 @@
               "Side-angle-side similarity"
             ],
             1,
-            "Each ratio of corresponding sides is 3, using only the given side lengths."
+            [
+              "The corresponding side ratios are ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". They are all equal, so the triangles are similar."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -6962,7 +8742,23 @@
         },
         {
           "q": [
-            "Two triangles are similar. In the first, two angles measure 53° and 85°. What is the angle corresponding to the third angle?",
+            [
+              "Two triangles are similar. Two angles in the first measure ",
+              [
+                "ltr",
+                [
+                  "53°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "85°"
+                ]
+              ],
+              ". Find the angle in the second triangle that corresponds to the remaining angle in the first."
+            ],
             [
               "42°",
               "138°",
@@ -6970,7 +8766,16 @@
               "85°"
             ],
             0,
-            "Subtract both angles from 180° to get 42°. Its corresponding angle is equal."
+            [
+              "The third angle of the first triangle is ",
+              [
+                "ltr",
+                [
+                  "180° − 53° − 85° = 42°"
+                ]
+              ],
+              ". Its corresponding angle has the same measure."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -7048,7 +8853,46 @@
         },
         {
           "q": [
-            "A rectangle has side lengths 70 and 20. What is the perimeter of its image under a scale factor of 4/5?",
+            [
+              "A rectangle has dimensions ",
+              [
+                "ltr",
+                [
+                  "70"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              ". Find the perimeter of a similar rectangle with scale factor ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " from the original to the new rectangle."
+            ],
             [
               "36",
               "72",
@@ -7056,7 +8900,41 @@
               "144"
             ],
             3,
-            "The scaled sides are 56 and 16. Double their sum for the perimeter."
+            [
+              "The original perimeter is ",
+              [
+                "ltr",
+                [
+                  "2 × (70 + 20) = 180"
+                ]
+              ],
+              ". The new perimeter is ",
+              [
+                "ltr",
+                [
+                  "180 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 144"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -7105,10 +8983,80 @@
         },
         {
           "q": [
-            "If △ABC ∼ △DEF in that order and AB = 14, BC = 18, DE = 42, find EF.",
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "△ABC ∼ △DEF"
+                ]
+              ],
+              ", with ",
+              [
+                "ltr",
+                [
+                  "AB = 14"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "BC = 18"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "DE = 42"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "EF"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "54",
-            "BC corresponds to EF. The scale factor is 3."
+            [
+              "From the corresponding vertices, ",
+              [
+                "ltr",
+                [
+                  "EF/BC = DE/AB = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "42"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "14"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "EF = 18 × 3 = 54"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -7245,10 +9193,53 @@
         },
         {
           "q": [
-            "The side-length ratio from a smaller polygon to a similar larger polygon is 5/6. The smaller area is 300. Find the larger area.",
+            [
+              "Two similar polygons have corresponding side lengths in the ratio ",
+              [
+                "ltr",
+                [
+                  "5 : 6"
+                ]
+              ],
+              ", from the smaller to the larger. The smaller has area ",
+              [
+                "ltr",
+                [
+                  "300"
+                ]
+              ],
+              ". Find the area of the larger polygon. Enter the number only."
+            ],
             [],
             "432",
-            "The area ratio is the square of the length ratio. The larger area is 432."
+            [
+              "The area ratio is the square of the length ratio. The larger area is ",
+              [
+                "ltr",
+                [
+                  "300 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "36"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "25"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 432"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -7277,10 +9268,65 @@
         },
         {
           "q": [
-            "Two polygons are similar. A side of length 9 in the first corresponds to length 18 in the second. What corresponds to length 20 in the first?",
+            [
+              "Two polygons are similar. A side of length ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " in the first corresponds to a side of length ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " in the second. Find the length of the side in the second polygon that corresponds to the side of length ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              " in the first. Enter the number only."
+            ],
             [],
             "40",
-            "The scale factor from first to second is 2. Multiply 20 by that factor."
+            [
+              "From the first polygon to the second, each length is multiplied by ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "18"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "9"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". The required length is ",
+              [
+                "ltr",
+                [
+                  "20 × 2 = 40"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -7672,7 +9718,30 @@
         },
         {
           "q": [
-            "Two similar figures have areas 1024 and 1600. A side in the first has length 128. Find its corresponding length in the second.",
+            [
+              "Two similar figures have areas ",
+              [
+                "ltr",
+                [
+                  "1024"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "1600"
+                ]
+              ],
+              ", respectively. A side of the first has length ",
+              [
+                "ltr",
+                [
+                  "128"
+                ]
+              ],
+              ". Find the length of its corresponding side in the second."
+            ],
             [
               "160",
               "200",
@@ -7680,7 +9749,80 @@
               "128"
             ],
             0,
-            "The length scale is the square root of the area scale: 5/4. Multiply the known length by it."
+            [
+              "The area scale from the first figure to the second is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "25"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "16"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Its positive square root gives the length scale ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "5"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Thus the required length is ",
+              [
+                "ltr",
+                [
+                  "128 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "5"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 160"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -7742,7 +9884,46 @@
         },
         {
           "q": [
-            "A rectangle has side lengths 30 and 80. What is the perimeter of its image under a scale factor of 4/5?",
+            [
+              "A rectangle has dimensions ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "80"
+                ]
+              ],
+              ". Find the perimeter of a similar rectangle with scale factor ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " from the original to the new rectangle."
+            ],
             [
               "176",
               "220",
@@ -7750,7 +9931,41 @@
               "44"
             ],
             0,
-            "The scaled sides are 24 and 64. Double their sum for the perimeter."
+            [
+              "The original perimeter is ",
+              [
+                "ltr",
+                [
+                  "2 × (30 + 80) = 220"
+                ]
+              ],
+              ". The new perimeter is ",
+              [
+                "ltr",
+                [
+                  "220 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 176"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -7864,7 +10079,23 @@
         },
         {
           "q": [
-            "Two triangles have side lengths 15, 22, 35 and 45, 66, 105. Which criterion follows directly from the given data?",
+            [
+              "Two triangles have side lengths ",
+              [
+                "ltr",
+                [
+                  "15, 22, 35"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "45, 66, 105"
+                ]
+              ],
+              ", respectively. Which result from these data proves they are similar?"
+            ],
             [
               "Equal perimeters",
               "Side-side-side similarity",
@@ -7872,7 +10103,30 @@
               "Side-angle-side similarity"
             ],
             1,
-            "Each ratio of corresponding sides is 3, using only the given side lengths."
+            [
+              "The corresponding side ratios are ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". They are all equal, so the triangles are similar."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -7939,13 +10193,52 @@
         },
         {
           "q": [
-            "True or false: A triangle with sides 3, 4, 5 is similar to one with sides 9, 12, 15.",
+            [
+              "True or false: A triangle with side lengths ",
+              [
+                "ltr",
+                [
+                  "3, 4, 5"
+                ]
+              ],
+              " is similar to one with side lengths ",
+              [
+                "ltr",
+                [
+                  "9, 12, 15"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "The first two ratios are 3, while the third is 3. All three ratios must match."
+            [
+              "The corresponding side ratios are ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". They are all equal, so the triangles are similar."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -7969,7 +10262,23 @@
         },
         {
           "q": [
-            "A model field is similar to a real field. The model-to-real length ratio is 1/7 and the actual area is 343. Find the model area.",
+            [
+              "A model field is similar to the actual field. The ratio of corresponding lengths from the model to the actual field is ",
+              [
+                "ltr",
+                [
+                  "1 : 7"
+                ]
+              ],
+              ". The actual field has area ",
+              [
+                "ltr",
+                [
+                  "343"
+                ]
+              ],
+              ". Find the model area."
+            ],
             [
               "49",
               "343",
@@ -7977,7 +10286,34 @@
               "8"
             ],
             2,
-            "Divide the actual area by the square of 7 to get 7."
+            [
+              "The area of the model is ",
+              [
+                "ltr",
+                [
+                  "343 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "49"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 7"
+                ]
+              ],
+              ", because the area ratio is the square of the length ratio."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -8039,7 +10375,37 @@
         },
         {
           "q": [
-            "The sides 12, 23 of one triangle are proportional to 60, 115 in another. What extra information proves similarity by SAS?",
+            [
+              "In one triangle, two sides measure ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "23"
+                ]
+              ],
+              ". The corresponding sides in another triangle measure ",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "115"
+                ]
+              ],
+              ". Which additional fact is sufficient to prove the triangles are similar?"
+            ],
             [
               "Both triangles must be right triangles",
               "The included angles are equal",
@@ -8047,7 +10413,9 @@
               "The third sides are equal"
             ],
             1,
-            "SAS similarity uses the equal angles included between the proportional sides."
+            [
+              "The two pairs of sides are proportional. Equality of the angles between those sides gives side-angle-side similarity."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -8073,13 +10441,91 @@
         },
         {
           "q": [
-            "True or false: The rectangle with sides 12, 22 is similar to the rectangle with sides 36, 67.",
+            [
+              "True or false: The rectangle with dimensions ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "22"
+                ]
+              ],
+              " is similar to the rectangle with dimensions ",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "67"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "The right angles match; compare the corresponding side ratios 3 and 67/22."
+            [
+              "The ratios of shorter to longer sides are ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "6"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "11"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "36"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "67"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". They differ, so the rectangles are not similar."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -8225,13 +10671,52 @@
         },
         {
           "q": [
-            "True or false: A polygon of area 6 is scaled by factor 3. Its new area is 18.",
+            [
+              "True or false: A polygon of area ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " has area ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " after scaling by a factor of ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "The new area is 6 × 3² = 54."
+            [
+              "The area is multiplied by ",
+              [
+                "ltr",
+                [
+                  "3 × 3"
+                ]
+              ],
+              ", so the new area is ",
+              [
+                "ltr",
+                [
+                  "6 × 9 = 54"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -8790,7 +11275,23 @@
         },
         {
           "q": [
-            "The ratio of corresponding side lengths from first to second is 11/12. The second polygon has perimeter 240. What is the perimeter of the first?",
+            [
+              "Two polygons are similar. A side of the first and the corresponding side of the second are in the ratio ",
+              [
+                "ltr",
+                [
+                  "11 : 12"
+                ]
+              ],
+              ". The second perimeter is ",
+              [
+                "ltr",
+                [
+                  "240"
+                ]
+              ],
+              ". Find the first perimeter."
+            ],
             [
               "132",
               "220",
@@ -8798,7 +11299,34 @@
               "240"
             ],
             1,
-            "Perimeters scale by the side ratio. Multiply 240 by 11/12."
+            [
+              "The perimeters are in the same ratio as corresponding side lengths, so the first perimeter is ",
+              [
+                "ltr",
+                [
+                  "240 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "11"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "12"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 220"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -8971,13 +11499,91 @@
         },
         {
           "q": [
-            "True or false: The rectangle with sides 20, 29 is similar to the rectangle with sides 80, 117.",
+            [
+              "True or false: The rectangle with dimensions ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "29"
+                ]
+              ],
+              " is similar to the rectangle with dimensions ",
+              [
+                "ltr",
+                [
+                  "80"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "117"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "The right angles match; compare the corresponding side ratios 4 and 117/29."
+            [
+              "The ratios of shorter to longer sides are ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "20"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "29"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "80"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "117"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". They differ, so the rectangles are not similar."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -9001,7 +11607,23 @@
         },
         {
           "q": [
-            "What is the ratio of the areas of similar polygons with perimeters 44 and 77, in that order?",
+            [
+              "Two similar polygons have perimeters ",
+              [
+                "ltr",
+                [
+                  "44"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "77"
+                ]
+              ],
+              ", respectively. Find the ratio of the area of the first polygon to the area of the second."
+            ],
             [
               "49/16",
               "16/49",
@@ -9009,7 +11631,55 @@
               "7/4"
             ],
             1,
-            "The perimeter ratio is the length scale. Squaring 4/7 gives 16/49."
+            [
+              "The corresponding side-length ratio is the perimeter ratio ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "7"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". The area ratio is its square, ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "16"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "49"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -9073,13 +11743,52 @@
         },
         {
           "q": [
-            "True or false: A polygon of area 3 is scaled by factor 3. Its new area is 9.",
+            [
+              "True or false: A polygon of area ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " has area ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " after scaling by a factor of ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "The new area is 3 × 3² = 27."
+            [
+              "The area is multiplied by ",
+              [
+                "ltr",
+                [
+                  "3 × 3"
+                ]
+              ],
+              ", so the new area is ",
+              [
+                "ltr",
+                [
+                  "3 × 9 = 27"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 45,
           "unit": 2,
@@ -9121,7 +11830,37 @@
         },
         {
           "q": [
-            "The sides 15, 19 of one triangle are proportional to 60, 76 in another. What extra information proves similarity by SAS?",
+            [
+              "In one triangle, two sides measure ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "19"
+                ]
+              ],
+              ". The corresponding sides in another triangle measure ",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "76"
+                ]
+              ],
+              ". Which additional fact is sufficient to prove the triangles are similar?"
+            ],
             [
               "Both triangles must be right triangles",
               "The perimeters are equal",
@@ -9129,7 +11868,9 @@
               "The third sides are equal"
             ],
             2,
-            "SAS similarity uses the equal angles included between the proportional sides."
+            [
+              "The two pairs of sides are proportional. Equality of the angles between those sides gives side-angle-side similarity."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
@@ -9536,7 +12277,30 @@
         },
         {
           "q": [
-            "Two quadrilaterals are similar. Three angles in the first measure 58°, 133°, 90°. What is the angle corresponding to its fourth angle in the second?",
+            [
+              "Two quadrilaterals are similar. Three angles of the first measure ",
+              [
+                "ltr",
+                [
+                  "58°"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "133°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "90°"
+                ]
+              ],
+              ". Find the measure of the angle in the second quadrilateral that corresponds to the fourth angle of the first."
+            ],
             [
               "133°",
               "58°",
@@ -9544,7 +12308,16 @@
               "101°"
             ],
             2,
-            "Quadrilateral angles sum to 360°, and corresponding angles are equal; the missing angle is 79°."
+            [
+              "The fourth angle of the first quadrilateral is ",
+              [
+                "ltr",
+                [
+                  "360° − (58° + 133° + 90°) = 79°"
+                ]
+              ],
+              ". Corresponding angles are equal."
+            ]
           ],
           "bookPage": 32,
           "unit": 2,
@@ -9590,7 +12363,23 @@
         },
         {
           "q": [
-            "Two triangles are similar. In the first, two angles measure 57° and 69°. What is the angle corresponding to the third angle?",
+            [
+              "Two triangles are similar. Two angles in the first measure ",
+              [
+                "ltr",
+                [
+                  "57°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "69°"
+                ]
+              ],
+              ". Find the angle in the second triangle that corresponds to the remaining angle in the first."
+            ],
             [
               "57°",
               "69°",
@@ -9598,7 +12387,16 @@
               "54°"
             ],
             3,
-            "Subtract both angles from 180° to get 54°. Its corresponding angle is equal."
+            [
+              "The third angle of the first triangle is ",
+              [
+                "ltr",
+                [
+                  "180° − 57° − 69° = 54°"
+                ]
+              ],
+              ". Its corresponding angle has the same measure."
+            ]
           ],
           "bookPage": 36,
           "unit": 2,
