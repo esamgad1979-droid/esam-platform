@@ -411,22 +411,55 @@ const egUpperBank=k=>/^eg-primary-([56])-t1-levels-(ar|en)-(practice|scored)$/.e
 const egUpperKey=(grade,lang,mode)=>`eg-primary-${grade}-t1-levels-${lang}-${mode}`;
 const egUpperPath=(part,grade,term,level)=>egPart(part,{stage:'primary',grade,...(term?{term:1}:{}),...(level?{level}:{})});
 const egUpperPart=lang=>lang==='en'?'languages':'arabic';
+const egUpperRelease='eg-primary-upper-levels-t1-v2';
+const egUpperModes=['practice','scored'];
+const egUpperLoaded=new Map();
+function egUpperData(g,lang,mode){
+ const key=egUpperKey(g,lang,mode);
+ if(!egUpperLoaded.has(key))egUpperLoaded.set(key,load(key,egUpperRelease));
+ return egUpperLoaded.get(key);
+}
+function egUpperComplete(banks){
+ return banks.length===egUpperModes.length&&banks.every(bank=>bank?.release===egUpperRelease&&[1,2,3].every(level=>{
+  const sets=bank.models.filter(model=>model.level===level);
+  return sets.length>2&&sets.every(set=>typeof set.id==='string'&&Array.isArray(set.items)&&set.items.length>0);
+ }));
+}
 const egUpperLevels={1:['المستوى الأول','تطبيق مباشر','Level 1','Direct application'],2:['المستوى الثاني','مسائل تربط أكثر من خطوة','Level 2','Linked steps'],3:['المستوى الثالث','مسائل استدلال وتحدٍّ','Level 3','Extended reasoning']};
-function egUpperLinks(part,g){
- const grade=egStages.primary[1][g];root.append(el('section',{class:'eg-level-nav','aria-label':'نماذج حسب المستوى'},E('h2',null,'نماذج حسب المستوى'),E('p','snote','اختر المستوى المناسب لك.'),E('div','eg-level-grid',Object.entries(egUpperLevels).map(([level,[title,hint]])=>el('a',{href:egUpperPath(part,g,true,level),class:'eg-level-link','data-level':level},E('strong',null,title),E('span',null,hint),el('span',{'aria-hidden':'true',class:'eg-level-arrow'},'‹'))))));
+function egUpperLinks(part,g,en=false){
+ const tr=(ar,en0)=>en?en0:ar,label=tr('نماذج حسب المستوى','Models by level');
+ root.append(el('section',{class:'eg-level-nav','aria-label':label},E('h2',null,label),E('p','snote',tr('اختر المستوى المناسب لك.','Choose your level.')),E('div','eg-level-grid',Object.entries(egUpperLevels).map(([level,[a,ad,e,ed]])=>el('a',{href:egUpperPath(part,g,true,level),class:'eg-level-link','data-level':Number(level)},E('strong',null,tr(a,e)),E('span',null,tr(ad,ed)))))));
 }
 async function egUpperLanding(part,g,t){
  if(!egUpperPrimary(Q.get('stage'),g)||Q.get('view'))return false;
  const lang=part==='languages'?'en':'ar',grade='الصف '+egStages.primary[1][g],level=Number(Q.get('level')),trail=egStageTrail(part,'primary');
  if(!Q.get('term')){frame(grade,lang==='en'?'المنهج المصري · الرياضيات بالإنجليزية':'المنهج المصري · الرياضيات',trail);egPathCards('اختر الفصل الدراسي',[egOpen(terms[1],null,egUpperPath(part,g,true))]);return true;}
- if(t!==1||!Object.hasOwn(egUpperLevels,level))return false;
+ if(t!==1)return false;
+ if(!Q.has('level')){
+  // Keep the existing routes during migration until both complete banks are present.
+  const banks=await Promise.all(egUpperModes.map(mode=>egUpperData(g,lang,mode))).catch(()=>null);
+  if(!banks||!egUpperComplete(banks))return false;
+  if(lang==='en'){
+   egChapterEnglish(true);frame('Term 1','Primary '+g+' · Mathematics',[['Primary '+g,egUpperPath(part,g)]]);egChapterBread(true);
+  }else frame(terms[1],grade+' · الرياضيات',[...trail,[grade,egUpperPath(part,g)]]);
+  egUpperLinks(part,g,lang==='en');
+  const legacy=await load(lang==='en'?`eg-primary-${g}-lang-en-math-t1-practice`:`eg-primary-${g}-t1-practice`).catch(()=>null);
+  if(lang==='ar'){
+   const lessonsRoute=egPart(part,{stage:'primary',grade:g,term:1,view:'lessons'});
+   root.append(E('div','sgrid sfolders',[pair(...gradeFolderSpecs.lessons,lessonsRoute)]));
+   if(g===6)row('مذكرة مراجعة الرياضيات',null,[pair('مراجعة الوحدات السبع','قواعد مختصرة وأمثلة محلولة وأسئلة قصيرة · الفصل الأول.','egypt-primary6-term1-math-review-book.html')]);
+  }
+  if(legacy?.source?.url)row(lang==='en'?'Student book':'الكتب وملفات الطالب',null,[card(lang==='en'?'Mathematics · Student book':'كتاب الرياضيات · نسخة الطالب',null,external(lang==='en'?'Open the book':'افتح الكتاب',legacy.source.url))]);
+  return true;
+ }
+ if(!Object.hasOwn(egUpperLevels,level))return false;
  const local=lang==='en',tr=(ar,en)=>local?en:ar,[ar,arDesc,en,enDesc]=egUpperLevels[level];
  const context=local?[['Primary '+g,egUpperPath(part,g)],['Term 1',egUpperPath(part,g,true)]]:[...trail,[grade,egUpperPath(part,g)],[terms[1],egUpperPath(part,g,true)]];
  egChapterEnglish(local);frame(tr(ar,en),tr(arDesc,enDesc),context);egChapterBread(local);
  try{
-  const modes=['scored','practice'];const banks=await Promise.all(modes.map(mode=>load(egUpperKey(g,lang,mode))));
+  const modes=egUpperModes;const banks=await Promise.all(modes.map(mode=>egUpperData(g,lang,mode))); 
   for(const [i,mode] of modes.entries()){
-   const practice=mode==='practice',title=practice?tr('التدريبات','Practice'):tr('الاختبارات','Tests'),rows=banks[i].models.filter(m=>m.level===level);
+   const practice=mode==='practice',title=practice?tr('التدريبات','Practice'):tr('الاختبارات التفاعلية','Interactive tests'),rows=banks[i].models.filter(m=>m.level===level);
    if(!rows.length)throw Error('No models for level');
    root.append(el('section',{class:'eg-level-nav eg-level-forms','aria-label':title},E('h2',null,title),E('div','eg-level-grid',rows.map((m,j)=>el('a',{href:hub({track:'quiz',bank:egUpperKey(g,lang,mode),level,launch:m.id}),class:'eg-level-link','data-mode':mode},E('strong',null,tr('نموذج ','Form ')+String(j+1)),E('span',null,tr(m.items.length+' أسئلة',m.items.length+' questions')),el('span',{'aria-hidden':'true',class:'eg-level-arrow'},local?'›':'‹'))))));
   }
@@ -1099,7 +1132,7 @@ async function getQuiz(k){
   return {title:v.title,note:v.note,numerals:v.numerals,practice:k.endsWith('-practice'),models:v.models.map(classic)};
  }
  const upper=egUpperBank(k);
- if(upper){const v=await load(k),level=Number(Q.get('level')),models=v.models.filter(m=>!Object.hasOwn(egUpperLevels,level)||m.level===level).map(m=>({...classic(m),level:m.level}));return {title:v.title,note:v.note,numerals:'western',language:upper[2],practice:upper[3]==='practice',models};}
+ if(upper){const v=await egUpperData(upper[1],upper[2],upper[3]),level=Number(Q.get('level')),models=v.models.filter(m=>!Object.hasOwn(egUpperLevels,level)||m.level===level).map(m=>({...classic(m),level:m.level}));return {title:v.title,note:v.note,numerals:'western',language:upper[2],practice:upper[3]==='practice',models};}
  if(egLangBank(k)){
   const v=await load(k);
   return{title:v.title,note:v.note,numerals:v.numerals,language:'en',practice:k.endsWith('-practice'),models:v.models.map(classic)};
