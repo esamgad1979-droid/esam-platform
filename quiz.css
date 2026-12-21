@@ -274,3 +274,31 @@
 .study-page .sq-qud-reviewed :is(.sq-qud-percent,.sq-qud-power) { display:inline-block; white-space:nowrap; unicode-bidi:isolate; }
 .study-page .sq-qud-reviewed :is(.sq-qud-power sup,.sq-qud-root-index) { font-size:.64em; line-height:0; vertical-align:super; }
 .study-page .sq-qud-reviewed .sqtitle .srtlm { flex-wrap:wrap; justify-content:center; row-gap:.08em; }
+
+
+/* Egyptian leveled models only. Keep formulas together when they fit. */
+.study-page .sq-eg-leveled .sqtitle {
+ text-align:center;
+ text-wrap:pretty;
+ line-height:1.55;
+ font-size:clamp(1.36rem,5vw,1.82rem);
+ overflow-wrap:break-word;
+}
+.study-page .sq-eg-leveled .sqtitle.sqtitle-long { text-align:center; text-wrap:pretty; font-size:clamp(1.22rem,4.5vw,1.58rem); }
+.study-page .sq-eg-leveled .sqtitle .sltr { display:inline-block; vertical-align:baseline; max-inline-size:100%; }
+.study-page .sq-eg-leveled .sqtitle .sltr:has(.sfrac) { vertical-align:middle; }
+.study-page .sq-eg-leveled .sqtitle .sltr:has(.sfrac) > .sfrac { max-inline-size:100%; }
+.study-page .sq-eg-leveled .sopts button { overflow-wrap:break-word; }
+.study-page .eg-level-nav{margin:1.1rem 0 1.4rem;max-inline-size:54rem}
+.study-page .eg-level-nav>h2{margin:0 0 .3rem;font-size:1.16rem}
+.study-page .eg-level-nav>.snote{margin:0 0 .6rem}
+.study-page .eg-level-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13.5rem),1fr));gap:.5rem}
+.study-page .eg-level-link{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:.6rem;min-block-size:3.4rem;padding:.48rem .72rem;background:#fffdf7;border:1px solid #c5ba9b;border-radius:.65rem;color:#263f61;text-decoration:none}
+.study-page .eg-level-link strong{font-size:1rem;line-height:1.25}
+.study-page .eg-level-link>span:not(.eg-level-arrow){grid-row:2;font-size:.83rem;color:#505345}
+.study-page .eg-level-link .eg-level-arrow{grid-column:2;grid-row:1 / 3;font-size:1.35rem;font-weight:700}
+.study-page .eg-level-link[data-level='1']{border-inline-start:4px solid #3b826b}
+.study-page .eg-level-link[data-level='2']{border-inline-start:4px solid #4f70b4}
+.study-page .eg-level-link[data-level='3']{border-inline-start:4px solid #85509f}
+.study-page .eg-level-link:focus-visible{outline:2px solid #2b4f91;outline-offset:2px}
+.study-page .eg-level-link:hover{background:#edf3fb}

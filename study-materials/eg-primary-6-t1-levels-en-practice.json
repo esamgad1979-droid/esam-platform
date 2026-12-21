@@ -1,0 +1,2011 @@
+{
+  "title": "Primary 6 · Term 1 leveled models",
+  "note": "Original textbook-based questions. Not official exams.",
+  "numerals": "western",
+  "language": "en",
+  "mode": "practice",
+  "source": {
+    "title": "Ministry of Education and Technical Education · Mathematics in English · Primary 6, Term 1 (2026/2027)",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Math_EN_P6_T1.pdf",
+    "finalUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Math_EN_P6_T1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-primary-6-t1-levels-en-practice-l1-m1",
+      "title": "Level 1 · Practice · Form 1",
+      "note": "4 questions",
+      "level": 1,
+      "items": [
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l1-m1-q01",
+          "skill": "compare-negative-winter",
+          "bookUnit": 2,
+          "bookLesson": "2.2",
+          "bookPage": 19,
+          "bookPdfPage": 28,
+          "q": [
+            [
+              "Which temperature is warmer: ",
+              [
+                "ltr",
+                [
+                  "−6"
+                ]
+              ],
+              " degrees or ",
+              [
+                "ltr",
+                [
+                  "−2"
+                ]
+              ],
+              " degrees? Enter the number only."
+            ],
+            [],
+            "-2",
+            [
+              [
+                "ltr",
+                [
+                  "−2"
+                ]
+              ],
+              " is to the right of ",
+              [
+                "ltr",
+                [
+                  "−6"
+                ]
+              ],
+              " on a number line, so it is greater."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l1-m1-q02",
+          "skill": "create-expression-math",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 35,
+          "bookPdfPage": 44,
+          "q": [
+            [
+              "Which expression represents 6 less than twice ",
+              [
+                "ltr",
+                [
+                  "n"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6 − 2 × n"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "n − 6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2 × (n − 6)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2 × n − 6"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Twice ",
+              [
+                "ltr",
+                [
+                  "n"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "2 × n"
+                ]
+              ],
+              "; take 6 away from that."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l1-m1-q03",
+          "skill": "at-least-identification",
+          "bookUnit": 4,
+          "bookLesson": "4.2",
+          "bookPage": 61,
+          "bookPdfPage": 70,
+          "q": [
+            [
+              "A runner must complete at least 12 laps. Which number of laps fails the requirement?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "At least 12 means 12 or more. Only 11 fails."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l1-m1-q04",
+          "skill": "mode-count-repetition",
+          "bookUnit": 7,
+          "bookLesson": "7.3",
+          "bookPage": 105,
+          "bookPdfPage": 114,
+          "q": [
+            [
+              "What is the mode of ",
+              [
+                "ltr",
+                [
+                  "2, 5, 5, 7, 7, 7, 10"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The value 7 appears three times, more often than any other value."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-6-t1-levels-en-practice-l1-m2",
+      "title": "Level 1 · Practice · Form 2",
+      "note": "4 questions",
+      "level": 1,
+      "items": [
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l1-m2-q01",
+          "skill": "gcf-factor-expression",
+          "bookUnit": 1,
+          "bookLesson": "1.3",
+          "bookPage": 5,
+          "bookPdfPage": 14,
+          "q": [
+            [
+              "Which greatest number can be factored out of both terms in ",
+              [
+                "ltr",
+                [
+                  "24 + 36"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "24 = 12 × 2"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "36 = 12 × 3"
+                ]
+              ],
+              ", and 2 and 3 share no factor greater than 1."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l1-m2-q02",
+          "skill": "absolute-to-origin",
+          "bookUnit": 2,
+          "bookLesson": "2.5",
+          "bookPage": 28,
+          "bookPdfPage": 37,
+          "q": [
+            [
+              "How far is ",
+              [
+                "ltr",
+                [
+                  "−7.5"
+                ]
+              ],
+              " from zero on the number line?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7.5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−7.5"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Absolute value is distance from zero, so it is nonnegative."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l1-m2-q03",
+          "skill": "power-as-multiplication",
+          "bookUnit": 3,
+          "bookLesson": "3.4",
+          "bookPage": 47,
+          "bookPdfPage": 56,
+          "q": [
+            [
+              "What is the value of ",
+              [
+                "ltr",
+                [
+                  "4",
+                  [
+                    "sup",
+                    [
+                      "3"
+                    ]
+                  ]
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "64"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "81"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The exponent means three factors of 4: ",
+              [
+                "ltr",
+                [
+                  "4 × 4 × 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l1-m2-q04",
+          "skill": "statistical-question-variable",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 81,
+          "bookPdfPage": 90,
+          "q": [
+            [
+              "Which question is statistical because its answers can vary across students?"
+            ],
+            [
+              [
+                "How many sides does a triangle have?"
+              ],
+              [
+                "How many minutes are in one hour?"
+              ],
+              [
+                "What is the first month of the year?"
+              ],
+              [
+                "How long does it take each student to get to school?"
+              ]
+            ],
+            3,
+            [
+              "Travel time can differ from student to student, so it produces a distribution of answers."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-6-t1-levels-en-practice-l2-m1",
+      "title": "Level 2 · Practice · Form 1",
+      "note": "4 questions",
+      "level": 2,
+      "items": [
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l2-m1-q01",
+          "skill": "order-difference-vs-placement",
+          "bookUnit": 2,
+          "bookLesson": "2.2",
+          "bookPage": 19,
+          "bookPdfPage": 28,
+          "q": [
+            [
+              "The stations are at ",
+              [
+                "ltr",
+                [
+                  "−4"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "−1"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " on a number line. Which station lies between ",
+              [
+                "ltr",
+                [
+                  "−3"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and is closer to 0?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−1"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Only ",
+              [
+                "ltr",
+                [
+                  "−1"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " are between the bounds. Their distances from 0 are 1 and 2."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l2-m1-q02",
+          "skill": "square-with-groups",
+          "bookUnit": 3,
+          "bookLesson": "3.4",
+          "bookPage": 47,
+          "bookPdfPage": 56,
+          "q": [
+            [
+              "Evaluate ",
+              [
+                "ltr",
+                [
+                  "(3 + 2)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 12 ÷ 4"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "22"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The parentheses give 5. Squaring gives 25, and ",
+              [
+                "ltr",
+                [
+                  "12 ÷ 4 = 3"
+                ]
+              ],
+              ". Subtract 3."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l2-m1-q03",
+          "skill": "fixed-charge-model",
+          "bookUnit": 5,
+          "bookLesson": "5.2",
+          "bookPage": 72,
+          "bookPdfPage": 81,
+          "q": [
+            [
+              "A game hall charges a 12-pound entry fee and 7 pounds for each game. How much does someone pay for 5 games including entry?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "47"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "35"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "95"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The games cost 35 pounds. Add the fixed 12-pound entry fee once."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l2-m1-q04",
+          "skill": "balance-from-centre",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 99,
+          "bookPdfPage": 108,
+          "q": [
+            [
+              "The three numbers ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "n"
+                ]
+              ],
+              " balance at 7 on a number line. Find ",
+              [
+                "ltr",
+                [
+                  "n"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "A mean of 7 requires total 21. The two known numbers sum to 12, leaving 9."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-6-t1-levels-en-practice-l2-m2",
+      "title": "Level 2 · Practice · Form 2",
+      "note": "4 questions",
+      "level": 2,
+      "items": [
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l2-m2-q01",
+          "skill": "repair-prime-factorization",
+          "bookUnit": 1,
+          "bookLesson": "1.2",
+          "bookPage": 3,
+          "bookPdfPage": 12,
+          "q": [
+            [
+              "In the prime factorization ",
+              [
+                "ltr",
+                [
+                  "2 × 2 × 3 × p"
+                ]
+              ],
+              " of 132, what is ",
+              [
+                "ltr",
+                [
+                  "p"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "22"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The known prime factors multiply to 12. Divide 132 by 12."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l2-m2-q02",
+          "skill": "decimal-fraction-comparison",
+          "bookUnit": 2,
+          "bookLesson": "2.4",
+          "bookPage": 26,
+          "bookPdfPage": 35,
+          "q": [
+            [
+              "Which of ",
+              [
+                "ltr",
+                [
+                  "−0.35"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "−2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "−3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "10"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−0.29"
+                ]
+              ],
+              " is the greatest?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "−3"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "10"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−0.35"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−0.29"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "−2"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "5"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The four numbers are negative. The one closest to zero is ",
+              [
+                "ltr",
+                [
+                  "−0.29"
+                ]
+              ],
+              ", so it is greatest."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l2-m2-q03",
+          "skill": "distribution-with-subtract",
+          "bookUnit": 3,
+          "bookLesson": "3.7",
+          "bookPage": 55,
+          "bookPdfPage": 64,
+          "q": [
+            [
+              "Which expression is equivalent to ",
+              [
+                "ltr",
+                [
+                  "5 × (n − 2)"
+                ]
+              ],
+              " for every ",
+              [
+                "ltr",
+                [
+                  "n"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "n − 10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5n − 2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5n + 10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5n − 10"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Distribute 5 over both terms. Subtract ",
+              [
+                "ltr",
+                [
+                  "5 × 2 = 10"
+                ]
+              ],
+              " from ",
+              [
+                "ltr",
+                [
+                  "5n"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l2-m2-q04",
+          "skill": "histogram-boundaries-frequency",
+          "bookUnit": 6,
+          "bookLesson": "6.3",
+          "bookPage": 88,
+          "bookPdfPage": 97,
+          "q": [
+            [
+              "The data are ",
+              [
+                "ltr",
+                [
+                  "2, 4, 5, 7, 8, 10, 10, 13"
+                ]
+              ],
+              ". In a histogram, what is the frequency of the interval from 5 inclusive to 10 exclusive?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Count 5, 7 and 8. The values equal to 10 are in the next interval."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-6-t1-levels-en-practice-l3-m1",
+      "title": "Level 3 · Practice · Form 1",
+      "note": "4 questions",
+      "level": 3,
+      "items": [
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l3-m1-q01",
+          "skill": "two-absolute-constraints",
+          "bookUnit": 2,
+          "bookLesson": "2.6",
+          "bookPage": 31,
+          "bookPdfPage": 40,
+          "q": [
+            [
+              "Which integer is negative, is less than ",
+              [
+                "ltr",
+                [
+                  "−4"
+                ]
+              ],
+              ", and has absolute value strictly between 5 and 7?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−7"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The only integer distance strictly between 5 and 7 is 6. The negative number at that distance is ",
+              [
+                "ltr",
+                [
+                  "−6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l3-m1-q02",
+          "skill": "two-bounds-ticket",
+          "bookUnit": 4,
+          "bookLesson": "4.3",
+          "bookPage": 64,
+          "bookPdfPage": 73,
+          "q": [
+            [
+              "A club has 5 members registered. It wants more than 14 members but at most 18. How many whole-number choices are there for the number of additional registrations?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The additional number must be greater than 9 and at most 13. The possibilities are 10, 11, 12 and 13."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l3-m1-q03",
+          "skill": "histogram-missing-frequency",
+          "bookUnit": 6,
+          "bookLesson": "6.3",
+          "bookPage": 88,
+          "bookPdfPage": 97,
+          "q": [
+            [
+              "There are 24 observations in four histogram intervals. The first three frequencies are 5, 9 and 4. How much larger is the combined frequency of the first and last intervals than the third interval's frequency?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The last frequency is 6. The outer intervals total 11. Subtract the third frequency, 4, to get 7."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l3-m1-q04",
+          "skill": "outlier-median-mode",
+          "bookUnit": 7,
+          "bookLesson": "7.3",
+          "bookPage": 105,
+          "bookPdfPage": 114,
+          "q": [
+            [
+              "The sorted data are ",
+              [
+                "ltr",
+                [
+                  "3, 4, 4, 5, 5, 5, 26"
+                ]
+              ],
+              ". Remove the outlier 26. What is the new median?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4.5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Six values remain. Average the third and fourth values: ",
+              [
+                "ltr",
+                [
+                  "(4 + 5) ÷ 2 = 4.5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-6-t1-levels-en-practice-l3-m2",
+      "title": "Level 3 · Practice · Form 2",
+      "note": "4 questions",
+      "level": 3,
+      "items": [
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l3-m2-q01",
+          "skill": "constrained-lcm-dimensions",
+          "bookUnit": 1,
+          "bookLesson": "1.4",
+          "bookPage": 8,
+          "bookPdfPage": 17,
+          "q": [
+            [
+              "A warehouse stacks all its cartons into piles of 9, or into piles of 12, with none left over in either case. There are more than 160 cartons but fewer than 200. How many piles does it make if it stacks them in piles of 12?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The least common multiple is 36. The only multiple of 36 in the interval is 180, which makes 15 piles of 12."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l3-m2-q02",
+          "skill": "coefficient-equivalence-reasoning",
+          "bookUnit": 3,
+          "bookLesson": "3.7",
+          "bookPage": 55,
+          "bookPdfPage": 64,
+          "q": [
+            [
+              "For every value of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "3 × (x + 5) + 2x"
+                ]
+              ],
+              " equals ",
+              [
+                "ltr",
+                [
+                  "kx + 15"
+                ]
+              ],
+              ". What is ",
+              [
+                "ltr",
+                [
+                  "k"
+                ]
+              ],
+              "? Enter the number only."
+            ],
+            [],
+            "5",
+            [
+              "Distribute 3 to get ",
+              [
+                "ltr",
+                [
+                  "3x + 15"
+                ]
+              ],
+              ", then combine ",
+              [
+                "ltr",
+                [
+                  "3x"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "2x"
+                ]
+              ],
+              ". The coefficient is 5."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l3-m2-q03",
+          "skill": "infer-input-output-gap",
+          "bookUnit": 5,
+          "bookLesson": "5.3",
+          "bookPage": 74,
+          "bookPdfPage": 83,
+          "q": [
+            [
+              "A machine adds the same amount to its output for every increase of 1 in its input. The outputs are 13 at input 2 and 25 at input 6. What is the output at input 9? Enter the number only."
+            ],
+            [],
+            "34",
+            [
+              "An input increase of 4 gives an output increase of 12, or 3 per step. Three more steps add 9."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-practice-l3-m2-q04",
+          "skill": "histogram-late-difference",
+          "bookUnit": 6,
+          "bookLesson": "6.5",
+          "bookPage": 94,
+          "bookPdfPage": 103,
+          "q": [
+            [
+              "Use the histogram. How many more observations are below 10 than are at least 15?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The first two bars give ",
+              [
+                "ltr",
+                [
+                  "6 + 7 = 13"
+                ]
+              ],
+              ". The last bar gives 4. The difference is 9."
+            ]
+          ],
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 240 160",
+              "aria-label": "Histogram. The intervals are 0–5, 5–10, 10–15, 15–20, excluding each right endpoint. Frequencies: 6, 7, 3, 4."
+            },
+            [
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "132",
+                  "x2": "195",
+                  "y2": "132",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "135",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "0"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "120",
+                  "x2": "195",
+                  "y2": "120",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "123",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "1"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "108",
+                  "x2": "195",
+                  "y2": "108",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "111",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "2"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "96",
+                  "x2": "195",
+                  "y2": "96",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "99",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "3"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "84",
+                  "x2": "195",
+                  "y2": "84",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "87",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "4"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "72",
+                  "x2": "195",
+                  "y2": "72",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "75",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "5"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "60",
+                  "x2": "195",
+                  "y2": "60",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "63",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "6"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "48",
+                  "x2": "195",
+                  "y2": "48",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "51",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "7"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "36",
+                  "x2": "195",
+                  "y2": "36",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "39",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "8"
+              ],
+              [
+                "rect",
+                {
+                  "x": "35",
+                  "y": "60",
+                  "width": "40",
+                  "height": "72",
+                  "fill": "#81b5c9",
+                  "stroke": "#17495d",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "35",
+                  "y": "146",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "0"
+              ],
+              [
+                "rect",
+                {
+                  "x": "75",
+                  "y": "48",
+                  "width": "40",
+                  "height": "84",
+                  "fill": "#81b5c9",
+                  "stroke": "#17495d",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "75",
+                  "y": "146",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "5"
+              ],
+              [
+                "rect",
+                {
+                  "x": "115",
+                  "y": "96",
+                  "width": "40",
+                  "height": "36",
+                  "fill": "#81b5c9",
+                  "stroke": "#17495d",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "115",
+                  "y": "146",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "10"
+              ],
+              [
+                "rect",
+                {
+                  "x": "155",
+                  "y": "84",
+                  "width": "40",
+                  "height": "48",
+                  "fill": "#81b5c9",
+                  "stroke": "#17495d",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "155",
+                  "y": "146",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "15"
+              ],
+              [
+                "text",
+                {
+                  "x": "195",
+                  "y": "146",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "20"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "132",
+                  "x2": "207",
+                  "y2": "132",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "132",
+                  "x2": "35",
+                  "y2": "29",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ]
+            ],
+            null
+          ]
+        }
+      ]
+    }
+  ]
+}

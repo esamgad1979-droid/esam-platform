@@ -1,0 +1,3336 @@
+{
+  "title": "نماذج حسب المستوى · السادس الابتدائي",
+  "note": "أسئلة أصلية مبنية على كتاب الوزارة، وليست امتحانات رسمية.",
+  "numerals": "western",
+  "language": "ar",
+  "mode": "scored",
+  "source": {
+    "title": "كتاب الرياضيات للصف السادس الابتدائي، الفصل الدراسي الأول، 2026/2027",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Math_Primary6_T1.pdf",
+    "finalUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Math_Primary6_T1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-primary-6-t1-levels-ar-scored-l1-m1",
+      "title": "المستوى الأول · اختبار · نموذج 1",
+      "note": "5 سؤال",
+      "level": 1,
+      "items": [
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l1-m1-q01",
+          "skill": "divisibility-test-nine",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 1,
+          "bookPdfPage": 10,
+          "q": [
+            [
+              "أي عدد يقبل القسمة على 9؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "524"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "546"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "535"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "513"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "مجموع أرقام 513 هو 9. المجاميع الأخرى 11 و13 و15، وليست مضاعفات 9."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l1-m1-q02",
+          "skill": "venn-noninteger-rational",
+          "bookUnit": 2,
+          "bookLesson": "2.3",
+          "bookPage": 23,
+          "bookPdfPage": 32,
+          "q": [
+            [
+              "يضع مخطط جميع الأعداد الصحيحة داخل مجموعة الأعداد النسبية. أيّ عدد يقع داخل مجموعة الأعداد النسبية وخارج مجموعة الأعداد الصحيحة؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "3"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "8"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−4"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "الكسر ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " عدد نسبي غير صحيح. القيم الثلاث الأخرى أعداد صحيحة."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l1-m1-q03",
+          "skill": "coefficient-visible",
+          "bookUnit": 3,
+          "bookLesson": "3.2",
+          "bookPage": 39,
+          "bookPdfPage": 48,
+          "q": [
+            [
+              "ما معامل ",
+              [
+                "ltr",
+                [
+                  "m"
+                ]
+              ],
+              " في ",
+              [
+                "ltr",
+                [
+                  "7m + 5"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "المعامل هو العدد الذي يضرب في المتغير، وليس الحد الثابت."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l1-m1-q04",
+          "skill": "variable-that-depends",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 69,
+          "bookPdfPage": 78,
+          "q": [
+            [
+              "يبيع متجر الكراسة بـ 4 جنيهات. يمكن تغيير عدد الكراسات. ما نوع المتغير الذي يمثّل التكلفة الكلية؟"
+            ],
+            [
+              [
+                "المعلومات غير كافية للتحديد."
+              ],
+              [
+                "المتغير التابع"
+              ],
+              [
+                "ثابت لا يتغير"
+              ],
+              [
+                "المتغير المستقل"
+              ]
+            ],
+            1,
+            [
+              "تتغيّر التكلفة الكلية تبعًا لعدد الكراسات المشتراة."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l1-m1-q05",
+          "skill": "range-unsorted-values",
+          "bookUnit": 7,
+          "bookLesson": "7.4",
+          "bookPage": 109,
+          "bookPdfPage": 118,
+          "q": [
+            [
+              "أوجد مدى البيانات ",
+              [
+                "ltr",
+                [
+                  "11, 4, 9, 18, 13"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "22"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نطرح أصغر قيمة 4 من أكبر قيمة 18."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-6-t1-levels-ar-scored-l1-m2",
+      "title": "المستوى الأول · اختبار · نموذج 2",
+      "note": "4 سؤال",
+      "level": 1,
+      "items": [
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l1-m2-q01",
+          "skill": "numberline-below-datum",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 15,
+          "bookPdfPage": 24,
+          "q": [
+            [
+              "يمثَّل مستوى سطح البحر بالعدد 0 على خط أعداد رأسي. أيّ عدد يمثّل غطّاسًا على عمق 8 أمتار أسفل سطح البحر؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "أسفل المستوى الممثَّل بالصفر يكون الاتجاه السالب."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l1-m2-q02",
+          "skill": "equal-distances-opposite",
+          "bookUnit": 2,
+          "bookLesson": "2.6",
+          "bookPage": 31,
+          "bookPdfPage": 40,
+          "q": [
+            [
+              "أي عدد موجب له القيمة المطلقة نفسها للعدد ",
+              [
+                "ltr",
+                [
+                  "−4.2"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−4.2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4.2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8.4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "يبعد ",
+              [
+                "ltr",
+                [
+                  "4.2"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "−4.2"
+                ]
+              ],
+              " المسافة نفسها عن الصفر."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l1-m2-q03",
+          "skill": "one-step-add-equation",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 59,
+          "bookPdfPage": 68,
+          "q": [
+            [
+              "حلّ ",
+              [
+                "ltr",
+                [
+                  "x + 13 = 35"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "23"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "22"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نطرح 13 من الطرفين."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l1-m2-q04",
+          "skill": "histogram-tallest",
+          "bookUnit": 6,
+          "bookLesson": "6.2",
+          "bookPage": 85,
+          "bookPdfPage": 94,
+          "q": [
+            [
+              "يجمّع المدرج التكراري الأزمنة المسجّلة في فترات متساوية. ما التكرار الذي يمثّله أطول عمود؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "يصل أطول عمود إلى 8 على محور التكرار."
+            ]
+          ],
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 240 160",
+              "aria-label": "مدرج تكراري. الفئات من اليسار: من 0 إلى أقل من 5، من 5 إلى أقل من 10، من 10 إلى أقل من 15، ومن 15 إلى أقل من 20. التكرارات: 3, 8, 5, 2."
+            },
+            [
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "132",
+                  "x2": "195",
+                  "y2": "132",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "135",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "0"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "120",
+                  "x2": "195",
+                  "y2": "120",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "123",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "1"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "108",
+                  "x2": "195",
+                  "y2": "108",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "111",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "2"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "96",
+                  "x2": "195",
+                  "y2": "96",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "99",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "3"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "84",
+                  "x2": "195",
+                  "y2": "84",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "87",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "4"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "72",
+                  "x2": "195",
+                  "y2": "72",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "75",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "5"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "60",
+                  "x2": "195",
+                  "y2": "60",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "63",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "6"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "48",
+                  "x2": "195",
+                  "y2": "48",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "51",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "7"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "36",
+                  "x2": "195",
+                  "y2": "36",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "27",
+                  "y": "39",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "8"
+              ],
+              [
+                "rect",
+                {
+                  "x": "35",
+                  "y": "96",
+                  "width": "40",
+                  "height": "36",
+                  "fill": "#81b5c9",
+                  "stroke": "#17495d",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "35",
+                  "y": "146",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "0"
+              ],
+              [
+                "rect",
+                {
+                  "x": "75",
+                  "y": "36",
+                  "width": "40",
+                  "height": "96",
+                  "fill": "#81b5c9",
+                  "stroke": "#17495d",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "75",
+                  "y": "146",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "5"
+              ],
+              [
+                "rect",
+                {
+                  "x": "115",
+                  "y": "72",
+                  "width": "40",
+                  "height": "60",
+                  "fill": "#81b5c9",
+                  "stroke": "#17495d",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "115",
+                  "y": "146",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "10"
+              ],
+              [
+                "rect",
+                {
+                  "x": "155",
+                  "y": "108",
+                  "width": "40",
+                  "height": "24",
+                  "fill": "#81b5c9",
+                  "stroke": "#17495d",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "155",
+                  "y": "146",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "15"
+              ],
+              [
+                "text",
+                {
+                  "x": "195",
+                  "y": "146",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "20"
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "132",
+                  "x2": "207",
+                  "y2": "132",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "35",
+                  "y1": "132",
+                  "x2": "35",
+                  "y2": "29",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ]
+            ],
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-6-t1-levels-ar-scored-l2-m1",
+      "title": "المستوى الثاني · اختبار · نموذج 1",
+      "note": "4 سؤال",
+      "level": 2,
+      "items": [
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l2-m1-q01",
+          "skill": "unknown-digit-divisible-by-nine",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 1,
+          "bookPdfPage": 10,
+          "q": [
+            [
+              "عدد على الصورة ",
+              [
+                "ltr",
+                [
+                  "4□5"
+                ]
+              ],
+              " يقبل القسمة على 9. أي رقم غير الصفر يمكن وضعه مكان المربع؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "مجموع الأرقام ",
+              [
+                "ltr",
+                [
+                  "9 + □"
+                ]
+              ],
+              ". الرقم الوحيد غير الصفر الذي يجعل المجموع من مضاعفات 9 هو 9."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l2-m1-q02",
+          "skill": "model-negative-fraction",
+          "bookUnit": 2,
+          "bookLesson": "2.3",
+          "bookPage": 23,
+          "bookPdfPage": 32,
+          "q": [
+            [
+              "قُسّمت الفترة من ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              " إلى ",
+              [
+                "ltr",
+                [
+                  "−1"
+                ]
+              ],
+              " إلى أربعة أجزاء متساوية. ما العدد المقابل للعلامة الثالثة يسار 0، إذا كانت علامة ",
+              [
+                "ltr",
+                [
+                  "−1"
+                ]
+              ],
+              " هي الرابعة؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "3"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "4"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "−1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "4"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "−1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "−3"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "4"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "كل خطوة إلى اليسار تنقص القيمة ربعًا. بعد ثلاث خطوات نصل إلى ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "−3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l2-m1-q03",
+          "skill": "evaluate-polynomial-primary",
+          "bookUnit": 3,
+          "bookLesson": "3.5",
+          "bookPage": 50,
+          "bookPdfPage": 59,
+          "q": [
+            [
+              "إذا كان ",
+              [
+                "ltr",
+                [
+                  "x = 4"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "y = 3"
+                ]
+              ],
+              "، فأوجد قيمة ",
+              [
+                "ltr",
+                [
+                  "2x + y",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "121"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "الحد الأول 8 والثاني ",
+              [
+                "ltr",
+                [
+                  "3 × 3 = 9"
+                ]
+              ],
+              ". نجمعهما."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l2-m1-q04",
+          "skill": "coordinate-not-reversed",
+          "bookUnit": 5,
+          "bookLesson": "5.4",
+          "bookPage": 76,
+          "bookPdfPage": 85,
+          "q": [
+            [
+              "يوضّح الرسم التكلفة الكلية ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              " عند شراء ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " صناديق، ومن نقاطه ",
+              [
+                "ltr",
+                [
+                  "(4, 28)"
+                ]
+              ],
+              ". ما التكلفة الكلية لـ 4 صناديق؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "الإحداثي الأول هو عدد الصناديق، والثاني هو التكلفة الكلية."
+            ]
+          ],
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 240 160",
+              "aria-label": "النقاط المعلّمة (السيني، الصادي): (1, 7), (2, 14), (3, 21), (4, 28)."
+            },
+            [
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "28",
+                  "x2": "32",
+                  "y2": "133",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "32",
+                  "y": "147",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "0"
+              ],
+              [
+                "line",
+                {
+                  "x1": "71",
+                  "y1": "28",
+                  "x2": "71",
+                  "y2": "133",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "71",
+                  "y": "147",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "1"
+              ],
+              [
+                "line",
+                {
+                  "x1": "110",
+                  "y1": "28",
+                  "x2": "110",
+                  "y2": "133",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "110",
+                  "y": "147",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "2"
+              ],
+              [
+                "line",
+                {
+                  "x1": "149",
+                  "y1": "28",
+                  "x2": "149",
+                  "y2": "133",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "149",
+                  "y": "147",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "3"
+              ],
+              [
+                "line",
+                {
+                  "x1": "188",
+                  "y1": "28",
+                  "x2": "188",
+                  "y2": "133",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "188",
+                  "y": "147",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "4"
+              ],
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "133.0",
+                  "x2": "188",
+                  "y2": "133.0",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "26",
+                  "y": "136.0",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "0"
+              ],
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "106.75",
+                  "x2": "188",
+                  "y2": "106.75",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "26",
+                  "y": "109.75",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "7"
+              ],
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "80.5",
+                  "x2": "188",
+                  "y2": "80.5",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "26",
+                  "y": "83.5",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "14"
+              ],
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "54.25",
+                  "x2": "188",
+                  "y2": "54.25",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "26",
+                  "y": "57.25",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "21"
+              ],
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "28.0",
+                  "x2": "188",
+                  "y2": "28.0",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "26",
+                  "y": "31.0",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "28"
+              ],
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "133",
+                  "x2": "204",
+                  "y2": "133",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "133",
+                  "x2": "32",
+                  "y2": "20",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "210",
+                  "y": "137",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "x"
+              ],
+              [
+                "text",
+                {
+                  "x": "33",
+                  "y": "15",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "y"
+              ],
+              [
+                "circle",
+                {
+                  "cx": "71",
+                  "cy": "106.75",
+                  "r": "4",
+                  "fill": "#8a3052",
+                  "stroke": "white",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "circle",
+                {
+                  "cx": "110",
+                  "cy": "80.5",
+                  "r": "4",
+                  "fill": "#8a3052",
+                  "stroke": "white",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "circle",
+                {
+                  "cx": "149",
+                  "cy": "54.25",
+                  "r": "4",
+                  "fill": "#8a3052",
+                  "stroke": "white",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "circle",
+                {
+                  "cx": "188",
+                  "cy": "28.0",
+                  "r": "4",
+                  "fill": "#8a3052",
+                  "stroke": "white",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ]
+            ],
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-6-t1-levels-ar-scored-l2-m2",
+      "title": "المستوى الثاني · اختبار · نموذج 2",
+      "note": "4 سؤال",
+      "level": 2,
+      "items": [
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l2-m2-q01",
+          "skill": "lcm-target-interval",
+          "bookUnit": 1,
+          "bookLesson": "1.4",
+          "bookPage": 8,
+          "bookPdfPage": 17,
+          "q": [
+            [
+              "عدد من مضاعفات 10 و15 معًا. ما أصغر عدد بهذه الصفة وأكبر من 45؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "75"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "تبدأ المضاعفات المشتركة بـ 30 وتزداد بمقدار 30. أول مضاعف أكبر من 45 هو 60."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l2-m2-q02",
+          "skill": "school-lab-algebra",
+          "bookUnit": 3,
+          "bookLesson": "3.3",
+          "bookPage": 43,
+          "bookPdfPage": 52,
+          "q": [
+            [
+              "بدأ فصل ومعه ",
+              [
+                "ltr",
+                [
+                  "p"
+                ]
+              ],
+              " بطارية، ثم تسلَّم 4 علب بكلٍّ منها 6 بطاريات، واستخدم 9 بطاريات. أيّ تعبير يبيّن عدد البطاريات المتبقية؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "p + 24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "p + 15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "p − 9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "p + 33"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "يزيد العدد على ",
+              [
+                "ltr",
+                [
+                  "p"
+                ]
+              ],
+              " بمقدار ",
+              [
+                "ltr",
+                [
+                  "24 − 9 = 15"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l2-m2-q03",
+          "skill": "inequality-library-capacity",
+          "bookUnit": 4,
+          "bookLesson": "4.2",
+          "bookPage": 61,
+          "bookPdfPage": 70,
+          "q": [
+            [
+              "تتّسع حقيبة لـ 24 كتابًا على الأكثر. فيها 17 كتابًا بالفعل. أيّ متباينة تصف عدد الكتب ",
+              [
+                "ltr",
+                [
+                  "b"
+                ]
+              ],
+              " التي يمكن إضافتها؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "b ≤ 17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "b < 7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "b ≥ 7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "b ≤ 7"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "تبقّت 7 أماكن. يمكن إضافة 7 بالضبط، فنضمّن المساواة."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l2-m2-q04",
+          "skill": "boxplot-middle-half-width",
+          "bookUnit": 6,
+          "bookLesson": "6.4",
+          "bookPage": 90,
+          "bookPdfPage": 99,
+          "q": [
+            [
+              "استخدم المخطط الصندوقي. ما الفرق بين الربيع الأعلى والربيع الأدنى؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "يبدأ الصندوق عند 7 وينتهي عند 18. نطرح: ",
+              [
+                "ltr",
+                [
+                  "18 − 7 = 11"
+                ]
+              ],
+              "."
+            ]
+          ],
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 240 106",
+              "aria-label": "من اليسار: القيمة الصغرى، الربيع الأدنى، الوسيط، الربيع الأعلى، القيمة الكبرى. 2, 7, 12, 18, 23."
+            },
+            [
+              [
+                "line",
+                {
+                  "x1": "37.8",
+                  "y1": "34",
+                  "x2": "172.20000000000002",
+                  "y2": "34",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "rect",
+                {
+                  "x": "69.80000000000001",
+                  "y": "21",
+                  "width": "70.39999999999998",
+                  "height": "26",
+                  "fill": "#a8cdbb",
+                  "stroke": "#17495d",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "101.80000000000001",
+                  "y1": "21",
+                  "x2": "101.80000000000001",
+                  "y2": "47",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "37.8",
+                  "y1": "25",
+                  "x2": "37.8",
+                  "y2": "43",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "172.20000000000002",
+                  "y1": "25",
+                  "x2": "172.20000000000002",
+                  "y2": "43",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "37.8",
+                  "y": "59",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "2"
+              ],
+              [
+                "text",
+                {
+                  "x": "69.80000000000001",
+                  "y": "59",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "7"
+              ],
+              [
+                "text",
+                {
+                  "x": "101.80000000000001",
+                  "y": "59",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "12"
+              ],
+              [
+                "text",
+                {
+                  "x": "140.2",
+                  "y": "59",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "18"
+              ],
+              [
+                "text",
+                {
+                  "x": "172.20000000000002",
+                  "y": "59",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "23"
+              ]
+            ],
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-6-t1-levels-ar-scored-l3-m1",
+      "title": "المستوى الثالث · اختبار · نموذج 1",
+      "note": "5 سؤال",
+      "level": 3,
+      "items": [
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l3-m1-q01",
+          "skill": "factor-max-common-budget",
+          "bookUnit": 1,
+          "bookLesson": "1.3",
+          "bookPage": 5,
+          "bookPdfPage": 14,
+          "q": [
+            [
+              "مساحتا مستطيلين لهما الارتفاع نفسه 84 و126 مترًا مربعًا. الارتفاع والعرضان أعداد صحيحة موجبة بالمتر. إذا كان الارتفاع أكبر ما يمكن، فما الفرق بين العرضين؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "42"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "يجب أن يقسم الارتفاع المساحتين. أكبر ارتفاع هو 42 م، فيكون العرضان 2 م و3 م."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l3-m1-q02",
+          "skill": "tile-borders-vs-area",
+          "bookUnit": 3,
+          "bookLesson": "3.6",
+          "bookPage": 52,
+          "bookPdfPage": 61,
+          "q": [
+            [
+              "لوحة مستطيلة طولا ضلعيها ",
+              [
+                "ltr",
+                [
+                  "n"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "n + 3"
+                ]
+              ],
+              " سنتيمترًا. إذا كان ",
+              [
+                "ltr",
+                [
+                  "n = 5"
+                ]
+              ],
+              "، فكم سنتيمترًا من الشريط يلزم لإحاطة لوحتين منفصلتين؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "52"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "80"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "26"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "الضلعان 5 و8. محيط اللوحة الواحدة ",
+              [
+                "ltr",
+                [
+                  "2 × (5 + 8) = 26"
+                ]
+              ],
+              ". نضاعفه للوحتين."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l3-m1-q03",
+          "skill": "match-two-club-fees",
+          "bookUnit": 5,
+          "bookLesson": "5.2",
+          "bookPage": 72,
+          "bookPdfPage": 81,
+          "q": [
+            [
+              "اشتراك النادي A هو 18 جنيهًا و3 جنيهات لكل زيارة. اشتراك النادي B هو 8 جنيهات و5 جنيهات لكل زيارة. عند كم زيارة تتساوى التكلفتان؟ أدخل العدد فقط."
+            ],
+            [],
+            "5",
+            [
+              "يبدأ A أعلى بـ 10 جنيهات. يقلّل B الفرق بمقدار جنيهين في كل زيارة، فتتساوى التكلفتان عند 5 زيارات."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l3-m1-q04",
+          "skill": "boxplot-comparison",
+          "bookUnit": 6,
+          "bookLesson": "6.4",
+          "bookPage": 90,
+          "bookPdfPage": 99,
+          "q": [
+            [
+              "استخدم المخططين الصندوقيين. بكم يزيد مدى المجموعة B على مدى المجموعة A؟ أدخل العدد فقط."
+            ],
+            [],
+            "6",
+            [
+              "مدى A هو ",
+              [
+                "ltr",
+                [
+                  "24 − 4 = 20"
+                ]
+              ],
+              "، ومدى B هو ",
+              [
+                "ltr",
+                [
+                  "27 − 1 = 26"
+                ]
+              ],
+              ". الفرق 6."
+            ]
+          ],
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 240 140",
+              "aria-label": "من اليسار: القيمة الصغرى، الربيع الأدنى، الوسيط، الربيع الأعلى، القيمة الكبرى. A: 4, 9, 14, 18, 24; B: 1, 7, 13, 19, 27."
+            },
+            [
+              [
+                "line",
+                {
+                  "x1": "50.6",
+                  "y1": "34",
+                  "x2": "178.60000000000002",
+                  "y2": "34",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "rect",
+                {
+                  "x": "82.6",
+                  "y": "21",
+                  "width": "57.599999999999994",
+                  "height": "26",
+                  "fill": "#a8cdbb",
+                  "stroke": "#17495d",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "114.60000000000001",
+                  "y1": "21",
+                  "x2": "114.60000000000001",
+                  "y2": "47",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "50.6",
+                  "y1": "25",
+                  "x2": "50.6",
+                  "y2": "43",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "178.60000000000002",
+                  "y1": "25",
+                  "x2": "178.60000000000002",
+                  "y2": "43",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "13",
+                  "y": "37",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "A"
+              ],
+              [
+                "text",
+                {
+                  "x": "50.6",
+                  "y": "59",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "4"
+              ],
+              [
+                "text",
+                {
+                  "x": "82.6",
+                  "y": "59",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "9"
+              ],
+              [
+                "text",
+                {
+                  "x": "114.60000000000001",
+                  "y": "59",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "14"
+              ],
+              [
+                "text",
+                {
+                  "x": "140.2",
+                  "y": "59",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "18"
+              ],
+              [
+                "text",
+                {
+                  "x": "178.60000000000002",
+                  "y": "59",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "24"
+              ],
+              [
+                "line",
+                {
+                  "x1": "31.4",
+                  "y1": "74",
+                  "x2": "197.8",
+                  "y2": "74",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "rect",
+                {
+                  "x": "69.80000000000001",
+                  "y": "61",
+                  "width": "76.80000000000001",
+                  "height": "26",
+                  "fill": "#a8cdbb",
+                  "stroke": "#17495d",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "108.2",
+                  "y1": "61",
+                  "x2": "108.2",
+                  "y2": "87",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "31.4",
+                  "y1": "65",
+                  "x2": "31.4",
+                  "y2": "83",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "197.8",
+                  "y1": "65",
+                  "x2": "197.8",
+                  "y2": "83",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "13",
+                  "y": "77",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "B"
+              ],
+              [
+                "text",
+                {
+                  "x": "31.4",
+                  "y": "99",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "1"
+              ],
+              [
+                "text",
+                {
+                  "x": "69.80000000000001",
+                  "y": "99",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "7"
+              ],
+              [
+                "text",
+                {
+                  "x": "108.2",
+                  "y": "99",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "13"
+              ],
+              [
+                "text",
+                {
+                  "x": "146.60000000000002",
+                  "y": "99",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "19"
+              ],
+              [
+                "text",
+                {
+                  "x": "197.8",
+                  "y": "99",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "27"
+              ]
+            ],
+            null
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l3-m1-q05",
+          "skill": "reverse-minimum-with-range",
+          "bookUnit": 7,
+          "bookLesson": "7.4",
+          "bookPage": 109,
+          "bookPdfPage": 118,
+          "q": [
+            [
+              "تبدأ قائمة مرتّبة بقيمة ناقصة، ثم ",
+              [
+                "ltr",
+                [
+                  "11, 13, 19, 25"
+                ]
+              ],
+              ". مداها 18. أوجد أصغر قيمة، وهي القيمة الناقصة. أدخل العدد فقط."
+            ],
+            [],
+            "7",
+            [
+              "أكبر قيمة 25. الفرق بينها وبين أصغر قيمة 18، إذن أصغر قيمة 7."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-6-t1-levels-ar-scored-l3-m2",
+      "title": "المستوى الثالث · اختبار · نموذج 2",
+      "note": "4 سؤال",
+      "level": 3,
+      "items": [
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l3-m2-q01",
+          "skill": "mixed-rational-third-sorted",
+          "bookUnit": 2,
+          "bookLesson": "2.4",
+          "bookPage": 26,
+          "bookPdfPage": 35,
+          "q": [
+            [
+              "رتّب ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "−3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "−0.58"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "−5"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "−1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " من الأصغر إلى الأكبر. ما العدد الثالث؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−0.5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−0.58"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−0.625"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−0.6"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "الترتيب العشري هو ",
+              [
+                "ltr",
+                [
+                  "−0.625"
+                ]
+              ],
+              "، ",
+              [
+                "ltr",
+                [
+                  "−0.600"
+                ]
+              ],
+              "، ",
+              [
+                "ltr",
+                [
+                  "−0.580"
+                ]
+              ],
+              "، ",
+              [
+                "ltr",
+                [
+                  "−0.500"
+                ]
+              ],
+              ". العدد الثالث ",
+              [
+                "ltr",
+                [
+                  "−0.58"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l3-m2-q02",
+          "skill": "scaled-balance-equation",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 59,
+          "bookPdfPage": 68,
+          "q": [
+            [
+              "تتوازن 4 صناديق متطابقة وثقل كتلته 6 كجم مع حمولة كتلتها 34 كجم. كم كيلوجرامًا تزن 6 صناديق من النوع نفسه؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "42"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "34"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "كتلة الصناديق الأربعة 28 كجم، فكتلة الواحد 7 كجم. تزن الصناديق الستة 42 كجم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l3-m2-q03",
+          "skill": "graph-points-reverse-table",
+          "bookUnit": 5,
+          "bookLesson": "5.4",
+          "bookPage": 76,
+          "bookPdfPage": 85,
+          "q": [
+            [
+              "يوضّح الرسم علاقة بين المدخلات والمخرجات. أي نقطة معلّمة يكون عندها المخرج ضعف المدخل زائد 4 بالضبط؟ أدخل قيمة المدخل. أدخل العدد فقط."
+            ],
+            [],
+            "4",
+            [
+              "عند المدخل 4 تعطي القاعدة ",
+              [
+                "ltr",
+                [
+                  "2 × 4 + 4 = 12"
+                ]
+              ],
+              "، وهذا يطابق الرسم. لا تطابق القاعدة أيًّا من النقاط الأخرى."
+            ]
+          ],
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 240 160",
+              "aria-label": "النقاط المعلّمة (السيني، الصادي): (1, 5), (2, 9), (3, 11), (4, 12)."
+            },
+            [
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "28",
+                  "x2": "32",
+                  "y2": "133",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "32",
+                  "y": "147",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "0"
+              ],
+              [
+                "line",
+                {
+                  "x1": "71",
+                  "y1": "28",
+                  "x2": "71",
+                  "y2": "133",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "71",
+                  "y": "147",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "1"
+              ],
+              [
+                "line",
+                {
+                  "x1": "110",
+                  "y1": "28",
+                  "x2": "110",
+                  "y2": "133",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "110",
+                  "y": "147",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "2"
+              ],
+              [
+                "line",
+                {
+                  "x1": "149",
+                  "y1": "28",
+                  "x2": "149",
+                  "y2": "133",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "149",
+                  "y": "147",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "3"
+              ],
+              [
+                "line",
+                {
+                  "x1": "188",
+                  "y1": "28",
+                  "x2": "188",
+                  "y2": "133",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "188",
+                  "y": "147",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "4"
+              ],
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "133.0",
+                  "x2": "188",
+                  "y2": "133.0",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "26",
+                  "y": "136.0",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "0"
+              ],
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "106.75",
+                  "x2": "188",
+                  "y2": "106.75",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "26",
+                  "y": "109.75",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "3"
+              ],
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "80.5",
+                  "x2": "188",
+                  "y2": "80.5",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "26",
+                  "y": "83.5",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "6"
+              ],
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "54.25",
+                  "x2": "188",
+                  "y2": "54.25",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "26",
+                  "y": "57.25",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "9"
+              ],
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "28.0",
+                  "x2": "188",
+                  "y2": "28.0",
+                  "stroke": "#d7ded9",
+                  "stroke-width": "0.8"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "26",
+                  "y": "31.0",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "12"
+              ],
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "133",
+                  "x2": "204",
+                  "y2": "133",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "32",
+                  "y1": "133",
+                  "x2": "32",
+                  "y2": "20",
+                  "stroke": "#345148",
+                  "stroke-width": "1.3"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "210",
+                  "y": "137",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "x"
+              ],
+              [
+                "text",
+                {
+                  "x": "33",
+                  "y": "15",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "y"
+              ],
+              [
+                "circle",
+                {
+                  "cx": "71",
+                  "cy": "89.25",
+                  "r": "4",
+                  "fill": "#8a3052",
+                  "stroke": "white",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "circle",
+                {
+                  "cx": "110",
+                  "cy": "54.25",
+                  "r": "4",
+                  "fill": "#8a3052",
+                  "stroke": "white",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "circle",
+                {
+                  "cx": "149",
+                  "cy": "36.75",
+                  "r": "4",
+                  "fill": "#8a3052",
+                  "stroke": "white",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "circle",
+                {
+                  "cx": "188",
+                  "cy": "28.0",
+                  "r": "4",
+                  "fill": "#8a3052",
+                  "stroke": "white",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ]
+            ],
+            null
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-ar-scored-l3-m2-q04",
+          "skill": "mean-after-correction",
+          "bookUnit": 7,
+          "bookLesson": "7.2",
+          "bookPage": 102,
+          "bookPdfPage": 111,
+          "q": [
+            [
+              "الوسط الحسابي لست درجات هو 14. سُجّلت إحدى الدرجات 9 وكان الصحيح 15. ما الوسط الحسابي بعد التصحيح؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "المجموع الأصلي 84. يزيد التصحيح المجموع 6 فيصبح 90. نقسمه على 6."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
