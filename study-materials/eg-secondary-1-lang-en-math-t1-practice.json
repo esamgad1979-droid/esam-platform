@@ -1638,7 +1638,44 @@
         },
         {
           "q": [
-            "An angle θ lies in Quadrant II with reference angle 37°. Find θ between 0° and 360°?",
+            [
+              "The terminal side of the standard-position angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " lies in Quadrant II and makes an acute angle of ",
+              [
+                "ltr",
+                [
+                  "37°"
+                ]
+              ],
+              " with the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis. Find ",
+              [
+                "ltr",
+                [
+                  "m(∠θ)"
+                ]
+              ],
+              " for ",
+              [
+                "ltr",
+                [
+                  "0° ≤ θ < 360°"
+                ]
+              ],
+              "."
+            ],
             [
               "217°",
               "143°",
@@ -1646,7 +1683,16 @@
               "37°"
             ],
             1,
-            "Use the Quadrant II position and the reference angle to obtain 143°."
+            [
+              "In quadrant II, the standard-position angle is ",
+              [
+                "ltr",
+                [
+                  "180° − 37° = 143°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
@@ -1656,7 +1702,16 @@
         },
         {
           "q": [
-            "Find the period in radians of y = sin(18x).",
+            [
+              "Find the period of the function ",
+              [
+                "ltr",
+                [
+                  "y = sin (18x)"
+                ]
+              ],
+              " in radians."
+            ],
             [
               "π/18",
               "π/9",
@@ -1664,7 +1719,46 @@
               "36π"
             ],
             1,
-            "The sin period is 2π. Divide by the coefficient of x inside the function."
+            [
+              "One complete cycle has argument change ",
+              [
+                "ltr",
+                [
+                  "2π"
+                ]
+              ],
+              ". Here the argument is ",
+              [
+                "ltr",
+                [
+                  "18x"
+                ]
+              ],
+              ", so the period is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "π"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "9"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -2299,7 +2393,30 @@
       "items": [
         {
           "q": [
-            "Find the acute angle θ to the nearest degree if cos θ ≈ 0.81915.",
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " is acute and ",
+              [
+                "ltr",
+                [
+                  "cos θ ≈ 0.81915"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "m(∠θ)"
+                ]
+              ],
+              " to the nearest degree."
+            ],
             [
               "35°",
               "55°",
@@ -2307,7 +2424,23 @@
               "37°"
             ],
             0,
-            "Use the corresponding inverse function in degree mode to obtain 35°."
+            [
+              "In degree mode, the inverse cosine gives about ",
+              [
+                "ltr",
+                [
+                  "35.000°"
+                ]
+              ],
+              ", which rounds to ",
+              [
+                "ltr",
+                [
+                  "35°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
@@ -2536,13 +2669,66 @@
         },
         {
           "q": [
-            "True or false: If sin θ = sin 49° and −720° < θ < −630°, then θ = −671°.",
+            [
+              "True or false: If ",
+              [
+                "ltr",
+                [
+                  "−720° < θ < −630°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "sin θ = sin 49°"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "θ = −671°"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "Sine is increasing throughout that first-quadrant interval shifted by full turns, so the solution is −671°."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "49°"
+                ]
+              ],
+              ". The corresponding angle within one turn is ",
+              [
+                "ltr",
+                [
+                  "49°"
+                ]
+              ],
+              ". Add ",
+              [
+                "ltr",
+                [
+                  "−720°"
+                ]
+              ],
+              " to reach the given interval. The solution is ",
+              [
+                "ltr",
+                [
+                  "−671°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
@@ -2734,7 +2920,23 @@
         },
         {
           "q": [
-            "Every y value on the plotted curve is multiplied by 20. What is the new value at x = 0?",
+            [
+              "Multiply each ordinate of the curve shown by ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              ". Find the new value at ",
+              [
+                "ltr",
+                [
+                  "x = 0"
+                ]
+              ],
+              "."
+            ],
             [
               "0",
               "20",
@@ -2742,7 +2944,30 @@
               "−20"
             ],
             0,
-            "At x = 0 the original height is 0. Multiply by 20."
+            [
+              "The original graph has ordinate ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              " at ",
+              [
+                "ltr",
+                [
+                  "x = 0"
+                ]
+              ],
+              ". The new value is ",
+              [
+                "ltr",
+                [
+                  "20 × (0) = 0"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -3321,13 +3546,52 @@
         },
         {
           "q": [
-            "True or false: The maximum of y = −9 sin x is 10.",
+            [
+              "True or false: The maximum value of ",
+              [
+                "ltr",
+                [
+                  "y = −9sin x"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "Sine and cosine range from −1 to 1, so the scaled upper bound is 9."
+            [
+              "The trigonometric term varies between ",
+              [
+                "ltr",
+                [
+                  "−9"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              ". The maximum is ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -4222,7 +4486,58 @@
         },
         {
           "q": [
-            "Solve tan θ = −√3/3 for −270° < θ < −180°.",
+            [
+              "Find ",
+              [
+                "ltr",
+                [
+                  "m(∠θ)"
+                ]
+              ],
+              " if ",
+              [
+                "ltr",
+                [
+                  "tan θ = −",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          [
+                            "rad",
+                            [
+                              "√",
+                              [
+                                "radicand",
+                                [
+                                  "3"
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−270° < θ < −180°"
+                ]
+              ],
+              "."
+            ],
             [
               "−150°",
               "−210°",
@@ -4230,7 +4545,37 @@
               "−30°"
             ],
             1,
-            "The absolute value gives reference angle 30°. The specified interval selects −210°."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "30°"
+                ]
+              ],
+              ". The corresponding angle within one turn is ",
+              [
+                "ltr",
+                [
+                  "150°"
+                ]
+              ],
+              ". Add ",
+              [
+                "ltr",
+                [
+                  "−360°"
+                ]
+              ],
+              " to reach the given interval. The solution is ",
+              [
+                "ltr",
+                [
+                  "−210°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
@@ -5651,10 +5996,49 @@
         },
         {
           "q": [
-            "What is the maximum value of y = −14sin x + 16?",
+            [
+              "Find the maximum value of ",
+              [
+                "ltr",
+                [
+                  "y = −14sin x + 16"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "30",
-            "The greatest contribution of the trig term is 14 for either sign of the coefficient. Add the shift 16."
+            [
+              "The trigonometric term varies between ",
+              [
+                "ltr",
+                [
+                  "−14"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              ". After adding ",
+              [
+                "ltr",
+                [
+                  "16"
+                ]
+              ],
+              ", the maximum is ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -6388,7 +6772,44 @@
         },
         {
           "q": [
-            "An angle θ lies in Quadrant II with reference angle 45°. Find θ between 0° and 360°?",
+            [
+              "The terminal side of the standard-position angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " lies in Quadrant II and makes an acute angle of ",
+              [
+                "ltr",
+                [
+                  "45°"
+                ]
+              ],
+              " with the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis. Find ",
+              [
+                "ltr",
+                [
+                  "m(∠θ)"
+                ]
+              ],
+              " for ",
+              [
+                "ltr",
+                [
+                  "0° ≤ θ < 360°"
+                ]
+              ],
+              "."
+            ],
             [
               "135°",
               "225°",
@@ -6396,7 +6817,16 @@
               "45°"
             ],
             0,
-            "Use the Quadrant II position and the reference angle to obtain 135°."
+            [
+              "In quadrant II, the standard-position angle is ",
+              [
+                "ltr",
+                [
+                  "180° − 45° = 135°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
@@ -6813,7 +7243,23 @@
         },
         {
           "q": [
-            "Choose the y-coordinate on y = sin x at x = 10080°.",
+            [
+              "Find the ordinate of the point on ",
+              [
+                "ltr",
+                [
+                  "y = sin x"
+                ]
+              ],
+              " with ",
+              [
+                "ltr",
+                [
+                  "x = 10080°"
+                ]
+              ],
+              "."
+            ],
             [
               "−1",
               "1",
@@ -6821,7 +7267,23 @@
               "0"
             ],
             3,
-            "Subtract 10080° because the period is 360°. At the remaining angle the value is zero."
+            [
+              "After removing whole turns, the angle is ",
+              [
+                "ltr",
+                [
+                  "0°"
+                ]
+              ],
+              ". Hence the ordinate is ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -7293,13 +7755,52 @@
         },
         {
           "q": [
-            "True or false: The maximum of y = 4 cos x is 5.",
+            [
+              "True or false: The maximum value of ",
+              [
+                "ltr",
+                [
+                  "y = 4cos x"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "Sine and cosine range from −1 to 1, so the scaled upper bound is 4."
+            [
+              "The trigonometric term varies between ",
+              [
+                "ltr",
+                [
+                  "−4"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". The maximum is ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -7617,7 +8118,42 @@
         },
         {
           "q": [
-            "Solve tan θ = √3 for −2340° < θ < −2250°.",
+            [
+              "Find ",
+              [
+                "ltr",
+                [
+                  "m(∠θ)"
+                ]
+              ],
+              " if ",
+              [
+                "ltr",
+                [
+                  "tan θ = ",
+                  [
+                    "rad",
+                    [
+                      "√",
+                      [
+                        "radicand",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−2340° < θ < −2250°"
+                ]
+              ],
+              "."
+            ],
             [
               "−2280°",
               "−2400°",
@@ -7625,7 +8161,37 @@
               "−2220°"
             ],
             0,
-            "The absolute value gives reference angle 60°. The specified interval selects −2280°."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "60°"
+                ]
+              ],
+              ". The corresponding angle within one turn is ",
+              [
+                "ltr",
+                [
+                  "240°"
+                ]
+              ],
+              ". Add ",
+              [
+                "ltr",
+                [
+                  "−2520°"
+                ]
+              ],
+              " to reach the given interval. The solution is ",
+              [
+                "ltr",
+                [
+                  "−2280°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
@@ -9108,7 +9674,44 @@
         },
         {
           "q": [
-            "The graph shows one basic cycle, with P at x = 3π/2. If the graph is stretched vertically by factor 7, what is the new y-coordinate of P?",
+            [
+              "The graph shows point ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              " at ",
+              [
+                "ltr",
+                [
+                  "x = 3π/2"
+                ]
+              ],
+              ". Multiply each ordinate by ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              ". Find the new ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              "-coordinate of ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              "."
+            ],
             [
               "7",
               "−1",
@@ -9116,7 +9719,30 @@
               "0"
             ],
             2,
-            "The original y-coordinate of P is −1. Multiply by 7."
+            [
+              "The original graph has ordinate ",
+              [
+                "ltr",
+                [
+                  "−1"
+                ]
+              ],
+              " at ",
+              [
+                "ltr",
+                [
+                  "x = 3π/2"
+                ]
+              ],
+              ". The new value is ",
+              [
+                "ltr",
+                [
+                  "7 × (−1) = −7"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -9956,7 +10582,30 @@
         },
         {
           "q": [
-            "Find the acute angle θ to the nearest degree if cos θ ≈ 0.34202.",
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " is acute and ",
+              [
+                "ltr",
+                [
+                  "cos θ ≈ 0.34202"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "m(∠θ)"
+                ]
+              ],
+              " to the nearest degree."
+            ],
             [
               "70°",
               "72°",
@@ -9964,7 +10613,23 @@
               "20°"
             ],
             0,
-            "Use the corresponding inverse function in degree mode to obtain 70°."
+            [
+              "In degree mode, the inverse cosine gives about ",
+              [
+                "ltr",
+                [
+                  "70.000°"
+                ]
+              ],
+              ", which rounds to ",
+              [
+                "ltr",
+                [
+                  "70°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
@@ -11211,13 +11876,66 @@
         },
         {
           "q": [
-            "True or false: If sin θ = sin 78° and 2880° < θ < 2970°, then θ = 3048°.",
+            [
+              "True or false: If ",
+              [
+                "ltr",
+                [
+                  "2880° < θ < 2970°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "sin θ = sin 78°"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "θ = 3048°"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "Sine is increasing throughout that first-quadrant interval shifted by full turns, so the solution is 2958°."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "78°"
+                ]
+              ],
+              ". The corresponding angle within one turn is ",
+              [
+                "ltr",
+                [
+                  "78°"
+                ]
+              ],
+              ". Add ",
+              [
+                "ltr",
+                [
+                  "2880°"
+                ]
+              ],
+              " to reach the given interval. The solution is ",
+              [
+                "ltr",
+                [
+                  "2958°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
@@ -11492,7 +12210,23 @@
         },
         {
           "q": [
-            "Choose the y-coordinate on y = sin x at x = 1080°.",
+            [
+              "Find the ordinate of the point on ",
+              [
+                "ltr",
+                [
+                  "y = sin x"
+                ]
+              ],
+              " with ",
+              [
+                "ltr",
+                [
+                  "x = 1080°"
+                ]
+              ],
+              "."
+            ],
             [
               "0",
               "2",
@@ -11500,7 +12234,23 @@
               "−1"
             ],
             0,
-            "Subtract 1080° because the period is 360°. At the remaining angle the value is zero."
+            [
+              "After removing whole turns, the angle is ",
+              [
+                "ltr",
+                [
+                  "0°"
+                ]
+              ],
+              ". Hence the ordinate is ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -11528,7 +12278,16 @@
         },
         {
           "q": [
-            "Find the period in radians of y = sin(7x).",
+            [
+              "Find the period of the function ",
+              [
+                "ltr",
+                [
+                  "y = sin (7x)"
+                ]
+              ],
+              " in radians."
+            ],
             [
               "14π",
               "2π/7",
@@ -11536,7 +12295,46 @@
               "2π"
             ],
             1,
-            "The sin period is 2π. Divide by the coefficient of x inside the function."
+            [
+              "One complete cycle has argument change ",
+              [
+                "ltr",
+                [
+                  "2π"
+                ]
+              ],
+              ". Here the argument is ",
+              [
+                "ltr",
+                [
+                  "7x"
+                ]
+              ],
+              ", so the period is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "2π"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "7"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -11649,7 +12447,42 @@
         },
         {
           "q": [
-            "Solve tan θ = −√3 for −450° < θ < −360°.",
+            [
+              "Find ",
+              [
+                "ltr",
+                [
+                  "m(∠θ)"
+                ]
+              ],
+              " if ",
+              [
+                "ltr",
+                [
+                  "tan θ = −",
+                  [
+                    "rad",
+                    [
+                      "√",
+                      [
+                        "radicand",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−450° < θ < −360°"
+                ]
+              ],
+              "."
+            ],
             [
               "−420°",
               "−600°",
@@ -11657,7 +12490,37 @@
               "−660°"
             ],
             0,
-            "The absolute value gives reference angle 60°. The specified interval selects −420°."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "60°"
+                ]
+              ],
+              ". The corresponding angle within one turn is ",
+              [
+                "ltr",
+                [
+                  "300°"
+                ]
+              ],
+              ". Add ",
+              [
+                "ltr",
+                [
+                  "−720°"
+                ]
+              ],
+              " to reach the given interval. The solution is ",
+              [
+                "ltr",
+                [
+                  "−420°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
@@ -12468,13 +13331,52 @@
         },
         {
           "q": [
-            "True or false: The maximum of y = −8 cos x is 9.",
+            [
+              "True or false: The maximum value of ",
+              [
+                "ltr",
+                [
+                  "y = −8cos x"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "Sine and cosine range from −1 to 1, so the scaled upper bound is 8."
+            [
+              "The trigonometric term varies between ",
+              [
+                "ltr",
+                [
+                  "−8"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              ". The maximum is ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -12565,7 +13467,23 @@
         },
         {
           "q": [
-            "Every y value on the plotted curve is multiplied by 8. What is the new value at x = 0?",
+            [
+              "Multiply each ordinate of the curve shown by ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              ". Find the new value at ",
+              [
+                "ltr",
+                [
+                  "x = 0"
+                ]
+              ],
+              "."
+            ],
             [
               "8",
               "0",
@@ -12573,7 +13491,30 @@
               "9"
             ],
             1,
-            "At x = 0 the original height is 0. Multiply by 8."
+            [
+              "The original graph has ordinate ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              " at ",
+              [
+                "ltr",
+                [
+                  "x = 0"
+                ]
+              ],
+              ". The new value is ",
+              [
+                "ltr",
+                [
+                  "8 × (0) = 0"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -12865,7 +13806,58 @@
         },
         {
           "q": [
-            "Solve cos θ = √3/2 for −810° < θ < −720°.",
+            [
+              "Find ",
+              [
+                "ltr",
+                [
+                  "m(∠θ)"
+                ]
+              ],
+              " if ",
+              [
+                "ltr",
+                [
+                  "cos θ = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          [
+                            "rad",
+                            [
+                              "√",
+                              [
+                                "radicand",
+                                [
+                                  "3"
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−810° < θ < −720°"
+                ]
+              ],
+              "."
+            ],
             [
               "−1050°",
               "−930°",
@@ -12873,7 +13865,37 @@
               "−750°"
             ],
             3,
-            "The absolute value gives reference angle 30°. The specified interval selects −750°."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "30°"
+                ]
+              ],
+              ". The corresponding angle within one turn is ",
+              [
+                "ltr",
+                [
+                  "330°"
+                ]
+              ],
+              ". Add ",
+              [
+                "ltr",
+                [
+                  "−1080°"
+                ]
+              ],
+              " to reach the given interval. The solution is ",
+              [
+                "ltr",
+                [
+                  "−750°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
@@ -15348,10 +16370,49 @@
         },
         {
           "q": [
-            "What is the maximum value of y = −7cos x + 5?",
+            [
+              "Find the maximum value of ",
+              [
+                "ltr",
+                [
+                  "y = −7cos x + 5"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "12",
-            "The greatest contribution of the trig term is 7 for either sign of the coefficient. Add the shift 5."
+            [
+              "The trigonometric term varies between ",
+              [
+                "ltr",
+                [
+                  "−7"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              ". After adding ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              ", the maximum is ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -15362,7 +16423,30 @@
         },
         {
           "q": [
-            "Find the acute angle θ to the nearest degree if sin θ ≈ 0.25882.",
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " is acute and ",
+              [
+                "ltr",
+                [
+                  "sin θ ≈ 0.25882"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "m(∠θ)"
+                ]
+              ],
+              " to the nearest degree."
+            ],
             [
               "15°",
               "75°",
@@ -15370,7 +16454,23 @@
               "13°"
             ],
             0,
-            "Use the corresponding inverse function in degree mode to obtain 15°."
+            [
+              "In degree mode, the inverse sine gives about ",
+              [
+                "ltr",
+                [
+                  "15.000°"
+                ]
+              ],
+              ", which rounds to ",
+              [
+                "ltr",
+                [
+                  "15°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
@@ -15560,7 +16660,16 @@
         },
         {
           "q": [
-            "Find the period in radians of y = cos(8x).",
+            [
+              "Find the period of the function ",
+              [
+                "ltr",
+                [
+                  "y = cos (8x)"
+                ]
+              ],
+              " in radians."
+            ],
             [
               "2π",
               "π/8",
@@ -15568,7 +16677,46 @@
               "16π"
             ],
             2,
-            "The cos period is 2π. Divide by the coefficient of x inside the function."
+            [
+              "One complete cycle has argument change ",
+              [
+                "ltr",
+                [
+                  "2π"
+                ]
+              ],
+              ". Here the argument is ",
+              [
+                "ltr",
+                [
+                  "8x"
+                ]
+              ],
+              ", so the period is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "π"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -15810,7 +16958,44 @@
         },
         {
           "q": [
-            "An angle θ lies in Quadrant II with reference angle 47°. Find θ between 0° and 360°?",
+            [
+              "The terminal side of the standard-position angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " lies in Quadrant II and makes an acute angle of ",
+              [
+                "ltr",
+                [
+                  "47°"
+                ]
+              ],
+              " with the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis. Find ",
+              [
+                "ltr",
+                [
+                  "m(∠θ)"
+                ]
+              ],
+              " for ",
+              [
+                "ltr",
+                [
+                  "0° ≤ θ < 360°"
+                ]
+              ],
+              "."
+            ],
             [
               "313°",
               "133°",
@@ -15818,7 +17003,16 @@
               "227°"
             ],
             1,
-            "Use the Quadrant II position and the reference angle to obtain 133°."
+            [
+              "In quadrant II, the standard-position angle is ",
+              [
+                "ltr",
+                [
+                  "180° − 47° = 133°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
@@ -16297,7 +17491,23 @@
         },
         {
           "q": [
-            "Choose the y-coordinate on y = cos x at x = 9810°.",
+            [
+              "Find the ordinate of the point on ",
+              [
+                "ltr",
+                [
+                  "y = cos x"
+                ]
+              ],
+              " with ",
+              [
+                "ltr",
+                [
+                  "x = 9810°"
+                ]
+              ],
+              "."
+            ],
             [
               "−1",
               "1",
@@ -16305,7 +17515,23 @@
               "0"
             ],
             3,
-            "Subtract 9720° because the period is 360°. At the remaining angle the value is zero."
+            [
+              "After removing whole turns, the angle is ",
+              [
+                "ltr",
+                [
+                  "90°"
+                ]
+              ],
+              ". Hence the ordinate is ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -16737,13 +17963,59 @@
         },
         {
           "q": [
-            "True or false: If sin θ = sin 32° and 0° < θ < 90°, then θ = 122°.",
+            [
+              "True or false: If ",
+              [
+                "ltr",
+                [
+                  "0° < θ < 90°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "sin θ = sin 32°"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "θ = 122°"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "Sine is increasing throughout that first-quadrant interval shifted by full turns, so the solution is 32°."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "32°"
+                ]
+              ],
+              ". The corresponding angle within one turn is ",
+              [
+                "ltr",
+                [
+                  "32°"
+                ]
+              ],
+              ". The solution is ",
+              [
+                "ltr",
+                [
+                  "32°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
@@ -17331,7 +18603,30 @@
         },
         {
           "q": [
-            "Find the acute angle θ to the nearest degree if cos θ ≈ 0.90631.",
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " is acute and ",
+              [
+                "ltr",
+                [
+                  "cos θ ≈ 0.90631"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "m(∠θ)"
+                ]
+              ],
+              " to the nearest degree."
+            ],
             [
               "27°",
               "65°",
@@ -17339,7 +18634,23 @@
               "25°"
             ],
             3,
-            "Use the corresponding inverse function in degree mode to obtain 25°."
+            [
+              "In degree mode, the inverse cosine gives about ",
+              [
+                "ltr",
+                [
+                  "25.000°"
+                ]
+              ],
+              ", which rounds to ",
+              [
+                "ltr",
+                [
+                  "25°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
@@ -17781,13 +19092,52 @@
         },
         {
           "q": [
-            "True or false: The maximum of y = −4 sin x is 5.",
+            [
+              "True or false: The maximum value of ",
+              [
+                "ltr",
+                [
+                  "y = −4sin x"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "Sine and cosine range from −1 to 1, so the scaled upper bound is 4."
+            [
+              "The trigonometric term varies between ",
+              [
+                "ltr",
+                [
+                  "−4"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". The maximum is ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -18365,10 +19715,49 @@
         },
         {
           "q": [
-            "What is the maximum value of y = 8sin x + 2?",
+            [
+              "Find the maximum value of ",
+              [
+                "ltr",
+                [
+                  "y = 8sin x + 2"
+                ]
+              ],
+              ". Enter the number only."
+            ],
             [],
             "10",
-            "The greatest contribution of the trig term is 8 for either sign of the coefficient. Add the shift 2."
+            [
+              "The trigonometric term varies between ",
+              [
+                "ltr",
+                [
+                  "−8"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              ". After adding ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ", the maximum is ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -18662,7 +20051,44 @@
         },
         {
           "q": [
-            "The graph shows one basic cycle, with P at x = 0. If the graph is stretched vertically by factor 2, what is the new y-coordinate of P?",
+            [
+              "The graph shows point ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              " at ",
+              [
+                "ltr",
+                [
+                  "x = 0"
+                ]
+              ],
+              ". Multiply each ordinate by ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ". Find the new ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              "-coordinate of ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              "."
+            ],
             [
               "−2",
               "2",
@@ -18670,7 +20096,30 @@
               "0"
             ],
             1,
-            "The original y-coordinate of P is 1. Multiply by 2."
+            [
+              "The original graph has ordinate ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " at ",
+              [
+                "ltr",
+                [
+                  "x = 0"
+                ]
+              ],
+              ". The new value is ",
+              [
+                "ltr",
+                [
+                  "2 × (1) = 2"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 112,
           "unit": 4,
@@ -19326,7 +20775,30 @@
         },
         {
           "q": [
-            "Solve tan θ = −1 for −1350° < θ < −1260°.",
+            [
+              "Find ",
+              [
+                "ltr",
+                [
+                  "m(∠θ)"
+                ]
+              ],
+              " if ",
+              [
+                "ltr",
+                [
+                  "tan θ = −1"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−1350° < θ < −1260°"
+                ]
+              ],
+              "."
+            ],
             [
               "−1215°",
               "−1305°",
@@ -19334,7 +20806,37 @@
               "−1395°"
             ],
             1,
-            "The absolute value gives reference angle 45°. The specified interval selects −1305°."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "45°"
+                ]
+              ],
+              ". The corresponding angle within one turn is ",
+              [
+                "ltr",
+                [
+                  "135°"
+                ]
+              ],
+              ". Add ",
+              [
+                "ltr",
+                [
+                  "−1440°"
+                ]
+              ],
+              " to reach the given interval. The solution is ",
+              [
+                "ltr",
+                [
+                  "−1305°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
@@ -19659,7 +21161,30 @@
         },
         {
           "q": [
-            "Solve tan θ = −1 for −1710° < θ < −1620°.",
+            [
+              "Find ",
+              [
+                "ltr",
+                [
+                  "m(∠θ)"
+                ]
+              ],
+              " if ",
+              [
+                "ltr",
+                [
+                  "tan θ = −1"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−1710° < θ < −1620°"
+                ]
+              ],
+              "."
+            ],
             [
               "−1575°",
               "−1485°",
@@ -19667,7 +21192,37 @@
               "−1665°"
             ],
             3,
-            "The absolute value gives reference angle 45°. The specified interval selects −1665°."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "45°"
+                ]
+              ],
+              ". The corresponding angle within one turn is ",
+              [
+                "ltr",
+                [
+                  "135°"
+                ]
+              ],
+              ". Add ",
+              [
+                "ltr",
+                [
+                  "−1800°"
+                ]
+              ],
+              " to reach the given interval. The solution is ",
+              [
+                "ltr",
+                [
+                  "−1665°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 116,
           "unit": 4,
