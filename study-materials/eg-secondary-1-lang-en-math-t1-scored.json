@@ -656,15 +656,95 @@
         },
         {
           "q": [
-            "Simplify i^95.",
             [
-              "−1",
-              "i",
-              "−i",
-              "1"
+              "Simplify ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "95"
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
             ],
             2,
-            "The powers repeat every 4. The remainder when 95 is divided by 4 is 3, giving −i."
+            [
+              "Since ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "4"
+                    ]
+                  ],
+                  " = 1"
+                ]
+              ],
+              ", use the remainder when ",
+              [
+                "ltr",
+                [
+                  "95"
+                ]
+              ],
+              " is divided by 4. The remainder is ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ", so the result is ",
+              [
+                "ltr",
+                [
+                  "−i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -1259,7 +1339,23 @@
         },
         {
           "q": [
-            "Without solving for the roots, classify them in 6(x − 6)² = 7.",
+            [
+              "Without finding the roots, classify them for ",
+              [
+                "ltr",
+                [
+                  "6(x − 6)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = 7"
+                ]
+              ],
+              "."
+            ],
             [
               "Not a quadratic equation",
               "One repeated real root",
@@ -1267,7 +1363,46 @@
               "Two non-real complex roots"
             ],
             2,
-            "A positive square value gives two distinct real solutions."
+            [
+              "In standard form, ",
+              [
+                "ltr",
+                [
+                  "a = 6"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "b = −72"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "c = 209"
+                ]
+              ],
+              ". ",
+              "The discriminant is ",
+              [
+                "ltr",
+                [
+                  "(−72)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4 × 6 × 209 = 168"
+                ]
+              ],
+              ".",
+              " This gives two distinct real roots."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -1277,15 +1412,89 @@
         },
         {
           "q": [
-            "If z + w = 20 − 5i and z = 2 − 11i, what is the conjugate of w?",
             [
-              "20 − 5i",
-              "−18 + 6i",
-              "18 + 6i",
-              "18 − 6i"
+              "If ",
+              [
+                "ltr",
+                [
+                  "z + w = 20 − 5i"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "z = 2 − 11i"
+                ]
+              ],
+              ", find the conjugate of ",
+              [
+                "ltr",
+                [
+                  "w"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "20 − 5i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−18 + 6i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18 + 6i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18 − 6i"
+                  ]
+                ]
+              ]
             ],
             3,
-            "Subtract z to obtain w = 18 + 6i. Negate the imaginary part."
+            [
+              "Subtract ",
+              [
+                "ltr",
+                [
+                  "z"
+                ]
+              ],
+              " to get ",
+              [
+                "ltr",
+                [
+                  "w = 18 + 6i"
+                ]
+              ],
+              ". Reverse the sign of the imaginary part: ",
+              [
+                "ltr",
+                [
+                  "18 − 6i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -2155,15 +2364,82 @@
         },
         {
           "q": [
-            "At which value of c does x² − 28x + c = 0 have a repeated root?",
             [
-              "784",
-              "−196",
-              "196",
-              "28"
+              "Find the value of ",
+              [
+                "ltr",
+                [
+                  "c"
+                ]
+              ],
+              " for which ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 28x + c = 0"
+                ]
+              ],
+              " has a repeated real root."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "784"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−196"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "196"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ]
             ],
             2,
-            "Set the discriminant to zero: 784 − 4c = 0, so c = 196."
+            [
+              "A repeated root requires the discriminant to be zero: ",
+              [
+                "ltr",
+                [
+                  "784 − 4c = 0"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "c = 196"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -2464,15 +2740,95 @@
         },
         {
           "q": [
-            "Simplify i^101.",
             [
-              "−i",
-              "−1",
-              "i",
-              "1"
+              "Simplify ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "101"
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
             ],
             2,
-            "The powers repeat every 4. The remainder when 101 is divided by 4 is 1, giving i."
+            [
+              "Since ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "4"
+                    ]
+                  ],
+                  " = 1"
+                ]
+              ],
+              ", use the remainder when ",
+              [
+                "ltr",
+                [
+                  "101"
+                ]
+              ],
+              " is divided by 4. The remainder is ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              ", so the result is ",
+              [
+                "ltr",
+                [
+                  "i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -4105,7 +4461,23 @@
         },
         {
           "q": [
-            "Without solving for the roots, classify them in 6(x − 6)² = 0.",
+            [
+              "Without finding the roots, classify them for ",
+              [
+                "ltr",
+                [
+                  "6(x − 6)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = 0"
+                ]
+              ],
+              "."
+            ],
             [
               "Two non-real complex roots",
               "Not a quadratic equation",
@@ -4113,7 +4485,46 @@
               "One repeated real root"
             ],
             3,
-            "The square is zero only when its base is zero."
+            [
+              "In standard form, ",
+              [
+                "ltr",
+                [
+                  "a = 6"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "b = −72"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "c = 216"
+                ]
+              ],
+              ". ",
+              "The discriminant is ",
+              [
+                "ltr",
+                [
+                  "(−72)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4 × 6 × 216 = 0"
+                ]
+              ],
+              ".",
+              " This gives one repeated real root."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -4800,15 +5211,89 @@
         },
         {
           "q": [
-            "If z = 8 + 5i, find z z̄, where z̄ is its conjugate.",
             [
-              "80",
-              "39",
-              "13",
-              "89"
+              "Given ",
+              [
+                "ltr",
+                [
+                  "z = 8 + 5i"
+                ]
+              ],
+              ", find the product of ",
+              [
+                "ltr",
+                [
+                  "z"
+                ]
+              ],
+              " and its complex conjugate."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "80"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "39"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "89"
+                  ]
+                ]
+              ]
             ],
             3,
-            "The product with the conjugate is 8² + 5² = 89."
+            [
+              "The conjugate is ",
+              [
+                "ltr",
+                [
+                  "8 − 5i"
+                ]
+              ],
+              ". Multiply, using ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = −1"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "89"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -5280,10 +5765,43 @@
         },
         {
           "q": [
-            "Find the discriminant of x² − 30x + 219 = 0.",
+            [
+              "Find the discriminant of ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 30x + 219 = 0"
+                ]
+              ],
+              ".",
+              " Enter the number only."
+            ],
             [],
             "24",
-            "The discriminant b² − 4ac is 900 − 876 = 24."
+            [
+              "The discriminant is ",
+              [
+                "ltr",
+                [
+                  "(−30)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4 × 1 × 219 = 24"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -5689,15 +6207,89 @@
         },
         {
           "q": [
-            "Find the product (7 + 15i)(5 − 8i).",
             [
-              "12 + 7i",
-              "155 − 19i",
-              "−85 + 19i",
-              "155 + 19i"
+              "Find the product ",
+              [
+                "ltr",
+                [
+                  "(7 + 15i)(5 − 8i)"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12 + 7i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "155 − 19i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−85 + 19i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "155 + 19i"
+                  ]
+                ]
+              ]
             ],
             3,
-            "Distribute, replace i² with −1, and combine like terms: 155 + 19i."
+            [
+              "Expand: ",
+              [
+                "ltr",
+                [
+                  "35 + (−120)i",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + (−56+75)i"
+                ]
+              ],
+              ". Use ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = −1"
+                ]
+              ],
+              " and combine like terms: ",
+              [
+                "ltr",
+                [
+                  "155 + 19i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -5707,13 +6299,38 @@
         },
         {
           "q": [
-            "True or false: The conjugate of 5 − 5i is −5 + 5i.",
+            [
+              "True or false: The conjugate of ",
+              [
+                "ltr",
+                [
+                  "5 − 5i"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "−5 + 5i"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "The conjugate keeps the real part and negates the imaginary part, giving 5 + 5i."
+            [
+              "Keep the real part and reverse the sign of the imaginary part: ",
+              [
+                "ltr",
+                [
+                  "5 + 5i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -5863,13 +6480,46 @@
         },
         {
           "q": [
-            "True or false: The equation x² − 8x + 16 = 0 has a repeated real root.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 8x + 16 = 0"
+                ]
+              ],
+              " has a repeated real root."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The discriminant is 0. A repeated root requires discriminant zero."
+            [
+              "The discriminant is ",
+              [
+                "ltr",
+                [
+                  "(−8)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4 × 1 × 16 = 0"
+                ]
+              ],
+              ".",
+              " This gives one repeated real root."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -7732,13 +8382,38 @@
         },
         {
           "q": [
-            "True or false: The conjugate of 8 − 5i is 8 + 5i.",
+            [
+              "True or false: The conjugate of ",
+              [
+                "ltr",
+                [
+                  "8 − 5i"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "8 + 5i"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The conjugate keeps the real part and negates the imaginary part, giving 8 + 5i."
+            [
+              "Keep the real part and reverse the sign of the imaginary part: ",
+              [
+                "ltr",
+                [
+                  "8 + 5i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -9046,15 +9721,89 @@
         },
         {
           "q": [
-            "If z + w = 23 + 5i and z = 6 − 8i, what is the conjugate of w?",
             [
-              "23 + 5i",
-              "17 + 13i",
-              "−17 + 13i",
-              "17 − 13i"
+              "If ",
+              [
+                "ltr",
+                [
+                  "z + w = 23 + 5i"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "z = 6 − 8i"
+                ]
+              ],
+              ", find the conjugate of ",
+              [
+                "ltr",
+                [
+                  "w"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "23 + 5i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17 + 13i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−17 + 13i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17 − 13i"
+                  ]
+                ]
+              ]
             ],
             3,
-            "Subtract z to obtain w = 17 + 13i. Negate the imaginary part."
+            [
+              "Subtract ",
+              [
+                "ltr",
+                [
+                  "z"
+                ]
+              ],
+              " to get ",
+              [
+                "ltr",
+                [
+                  "w = 17 + 13i"
+                ]
+              ],
+              ". Reverse the sign of the imaginary part: ",
+              [
+                "ltr",
+                [
+                  "17 − 13i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -9064,13 +9813,46 @@
         },
         {
           "q": [
-            "True or false: The equation x² − 20x + 113 = 0 has a repeated real root.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 20x + 113 = 0"
+                ]
+              ],
+              " has a repeated real root."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "The discriminant is −52. A repeated root requires discriminant zero."
+            [
+              "The discriminant is ",
+              [
+                "ltr",
+                [
+                  "(−20)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4 × 1 × 113 = −52"
+                ]
+              ],
+              ".",
+              " This gives two non-real conjugate roots."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -9080,15 +9862,82 @@
         },
         {
           "q": [
-            "At which value of c does x² − 12x + c = 0 have a repeated root?",
             [
-              "36",
-              "12",
-              "−36",
-              "144"
+              "Find the value of ",
+              [
+                "ltr",
+                [
+                  "c"
+                ]
+              ],
+              " for which ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 12x + c = 0"
+                ]
+              ],
+              " has a repeated real root."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−36"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "144"
+                  ]
+                ]
+              ]
             ],
             0,
-            "Set the discriminant to zero: 144 − 4c = 0, so c = 36."
+            [
+              "A repeated root requires the discriminant to be zero: ",
+              [
+                "ltr",
+                [
+                  "144 − 4c = 0"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "c = 36"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -9608,7 +10457,23 @@
         },
         {
           "q": [
-            "Without solving for the roots, classify them in 3(x − 2)² = −8.",
+            [
+              "Without finding the roots, classify them for ",
+              [
+                "ltr",
+                [
+                  "3(x − 2)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = −8"
+                ]
+              ],
+              "."
+            ],
             [
               "Two distinct real roots",
               "Not a quadratic equation",
@@ -9616,7 +10481,46 @@
               "One repeated real root"
             ],
             2,
-            "The square of a real number cannot be negative."
+            [
+              "In standard form, ",
+              [
+                "ltr",
+                [
+                  "a = 3"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "b = −12"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "c = 20"
+                ]
+              ],
+              ". ",
+              "The discriminant is ",
+              [
+                "ltr",
+                [
+                  "(−12)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4 × 3 × 20 = −96"
+                ]
+              ],
+              ".",
+              " This gives two non-real conjugate roots."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -10443,15 +11347,89 @@
         },
         {
           "q": [
-            "If z = 4 + 13i, find z z̄, where z̄ is its conjugate.",
             [
-              "185",
-              "17",
-              "−153",
-              "104"
+              "Given ",
+              [
+                "ltr",
+                [
+                  "z = 4 + 13i"
+                ]
+              ],
+              ", find the product of ",
+              [
+                "ltr",
+                [
+                  "z"
+                ]
+              ],
+              " and its complex conjugate."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "185"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−153"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "104"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The product with the conjugate is 4² + 13² = 185."
+            [
+              "The conjugate is ",
+              [
+                "ltr",
+                [
+                  "4 − 13i"
+                ]
+              ],
+              ". Multiply, using ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = −1"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "185"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -10461,15 +11439,95 @@
         },
         {
           "q": [
-            "Simplify i^109.",
             [
-              "i",
-              "−1",
-              "−i",
-              "1"
+              "Simplify ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "109"
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The powers repeat every 4. The remainder when 109 is divided by 4 is 1, giving i."
+            [
+              "Since ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "4"
+                    ]
+                  ],
+                  " = 1"
+                ]
+              ],
+              ", use the remainder when ",
+              [
+                "ltr",
+                [
+                  "109"
+                ]
+              ],
+              " is divided by 4. The remainder is ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              ", so the result is ",
+              [
+                "ltr",
+                [
+                  "i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -11840,7 +12898,23 @@
         },
         {
           "q": [
-            "Without solving for the roots, classify them in 7(x − 2)² = 0.",
+            [
+              "Without finding the roots, classify them for ",
+              [
+                "ltr",
+                [
+                  "7(x − 2)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = 0"
+                ]
+              ],
+              "."
+            ],
             [
               "Two non-real complex roots",
               "Two distinct real roots",
@@ -11848,7 +12922,46 @@
               "Not a quadratic equation"
             ],
             2,
-            "The square is zero only when its base is zero."
+            [
+              "In standard form, ",
+              [
+                "ltr",
+                [
+                  "a = 7"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "b = −28"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "c = 28"
+                ]
+              ],
+              ". ",
+              "The discriminant is ",
+              [
+                "ltr",
+                [
+                  "(−28)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4 × 7 × 28 = 0"
+                ]
+              ],
+              ".",
+              " This gives one repeated real root."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -12057,10 +13170,57 @@
         },
         {
           "q": [
-            "If z = 13 + 11i, find z z̄, where z̄ is its conjugate.",
+            [
+              "Given ",
+              [
+                "ltr",
+                [
+                  "z = 13 + 11i"
+                ]
+              ],
+              ", find the product of ",
+              [
+                "ltr",
+                [
+                  "z"
+                ]
+              ],
+              " and its complex conjugate.",
+              " Enter the number only."
+            ],
             [],
             "290",
-            "The product with the conjugate is 13² + 11² = 290."
+            [
+              "The conjugate is ",
+              [
+                "ltr",
+                [
+                  "13 − 11i"
+                ]
+              ],
+              ". Multiply, using ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = −1"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "290"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -13158,7 +14318,23 @@
         },
         {
           "q": [
-            "Without solving for the roots, classify them in 3(x − 2)² = 4.",
+            [
+              "Without finding the roots, classify them for ",
+              [
+                "ltr",
+                [
+                  "3(x − 2)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = 4"
+                ]
+              ],
+              "."
+            ],
             [
               "Not a quadratic equation",
               "Two distinct real roots",
@@ -13166,7 +14342,46 @@
               "Two non-real complex roots"
             ],
             1,
-            "A positive square value gives two distinct real solutions."
+            [
+              "In standard form, ",
+              [
+                "ltr",
+                [
+                  "a = 3"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "b = −12"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "c = 8"
+                ]
+              ],
+              ". ",
+              "The discriminant is ",
+              [
+                "ltr",
+                [
+                  "(−12)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4 × 3 × 8 = 48"
+                ]
+              ],
+              ".",
+              " This gives two distinct real roots."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -13444,15 +14659,89 @@
         },
         {
           "q": [
-            "Find the product (4 + 5i)(14 − 8i).",
             [
-              "96 + 38i",
-              "96 − 38i",
-              "16 + 38i",
-              "18 − 3i"
+              "Find the product ",
+              [
+                "ltr",
+                [
+                  "(4 + 5i)(14 − 8i)"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "96 + 38i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "96 − 38i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16 + 38i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18 − 3i"
+                  ]
+                ]
+              ]
             ],
             0,
-            "Distribute, replace i² with −1, and combine like terms: 96 + 38i."
+            [
+              "Expand: ",
+              [
+                "ltr",
+                [
+                  "56 + (−40)i",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + (−32+70)i"
+                ]
+              ],
+              ". Use ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = −1"
+                ]
+              ],
+              " and combine like terms: ",
+              [
+                "ltr",
+                [
+                  "96 + 38i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -13462,10 +14751,43 @@
         },
         {
           "q": [
-            "Find the discriminant of x² − 28x + 194 = 0.",
+            [
+              "Find the discriminant of ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 28x + 194 = 0"
+                ]
+              ],
+              ".",
+              " Enter the number only."
+            ],
             [],
             "8",
-            "The discriminant b² − 4ac is 784 − 776 = 8."
+            [
+              "The discriminant is ",
+              [
+                "ltr",
+                [
+                  "(−28)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4 × 1 × 194 = 8"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -15215,13 +16537,38 @@
         },
         {
           "q": [
-            "True or false: The conjugate of 9 − 2i is 9 + 2i.",
+            [
+              "True or false: The conjugate of ",
+              [
+                "ltr",
+                [
+                  "9 − 2i"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "9 + 2i"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The conjugate keeps the real part and negates the imaginary part, giving 9 + 2i."
+            [
+              "Keep the real part and reverse the sign of the imaginary part: ",
+              [
+                "ltr",
+                [
+                  "9 + 2i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -15231,13 +16578,46 @@
         },
         {
           "q": [
-            "True or false: The equation x² − 22x + 123 = 0 has a repeated real root.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 22x + 123 = 0"
+                ]
+              ],
+              " has a repeated real root."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "The discriminant is −8. A repeated root requires discriminant zero."
+            [
+              "The discriminant is ",
+              [
+                "ltr",
+                [
+                  "(−22)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4 × 1 × 123 = −8"
+                ]
+              ],
+              ".",
+              " This gives two non-real conjugate roots."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -16637,15 +18017,89 @@
         },
         {
           "q": [
-            "If z + w = 21 + i and z = 9 − 10i, what is the conjugate of w?",
             [
-              "−12 + 11i",
-              "12 + 11i",
-              "12 − 11i",
-              "21 + i"
+              "If ",
+              [
+                "ltr",
+                [
+                  "z + w = 21 + i"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "z = 9 − 10i"
+                ]
+              ],
+              ", find the conjugate of ",
+              [
+                "ltr",
+                [
+                  "w"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−12 + 11i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12 + 11i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12 − 11i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "21 + i"
+                  ]
+                ]
+              ]
             ],
             2,
-            "Subtract z to obtain w = 12 + 11i. Negate the imaginary part."
+            [
+              "Subtract ",
+              [
+                "ltr",
+                [
+                  "z"
+                ]
+              ],
+              " to get ",
+              [
+                "ltr",
+                [
+                  "w = 12 + 11i"
+                ]
+              ],
+              ". Reverse the sign of the imaginary part: ",
+              [
+                "ltr",
+                [
+                  "12 − 11i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -16655,15 +18109,82 @@
         },
         {
           "q": [
-            "At which value of c does x² − 10x + c = 0 have a repeated root?",
             [
-              "25",
-              "−25",
-              "100",
-              "10"
+              "Find the value of ",
+              [
+                "ltr",
+                [
+                  "c"
+                ]
+              ],
+              " for which ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 10x + c = 0"
+                ]
+              ],
+              " has a repeated real root."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
             ],
             0,
-            "Set the discriminant to zero: 100 − 4c = 0, so c = 25."
+            [
+              "A repeated root requires the discriminant to be zero: ",
+              [
+                "ltr",
+                [
+                  "100 − 4c = 0"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "c = 25"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -18344,15 +19865,82 @@
         },
         {
           "q": [
-            "At which value of c does x² − 16x + c = 0 have a repeated root?",
             [
-              "256",
-              "−64",
-              "16",
-              "64"
+              "Find the value of ",
+              [
+                "ltr",
+                [
+                  "c"
+                ]
+              ],
+              " for which ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 16x + c = 0"
+                ]
+              ],
+              " has a repeated real root."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "256"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−64"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "64"
+                  ]
+                ]
+              ]
             ],
             3,
-            "Set the discriminant to zero: 256 − 4c = 0, so c = 64."
+            [
+              "A repeated root requires the discriminant to be zero: ",
+              [
+                "ltr",
+                [
+                  "256 − 4c = 0"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "c = 64"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -18362,15 +19950,89 @@
         },
         {
           "q": [
-            "If z + w = 17 + 5i and z = 6 − 5i, what is the conjugate of w?",
             [
-              "−11 + 10i",
-              "17 + 5i",
-              "11 − 10i",
-              "11 + 10i"
+              "If ",
+              [
+                "ltr",
+                [
+                  "z + w = 17 + 5i"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "z = 6 − 5i"
+                ]
+              ],
+              ", find the conjugate of ",
+              [
+                "ltr",
+                [
+                  "w"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−11 + 10i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17 + 5i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11 − 10i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11 + 10i"
+                  ]
+                ]
+              ]
             ],
             2,
-            "Subtract z to obtain w = 11 + 10i. Negate the imaginary part."
+            [
+              "Subtract ",
+              [
+                "ltr",
+                [
+                  "z"
+                ]
+              ],
+              " to get ",
+              [
+                "ltr",
+                [
+                  "w = 11 + 10i"
+                ]
+              ],
+              ". Reverse the sign of the imaginary part: ",
+              [
+                "ltr",
+                [
+                  "11 − 10i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -18380,15 +20042,95 @@
         },
         {
           "q": [
-            "Simplify i^93.",
             [
-              "−i",
-              "i",
-              "1",
-              "−1"
+              "Simplify ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "93"
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−1"
+                  ]
+                ]
+              ]
             ],
             1,
-            "The powers repeat every 4. The remainder when 93 is divided by 4 is 1, giving i."
+            [
+              "Since ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "4"
+                    ]
+                  ],
+                  " = 1"
+                ]
+              ],
+              ", use the remainder when ",
+              [
+                "ltr",
+                [
+                  "93"
+                ]
+              ],
+              " is divided by 4. The remainder is ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              ", so the result is ",
+              [
+                "ltr",
+                [
+                  "i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -18561,7 +20303,23 @@
         },
         {
           "q": [
-            "Without solving for the roots, classify them in 2(x − 5)² = 7.",
+            [
+              "Without finding the roots, classify them for ",
+              [
+                "ltr",
+                [
+                  "2(x − 5)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = 7"
+                ]
+              ],
+              "."
+            ],
             [
               "Two distinct real roots",
               "Two non-real complex roots",
@@ -18569,7 +20327,46 @@
               "Not a quadratic equation"
             ],
             0,
-            "A positive square value gives two distinct real solutions."
+            [
+              "In standard form, ",
+              [
+                "ltr",
+                [
+                  "a = 2"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "b = −20"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "c = 43"
+                ]
+              ],
+              ". ",
+              "The discriminant is ",
+              [
+                "ltr",
+                [
+                  "(−20)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4 × 2 × 43 = 56"
+                ]
+              ],
+              ".",
+              " This gives two distinct real roots."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -19517,7 +21314,23 @@
         },
         {
           "q": [
-            "Without solving for the roots, classify them in 5(x − 15)² = −6.",
+            [
+              "Without finding the roots, classify them for ",
+              [
+                "ltr",
+                [
+                  "5(x − 15)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = −6"
+                ]
+              ],
+              "."
+            ],
             [
               "One repeated real root",
               "Two non-real complex roots",
@@ -19525,7 +21338,46 @@
               "Not a quadratic equation"
             ],
             1,
-            "The square of a real number cannot be negative."
+            [
+              "In standard form, ",
+              [
+                "ltr",
+                [
+                  "a = 5"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "b = −150"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "c = 1131"
+                ]
+              ],
+              ". ",
+              "The discriminant is ",
+              [
+                "ltr",
+                [
+                  "(−150)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4 × 5 × 1131 = −120"
+                ]
+              ],
+              ".",
+              " This gives two non-real conjugate roots."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -19963,10 +21815,43 @@
         },
         {
           "q": [
-            "Find the discriminant of x² − 32x + 264 = 0.",
+            [
+              "Find the discriminant of ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 32x + 264 = 0"
+                ]
+              ],
+              ".",
+              " Enter the number only."
+            ],
             [],
             "-32",
-            "The discriminant b² − 4ac is 1024 − 1056 = −32."
+            [
+              "The discriminant is ",
+              [
+                "ltr",
+                [
+                  "(−32)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4 × 1 × 264 = −32"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -20341,15 +22226,89 @@
         },
         {
           "q": [
-            "Find the product (10 + 18i)(12 − 14i).",
             [
-              "−132 + 76i",
-              "22 + 4i",
-              "372 + 76i",
-              "372 − 76i"
+              "Find the product ",
+              [
+                "ltr",
+                [
+                  "(10 + 18i)(12 − 14i)"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−132 + 76i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "22 + 4i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "372 + 76i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "372 − 76i"
+                  ]
+                ]
+              ]
             ],
             2,
-            "Distribute, replace i² with −1, and combine like terms: 372 + 76i."
+            [
+              "Expand: ",
+              [
+                "ltr",
+                [
+                  "120 + (−252)i",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + (−140+216)i"
+                ]
+              ],
+              ". Use ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = −1"
+                ]
+              ],
+              " and combine like terms: ",
+              [
+                "ltr",
+                [
+                  "372 + 76i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -20359,10 +22318,57 @@
         },
         {
           "q": [
-            "If z = 17 + 15i, find z z̄, where z̄ is its conjugate.",
+            [
+              "Given ",
+              [
+                "ltr",
+                [
+                  "z = 17 + 15i"
+                ]
+              ],
+              ", find the product of ",
+              [
+                "ltr",
+                [
+                  "z"
+                ]
+              ],
+              " and its complex conjugate.",
+              " Enter the number only."
+            ],
             [],
             "514",
-            "The product with the conjugate is 17² + 15² = 514."
+            [
+              "The conjugate is ",
+              [
+                "ltr",
+                [
+                  "17 − 15i"
+                ]
+              ],
+              ". Multiply, using ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = −1"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "514"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -22093,15 +24099,89 @@
         },
         {
           "q": [
-            "Find the product (9 + 13i)(10 − 2i).",
             [
-              "19 + 11i",
-              "116 − 112i",
-              "64 + 112i",
-              "116 + 112i"
+              "Find the product ",
+              [
+                "ltr",
+                [
+                  "(9 + 13i)(10 − 2i)"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "19 + 11i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "116 − 112i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "64 + 112i"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "116 + 112i"
+                  ]
+                ]
+              ]
             ],
             3,
-            "Distribute, replace i² with −1, and combine like terms: 116 + 112i."
+            [
+              "Expand: ",
+              [
+                "ltr",
+                [
+                  "90 + (−26)i",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + (−18+130)i"
+                ]
+              ],
+              ". Use ",
+              [
+                "ltr",
+                [
+                  "i",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = −1"
+                ]
+              ],
+              " and combine like terms: ",
+              [
+                "ltr",
+                [
+                  "116 + 112i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -22810,13 +24890,38 @@
         },
         {
           "q": [
-            "True or false: The conjugate of 22 − 4i is 22 + 4i.",
+            [
+              "True or false: The conjugate of ",
+              [
+                "ltr",
+                [
+                  "22 − 4i"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "22 + 4i"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The conjugate keeps the real part and negates the imaginary part, giving 22 + 4i."
+            [
+              "Keep the real part and reverse the sign of the imaginary part: ",
+              [
+                "ltr",
+                [
+                  "22 + 4i"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 4,
           "unit": 1,
@@ -23218,13 +25323,46 @@
         },
         {
           "q": [
-            "True or false: The equation x² − 10x + 27 = 0 has a repeated real root.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 10x + 27 = 0"
+                ]
+              ],
+              " has a repeated real root."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "The discriminant is −8. A repeated root requires discriminant zero."
+            [
+              "The discriminant is ",
+              [
+                "ltr",
+                [
+                  "(−10)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4 × 1 × 27 = −8"
+                ]
+              ],
+              ".",
+              " This gives two non-real conjugate roots."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
@@ -23592,10 +25730,43 @@
         },
         {
           "q": [
-            "Find the discriminant of x² − 18x + 91 = 0.",
+            [
+              "Find the discriminant of ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 18x + 91 = 0"
+                ]
+              ],
+              ".",
+              " Enter the number only."
+            ],
             [],
             "-40",
-            "The discriminant b² − 4ac is 324 − 364 = −40."
+            [
+              "The discriminant is ",
+              [
+                "ltr",
+                [
+                  "(−18)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4 × 1 × 91 = −40"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 10,
           "unit": 1,
