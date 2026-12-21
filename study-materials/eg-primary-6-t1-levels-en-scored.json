@@ -3324,6 +3324,2621 @@
           ]
         }
       ]
+    },
+    {
+      "id": "eg-primary-6-t1-levels-en-scored-l1-extended-v2",
+      "title": "Level 1 · Extended interactive test",
+      "note": "8 questions",
+      "level": 1,
+      "items": [
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l1-extended-v2-divisibility-by-ten-final-digit",
+          "skill": "divisibility-by-ten-final-digit",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 1,
+          "bookPdfPage": 10,
+          "q": [
+            [
+              "Which digit in the blank makes ",
+              [
+                "ltr",
+                [
+                  "42□"
+                ]
+              ],
+              " divisible by ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "A whole number is divisible by ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " exactly when its ones digit is zero."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l1-extended-v2-legacy-multiple-from-list",
+          "skill": "legacy-multiple-from-list",
+          "bookUnit": 1,
+          "bookLesson": "1.4",
+          "bookPage": 8,
+          "bookPdfPage": 17,
+          "q": [
+            [
+              "What is the second positive multiple of ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "51"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "34"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "35"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The first two positive multiples are ",
+              [
+                "ltr",
+                [
+                  "17 × 1 = 17"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "17 × 2 = 34"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l1-extended-v2-zero-is-rational",
+          "skill": "zero-is-rational",
+          "bookUnit": 2,
+          "bookLesson": "2.3",
+          "bookPage": 23,
+          "bookPdfPage": 32,
+          "q": [
+            [
+              "Which number can be written as ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "0"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Dividing zero by the nonzero number ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " gives zero."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l1-extended-v2-identify-two-operation-count",
+          "skill": "identify-two-operation-count",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 35,
+          "bookPdfPage": 44,
+          "q": [
+            [
+              "How many operations are shown in ",
+              [
+                "ltr",
+                [
+                  "4 × (8 + 3)"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The expression shows one multiplication and one addition."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l1-extended-v2-open-inequality-line-test",
+          "skill": "open-inequality-line-test",
+          "bookUnit": 4,
+          "bookLesson": "4.3",
+          "bookPage": 64,
+          "bookPdfPage": 73,
+          "q": [
+            [
+              "Which number is in the solution set shown on the number line?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The open circle excludes ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ". The arrow goes left, so of these values only ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " is in the solution set."
+            ]
+          ],
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 330 49",
+              "aria-label": "Number line from −1 to 5. An open circle at 2, with an arrow pointing left."
+            },
+            [
+              [
+                "line",
+                {
+                  "x1": 10,
+                  "y1": 22,
+                  "x2": 320,
+                  "y2": 22,
+                  "stroke": "#254b49",
+                  "stroke-width": 1.4
+                },
+                [],
+                ""
+              ],
+              [
+                "polygon",
+                {
+                  "points": "7,22 15,18 15,26",
+                  "fill": "#254b49"
+                },
+                [],
+                ""
+              ],
+              [
+                "polygon",
+                {
+                  "points": "323,22 315,18 315,26",
+                  "fill": "#254b49"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": 20.0,
+                  "y1": 18,
+                  "x2": 20.0,
+                  "y2": 26,
+                  "stroke": "#254b49",
+                  "stroke-width": 1.4
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": 20.0,
+                  "y": 42,
+                  "text-anchor": "middle",
+                  "font-size": 12,
+                  "direction": "ltr",
+                  "fill": "#243333"
+                },
+                [],
+                "−1"
+              ],
+              [
+                "line",
+                {
+                  "x1": 68.33333333333334,
+                  "y1": 18,
+                  "x2": 68.33333333333334,
+                  "y2": 26,
+                  "stroke": "#254b49",
+                  "stroke-width": 1.4
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": 68.33333333333334,
+                  "y": 42,
+                  "text-anchor": "middle",
+                  "font-size": 12,
+                  "direction": "ltr",
+                  "fill": "#243333"
+                },
+                [],
+                "0"
+              ],
+              [
+                "line",
+                {
+                  "x1": 116.66666666666667,
+                  "y1": 18,
+                  "x2": 116.66666666666667,
+                  "y2": 26,
+                  "stroke": "#254b49",
+                  "stroke-width": 1.4
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": 116.66666666666667,
+                  "y": 42,
+                  "text-anchor": "middle",
+                  "font-size": 12,
+                  "direction": "ltr",
+                  "fill": "#243333"
+                },
+                [],
+                "1"
+              ],
+              [
+                "line",
+                {
+                  "x1": 165.0,
+                  "y1": 18,
+                  "x2": 165.0,
+                  "y2": 26,
+                  "stroke": "#254b49",
+                  "stroke-width": 1.4
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": 165.0,
+                  "y": 42,
+                  "text-anchor": "middle",
+                  "font-size": 12,
+                  "direction": "ltr",
+                  "fill": "#243333"
+                },
+                [],
+                "2"
+              ],
+              [
+                "line",
+                {
+                  "x1": 213.33333333333334,
+                  "y1": 18,
+                  "x2": 213.33333333333334,
+                  "y2": 26,
+                  "stroke": "#254b49",
+                  "stroke-width": 1.4
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": 213.33333333333334,
+                  "y": 42,
+                  "text-anchor": "middle",
+                  "font-size": 12,
+                  "direction": "ltr",
+                  "fill": "#243333"
+                },
+                [],
+                "3"
+              ],
+              [
+                "line",
+                {
+                  "x1": 261.66666666666663,
+                  "y1": 18,
+                  "x2": 261.66666666666663,
+                  "y2": 26,
+                  "stroke": "#254b49",
+                  "stroke-width": 1.4
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": 261.66666666666663,
+                  "y": 42,
+                  "text-anchor": "middle",
+                  "font-size": 12,
+                  "direction": "ltr",
+                  "fill": "#243333"
+                },
+                [],
+                "4"
+              ],
+              [
+                "line",
+                {
+                  "x1": 310.0,
+                  "y1": 18,
+                  "x2": 310.0,
+                  "y2": 26,
+                  "stroke": "#254b49",
+                  "stroke-width": 1.4
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": 310.0,
+                  "y": 42,
+                  "text-anchor": "middle",
+                  "font-size": 12,
+                  "direction": "ltr",
+                  "fill": "#243333"
+                },
+                [],
+                "5"
+              ],
+              [
+                "line",
+                {
+                  "x1": 165.0,
+                  "y1": 22,
+                  "x2": 15,
+                  "y2": 22,
+                  "stroke": "#14695b",
+                  "stroke-width": 3
+                },
+                [],
+                ""
+              ],
+              [
+                "polygon",
+                {
+                  "points": "7,22 17,17 17,27",
+                  "fill": "#14695b"
+                },
+                [],
+                ""
+              ],
+              [
+                "circle",
+                {
+                  "cx": 165.0,
+                  "cy": 22,
+                  "r": 4.4,
+                  "fill": "white",
+                  "stroke": "#14695b",
+                  "stroke-width": 2
+                },
+                [],
+                ""
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l1-extended-v2-energy-use-from-rate",
+          "skill": "energy-use-from-rate",
+          "bookUnit": 5,
+          "bookLesson": "5.2",
+          "bookPage": 72,
+          "bookPdfPage": 81,
+          "q": [
+            [
+              "A device uses ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " units of energy per hour. How many units does it use in ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " hours at this constant rate?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Multiply the hourly rate by the number of hours: ",
+              [
+                "ltr",
+                [
+                  "5 × 6 = 30"
+                ]
+              ],
+              " units."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l1-extended-v2-histogram-class-boundary-include",
+          "skill": "histogram-class-boundary-include",
+          "bookUnit": 6,
+          "bookLesson": "6.2",
+          "bookPage": 85,
+          "bookPdfPage": 94,
+          "q": [
+            [
+              "A histogram interval starts at ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              " and stops before ",
+              [
+                "ltr",
+                [
+                  "25"
+                ]
+              ],
+              ". Which listed value belongs to that interval?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "26"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "19"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Only ",
+              [
+                "ltr",
+                [
+                  "24"
+                ]
+              ],
+              " is at least ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              " and less than ",
+              [
+                "ltr",
+                [
+                  "25"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l1-extended-v2-total-from-known-mean",
+          "skill": "total-from-known-mean",
+          "bookUnit": 7,
+          "bookLesson": "7.2",
+          "bookPage": 102,
+          "bookPdfPage": 111,
+          "q": [
+            [
+              "The mean number of library visitors over five days was ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " per day. How many people visited across the five days?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "72"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Multiply the mean by the number of days: ",
+              [
+                "ltr",
+                [
+                  "12 × 5 = 60"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-6-t1-levels-en-scored-l2-extended-v2",
+      "title": "Level 2 · Extended interactive test",
+      "note": "8 questions",
+      "level": 2,
+      "items": [
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l2-extended-v2-choose-divisibility-counterexample",
+          "skill": "choose-divisibility-counterexample",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 1,
+          "bookPdfPage": 10,
+          "q": [
+            [
+              "Salma says every multiple of ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " is also a multiple of ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ". Which number disproves her claim?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " is divisible by ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " but is odd, so it is not divisible by ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l2-extended-v2-compare-distance-to-record",
+          "skill": "compare-distance-to-record",
+          "bookUnit": 2,
+          "bookLesson": "2.6",
+          "bookPage": 31,
+          "bookPdfPage": 40,
+          "q": [
+            [
+              "A station records ",
+              [
+                "ltr",
+                [
+                  "−11"
+                ]
+              ],
+              " degrees at dawn and ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " degrees at noon. How many degrees farther from zero is the dawn temperature?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The distances from zero are ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". The difference is ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " degrees."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l2-extended-v2-one-excess-substitution",
+          "skill": "one-excess-substitution",
+          "bookUnit": 3,
+          "bookLesson": "3.6",
+          "bookPage": 52,
+          "bookPdfPage": 61,
+          "q": [
+            [
+              "At ",
+              [
+                "ltr",
+                [
+                  "x = 8"
+                ]
+              ],
+              ", by how much is ",
+              [
+                "ltr",
+                [
+                  "4(x + 2)"
+                ]
+              ],
+              " greater than ",
+              [
+                "ltr",
+                [
+                  "4x + 2"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The expressions give ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "34"
+                ]
+              ],
+              ", a difference of ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l2-extended-v2-equation-plug-and-check",
+          "skill": "equation-plug-and-check",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 59,
+          "bookPdfPage": 68,
+          "q": [
+            [
+              "Which value for ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " makes ",
+              [
+                "ltr",
+                [
+                  "5x + 2 = 42"
+                ]
+              ],
+              " true?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Subtract ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " to get ",
+              [
+                "ltr",
+                [
+                  "5x = 40"
+                ]
+              ],
+              ", then divide by ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l2-extended-v2-change-with-fixed-part",
+          "skill": "change-with-fixed-part",
+          "bookUnit": 5,
+          "bookLesson": "5.2",
+          "bookPage": 72,
+          "bookPdfPage": 81,
+          "q": [
+            [
+              "The number of stickers is ",
+              [
+                "ltr",
+                [
+                  "y = 3x + 5"
+                ]
+              ],
+              ", where ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " is the number of stands. By how many stickers does the total increase when ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " rises from ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " to ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Each of the two extra stands adds three stickers; the fixed five do not change."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l2-extended-v2-legacy-priced-point-inverse",
+          "skill": "legacy-priced-point-inverse",
+          "bookUnit": 5,
+          "bookLesson": "5.4",
+          "bookPage": 76,
+          "bookPdfPage": 85,
+          "q": [
+            [
+              "In the graph, the horizontal axis shows how many items are bought and the vertical axis shows the total price in pounds. At a total price of ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " pounds, how many items were bought?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Read the point at height ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              ". Its horizontal coordinate is ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ],
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 244 142",
+              "aria-label": "Horizontal axis: number of items. Vertical axis: price in pounds. Plotted points: (1, 5), (2, 10), (3, 15), (4, 20).",
+              "dir": "ltr"
+            },
+            [
+              [
+                "line",
+                {
+                  "x1": 34,
+                  "y1": 111,
+                  "x2": 225,
+                  "y2": 111,
+                  "stroke": "#38536a",
+                  "stroke-width": 1.7
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": 34,
+                  "y1": 111,
+                  "x2": 34,
+                  "y2": 13,
+                  "stroke": "#38536a",
+                  "stroke-width": 1.7
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": 228,
+                  "y": 126,
+                  "fill": "#162d42",
+                  "font-size": 12,
+                  "text-anchor": "middle",
+                  "direction": "ltr"
+                },
+                [],
+                "x"
+              ],
+              [
+                "text",
+                {
+                  "x": 20,
+                  "y": 15,
+                  "fill": "#162d42",
+                  "font-size": 12,
+                  "text-anchor": "middle",
+                  "direction": "ltr"
+                },
+                [],
+                "y"
+              ],
+              [
+                "line",
+                {
+                  "x1": 34,
+                  "y1": 89,
+                  "x2": 220,
+                  "y2": 89,
+                  "stroke": "#c7d4dc",
+                  "stroke-width": 0.7
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": 18,
+                  "y": 93,
+                  "fill": "#162d42",
+                  "font-size": 12,
+                  "text-anchor": "middle",
+                  "direction": "ltr"
+                },
+                [],
+                "5"
+              ],
+              [
+                "line",
+                {
+                  "x1": 78,
+                  "y1": 108,
+                  "x2": 78,
+                  "y2": 114,
+                  "stroke": "#38536a",
+                  "stroke-width": 1.7
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": 78,
+                  "y": 129,
+                  "fill": "#162d42",
+                  "font-size": 12,
+                  "text-anchor": "middle",
+                  "direction": "ltr"
+                },
+                [],
+                "1"
+              ],
+              [
+                "circle",
+                {
+                  "cx": 78,
+                  "cy": 89,
+                  "r": 4.8,
+                  "fill": "#076b57"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": 34,
+                  "y1": 67,
+                  "x2": 220,
+                  "y2": 67,
+                  "stroke": "#c7d4dc",
+                  "stroke-width": 0.7
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": 18,
+                  "y": 71,
+                  "fill": "#162d42",
+                  "font-size": 12,
+                  "text-anchor": "middle",
+                  "direction": "ltr"
+                },
+                [],
+                "10"
+              ],
+              [
+                "line",
+                {
+                  "x1": 122,
+                  "y1": 108,
+                  "x2": 122,
+                  "y2": 114,
+                  "stroke": "#38536a",
+                  "stroke-width": 1.7
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": 122,
+                  "y": 129,
+                  "fill": "#162d42",
+                  "font-size": 12,
+                  "text-anchor": "middle",
+                  "direction": "ltr"
+                },
+                [],
+                "2"
+              ],
+              [
+                "circle",
+                {
+                  "cx": 122,
+                  "cy": 67,
+                  "r": 4.8,
+                  "fill": "#076b57"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": 34,
+                  "y1": 45,
+                  "x2": 220,
+                  "y2": 45,
+                  "stroke": "#c7d4dc",
+                  "stroke-width": 0.7
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": 18,
+                  "y": 49,
+                  "fill": "#162d42",
+                  "font-size": 12,
+                  "text-anchor": "middle",
+                  "direction": "ltr"
+                },
+                [],
+                "15"
+              ],
+              [
+                "line",
+                {
+                  "x1": 166,
+                  "y1": 108,
+                  "x2": 166,
+                  "y2": 114,
+                  "stroke": "#38536a",
+                  "stroke-width": 1.7
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": 166,
+                  "y": 129,
+                  "fill": "#162d42",
+                  "font-size": 12,
+                  "text-anchor": "middle",
+                  "direction": "ltr"
+                },
+                [],
+                "3"
+              ],
+              [
+                "circle",
+                {
+                  "cx": 166,
+                  "cy": 45,
+                  "r": 4.8,
+                  "fill": "#076b57"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": 34,
+                  "y1": 23,
+                  "x2": 220,
+                  "y2": 23,
+                  "stroke": "#c7d4dc",
+                  "stroke-width": 0.7
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": 18,
+                  "y": 27,
+                  "fill": "#162d42",
+                  "font-size": 12,
+                  "text-anchor": "middle",
+                  "direction": "ltr"
+                },
+                [],
+                "20"
+              ],
+              [
+                "line",
+                {
+                  "x1": 210,
+                  "y1": 108,
+                  "x2": 210,
+                  "y2": 114,
+                  "stroke": "#38536a",
+                  "stroke-width": 1.7
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": 210,
+                  "y": 129,
+                  "fill": "#162d42",
+                  "font-size": 12,
+                  "text-anchor": "middle",
+                  "direction": "ltr"
+                },
+                [],
+                "4"
+              ],
+              [
+                "circle",
+                {
+                  "cx": 210,
+                  "cy": 23,
+                  "r": 4.8,
+                  "fill": "#076b57"
+                },
+                [],
+                null
+              ]
+            ],
+            null
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l2-extended-v2-equal-share-count",
+          "skill": "equal-share-count",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 99,
+          "bookPdfPage": 108,
+          "q": [
+            [
+              "Four pupils read ",
+              [
+                "ltr",
+                [
+                  "2, 3, 6, 9"
+                ]
+              ],
+              " books. If the total were shared equally, how many books would each pupil get?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The total is ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              " books. Equal shares are ",
+              [
+                "ltr",
+                [
+                  "20 ÷ 4 = 5"
+                ]
+              ],
+              " books."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l2-extended-v2-effect-adding-fixed-range",
+          "skill": "effect-adding-fixed-range",
+          "bookUnit": 7,
+          "bookLesson": "7.4",
+          "bookPage": 109,
+          "bookPdfPage": 118,
+          "q": [
+            [
+              "The library records ",
+              [
+                "ltr",
+                [
+                  "12, 16, 19, 24"
+                ]
+              ],
+              " visitors. After a correction, add ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " to every value. What is the new range?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Both the maximum and the minimum rise by ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ", so the range stays ",
+              [
+                "ltr",
+                [
+                  "24 − 12 = 12"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-6-t1-levels-en-scored-l3-extended-v2",
+      "title": "Level 3 · Extended interactive test",
+      "note": "8 questions",
+      "level": 3,
+      "items": [
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l3-extended-v2-reject-then-repair-group-choice",
+          "skill": "reject-then-repair-group-choice",
+          "bookUnit": 1,
+          "bookLesson": "1.3",
+          "bookPage": 5,
+          "bookPdfPage": 14,
+          "q": [
+            [
+              "A team has ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " notebooks and ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " pens. After setting aside ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " pens, the team puts all the remaining items into the greatest possible number of identical packs. How many pens go in each pack?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "After the change there are ",
+              [
+                "ltr",
+                [
+                  "24"
+                ]
+              ],
+              " pens. The greatest common factor of ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "24"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ", so each pack gets ",
+              [
+                "ltr",
+                [
+                  "24 ÷ 6 = 4"
+                ]
+              ],
+              " pens."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l3-extended-v2-repeat-after-cutoff-and-before-end",
+          "skill": "repeat-after-cutoff-and-before-end",
+          "bookUnit": 1,
+          "bookLesson": "1.4",
+          "bookPage": 8,
+          "bookPdfPage": 17,
+          "q": [
+            [
+              "Two teams start together and repeat their rounds every ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              " minutes. Before and including their next joint start, a bell rings three times. Its first ring comes one interval after now, and all intervals are equal. The third ring coincides with that joint start. How long is each interval in minutes?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The first joint restart is after ",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              " minutes. The three equal intervals take ",
+              [
+                "ltr",
+                [
+                  "60 ÷ 3 = 20"
+                ]
+              ],
+              " minutes each."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l3-extended-v2-opposite-distance-plus-direction",
+          "skill": "opposite-distance-plus-direction",
+          "bookUnit": 2,
+          "bookLesson": "2.6",
+          "bookPage": 31,
+          "bookPdfPage": 40,
+          "q": [
+            [
+              "A number is ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " units from zero. It is closer to ",
+              [
+                "ltr",
+                [
+                  "−2"
+                ]
+              ],
+              " than to ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ". What is the number?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−6"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The candidates are ",
+              [
+                "ltr",
+                [
+                  "−6"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ". From ",
+              [
+                "ltr",
+                [
+                  "−6"
+                ]
+              ],
+              ", the distances to ",
+              [
+                "ltr",
+                [
+                  "−2"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " respectively."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l3-extended-v2-subtract-shared-area-condition",
+          "skill": "subtract-shared-area-condition",
+          "bookUnit": 3,
+          "bookLesson": "3.6",
+          "bookPage": 52,
+          "bookPdfPage": 61,
+          "q": [
+            [
+              "Two square signs have side length ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " cm. A separate card measures ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " square centimetres. The two signs overlap on ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " square centimetres, so count the overlap once. What is the total visible area including the separate card?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "77"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "72"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "67"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "62"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Add ",
+              [
+                "ltr",
+                [
+                  "36 + 36 + 5"
+                ]
+              ],
+              ", then subtract the area counted twice, ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              ". The total is ",
+              [
+                "ltr",
+                [
+                  "67"
+                ]
+              ],
+              " square centimetres."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l3-extended-v2-strict-budget-tables-with-spare",
+          "skill": "strict-budget-tables-with-spare",
+          "bookUnit": 4,
+          "bookLesson": "4.3",
+          "bookPage": 64,
+          "bookPdfPage": 73,
+          "q": [
+            [
+              "A hall must have fewer than ",
+              [
+                "ltr",
+                [
+                  "43"
+                ]
+              ],
+              " chairs. There must be ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " chairs by the door and ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " at each table. What is the largest whole number of tables allowed?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "With ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " tables the total is ",
+              [
+                "ltr",
+                [
+                  "43"
+                ]
+              ],
+              ", which is not allowed. With ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " tables it is ",
+              [
+                "ltr",
+                [
+                  "39"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " is the largest valid count."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l3-extended-v2-two-machines-compose-and-reverse",
+          "skill": "two-machines-compose-and-reverse",
+          "bookUnit": 5,
+          "bookLesson": "5.3",
+          "bookPage": 74,
+          "bookPdfPage": 83,
+          "q": [
+            [
+              "Machine A changes its input ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " to ",
+              [
+                "ltr",
+                [
+                  "2x + 1"
+                ]
+              ],
+              ". Machine B multiplies its input by ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " and adds ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". The output of A becomes the input of B. What input to A gives a final output of ",
+              [
+                "ltr",
+                [
+                  "39"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Undo B first: ",
+              [
+                "ltr",
+                [
+                  "(39 − 3) ÷ 4 = 9"
+                ]
+              ],
+              ". Then undo A: ",
+              [
+                "ltr",
+                [
+                  "(9 − 1) ÷ 2 = 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l3-extended-v2-compare-same-range-different-box",
+          "skill": "compare-same-range-different-box",
+          "bookUnit": 6,
+          "bookLesson": "6.4",
+          "bookPage": 90,
+          "bookPdfPage": 99,
+          "q": [
+            [
+              "Two box plots share a minimum of ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " and a maximum of ",
+              [
+                "ltr",
+                [
+                  "22"
+                ]
+              ],
+              ". The first box runs from ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " to ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              ", and the second from ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " to ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              ". By how many units is the first box wider?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Only the quartiles determine the box widths: ",
+              [
+                "ltr",
+                [
+                  "17 − 8 = 9"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "14 − 9 = 5"
+                ]
+              ],
+              ". The difference is ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-6-t1-levels-en-scored-l3-extended-v2-undo-two-mean-improvements",
+          "skill": "undo-two-mean-improvements",
+          "bookUnit": 7,
+          "bookLesson": "7.2",
+          "bookPage": 102,
+          "bookPdfPage": 111,
+          "q": [
+            [
+              "Four results have a mean of ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              ". A fifth result is ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              ". What sixth result would make the mean of all six results exactly ",
+              [
+                "ltr",
+                [
+                  "13"
+                ]
+              ],
+              "?"
+            ],
+            [],
+            "10",
+            [
+              "A mean of ",
+              [
+                "ltr",
+                [
+                  "13"
+                ]
+              ],
+              " across six results requires a total of ",
+              [
+                "ltr",
+                [
+                  "78"
+                ]
+              ],
+              ". The first five total ",
+              [
+                "ltr",
+                [
+                  "4 × 12 + 20 = 68"
+                ]
+              ],
+              ", so the sixth is ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "release": "eg-primary-upper-levels-t1-v2"
 }
