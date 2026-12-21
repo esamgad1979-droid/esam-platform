@@ -6679,21 +6679,198 @@
         },
         {
           "q": [
-            "An inscribed angle subtended by a chord is 23°. What is the angle between that chord and its tangent, in the alternate segment?",
             [
-              "46°",
-              "113°",
-              "23°",
-              "157°"
+              "In the figure, ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              " is tangent to the circle. Find the numerical value of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              ". Lengths are measured in centimetres."
+            ],
+            [
+              "21",
+              "4",
+              "10",
+              "25"
             ],
             2,
-            "By the tangent–chord theorem the angle equals the inscribed angle in the alternate segment."
+            [
+              "Because ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              " is tangent, ",
+              [
+                "ltr",
+                [
+                  "PT × PT = PQ × PR = 4 × (4 + 21) = 100"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "x = 10"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
           "lesson": "Similarity in the circle",
           "questionType": "mcq",
-          "template": "s1.9.9"
+          "template": "s1.9.9",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 250 196",
+              "aria-label": "Tangent PT from external point P; secant from P meets the circle at Q, then R. Labelled lengths in centimetres: PQ 4, QR 21, PT x.",
+              "dir": "ltr"
+            },
+            [
+              [
+                "circle",
+                {
+                  "cx": "139.14",
+                  "cy": "100",
+                  "r": "76.86",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "33.0000",
+                  "y1": "100.0000",
+                  "x2": "216.0000",
+                  "y2": "100.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "33.0000",
+                  "y1": "100.0000",
+                  "x2": "90.5503",
+                  "y2": "39.5721",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "21.000",
+                  "y": "105.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "P"
+              ],
+              [
+                "text",
+                {
+                  "x": "58.280",
+                  "y": "131.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "Q"
+              ],
+              [
+                "text",
+                {
+                  "x": "231.000",
+                  "y": "105.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "R"
+              ],
+              [
+                "text",
+                {
+                  "x": "83.483",
+                  "y": "38.993",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "T"
+              ],
+              [
+                "text",
+                {
+                  "x": "47.640",
+                  "y": "118.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "4"
+              ],
+              [
+                "text",
+                {
+                  "x": "139.140",
+                  "y": "91.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "21"
+              ],
+              [
+                "text",
+                {
+                  "x": "49.241",
+                  "y": "63.497",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "x"
+              ]
+            ],
+            null
+          ],
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 58,
+          "bookPdfPage": 62,
+          "bookExercise": "Exercise 2-4 No.1G"
         },
         {
           "q": [
@@ -13490,21 +13667,251 @@
         },
         {
           "q": [
-            "An inscribed angle subtended by a chord is 72°. What is the angle between that chord and its tangent, in the alternate segment?",
             [
-              "108°",
-              "72°",
-              "144°",
-              "162°"
+              "In the figure, ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              " is tangent to the circle. Find the numerical value of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              ". Lengths are measured in centimetres."
+            ],
+            [
+              "12",
+              "6",
+              "36",
+              "18"
             ],
             1,
-            "By the tangent–chord theorem the angle equals the inscribed angle in the alternate segment."
+            [
+              [
+                "ltr",
+                [
+                  "PQ = QR = x"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "PR = 2x"
+                ]
+              ],
+              ". The tangent length squared is ",
+              [
+                "ltr",
+                [
+                  "72"
+                ]
+              ],
+              ", which equals ",
+              [
+                "ltr",
+                [
+                  "2x²"
+                ]
+              ],
+              ". Taking the positive length gives ",
+              [
+                "ltr",
+                [
+                  "x = 6"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
           "lesson": "Similarity in the circle",
           "questionType": "mcq",
-          "template": "s1.9.19"
+          "template": "s1.9.19",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 250 196",
+              "aria-label": "Tangent PT from external point P; secant from P meets the circle at Q, then R. Labelled lengths in centimetres: PQ x, QR x, PT 6√2.",
+              "dir": "ltr"
+            },
+            [
+              [
+                "circle",
+                {
+                  "cx": "170.25",
+                  "cy": "100",
+                  "r": "45.75",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "33.0000",
+                  "y1": "100.0000",
+                  "x2": "216.0000",
+                  "y2": "100.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "33.0000",
+                  "y1": "100.0000",
+                  "x2": "172.0800",
+                  "y2": "50.8278",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "21.000",
+                  "y": "105.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "P"
+              ],
+              [
+                "text",
+                {
+                  "x": "120.500",
+                  "y": "131.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "Q"
+              ],
+              [
+                "text",
+                {
+                  "x": "231.000",
+                  "y": "105.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "R"
+              ],
+              [
+                "text",
+                {
+                  "x": "155.000",
+                  "y": "48.866",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "T"
+              ],
+              [
+                "text",
+                {
+                  "x": "170.250",
+                  "y": "91.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "x"
+              ],
+              [
+                "text",
+                {
+                  "x": "85.000",
+                  "y": "68.433",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "6√2"
+              ],
+              [
+                "line",
+                {
+                  "x1": "74.7500",
+                  "y1": "104.0000",
+                  "x2": "78.7500",
+                  "y2": "96.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "78.7500",
+                  "y1": "104.0000",
+                  "x2": "82.7500",
+                  "y2": "96.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "166.2500",
+                  "y1": "104.0000",
+                  "x2": "170.2500",
+                  "y2": "96.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "170.2500",
+                  "y1": "104.0000",
+                  "x2": "174.2500",
+                  "y2": "96.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ]
+            ],
+            null
+          ],
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 58,
+          "bookPdfPage": 62,
+          "bookExercise": "Exercise 2-4 No.1I"
         },
         {
           "q": [
@@ -15479,21 +15886,197 @@
         },
         {
           "q": [
-            "An inscribed angle subtended by a chord is 24°. What is the angle between that chord and its tangent, in the alternate segment?",
             [
-              "24°",
-              "156°",
-              "48°",
-              "114°"
+              "In the figure, ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              " is tangent to the circle. Find the numerical value of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              ". Lengths are measured in centimetres."
+            ],
+            [
+              "27",
+              "9",
+              "36",
+              "18"
             ],
             0,
-            "By the tangent–chord theorem the angle equals the inscribed angle in the alternate segment."
+            [
+              [
+                "ltr",
+                [
+                  "PR = PT × PT ÷ PQ = 18 × 18 ÷ 9 = 36"
+                ]
+              ],
+              ". Subtract ",
+              [
+                "ltr",
+                [
+                  "PQ = 9"
+                ]
+              ],
+              " to get ",
+              [
+                "ltr",
+                [
+                  "QR = x = 27"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
           "lesson": "Similarity in the circle",
           "questionType": "mcq",
-          "template": "s1.9.24"
+          "template": "s1.9.24",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 250 196",
+              "aria-label": "Tangent PT from external point P; secant from P meets the circle at Q, then R. Labelled lengths in centimetres: PQ 9, QR x, PT 18.",
+              "dir": "ltr"
+            },
+            [
+              [
+                "circle",
+                {
+                  "cx": "147.375",
+                  "cy": "100",
+                  "r": "68.625",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "33.0000",
+                  "y1": "100.0000",
+                  "x2": "216.0000",
+                  "y2": "100.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "33.0000",
+                  "y1": "100.0000",
+                  "x2": "116.4480",
+                  "y2": "37.4140",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "21.000",
+                  "y": "105.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "P"
+              ],
+              [
+                "text",
+                {
+                  "x": "74.750",
+                  "y": "131.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "Q"
+              ],
+              [
+                "text",
+                {
+                  "x": "231.000",
+                  "y": "105.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "R"
+              ],
+              [
+                "text",
+                {
+                  "x": "106.200",
+                  "y": "37.100",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "T"
+              ],
+              [
+                "text",
+                {
+                  "x": "55.875",
+                  "y": "118.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "9"
+              ],
+              [
+                "text",
+                {
+                  "x": "147.375",
+                  "y": "91.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "x"
+              ],
+              [
+                "text",
+                {
+                  "x": "60.600",
+                  "y": "62.550",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "18"
+              ]
+            ],
+            null
+          ],
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 58,
+          "bookPdfPage": 62,
+          "bookExercise": "Exercise 2-4 No.1H"
         },
         {
           "q": [
@@ -23080,21 +23663,198 @@
         },
         {
           "q": [
-            "An inscribed angle subtended by a chord is 29°. What is the angle between that chord and its tangent, in the alternate segment?",
             [
-              "58°",
-              "119°",
-              "151°",
-              "29°"
+              "In the figure, ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              " is tangent to the circle. Find the numerical value of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              ". Lengths are measured in centimetres."
+            ],
+            [
+              "9",
+              "16",
+              "25",
+              "20"
             ],
             3,
-            "By the tangent–chord theorem the angle equals the inscribed angle in the alternate segment."
+            [
+              "Because ",
+              [
+                "ltr",
+                [
+                  "PT"
+                ]
+              ],
+              " is tangent, ",
+              [
+                "ltr",
+                [
+                  "PT × PT = PQ × PR = 16 × (16 + 9) = 400"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "x = 20"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 53,
           "unit": 2,
           "lesson": "Similarity in the circle",
           "questionType": "mcq",
-          "template": "s1.9.34"
+          "template": "s1.9.34",
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 250 196",
+              "aria-label": "Tangent PT from external point P; secant from P meets the circle at Q, then R. Labelled lengths in centimetres: PQ 16, QR 9, PT x.",
+              "dir": "ltr"
+            },
+            [
+              [
+                "circle",
+                {
+                  "cx": "183.06",
+                  "cy": "100",
+                  "r": "32.94",
+                  "fill": "#eaf3f9",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "33.0000",
+                  "y1": "100.0000",
+                  "x2": "216.0000",
+                  "y2": "100.0000",
+                  "stroke": "#284564",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "33.0000",
+                  "y1": "100.0000",
+                  "x2": "195.8254",
+                  "y2": "63.3643",
+                  "stroke": "#126858",
+                  "stroke-width": "2.25"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "21.000",
+                  "y": "105.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "P"
+              ],
+              [
+                "text",
+                {
+                  "x": "146.120",
+                  "y": "131.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "Q"
+              ],
+              [
+                "text",
+                {
+                  "x": "231.000",
+                  "y": "105.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "R"
+              ],
+              [
+                "text",
+                {
+                  "x": "175.829",
+                  "y": "59.863",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "T"
+              ],
+              [
+                "text",
+                {
+                  "x": "91.560",
+                  "y": "118.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "16"
+              ],
+              [
+                "text",
+                {
+                  "x": "183.060",
+                  "y": "91.000",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "9"
+              ],
+              [
+                "text",
+                {
+                  "x": "95.415",
+                  "y": "73.932",
+                  "text-anchor": "middle",
+                  "font-size": "14",
+                  "fill": "#19334d"
+                },
+                [],
+                "x"
+              ]
+            ],
+            null
+          ],
+          "bookPageType": "printed-lesson-start",
+          "bookPrintedPage": 58,
+          "bookPdfPage": 62,
+          "bookExercise": "Exercise 2-4 No.1G"
         },
         {
           "q": [
