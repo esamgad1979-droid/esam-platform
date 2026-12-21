@@ -265,7 +265,7 @@ function grade7ChapterBankGroups(mode){
  const practice=mode==='practice';
  return Object.entries(grade7Chapters).map(([c,{title,versions}])=>[
   (practice?'تدريبات الفصل':'اختبارات الفصل')+' '+ar(Number(c))+': '+title,
-  versions.map(v=>pair((practice?'تدريب شامل':'اختبار تفاعلي شامل')+' · النموذج '+ar(v),practice?'٣٠ سؤالًا · تحقّق من إجابتك بعد المحاولة.':'٣٠ سؤالًا · تظهر الدرجة وشرح الحل بعد التسليم.',tests(`sa7t1-c${c}-v${v}-${mode}`)))
+  versions.map(v=>pair((practice?'تدريب شامل':'اختبار تفاعلي شامل')+' · النموذج '+ar(v),ar((c==='01'&&v===2&&mode==='scored')||(c==='02'&&v===1&&mode==='practice')?29:30)+(practice?' سؤالًا · تحقّق من إجابتك بعد المحاولة.':' سؤالًا · تظهر الدرجة وشرح الحل بعد التسليم.'),tests(`sa7t1-c${c}-v${v}-${mode}`)))
  ]);
 }
 const grade7LessonLabel=(c,n,title)=>['الدرس ',el('bdi',{dir:'ltr'},ar(Number(c))+'–'+ar(Number(n))),': '+title];
