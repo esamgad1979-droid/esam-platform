@@ -269,7 +269,7 @@ function grade7ChapterBankGroups(mode){
  ]);
 }
 const grade7LessonLabel=(c,n,title)=>['الدرس ',el('bdi',{dir:'ltr'},ar(Number(c))+'–'+ar(Number(n))),': '+title];
-const grade7LessonWatchUrls={'01-01':'https://youtu.be/bAeOSDSLyys','01-02':'https://youtu.be/Wj26IQa0WSM','01-03':'https://youtu.be/ehsEBM2IqBM','01-04':'https://youtu.be/UuBUnDM2o_Y','01-05':'https://youtu.be/g_0ZR3vPYH8','01-06':'https://youtu.be/f1nDDzYkx58','01-07':'https://youtu.be/Foqc1QVb3mY','01-08':'https://youtu.be/kjeQYP-8noE','02-01':'https://youtu.be/RUWYQ6PIG94','02-02':'https://youtu.be/dzOr6io1kik','02-03':'https://youtu.be/4wrx6p-HRNc','02-04':'https://youtu.be/sjoSjcSC48g','02-05':'https://youtu.be/RcuELsK3nK0'};
+const grade7LessonWatchUrls={'01-01':'https://youtu.be/bAeOSDSLyys','01-02':'https://youtu.be/Wj26IQa0WSM','01-03':'https://youtu.be/ehsEBM2IqBM','01-04':'https://youtu.be/UuBUnDM2o_Y','01-05':'https://youtu.be/g_0ZR3vPYH8','01-06':'https://youtu.be/f1nDDzYkx58','01-07':'https://youtu.be/Foqc1QVb3mY','01-08':'https://youtu.be/kjeQYP-8noE','02-01':'https://youtu.be/RUWYQ6PIG94','02-02':'https://youtu.be/dzOr6io1kik','02-03':'https://youtu.be/4wrx6p-HRNc','02-04':'https://youtu.be/sjoSjcSC48g','02-05':'https://youtu.be/RcuELsK3nK0','02-06':'https://www.youtube.com/watch?v=HA5KvcP0An4'};
 const grade7Watch=(url)=>external('شاهد شرح الدرس على يوتيوب',url);
 function grade7LessonVideoGroups(){
  return Object.entries(grade7Lessons).map(([c,lessons])=>[
