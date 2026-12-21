@@ -1669,6 +1669,2135 @@
           ]
         }
       ]
+    },
+    {
+      "id": "eg-primary-5-t1-levels-en-scored-l1-extended-v2",
+      "title": "Level 1 · Extended interactive test",
+      "note": "8 questions",
+      "level": 1,
+      "items": [
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l1-extended-v2-fraction-decimal-bridge",
+          "skill": "fraction-decimal-bridge",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 3,
+          "bookPdfPage": 11,
+          "q": [
+            [
+              "Write ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "63"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "100"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " as a decimal."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "0.063"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6.3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0.63"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "63"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Sixty-three hundredths is ",
+              [
+                "ltr",
+                [
+                  "0.63"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l1-extended-v2-round-sum-nearest-one",
+          "skill": "round-sum-nearest-one",
+          "bookUnit": 1,
+          "bookLesson": "1.6",
+          "bookPage": 20,
+          "bookPdfPage": 28,
+          "q": [
+            [
+              "Round each addend to the nearest whole number, then estimate ",
+              [
+                "ltr",
+                [
+                  "6.734 + 6.069"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12.8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The rounded addends are ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ", so the estimate is ",
+              [
+                "ltr",
+                [
+                  "13"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l1-extended-v2-prime-from-options",
+          "skill": "prime-from-options",
+          "bookUnit": 2,
+          "bookLesson": "2.4",
+          "bookPage": 51,
+          "bookPdfPage": 59,
+          "q": [
+            [
+              "Which number is prime?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "27"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "29"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "39"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Only ",
+              [
+                "ltr",
+                [
+                  "29"
+                ]
+              ],
+              " has exactly two positive factors. The other three are multiples of ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l1-extended-v2-hundreds-product",
+          "skill": "hundreds-product",
+          "bookUnit": 3,
+          "bookLesson": "3.4",
+          "bookPage": 75,
+          "bookPdfPage": 83,
+          "q": [
+            [
+              "How many hundreds are in the product ",
+              [
+                "ltr",
+                [
+                  "600 × 14"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "840"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "84"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Six hundreds multiplied by ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "84"
+                ]
+              ],
+              " hundreds, or ",
+              [
+                "ltr",
+                [
+                  "8400"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l1-extended-v2-remainder-possible",
+          "skill": "remainder-possible",
+          "bookUnit": 4,
+          "bookLesson": "4.4",
+          "bookPage": 87,
+          "bookPdfPage": 95,
+          "q": [
+            [
+              "Which of these numbers could be the remainder when dividing by ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "A remainder must be less than the divisor, so only ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " works."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l1-extended-v2-tenths-unit-name",
+          "skill": "tenths-unit-name",
+          "bookUnit": 5,
+          "bookLesson": "5.3",
+          "bookPage": 97,
+          "bookPdfPage": 105,
+          "q": [
+            [
+              "A square is ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " metre on each side. How many small squares of side ",
+              [
+                "ltr",
+                [
+                  "0.1"
+                ]
+              ],
+              " metre cover it exactly?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1000"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "There are ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " small squares along each side, so there are ",
+              [
+                "ltr",
+                [
+                  "10 × 10 = 100"
+                ]
+              ],
+              " in all."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l1-extended-v2-decimal-quotient-choice",
+          "skill": "decimal-quotient-choice",
+          "bookUnit": 5,
+          "bookLesson": "5.11",
+          "bookPage": 114,
+          "bookPdfPage": 122,
+          "q": [
+            [
+              "Of ",
+              [
+                "ltr",
+                [
+                  "8 ÷ 10"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "0.8 ÷ 10"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "0.08 ÷ 10"
+                ]
+              ],
+              ", how many results are less than ",
+              [
+                "ltr",
+                [
+                  "0.8"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The results are ",
+              [
+                "ltr",
+                [
+                  "0.8"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "0.08"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "0.008"
+                ]
+              ],
+              ". The last two are strictly less than ",
+              [
+                "ltr",
+                [
+                  "0.8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l1-extended-v2-order-first-product-result",
+          "skill": "order-first-product-result",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 121,
+          "bookPdfPage": 129,
+          "q": [
+            [
+              "What is the result of the first operation in ",
+              [
+                "ltr",
+                [
+                  "5 + 3 × 4 − 1"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Multiplication comes before addition and subtraction. The first result is ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-5-t1-levels-en-scored-l2-extended-v2",
+      "title": "Level 2 · Extended interactive test",
+      "note": "8 questions",
+      "level": 2,
+      "items": [
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l2-extended-v2-compare-exact-estimated-distance",
+          "skill": "compare-exact-estimated-distance",
+          "bookUnit": 1,
+          "bookLesson": "1.9",
+          "bookPage": 34,
+          "bookPdfPage": 42,
+          "q": [
+            [
+              "Estimate ",
+              [
+                "ltr",
+                [
+                  "17.42 − 9.88"
+                ]
+              ],
+              " by using ",
+              [
+                "ltr",
+                [
+                  "17 − 9"
+                ]
+              ],
+              ". By how much is this estimate greater than the exact difference?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1.46"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0.46"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0.54"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0.88"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The estimate is ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " and the exact difference is ",
+              [
+                "ltr",
+                [
+                  "7.54"
+                ]
+              ],
+              ", so the estimate is greater by ",
+              [
+                "ltr",
+                [
+                  "0.46"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l2-extended-v2-decimal-ride-borrowing",
+          "skill": "decimal-ride-borrowing",
+          "bookUnit": 1,
+          "bookLesson": "1.10",
+          "bookPage": 37,
+          "bookPdfPage": 45,
+          "q": [
+            [
+              "A cyclist plans to ride ",
+              [
+                "ltr",
+                [
+                  "4.886"
+                ]
+              ],
+              " km and has ridden ",
+              [
+                "ltr",
+                [
+                  "3.343"
+                ]
+              ],
+              " km. How much farther must the cyclist ride, in kilometres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1.543"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1.533"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1.443"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8.229"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Subtract the distance already ridden: ",
+              [
+                "ltr",
+                [
+                  "4.886 − 3.343 = 1.543"
+                ]
+              ],
+              " km."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l2-extended-v2-assemble-decimal-equation",
+          "skill": "assemble-decimal-equation",
+          "bookUnit": 2,
+          "bookLesson": "2.3",
+          "bookPage": 49,
+          "bookPdfPage": 57,
+          "q": [
+            [
+              "A piece cut from a ",
+              [
+                "ltr",
+                [
+                  "12.8"
+                ]
+              ],
+              " m roll leaves ",
+              [
+                "ltr",
+                [
+                  "4.65"
+                ]
+              ],
+              " m. If the length cut off is ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " metres, find ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " from ",
+              [
+                "ltr",
+                [
+                  "12.8 − x = 4.65"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8.15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8.25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17.45"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7.15"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Subtract the remaining length from the original length, giving ",
+              [
+                "ltr",
+                [
+                  "8.15"
+                ]
+              ],
+              " m."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l2-extended-v2-legacy-area-model-compare-cells",
+          "skill": "legacy-area-model-compare-cells",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 65,
+          "bookPdfPage": 73,
+          "q": [
+            [
+              "Use the area model. By how much is the upper cell of the column marked ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " larger than the lower cell of that column?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "120"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "102"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "138"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The two cells have areas ",
+              [
+                "ltr",
+                [
+                  "6 × 20 = 120"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "6 × 3 = 18"
+                ]
+              ],
+              ". Their difference is ",
+              [
+                "ltr",
+                [
+                  "102"
+                ]
+              ],
+              "."
+            ]
+          ],
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 193 101",
+              "aria-label": "Area model: columns 40 and 6; top row 20 and bottom row 3."
+            },
+            [
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "52",
+                  "text-anchor": "middle",
+                  "font-size": "15",
+                  "fill": "#183b36",
+                  "font-family": "Arial, sans-serif"
+                },
+                [],
+                "20"
+              ],
+              [
+                "rect",
+                {
+                  "x": "38",
+                  "y": "31",
+                  "width": "72",
+                  "height": "32",
+                  "fill": "#f4f8f6",
+                  "stroke": "#196357"
+                },
+                [],
+                ""
+              ],
+              [
+                "rect",
+                {
+                  "x": "110",
+                  "y": "31",
+                  "width": "72",
+                  "height": "32",
+                  "fill": "#f4f8f6",
+                  "stroke": "#196357"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "84",
+                  "text-anchor": "middle",
+                  "font-size": "15",
+                  "fill": "#183b36",
+                  "font-family": "Arial, sans-serif"
+                },
+                [],
+                "3"
+              ],
+              [
+                "rect",
+                {
+                  "x": "38",
+                  "y": "63",
+                  "width": "72",
+                  "height": "32",
+                  "fill": "#f4f8f6",
+                  "stroke": "#196357"
+                },
+                [],
+                ""
+              ],
+              [
+                "rect",
+                {
+                  "x": "110",
+                  "y": "63",
+                  "width": "72",
+                  "height": "32",
+                  "fill": "#f4f8f6",
+                  "stroke": "#196357"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "74",
+                  "y": "20",
+                  "text-anchor": "middle",
+                  "font-size": "15",
+                  "fill": "#183b36",
+                  "font-family": "Arial, sans-serif"
+                },
+                [],
+                "40"
+              ],
+              [
+                "text",
+                {
+                  "x": "146",
+                  "y": "20",
+                  "text-anchor": "middle",
+                  "font-size": "15",
+                  "fill": "#183b36",
+                  "font-family": "Arial, sans-serif"
+                },
+                [],
+                "6"
+              ]
+            ],
+            ""
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l2-extended-v2-invalid-quotient-fix",
+          "skill": "invalid-quotient-fix",
+          "bookUnit": 4,
+          "bookLesson": "4.4",
+          "bookPage": 87,
+          "bookPdfPage": 95,
+          "q": [
+            [
+              "A student writes ",
+              [
+                "ltr",
+                [
+                  "240 = 12 × 19 + 12"
+                ]
+              ],
+              " and calls ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " the remainder. What is the correct quotient when ",
+              [
+                "ltr",
+                [
+                  "240"
+                ]
+              ],
+              " is divided by ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "22"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "19"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "A remainder of ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " makes another group of ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              ", so the quotient is ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              " and the remainder is zero."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l2-extended-v2-tenths-product-explain-square",
+          "skill": "tenths-product-explain-square",
+          "bookUnit": 5,
+          "bookLesson": "5.3",
+          "bookPage": 97,
+          "bookPdfPage": 105,
+          "q": [
+            [
+              "In a hundred-square grid, ",
+              [
+                "ltr",
+                [
+                  "0.5"
+                ]
+              ],
+              " of the height is shaded one way and ",
+              [
+                "ltr",
+                [
+                  "0.8"
+                ]
+              ],
+              " of the width is shaded another way. How many small squares are shaded both ways?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "400"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The overlap has five rows and eight columns. It contains ",
+              [
+                "ltr",
+                [
+                  "5 × 8 = 40"
+                ]
+              ],
+              " small squares."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l2-extended-v2-volume-from-multiple-cups",
+          "skill": "volume-from-multiple-cups",
+          "bookUnit": 5,
+          "bookLesson": "5.8",
+          "bookPage": 108,
+          "bookPdfPage": 116,
+          "q": [
+            [
+              "A player drinks ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " cups, each holding ",
+              [
+                "ltr",
+                [
+                  "0.35"
+                ]
+              ],
+              " litre. How many millilitres does the player drink?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "210"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "350"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "21000"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The total is ",
+              [
+                "ltr",
+                [
+                  "6 × 0.35 = 2.1"
+                ]
+              ],
+              " litres, equal to ",
+              [
+                "ltr",
+                [
+                  "2100"
+                ]
+              ],
+              " millilitres."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l2-extended-v2-pattern-find-hidden-pair",
+          "skill": "pattern-find-hidden-pair",
+          "bookUnit": 6,
+          "bookLesson": "6.4",
+          "bookPage": 128,
+          "bookPdfPage": 136,
+          "q": [
+            [
+              "A pattern decreases by the same amount at each step. Find the missing term in ",
+              [
+                "ltr",
+                [
+                  "8.6, □, 6.2, 5.0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7.2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7.6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7.4"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The step is ",
+              [
+                "ltr",
+                [
+                  "1.2"
+                ]
+              ],
+              ", so the missing term is ",
+              [
+                "ltr",
+                [
+                  "8.6 − 1.2 = 7.4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-5-t1-levels-en-scored-l3-extended-v2",
+      "title": "Level 3 · Extended interactive test",
+      "note": "8 questions",
+      "level": 3,
+      "items": [
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l3-extended-v2-direct-transfer-balance",
+          "skill": "direct-transfer-balance",
+          "bookUnit": 1,
+          "bookLesson": "1.11",
+          "bookPage": 40,
+          "bookPdfPage": 48,
+          "q": [
+            [
+              "Bottle A has ",
+              [
+                "ltr",
+                [
+                  "1.82"
+                ]
+              ],
+              " litres and bottle B has ",
+              [
+                "ltr",
+                [
+                  "0.86"
+                ]
+              ],
+              " litre. How many litres should be poured from A to B so both bottles contain the same amount?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1.34"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0.48"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0.96"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0.24"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The difference is ",
+              [
+                "ltr",
+                [
+                  "0.96"
+                ]
+              ],
+              " litre. Each litre transferred lowers one amount and raises the other, so transfer half the difference, ",
+              [
+                "ltr",
+                [
+                  "0.48"
+                ]
+              ],
+              " litre."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l3-extended-v2-reverse-tank-before-correction",
+          "skill": "reverse-tank-before-correction",
+          "bookUnit": 1,
+          "bookLesson": "1.11",
+          "bookPage": 40,
+          "bookPdfPage": 48,
+          "q": [
+            [
+              "A tank held an unknown amount. After ",
+              [
+                "ltr",
+                [
+                  "1.975"
+                ]
+              ],
+              " litres were added and ",
+              [
+                "ltr",
+                [
+                  "0.458"
+                ]
+              ],
+              " litre was used, ",
+              [
+                "ltr",
+                [
+                  "2.815"
+                ]
+              ],
+              " litres remained. Enter the amount in the tank at first, in litres."
+            ],
+            [],
+            "1.298",
+            [
+              "Undo the removal, then undo the addition: ",
+              [
+                "ltr",
+                [
+                  "2.815 + 0.458 − 1.975 = 1.298"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l3-extended-v2-meeting-after-cutoff",
+          "skill": "meeting-after-cutoff",
+          "bookUnit": 2,
+          "bookLesson": "2.7",
+          "bookPage": 59,
+          "bookPdfPage": 67,
+          "q": [
+            [
+              "Two lights flash together now. One flashes every ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " seconds and the other every ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " seconds. A camera starts recording five seconds after the first joint flash (the one happening now). How many seconds will the camera have recorded when the second joint flash after now occurs?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "67"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "72"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "31"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Joint flashes after now occur at ",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "72"
+                ]
+              ],
+              " seconds. The camera starts at second ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              ", so it records ",
+              [
+                "ltr",
+                [
+                  "72 − 5 = 67"
+                ]
+              ],
+              " seconds."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l3-extended-v2-distributive-compensation-two-changes",
+          "skill": "distributive-compensation-two-changes",
+          "bookUnit": 3,
+          "bookLesson": "3.2",
+          "bookPage": 68,
+          "bookPdfPage": 76,
+          "q": [
+            [
+              "Use ",
+              [
+                "ltr",
+                [
+                  "31 = 30 + 1"
+                ]
+              ],
+              " to work out by how much ",
+              [
+                "ltr",
+                [
+                  "29 × 31"
+                ]
+              ],
+              " exceeds ",
+              [
+                "ltr",
+                [
+                  "888"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The product is ",
+              [
+                "ltr",
+                [
+                  "(30 − 1) × 30 + 29 = 899"
+                ]
+              ],
+              ", which exceeds ",
+              [
+                "ltr",
+                [
+                  "888"
+                ]
+              ],
+              " by ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l3-extended-v2-combine-two-transports",
+          "skill": "combine-two-transports",
+          "bookUnit": 4,
+          "bookLesson": "4.5",
+          "bookPage": 89,
+          "bookPdfPage": 97,
+          "q": [
+            [
+              "There are ",
+              [
+                "ltr",
+                [
+                  "505"
+                ]
+              ],
+              " visitors and two small carts that hold ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " each. All other carts hold ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " each. If both small carts are used, what is the fewest total number of carts needed for one trip?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "29"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "31"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The two small carts carry ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              ", leaving ",
+              [
+                "ltr",
+                [
+                  "487"
+                ]
+              ],
+              ". It takes ",
+              [
+                "ltr",
+                [
+                  "28"
+                ]
+              ],
+              " large carts because ",
+              [
+                "ltr",
+                [
+                  "27 × 18 = 486"
+                ]
+              ],
+              ". The total is ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " carts."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l3-extended-v2-two-strips-equal-area",
+          "skill": "two-strips-equal-area",
+          "bookUnit": 5,
+          "bookLesson": "5.4",
+          "bookPage": 99,
+          "bookPdfPage": 107,
+          "q": [
+            [
+              "A ",
+              [
+                "ltr",
+                [
+                  "2.4"
+                ]
+              ],
+              " m by ",
+              [
+                "ltr",
+                [
+                  "0.75"
+                ]
+              ],
+              " m mat has the same area as another rectangular mat. The second mat is ",
+              [
+                "ltr",
+                [
+                  "1.2"
+                ]
+              ],
+              " m wide. What is its length, in metres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1.5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1.8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1.2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0.75"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The area is ",
+              [
+                "ltr",
+                [
+                  "1.8"
+                ]
+              ],
+              " square metres; ",
+              [
+                "ltr",
+                [
+                  "1.8 ÷ 1.2 = 1.5"
+                ]
+              ],
+              " metres."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l3-extended-v2-compare-brackets-reverse-target",
+          "skill": "compare-brackets-reverse-target",
+          "bookUnit": 6,
+          "bookLesson": "6.2",
+          "bookPage": 123,
+          "bookPdfPage": 131,
+          "q": [
+            [
+              "Two expressions are ",
+              [
+                "ltr",
+                [
+                  "3(x + 4)"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "3x + 7"
+                ]
+              ],
+              ". If the first expression equals ",
+              [
+                "ltr",
+                [
+                  "27"
+                ]
+              ],
+              ", what is the difference between the two expressions at that same ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "x + 4 = 9"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "x = 5"
+                ]
+              ],
+              ". The second expression is ",
+              [
+                "ltr",
+                [
+                  "22"
+                ]
+              ],
+              ", and the difference is ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-5-t1-levels-en-scored-l3-extended-v2-fixed-budget-two-items",
+          "skill": "fixed-budget-two-items",
+          "bookUnit": 6,
+          "bookLesson": "6.3",
+          "bookPage": 126,
+          "bookPdfPage": 134,
+          "q": [
+            [
+              "Nour has ",
+              [
+                "ltr",
+                [
+                  "52"
+                ]
+              ],
+              " pounds. She must buy ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " pens at ",
+              [
+                "ltr",
+                [
+                  "3.50"
+                ]
+              ],
+              " pounds each. What is the greatest number of ",
+              [
+                "ltr",
+                [
+                  "8.25"
+                ]
+              ],
+              "-pound stories she can also buy?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "After paying ",
+              [
+                "ltr",
+                [
+                  "10.50"
+                ]
+              ],
+              " for the pens, ",
+              [
+                "ltr",
+                [
+                  "41.50"
+                ]
+              ],
+              " remains. Five stories cost ",
+              [
+                "ltr",
+                [
+                  "41.25"
+                ]
+              ],
+              ", while six cost ",
+              [
+                "ltr",
+                [
+                  "49.50"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "release": "eg-primary-upper-levels-t1-v2"
 }
