@@ -706,10 +706,42 @@
         },
         {
           "q": [
-            "Enter the value of x where f(x) = 9x + 18 changes sign.",
+            [
+              "At what value of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " does ",
+              [
+                "ltr",
+                [
+                  "f(x) = 9x + 18"
+                ]
+              ],
+              " change sign? Enter the number only."
+            ],
             [],
             "-2",
-            "A nonconstant linear function changes sign at its zero. Solve 9x + 18 = 0 to get −2."
+            [
+              "A nonconstant linear function changes sign at its zero. Solve ",
+              [
+                "ltr",
+                [
+                  "9x + 18 = 0"
+                ]
+              ],
+              " to get ",
+              [
+                "ltr",
+                [
+                  "−2"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -1358,15 +1390,107 @@
         },
         {
           "q": [
-            "Solve the inequality −x² + 4x − 3 ≥ 0.",
             [
-              "[1, 3]",
-              "(−∞, 1] ∪ [3, ∞)",
-              "(−∞, 1) ∪ (3, ∞)",
-              "(1, 3)"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "−x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 4x − 3 ≥ 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[1, 3]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, 1]"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "[3, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, 1)"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "(3, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(1, 3)"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The roots are 1 and 3. Select the values between the roots and include the endpoints."
+            [
+              "The roots are ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". The quadratic has the sign of its leading coefficient outside the roots and the opposite sign between them. Select between the roots and include both endpoints.",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  "[1, 3]"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -1468,15 +1592,119 @@
         },
         {
           "q": [
-            "Solve the inequality −x² − 10x + 11 < 0.",
             [
-              "[−11, 1]",
-              "(−∞, −11) ∪ (1, ∞)",
-              "(−∞, −11] ∪ [1, ∞)",
-              "(−11, 1)"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "−x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 10x + 11 < 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[−11, 1]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −11)"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "(1, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −11]"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "[1, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(−11, 1)"
+                  ]
+                ]
+              ]
             ],
             1,
-            "The roots are −11 and 1. Select the values outside the roots and exclude the endpoints."
+            [
+              "The roots are ",
+              [
+                "ltr",
+                [
+                  "−11"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              ". The quadratic has the sign of its leading coefficient outside the roots and the opposite sign between them. Select outside the roots and exclude both endpoints.",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  [
+                    "ltr",
+                    [
+                      "(−∞, −11)"
+                    ]
+                  ],
+                  " ∪ ",
+                  [
+                    "ltr",
+                    [
+                      "(1, ∞)"
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -2670,7 +2898,23 @@
         },
         {
           "q": [
-            "What is the sign of −(x + 3)(x − 9) at x = 17?",
+            [
+              "What is the sign of ",
+              [
+                "ltr",
+                [
+                  "−(x + 3)(x − 9)"
+                ]
+              ],
+              " at ",
+              [
+                "ltr",
+                [
+                  "x = 17"
+                ]
+              ],
+              "?"
+            ],
             [
               "Cannot be determined",
               "Zero",
@@ -2678,7 +2922,23 @@
               "Negative"
             ],
             3,
-            "Substituting gives a product of −160."
+            [
+              "Substituting ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "−160"
+                ]
+              ],
+              ", so the sign is negative."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -3152,13 +3412,38 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = (x + 5)² + 8 has a real zero.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "f(x) = (x + 5)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 8"
+                ]
+              ],
+              " has a real zero."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "The square is at least zero, and 8 is positive."
+            [
+              "A squared term is nonnegative and the minimum value is ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              ". Therefore the function never equals zero."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -3764,15 +4049,107 @@
         },
         {
           "q": [
-            "Solve the inequality −x² − x + 72 > 0.",
             [
-              "(−∞, −9) ∪ (8, ∞)",
-              "[−9, 8]",
-              "(−∞, −9] ∪ [8, ∞)",
-              "(−9, 8)"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "−x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − x + 72 > 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −9)"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "(8, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[−9, 8]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −9]"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "[8, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(−9, 8)"
+                  ]
+                ]
+              ]
             ],
             3,
-            "The roots are −9 and 8. Select the values between the roots and exclude the endpoints."
+            [
+              "The roots are ",
+              [
+                "ltr",
+                [
+                  "−9"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              ". The quadratic has the sign of its leading coefficient outside the roots and the opposite sign between them. Select between the roots and exclude both endpoints.",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  "(−9, 8)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -3782,13 +4159,47 @@
         },
         {
           "q": [
-            "True or false: The value 24 satisfies (x + 14)(x − 17) ≤ 0.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "x = 24"
+                ]
+              ],
+              " satisfies ",
+              [
+                "ltr",
+                [
+                  "(x + 14)(x − 17) ≤ 0"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "Substitution gives the product 266; it must be at most zero."
+            [
+              "Substitute ",
+              [
+                "ltr",
+                [
+                  "x = 24"
+                ]
+              ],
+              ". The left-hand side is ",
+              [
+                "ltr",
+                [
+                  "266"
+                ]
+              ],
+              ". ",
+              "It does not meet",
+              " the required inequality."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -3962,7 +4373,23 @@
         },
         {
           "q": [
-            "What is the sign of (x)(x − 18) at x = 9?",
+            [
+              "What is the sign of ",
+              [
+                "ltr",
+                [
+                  "(x)(x − 18)"
+                ]
+              ],
+              " at ",
+              [
+                "ltr",
+                [
+                  "x = 9"
+                ]
+              ],
+              "?"
+            ],
             [
               "Negative",
               "Positive",
@@ -3970,7 +4397,23 @@
               "Cannot be determined"
             ],
             0,
-            "Substituting gives a product of −81."
+            [
+              "Substituting ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "−81"
+                ]
+              ],
+              ", so the sign is negative."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -5739,15 +6182,94 @@
         },
         {
           "q": [
-            "On which interval is f(x) = x² − 26x + 165 negative?",
             [
-              "(11, 22)",
-              "(−∞, 11) ∪ (15, ∞)",
-              "(11, 15)",
-              "[11, 15]"
+              "On which interval is ",
+              [
+                "ltr",
+                [
+                  "f(x) = x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 26x + 165"
+                ]
+              ],
+              " negative?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(11, 22)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, 11)"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "(15, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(11, 15)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[11, 15]"
+                  ]
+                ]
+              ]
             ],
             2,
-            "Factor as (x − 11)(x − 15). Between the roots, the two factors have opposite signs."
+            [
+              "The leading coefficient is positive and the two roots are ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              ". The quadratic is strictly negative between the roots: ",
+              [
+                "ltr",
+                [
+                  "(11, 15)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -5957,13 +6479,37 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = (x + 2)² is nonnegative for every real x.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "f(x) = (x + 2)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ]
+                ]
+              ],
+              " is nonnegative for every real ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "A square is always nonnegative."
+            [
+              "The square is nonnegative. The whole expression is therefore nonnegative."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -7062,15 +7608,76 @@
         },
         {
           "q": [
-            "What is the solution to (x + 5)² ≤ 0?",
             [
-              "∅",
-              "{−5}",
-              "{−4}",
-              "ℝ"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "(x + 5)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " ≤ 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "∅"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{−5}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{−4}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "ℝ"
+                  ]
+                ]
+              ]
             ],
             1,
-            "A square cannot be negative; it is zero only when x = −5."
+            [
+              "A square is never negative and is zero only at ",
+              [
+                "ltr",
+                [
+                  "x = −5"
+                ]
+              ],
+              ".",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  "{−5}"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -7080,15 +7687,100 @@
         },
         {
           "q": [
-            "Solve the inequality −(x)(x − 5) > 0.",
             [
-              "(−∞, 0] ∪ [5, ∞)",
-              "(0, 5)",
-              "[0, 5]",
-              "(−∞, 0) ∪ (5, ∞)"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "−(x)(x − 5) > 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, 0]"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "[5, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(0, 5)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[0, 5]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, 0)"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "(5, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
             ],
             1,
-            "The roots are 0 and 5. Select the values between the roots and exclude the endpoints."
+            [
+              "The roots are ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              ". The quadratic has the sign of its leading coefficient outside the roots and the opposite sign between them. Select between the roots and exclude both endpoints.",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  "(0, 5)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -8222,15 +8914,107 @@
         },
         {
           "q": [
-            "Solve the inequality x² + 27x + 180 < 0.",
             [
-              "(−∞, −15] ∪ [−12, ∞)",
-              "(−∞, −15) ∪ (−12, ∞)",
-              "(−15, −12)",
-              "[−15, −12]"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 27x + 180 < 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −15]"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "[−12, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −15)"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "(−12, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(−15, −12)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[−15, −12]"
+                  ]
+                ]
+              ]
             ],
             2,
-            "The roots are −15 and −12. Select the values between the roots and exclude the endpoints."
+            [
+              "The roots are ",
+              [
+                "ltr",
+                [
+                  "−15"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−12"
+                ]
+              ],
+              ". The quadratic has the sign of its leading coefficient outside the roots and the opposite sign between them. Select between the roots and exclude both endpoints.",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  "(−15, −12)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -8468,15 +9252,112 @@
         },
         {
           "q": [
-            "Solve the inequality (x + 15)(x − 4) ≥ 0.",
             [
-              "[−15, 4]",
-              "(−∞, −15] ∪ [4, ∞)",
-              "(−∞, −15) ∪ (4, ∞)",
-              "(−15, 4)"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "(x + 15)(x − 4) ≥ 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[−15, 4]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −15]"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "[4, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −15)"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "(4, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(−15, 4)"
+                  ]
+                ]
+              ]
             ],
             1,
-            "The roots are −15 and 4. Select the values outside the roots and include the endpoints."
+            [
+              "The roots are ",
+              [
+                "ltr",
+                [
+                  "−15"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". The quadratic has the sign of its leading coefficient outside the roots and the opposite sign between them. Select outside the roots and include both endpoints.",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  [
+                    "ltr",
+                    [
+                      "(−∞, −15]"
+                    ]
+                  ],
+                  " ∪ ",
+                  [
+                    "ltr",
+                    [
+                      "[4, ∞)"
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -8744,10 +9625,42 @@
         },
         {
           "q": [
-            "Enter the value of x where f(x) = −6x + 42 changes sign.",
+            [
+              "At what value of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " does ",
+              [
+                "ltr",
+                [
+                  "f(x) = −6x + 42"
+                ]
+              ],
+              " change sign? Enter the number only."
+            ],
             [],
             "7",
-            "A nonconstant linear function changes sign at its zero. Solve −6x + 42 = 0 to get 7."
+            [
+              "A nonconstant linear function changes sign at its zero. Solve ",
+              [
+                "ltr",
+                [
+                  "−6x + 42 = 0"
+                ]
+              ],
+              " to get ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -8881,13 +9794,37 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = (x + 13)² is nonnegative for every real x.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "f(x) = (x + 13)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ]
+                ]
+              ],
+              " is nonnegative for every real ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "A square is always nonnegative."
+            [
+              "The square is nonnegative. The whole expression is therefore nonnegative."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -10680,15 +11617,107 @@
         },
         {
           "q": [
-            "Solve the inequality −x² + 15x > 0.",
             [
-              "(−∞, 0) ∪ (15, ∞)",
-              "[0, 15]",
-              "(0, 15)",
-              "(−∞, 0] ∪ [15, ∞)"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "−x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 15x > 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, 0)"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "(15, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[0, 15]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(0, 15)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, 0]"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "[15, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
             ],
             2,
-            "The roots are 0 and 15. Select the values between the roots and exclude the endpoints."
+            [
+              "The roots are ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              ". The quadratic has the sign of its leading coefficient outside the roots and the opposite sign between them. Select between the roots and exclude both endpoints.",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  "(0, 15)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -12059,13 +13088,47 @@
         },
         {
           "q": [
-            "True or false: The value 8 satisfies (x − 8)(x − 18) ≤ 0.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "x = 8"
+                ]
+              ],
+              " satisfies ",
+              [
+                "ltr",
+                [
+                  "(x − 8)(x − 18) ≤ 0"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "Substitution gives the product 0; it must be at most zero."
+            [
+              "Substitute ",
+              [
+                "ltr",
+                [
+                  "x = 8"
+                ]
+              ],
+              ". The left-hand side is ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              ". ",
+              "It meets",
+              " the required inequality."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -12266,7 +13329,23 @@
         },
         {
           "q": [
-            "What is the sign of −(x + 7)(x − 1) at x = −9?",
+            [
+              "What is the sign of ",
+              [
+                "ltr",
+                [
+                  "−(x + 7)(x − 1)"
+                ]
+              ],
+              " at ",
+              [
+                "ltr",
+                [
+                  "x = −9"
+                ]
+              ],
+              "?"
+            ],
             [
               "Negative",
               "Zero",
@@ -12274,7 +13353,23 @@
               "Cannot be determined"
             ],
             0,
-            "Substituting gives a product of −20."
+            [
+              "Substituting ",
+              [
+                "ltr",
+                [
+                  "−9"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "−20"
+                ]
+              ],
+              ", so the sign is negative."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -12496,13 +13591,38 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = (x − 8)² + 3 has a real zero.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "f(x) = (x − 8)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 3"
+                ]
+              ],
+              " has a real zero."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "The square is at least zero, and 3 is positive."
+            [
+              "A squared term is nonnegative and the minimum value is ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". Therefore the function never equals zero."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -13772,13 +14892,38 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = (x − 8)² + 10 has a real zero.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "f(x) = (x − 8)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 10"
+                ]
+              ],
+              " has a real zero."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "The square is at least zero, and 10 is positive."
+            [
+              "A squared term is nonnegative and the minimum value is ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              ". Therefore the function never equals zero."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -13977,13 +15122,47 @@
         },
         {
           "q": [
-            "True or false: The value 9 satisfies (x + 6)(x − 9) ≤ 0.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "x = 9"
+                ]
+              ],
+              " satisfies ",
+              [
+                "ltr",
+                [
+                  "(x + 6)(x − 9) ≤ 0"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "Substitution gives the product 0; it must be at most zero."
+            [
+              "Substitute ",
+              [
+                "ltr",
+                [
+                  "x = 9"
+                ]
+              ],
+              ". The left-hand side is ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              ". ",
+              "It meets",
+              " the required inequality."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -14316,15 +15495,76 @@
         },
         {
           "q": [
-            "What is the solution to (x + 13)² ≤ 0?",
             [
-              "{−12}",
-              "{−13}",
-              "ℝ",
-              "∅"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "(x + 13)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " ≤ 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "{−12}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{−13}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "ℝ"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "∅"
+                  ]
+                ]
+              ]
             ],
             1,
-            "A square cannot be negative; it is zero only when x = −13."
+            [
+              "A square is never negative and is zero only at ",
+              [
+                "ltr",
+                [
+                  "x = −13"
+                ]
+              ],
+              ".",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  "{−13}"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -14538,15 +15778,94 @@
         },
         {
           "q": [
-            "On which interval is f(x) = x² − 2x − 35 negative?",
             [
-              "(−∞, −5) ∪ (7, ∞)",
-              "(−5, 17)",
-              "[−5, 7]",
-              "(−5, 7)"
+              "On which interval is ",
+              [
+                "ltr",
+                [
+                  "f(x) = x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 2x − 35"
+                ]
+              ],
+              " negative?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −5)"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "(7, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(−5, 17)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[−5, 7]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(−5, 7)"
+                  ]
+                ]
+              ]
             ],
             3,
-            "Factor as (x + 5)(x − 7). Between the roots, the two factors have opposite signs."
+            [
+              "The leading coefficient is positive and the two roots are ",
+              [
+                "ltr",
+                [
+                  "−5"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              ". The quadratic is strictly negative between the roots: ",
+              [
+                "ltr",
+                [
+                  "(−5, 7)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -14877,15 +16196,107 @@
       "items": [
         {
           "q": [
-            "Solve the inequality x² − 7x − 198 < 0.",
             [
-              "(−∞, −11) ∪ (18, ∞)",
-              "(−11, 18)",
-              "[−11, 18]",
-              "(−∞, −11] ∪ [18, ∞)"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 7x − 198 < 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −11)"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "(18, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(−11, 18)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[−11, 18]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −11]"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "[18, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
             ],
             1,
-            "The roots are −11 and 18. Select the values between the roots and exclude the endpoints."
+            [
+              "The roots are ",
+              [
+                "ltr",
+                [
+                  "−11"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              ". The quadratic has the sign of its leading coefficient outside the roots and the opposite sign between them. Select between the roots and exclude both endpoints.",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  "(−11, 18)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -16944,13 +18355,37 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = (x + 11)² is nonnegative for every real x.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "f(x) = (x + 11)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ]
+                ]
+              ],
+              " is nonnegative for every real ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "A square is always nonnegative."
+            [
+              "The square is nonnegative. The whole expression is therefore nonnegative."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -17330,15 +18765,112 @@
         },
         {
           "q": [
-            "Solve the inequality (x + 7)(x − 6) ≥ 0.",
             [
-              "(−7, 6)",
-              "[−7, 6]",
-              "(−∞, −7) ∪ (6, ∞)",
-              "(−∞, −7] ∪ [6, ∞)"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "(x + 7)(x − 6) ≥ 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(−7, 6)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[−7, 6]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −7)"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "(6, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −7]"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "[6, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
             ],
             3,
-            "The roots are −7 and 6. Select the values outside the roots and include the endpoints."
+            [
+              "The roots are ",
+              [
+                "ltr",
+                [
+                  "−7"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ". The quadratic has the sign of its leading coefficient outside the roots and the opposite sign between them. Select outside the roots and include both endpoints.",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  [
+                    "ltr",
+                    [
+                      "(−∞, −7]"
+                    ]
+                  ],
+                  " ∪ ",
+                  [
+                    "ltr",
+                    [
+                      "[6, ∞)"
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -17525,10 +19057,42 @@
         },
         {
           "q": [
-            "Enter the value of x where f(x) = 2x + 20 changes sign.",
+            [
+              "At what value of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " does ",
+              [
+                "ltr",
+                [
+                  "f(x) = 2x + 20"
+                ]
+              ],
+              " change sign? Enter the number only."
+            ],
             [],
             "-10",
-            "A nonconstant linear function changes sign at its zero. Solve 2x + 20 = 0 to get −10."
+            [
+              "A nonconstant linear function changes sign at its zero. Solve ",
+              [
+                "ltr",
+                [
+                  "2x + 20 = 0"
+                ]
+              ],
+              " to get ",
+              [
+                "ltr",
+                [
+                  "−10"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -19378,7 +20942,23 @@
         },
         {
           "q": [
-            "What is the sign of (x + 15)(x − 13) at x = −20?",
+            [
+              "What is the sign of ",
+              [
+                "ltr",
+                [
+                  "(x + 15)(x − 13)"
+                ]
+              ],
+              " at ",
+              [
+                "ltr",
+                [
+                  "x = −20"
+                ]
+              ],
+              "?"
+            ],
             [
               "Positive",
               "Cannot be determined",
@@ -19386,7 +20966,23 @@
               "Zero"
             ],
             0,
-            "Substituting gives a product of 165."
+            [
+              "Substituting ",
+              [
+                "ltr",
+                [
+                  "−20"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "165"
+                ]
+              ],
+              ", so the sign is positive."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -19798,15 +21394,107 @@
         },
         {
           "q": [
-            "Solve the inequality −x² + 21x − 108 > 0.",
             [
-              "(−∞, 9] ∪ [12, ∞)",
-              "[9, 12]",
-              "(−∞, 9) ∪ (12, ∞)",
-              "(9, 12)"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "−x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 21x − 108 > 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, 9]"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "[12, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[9, 12]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, 9)"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "(12, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(9, 12)"
+                  ]
+                ]
+              ]
             ],
             3,
-            "The roots are 9 and 12. Select the values between the roots and exclude the endpoints."
+            [
+              "The roots are ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              ". The quadratic has the sign of its leading coefficient outside the roots and the opposite sign between them. Select between the roots and exclude both endpoints.",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  "(9, 12)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -19880,10 +21568,42 @@
         },
         {
           "q": [
-            "Enter the value of x where f(x) = 12x + 156 changes sign.",
+            [
+              "At what value of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " does ",
+              [
+                "ltr",
+                [
+                  "f(x) = 12x + 156"
+                ]
+              ],
+              " change sign? Enter the number only."
+            ],
             [],
             "-13",
-            "A nonconstant linear function changes sign at its zero. Solve 12x + 156 = 0 to get −13."
+            [
+              "A nonconstant linear function changes sign at its zero. Solve ",
+              [
+                "ltr",
+                [
+                  "12x + 156 = 0"
+                ]
+              ],
+              " to get ",
+              [
+                "ltr",
+                [
+                  "−13"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -20059,15 +21779,119 @@
         },
         {
           "q": [
-            "Solve the inequality −x² − 6x − 5 ≤ 0.",
             [
-              "(−∞, −5] ∪ [−1, ∞)",
-              "(−5, −1)",
-              "[−5, −1]",
-              "(−∞, −5) ∪ (−1, ∞)"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "−x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 6x − 5 ≤ 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −5]"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "[−1, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(−5, −1)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[−5, −1]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −5)"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "(−1, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
             ],
             0,
-            "The roots are −5 and −1. Select the values outside the roots and include the endpoints."
+            [
+              "The roots are ",
+              [
+                "ltr",
+                [
+                  "−5"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−1"
+                ]
+              ],
+              ". The quadratic has the sign of its leading coefficient outside the roots and the opposite sign between them. Select outside the roots and include both endpoints.",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  [
+                    "ltr",
+                    [
+                      "(−∞, −5]"
+                    ]
+                  ],
+                  " ∪ ",
+                  [
+                    "ltr",
+                    [
+                      "[−1, ∞)"
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -20723,15 +22547,76 @@
         },
         {
           "q": [
-            "What is the solution to (x + 2)² ≤ 0?",
             [
-              "{−1}",
-              "ℝ",
-              "∅",
-              "{−2}"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "(x + 2)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " ≤ 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "{−1}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "ℝ"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "∅"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{−2}"
+                  ]
+                ]
+              ]
             ],
             3,
-            "A square cannot be negative; it is zero only when x = −2."
+            [
+              "A square is never negative and is zero only at ",
+              [
+                "ltr",
+                [
+                  "x = −2"
+                ]
+              ],
+              ".",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  "{−2}"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -20908,13 +22793,38 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = (x + 2)² + 8 has a real zero.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "f(x) = (x + 2)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 8"
+                ]
+              ],
+              " has a real zero."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "The square is at least zero, and 8 is positive."
+            [
+              "A squared term is nonnegative and the minimum value is ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              ". Therefore the function never equals zero."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -21805,13 +23715,47 @@
         },
         {
           "q": [
-            "True or false: The value 12 satisfies (x + 12)(x − 6) ≤ 0.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "x = 12"
+                ]
+              ],
+              " satisfies ",
+              [
+                "ltr",
+                [
+                  "(x + 12)(x − 6) ≤ 0"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "Substitution gives the product 144; it must be at most zero."
+            [
+              "Substitute ",
+              [
+                "ltr",
+                [
+                  "x = 12"
+                ]
+              ],
+              ". The left-hand side is ",
+              [
+                "ltr",
+                [
+                  "144"
+                ]
+              ],
+              ". ",
+              "It does not meet",
+              " the required inequality."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -23482,15 +25426,100 @@
         },
         {
           "q": [
-            "Solve the inequality −(x + 9)(x + 5) ≥ 0.",
             [
-              "(−∞, −9) ∪ (−5, ∞)",
-              "(−9, −5)",
-              "(−∞, −9] ∪ [−5, ∞)",
-              "[−9, −5]"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "−(x + 9)(x + 5) ≥ 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −9)"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "(−5, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(−9, −5)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, −9]"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "[−5, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[−9, −5]"
+                  ]
+                ]
+              ]
             ],
             3,
-            "The roots are −9 and −5. Select the values between the roots and include the endpoints."
+            [
+              "The roots are ",
+              [
+                "ltr",
+                [
+                  "−9"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−5"
+                ]
+              ],
+              ". The quadratic has the sign of its leading coefficient outside the roots and the opposite sign between them. Select between the roots and include both endpoints.",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  "[−9, −5]"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
@@ -23984,15 +26013,94 @@
         },
         {
           "q": [
-            "On which interval is f(x) = x² − 24x + 95 negative?",
             [
-              "(5, 23)",
-              "(5, 19)",
-              "(−∞, 5) ∪ (19, ∞)",
-              "[5, 19]"
+              "On which interval is ",
+              [
+                "ltr",
+                [
+                  "f(x) = x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 24x + 95"
+                ]
+              ],
+              " negative?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(5, 23)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(5, 19)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "ltr",
+                      [
+                        "(−∞, 5)"
+                      ]
+                    ],
+                    " ∪ ",
+                    [
+                      "ltr",
+                      [
+                        "(19, ∞)"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[5, 19]"
+                  ]
+                ]
+              ]
             ],
             1,
-            "Factor as (x − 5)(x − 19). Between the roots, the two factors have opposite signs."
+            [
+              "The leading coefficient is positive and the two roots are ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "19"
+                ]
+              ],
+              ". The quadratic is strictly negative between the roots: ",
+              [
+                "ltr",
+                [
+                  "(5, 19)"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -24485,13 +26593,37 @@
         },
         {
           "q": [
-            "True or false: The function f(x) = −(x + 1)² is nonnegative for every real x.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "f(x) = −(x + 1)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ]
+                ]
+              ],
+              " is nonnegative for every real ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "Away from the root −1, the square is positive; the minus sign makes the result negative."
+            [
+              "The square is nonnegative. The leading minus sign makes the expression negative away from its zero."
+            ]
           ],
           "bookPage": 20,
           "unit": 1,
@@ -24938,15 +27070,76 @@
         },
         {
           "q": [
-            "What is the solution to (x − 4)² ≤ 0?",
             [
-              "{4}",
-              "ℝ",
-              "∅",
-              "{5}"
+              "Solve ",
+              [
+                "ltr",
+                [
+                  "(x − 4)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " ≤ 0"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "{4}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "ℝ"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "∅"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{5}"
+                  ]
+                ]
+              ]
             ],
             0,
-            "A square cannot be negative; it is zero only when x = 4."
+            [
+              "A square is never negative and is zero only at ",
+              [
+                "ltr",
+                [
+                  "x = 4"
+                ]
+              ],
+              ".",
+              " The solution is ",
+              [
+                "ltr",
+                [
+                  "{4}"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 27,
           "unit": 1,
