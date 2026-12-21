@@ -234,7 +234,7 @@ const secondaryReviewLoad=()=>secondaryReviewModule??=Promise.all([import('./sec
 const grade8ReviewBank=k=>/^r8t1-(?:chapter[1-5]-(?:practice|scored)|(?:trial|final)[12])$/.test(k);
 const grade9Chapters=[['01','الفصل الأول','المعادلات الخطية'],['02','الفصل الثاني','العلاقات والدوال الخطية'],['03','الفصل الثالث','الدوال الخطية'],['04','الفصل الرابع','المتباينات الخطية'],['05','الفصل الخامس','أنظمة المعادلات الخطية']];
 const grade9ChapterBank=k=>/^sa9t1-c0[1-5]-(practice|scored)$/.test(k);
-const grade9ChapterEntries=practice=>grade9Chapters.map(([n,chapter,title])=>pair(title,(practice?'تدريبان':'اختباران')+' · '+chapter+' من الكتاب · '+(n==='04'?'١٩':'٣٠')+' سؤالًا لكل نموذج وسبورة للحل. '+(practice?'تحقّق من إجابتك بعد المحاولة.':'تظهر الدرجة والشرح بعد التسليم.'),tests(`sa9t1-c${n}-${practice?'practice':'scored'}`)));
+const grade9ChapterEntries=practice=>grade9Chapters.map(([n,chapter,title])=>pair(title,(practice?'تدريبان':'اختباران')+' · '+chapter+' من الكتاب · '+(n==='04'?'١٩':n==='05'?'٢١':'٣٠')+' سؤالًا لكل نموذج وسبورة للحل. '+(practice?'تحقّق من إجابتك بعد المحاولة.':'تظهر الدرجة والشرح بعد التسليم.'),tests(`sa9t1-c${n}-${practice?'practice':'scored'}`)));
 const grade7TermOne=()=>gradeRoute({stage:'middle',term:1,grade:7});
 const grade7Folder=(section)=>gradeRoute({stage:'middle',term:1,grade:7,section});
 const gradeFolderSpecs={
