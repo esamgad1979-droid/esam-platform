@@ -754,15 +754,151 @@
         },
         {
           "q": [
-            "If u, v are the roots of x² + 14x + 48 = 0, find u² + v².",
             [
-              "196",
-              "2304",
-              "96",
-              "100"
+              "If ",
+              [
+                "ltr",
+                [
+                  "u"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "v"
+                ]
+              ],
+              " are the roots of ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 14x + 48 = 0"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "u",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + v",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "196"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2304"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "96"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ]
             ],
             3,
-            "Use u² + v² = (u + v)² − 2uv. Substitution gives 100."
+            [
+              "The sum is ",
+              [
+                "ltr",
+                [
+                  "−14"
+                ]
+              ],
+              " and the product is ",
+              [
+                "ltr",
+                [
+                  "48"
+                ]
+              ],
+              ". Use ",
+              [
+                "ltr",
+                [
+                  "u",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + v",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = (u + v)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 2uv"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "(−14)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 2 × (48) = 100"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -833,15 +969,131 @@
         },
         {
           "q": [
-            "Which monic quadratic equation has roots −11 and 10?",
             [
-              "x² + x − 110 = 0",
-              "x² − x − 110 = 0",
-              "x² + x + 110 = 0",
-              "x² − x + 110 = 0"
+              "Which quadratic equation has leading coefficient 1 and roots ",
+              [
+                "ltr",
+                [
+                  "−11"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "x",
+                    [
+                      "sup",
+                      [
+                        "2"
+                      ]
+                    ],
+                    " + x − 110 = 0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x",
+                    [
+                      "sup",
+                      [
+                        "2"
+                      ]
+                    ],
+                    " − x − 110 = 0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x",
+                    [
+                      "sup",
+                      [
+                        "2"
+                      ]
+                    ],
+                    " + x + 110 = 0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x",
+                    [
+                      "sup",
+                      [
+                        "2"
+                      ]
+                    ],
+                    " − x + 110 = 0"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The sum is −1 and the product is −110, giving x² + x − 110 = 0."
+            [
+              "The sum of the roots is ",
+              [
+                "ltr",
+                [
+                  "−1"
+                ]
+              ],
+              " and their product is ",
+              [
+                "ltr",
+                [
+                  "−110"
+                ]
+              ],
+              ". Using the sum S and product P, the equation is ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − Sx + P = 0"
+                ]
+              ],
+              ", giving ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + x − 110 = 0"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -4534,15 +4786,82 @@
         },
         {
           "q": [
-            "If −11 is one root of x² + 6x − 55 = 0, what is the other root?",
             [
-              "−55",
-              "5",
-              "−5",
-              "−6"
+              "One root of ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 6x − 55 = 0"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "−11"
+                ]
+              ],
+              ". Find the other root."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−55"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−6"
+                  ]
+                ]
+              ]
             ],
             1,
-            "The product of the roots is −55; divide it by −11 to find 5."
+            [
+              "The roots sum to ",
+              [
+                "ltr",
+                [
+                  "−b/a = −6"
+                ]
+              ],
+              ", so the other root is ",
+              [
+                "ltr",
+                [
+                  "−6 − (−11) = 5"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -5358,13 +5677,45 @@
         },
         {
           "q": [
-            "True or false: The product of the roots of 3x² − 63x + 312 = 0 is −104.",
+            [
+              "True or false: The product of the roots of ",
+              [
+                "ltr",
+                [
+                  "3x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 63x + 312 = 0"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "−104"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "The product is c/a, equal to 104."
+            [
+              "The product is ",
+              [
+                "ltr",
+                [
+                  "c/a = 312/3 = 104"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -6193,10 +6544,36 @@
         },
         {
           "q": [
-            "What is the sum of the roots of 5x² + 85x + 210 = 0?",
+            [
+              "Without solving ",
+              [
+                "ltr",
+                [
+                  "5x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 85x + 210 = 0"
+                ]
+              ],
+              ", find the sum of its roots.",
+              " Enter the number only."
+            ],
             [],
             "-17",
-            "The sum is −b/a. Divide −85 by 5 to get −17."
+            [
+              "The sum of the roots is ",
+              [
+                "ltr",
+                [
+                  "−b/a = −85/5 = −17"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -10224,15 +10601,151 @@
         },
         {
           "q": [
-            "If u, v are the roots of x² − 10x + 24 = 0, find u² + v².",
             [
-              "100",
-              "48",
-              "576",
-              "52"
+              "If ",
+              [
+                "ltr",
+                [
+                  "u"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "v"
+                ]
+              ],
+              " are the roots of ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 10x + 24 = 0"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "u",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + v",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "576"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "52"
+                  ]
+                ]
+              ]
             ],
             3,
-            "Use u² + v² = (u + v)² − 2uv. Substitution gives 52."
+            [
+              "The sum is ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " and the product is ",
+              [
+                "ltr",
+                [
+                  "24"
+                ]
+              ],
+              ". Use ",
+              [
+                "ltr",
+                [
+                  "u",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + v",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = (u + v)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 2uv"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "(10)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 2 × (24) = 52"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -12820,15 +13333,82 @@
         },
         {
           "q": [
-            "If −9 is one root of x² − 3x − 108 = 0, what is the other root?",
             [
-              "12",
-              "−12",
-              "−108",
-              "3"
+              "One root of ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 3x − 108 = 0"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "−9"
+                ]
+              ],
+              ". Find the other root."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−108"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The product of the roots is −108; divide it by −9 to find 12."
+            [
+              "The roots sum to ",
+              [
+                "ltr",
+                [
+                  "−b/a = 3"
+                ]
+              ],
+              ", so the other root is ",
+              [
+                "ltr",
+                [
+                  "3 − (−9) = 12"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -12838,15 +13418,131 @@
         },
         {
           "q": [
-            "Which monic quadratic equation has roots −14 and −3?",
             [
-              "x² − 17x − 42 = 0",
-              "x² + 17x + 42 = 0",
-              "x² + 17x − 42 = 0",
-              "x² − 17x + 42 = 0"
+              "Which quadratic equation has leading coefficient 1 and roots ",
+              [
+                "ltr",
+                [
+                  "−14"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−3"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "x",
+                    [
+                      "sup",
+                      [
+                        "2"
+                      ]
+                    ],
+                    " − 17x − 42 = 0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x",
+                    [
+                      "sup",
+                      [
+                        "2"
+                      ]
+                    ],
+                    " + 17x + 42 = 0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x",
+                    [
+                      "sup",
+                      [
+                        "2"
+                      ]
+                    ],
+                    " + 17x − 42 = 0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x",
+                    [
+                      "sup",
+                      [
+                        "2"
+                      ]
+                    ],
+                    " − 17x + 42 = 0"
+                  ]
+                ]
+              ]
             ],
             1,
-            "The sum is −17 and the product is 42, giving x² + 17x + 42 = 0."
+            [
+              "The sum of the roots is ",
+              [
+                "ltr",
+                [
+                  "−17"
+                ]
+              ],
+              " and their product is ",
+              [
+                "ltr",
+                [
+                  "42"
+                ]
+              ],
+              ". Using the sum S and product P, the equation is ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − Sx + P = 0"
+                ]
+              ],
+              ", giving ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 17x + 42 = 0"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -14645,10 +15341,36 @@
         },
         {
           "q": [
-            "What is the sum of the roots of 4x² + 20x − 96 = 0?",
+            [
+              "Without solving ",
+              [
+                "ltr",
+                [
+                  "4x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 20x − 96 = 0"
+                ]
+              ],
+              ", find the sum of its roots.",
+              " Enter the number only."
+            ],
             [],
             "-5",
-            "The sum is −b/a. Divide −20 by 4 to get −5."
+            [
+              "The sum of the roots is ",
+              [
+                "ltr",
+                [
+                  "−b/a = −20/4 = −5"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -15294,15 +16016,82 @@
         },
         {
           "q": [
-            "If −4 is one root of x² − 3x − 28 = 0, what is the other root?",
             [
-              "−28",
-              "7",
-              "3",
-              "−7"
+              "One root of ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 3x − 28 = 0"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "−4"
+                ]
+              ],
+              ". Find the other root."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−28"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−7"
+                  ]
+                ]
+              ]
             ],
             1,
-            "The product of the roots is −28; divide it by −4 to find 7."
+            [
+              "The roots sum to ",
+              [
+                "ltr",
+                [
+                  "−b/a = 3"
+                ]
+              ],
+              ", so the other root is ",
+              [
+                "ltr",
+                [
+                  "3 − (−4) = 7"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -16942,13 +17731,45 @@
         },
         {
           "q": [
-            "True or false: The product of the roots of 3x² + 9x − 264 = 0 is −88.",
+            [
+              "True or false: The product of the roots of ",
+              [
+                "ltr",
+                [
+                  "3x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 9x − 264 = 0"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "−88"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The product is c/a, equal to −88."
+            [
+              "The product is ",
+              [
+                "ltr",
+                [
+                  "c/a = −264/3 = −88"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -17849,15 +18670,151 @@
         },
         {
           "q": [
-            "If u, v are the roots of x² − 12x + 20 = 0, find u² + v².",
             [
-              "40",
-              "144",
-              "104",
-              "400"
+              "If ",
+              [
+                "ltr",
+                [
+                  "u"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "v"
+                ]
+              ],
+              " are the roots of ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 12x + 20 = 0"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "u",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + v",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "40"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "144"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "104"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "400"
+                  ]
+                ]
+              ]
             ],
             2,
-            "Use u² + v² = (u + v)² − 2uv. Substitution gives 104."
+            [
+              "The sum is ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " and the product is ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              ". Use ",
+              [
+                "ltr",
+                [
+                  "u",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + v",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = (u + v)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 2uv"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "(12)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 2 × (20) = 104"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -18820,15 +19777,131 @@
         },
         {
           "q": [
-            "Which monic quadratic equation has roots −6 and −4?",
             [
-              "x² + 10x + 24 = 0",
-              "x² − 10x − 24 = 0",
-              "x² − 10x + 24 = 0",
-              "x² + 10x − 24 = 0"
+              "Which quadratic equation has leading coefficient 1 and roots ",
+              [
+                "ltr",
+                [
+                  "−6"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−4"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "x",
+                    [
+                      "sup",
+                      [
+                        "2"
+                      ]
+                    ],
+                    " + 10x + 24 = 0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x",
+                    [
+                      "sup",
+                      [
+                        "2"
+                      ]
+                    ],
+                    " − 10x − 24 = 0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x",
+                    [
+                      "sup",
+                      [
+                        "2"
+                      ]
+                    ],
+                    " − 10x + 24 = 0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x",
+                    [
+                      "sup",
+                      [
+                        "2"
+                      ]
+                    ],
+                    " + 10x − 24 = 0"
+                  ]
+                ]
+              ]
             ],
             0,
-            "The sum is −10 and the product is 24, giving x² + 10x + 24 = 0."
+            [
+              "The sum of the roots is ",
+              [
+                "ltr",
+                [
+                  "−10"
+                ]
+              ],
+              " and their product is ",
+              [
+                "ltr",
+                [
+                  "24"
+                ]
+              ],
+              ". Using the sum S and product P, the equation is ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − Sx + P = 0"
+                ]
+              ],
+              ", giving ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 10x + 24 = 0"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -20376,15 +21449,151 @@
         },
         {
           "q": [
-            "If u, v are the roots of x² + 20x + 99 = 0, find u² + v².",
             [
-              "198",
-              "202",
-              "400",
-              "9801"
+              "If ",
+              [
+                "ltr",
+                [
+                  "u"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "v"
+                ]
+              ],
+              " are the roots of ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 20x + 99 = 0"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "u",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + v",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "198"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "202"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "400"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9801"
+                  ]
+                ]
+              ]
             ],
             1,
-            "Use u² + v² = (u + v)² − 2uv. Substitution gives 202."
+            [
+              "The sum is ",
+              [
+                "ltr",
+                [
+                  "−20"
+                ]
+              ],
+              " and the product is ",
+              [
+                "ltr",
+                [
+                  "99"
+                ]
+              ],
+              ". Use ",
+              [
+                "ltr",
+                [
+                  "u",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + v",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " = (u + v)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 2uv"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "(−20)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 2 × (99) = 202"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -21249,10 +22458,36 @@
       "items": [
         {
           "q": [
-            "What is the sum of the roots of 4x² − 76x + 280 = 0?",
+            [
+              "Without solving ",
+              [
+                "ltr",
+                [
+                  "4x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 76x + 280 = 0"
+                ]
+              ],
+              ", find the sum of its roots.",
+              " Enter the number only."
+            ],
             [],
             "19",
-            "The sum is −b/a. Divide 76 by 4 to get 19."
+            [
+              "The sum of the roots is ",
+              [
+                "ltr",
+                [
+                  "−b/a = 76/4 = 19"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -23450,15 +24685,82 @@
         },
         {
           "q": [
-            "If 4 is one root of x² − 17x + 52 = 0, what is the other root?",
             [
-              "52",
-              "13",
-              "17",
-              "−13"
+              "One root of ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 17x + 52 = 0"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". Find the other root."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "52"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−13"
+                  ]
+                ]
+              ]
             ],
             1,
-            "The product of the roots is 52; divide it by 4 to find 13."
+            [
+              "The roots sum to ",
+              [
+                "ltr",
+                [
+                  "−b/a = 17"
+                ]
+              ],
+              ", so the other root is ",
+              [
+                "ltr",
+                [
+                  "17 − (4) = 13"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -23909,13 +25211,45 @@
         },
         {
           "q": [
-            "True or false: The product of the roots of 3x² + 9x − 54 = 0 is −18.",
+            [
+              "True or false: The product of the roots of ",
+              [
+                "ltr",
+                [
+                  "3x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 9x − 54 = 0"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "−18"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The product is c/a, equal to −18."
+            [
+              "The product is ",
+              [
+                "ltr",
+                [
+                  "c/a = −54/3 = −18"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
@@ -24594,10 +25928,36 @@
         },
         {
           "q": [
-            "What is the sum of the roots of 5x² + 60x − 225 = 0?",
+            [
+              "Without solving ",
+              [
+                "ltr",
+                [
+                  "5x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 60x − 225 = 0"
+                ]
+              ],
+              ", find the sum of its roots.",
+              " Enter the number only."
+            ],
             [],
             "-12",
-            "The sum is −b/a. Divide −60 by 5 to get −12."
+            [
+              "The sum of the roots is ",
+              [
+                "ltr",
+                [
+                  "−b/a = −60/5 = −12"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 14,
           "unit": 1,
