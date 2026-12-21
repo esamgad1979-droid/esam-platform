@@ -2012,7 +2012,30 @@
         },
         {
           "q": [
-            "The terminal side of angle θ passes through (20, −48). Find sin θ.",
+            [
+              "In standard position, the terminal side of angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " passes through ",
+              [
+                "ltr",
+                [
+                  "(20, −48)"
+                ]
+              ],
+              ". Find ",
+              [
+                "ltr",
+                [
+                  "sin θ"
+                ]
+              ],
+              "."
+            ],
             [
               "−5/12",
               "5/13",
@@ -2020,7 +2043,47 @@
               "−12/13"
             ],
             3,
-            "The distance from the origin is 52. Use sin θ = y/r = −12/13."
+            [
+              "The point is ",
+              [
+                "ltr",
+                [
+                  "(20, −48)"
+                ]
+              ],
+              " and its distance from the origin is ",
+              [
+                "ltr",
+                [
+                  "52"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "sin θ = y/r = −",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "12"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "13"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -2030,15 +2093,178 @@
         },
         {
           "q": [
-            "Find the exact value of cos 9765°.",
+            [
+              "Find the exact value of ",
+              [
+                "ltr",
+                [
+                  "cos 9765°"
+                ]
+              ],
+              "."
+            ],
             [
               "1/2",
-              "√3/2",
-              "√2/2",
-              "−√2/2"
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "3"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "2"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−",
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "2"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
             ],
             2,
-            "Remove full turns to get 45°. The reference angle is 45° and the sign is positive."
+            [
+              "An equivalent angle is ",
+              [
+                "ltr",
+                [
+                  "45°"
+                ]
+              ],
+              ", with related acute angle ",
+              [
+                "ltr",
+                [
+                  "45°"
+                ]
+              ],
+              ". Its quadrant gives ",
+              [
+                "ltr",
+                [
+                  "cos 9765° = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          [
+                            "rad",
+                            [
+                              "√",
+                              [
+                                "radicand",
+                                [
+                                  "2"
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -2326,13 +2552,76 @@
         },
         {
           "q": [
-            "True or false: When the terminal side of θ passes through (6, −8), sin θ is negative.",
+            [
+              "True or false: In standard position, the terminal side of angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " passes through ",
+              [
+                "ltr",
+                [
+                  "(6, −8)"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "sin θ"
+                ]
+              ],
+              " is negative."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The angle is in Quadrant IV. Its actual sign is negative."
+            [
+              "The point is ",
+              [
+                "ltr",
+                [
+                  "(6, −8)"
+                ]
+              ],
+              " and its distance from the origin is ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "sin θ = y/r = −",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -2709,7 +2998,47 @@
         },
         {
           "q": [
-            "If θ is acute and tan θ = 4/3, find cos θ.",
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "tan θ = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " is an acute angle, then ",
+              [
+                "ltr",
+                [
+                  "cos θ"
+                ]
+              ],
+              " equals …"
+            ],
             [
               "5/3",
               "4/3",
@@ -2717,7 +3046,54 @@
               "4/5"
             ],
             2,
-            "Use opposite 16 and adjacent 12; the hypotenuse is 20. Cosine is adjacent over hypotenuse."
+            [
+              "The adjacent leg can be ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and the opposite leg ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ", giving a hypotenuse of ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "cos θ = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -2836,13 +3212,45 @@
         },
         {
           "q": [
-            "True or false: sin 162° = sin 18°.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "sin 162°"
+                ]
+              ],
+              " equals ",
+              [
+                "ltr",
+                [
+                  "sin 18°"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "Use the related-angle identity and the quadrant sign. The correct expression is sin 18°."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "18°"
+                ]
+              ],
+              "; quadrant II determines the sign. Thus ",
+              [
+                "ltr",
+                [
+                  "sin 162° = sin 18°"
+                ]
+              ],
+              ". "
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -2963,13 +3371,45 @@
         },
         {
           "q": [
-            "True or false: tan 281° = −tan 79°.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "tan 281°"
+                ]
+              ],
+              " equals ",
+              [
+                "ltr",
+                [
+                  "−tan 79°"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "The reference angle is 79°; tangent is negative in Quadrants II and IV."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "79°"
+                ]
+              ],
+              "; quadrant IV determines the sign. Thus ",
+              [
+                "ltr",
+                [
+                  "tan 281° = −tan 79°"
+                ]
+              ],
+              ". "
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -3975,7 +4415,30 @@
         },
         {
           "q": [
-            "The terminal side of angle θ passes through (−12, 35). Find tan θ.",
+            [
+              "In standard position, the terminal side of angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " passes through ",
+              [
+                "ltr",
+                [
+                  "(−12, 35)"
+                ]
+              ],
+              ". Find ",
+              [
+                "ltr",
+                [
+                  "tan θ"
+                ]
+              ],
+              "."
+            ],
             [
               "−35/12",
               "−12/37",
@@ -3983,7 +4446,47 @@
               "−12/35"
             ],
             0,
-            "The distance from the origin is 37. Use tan θ = y/x = −35/12."
+            [
+              "The point is ",
+              [
+                "ltr",
+                [
+                  "(−12, 35)"
+                ]
+              ],
+              " and its distance from the origin is ",
+              [
+                "ltr",
+                [
+                  "37"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "tan θ = y/x = −",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "35"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "12"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -4318,13 +4821,76 @@
         },
         {
           "q": [
-            "True or false: When the terminal side of θ passes through (16, −30), sin θ is positive.",
+            [
+              "True or false: In standard position, the terminal side of angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " passes through ",
+              [
+                "ltr",
+                [
+                  "(16, −30)"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "sin θ"
+                ]
+              ],
+              " is positive."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "The angle is in Quadrant IV. Its actual sign is negative."
+            [
+              "The point is ",
+              [
+                "ltr",
+                [
+                  "(16, −30)"
+                ]
+              ],
+              " and its distance from the origin is ",
+              [
+                "ltr",
+                [
+                  "34"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "sin θ = y/r = −",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "15"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "17"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -4908,7 +5474,23 @@
         },
         {
           "q": [
-            "What is the acute reference angle of −8338°?",
+            [
+              "For the standard-position angle ",
+              [
+                "ltr",
+                [
+                  "−8338°"
+                ]
+              ],
+              ", find the acute angle between its terminal side and the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis."
+            ],
             [
               "302°",
               "58°",
@@ -4916,7 +5498,23 @@
               "32°"
             ],
             1,
-            "Add full turns to obtain 302°. The acute angle to the x-axis is 58°."
+            [
+              "The equivalent angle within one turn is ",
+              [
+                "ltr",
+                [
+                  "302°"
+                ]
+              ],
+              "; the acute angle to the axis is ",
+              [
+                "ltr",
+                [
+                  "58°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -5655,7 +6253,30 @@
         },
         {
           "q": [
-            "The terminal side of angle θ passes through (25, 60). Find sin θ.",
+            [
+              "In standard position, the terminal side of angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " passes through ",
+              [
+                "ltr",
+                [
+                  "(25, 60)"
+                ]
+              ],
+              ". Find ",
+              [
+                "ltr",
+                [
+                  "sin θ"
+                ]
+              ],
+              "."
+            ],
             [
               "5/12",
               "12/13",
@@ -5663,7 +6284,47 @@
               "5/13"
             ],
             1,
-            "The distance from the origin is 65. Use sin θ = y/r = 12/13."
+            [
+              "The point is ",
+              [
+                "ltr",
+                [
+                  "(25, 60)"
+                ]
+              ],
+              " and its distance from the origin is ",
+              [
+                "ltr",
+                [
+                  "65"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "sin θ = y/r = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "12"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "13"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -5898,15 +6559,132 @@
         },
         {
           "q": [
-            "Find the exact value of sin 6330°.",
             [
-              "√3/2",
+              "Find the exact value of ",
+              [
+                "ltr",
+                [
+                  "sin 6330°"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "3"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
               "1/2",
               "−1/2",
-              "√2/2"
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "2"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
             ],
             2,
-            "Remove full turns to get 210°. The reference angle is 30° and the sign is negative."
+            [
+              "An equivalent angle is ",
+              [
+                "ltr",
+                [
+                  "210°"
+                ]
+              ],
+              ", with related acute angle ",
+              [
+                "ltr",
+                [
+                  "30°"
+                ]
+              ],
+              ". Its quadrant gives ",
+              [
+                "ltr",
+                [
+                  "sin 6330° = −",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -6178,7 +6956,30 @@
         },
         {
           "q": [
-            "The terminal side of angle θ passes through (36, 105). Find cos θ.",
+            [
+              "In standard position, the terminal side of angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " passes through ",
+              [
+                "ltr",
+                [
+                  "(36, 105)"
+                ]
+              ],
+              ". Find ",
+              [
+                "ltr",
+                [
+                  "cos θ"
+                ]
+              ],
+              "."
+            ],
             [
               "12/37",
               "35/12",
@@ -6186,7 +6987,47 @@
               "12/35"
             ],
             0,
-            "The distance from the origin is 111. Use cos θ = x/r = 12/37."
+            [
+              "The point is ",
+              [
+                "ltr",
+                [
+                  "(36, 105)"
+                ]
+              ],
+              " and its distance from the origin is ",
+              [
+                "ltr",
+                [
+                  "111"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "cos θ = x/r = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "12"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "37"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -6468,15 +7309,178 @@
         },
         {
           "q": [
-            "Find the exact value of cos 5010°.",
+            [
+              "Find the exact value of ",
+              [
+                "ltr",
+                [
+                  "cos 5010°"
+                ]
+              ],
+              "."
+            ],
             [
               "1/2",
-              "√3/2",
-              "−√3/2",
-              "√2/2"
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "3"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−",
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "3"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "2"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
             ],
             1,
-            "Remove full turns to get 330°. The reference angle is 30° and the sign is positive."
+            [
+              "An equivalent angle is ",
+              [
+                "ltr",
+                [
+                  "330°"
+                ]
+              ],
+              ", with related acute angle ",
+              [
+                "ltr",
+                [
+                  "30°"
+                ]
+              ],
+              ". Its quadrant gives ",
+              [
+                "ltr",
+                [
+                  "cos 5010° = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          [
+                            "rad",
+                            [
+                              "√",
+                              [
+                                "radicand",
+                                [
+                                  "3"
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -7558,15 +8562,178 @@
         },
         {
           "q": [
-            "Find the exact value of sin 1860°.",
             [
-              "√2/2",
-              "−√3/2",
+              "Find the exact value of ",
+              [
+                "ltr",
+                [
+                  "sin 1860°"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "2"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−",
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "3"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
               "1/2",
-              "√3/2"
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "3"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
             ],
             3,
-            "Remove full turns to get 60°. The reference angle is 60° and the sign is positive."
+            [
+              "An equivalent angle is ",
+              [
+                "ltr",
+                [
+                  "60°"
+                ]
+              ],
+              ", with related acute angle ",
+              [
+                "ltr",
+                [
+                  "60°"
+                ]
+              ],
+              ". Its quadrant gives ",
+              [
+                "ltr",
+                [
+                  "sin 1860° = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          [
+                            "rad",
+                            [
+                              "√",
+                              [
+                                "radicand",
+                                [
+                                  "3"
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -7812,7 +8979,30 @@
         },
         {
           "q": [
-            "The terminal side of angle θ passes through (40, −96). Find sin θ.",
+            [
+              "In standard position, the terminal side of angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " passes through ",
+              [
+                "ltr",
+                [
+                  "(40, −96)"
+                ]
+              ],
+              ". Find ",
+              [
+                "ltr",
+                [
+                  "sin θ"
+                ]
+              ],
+              "."
+            ],
             [
               "−5/12",
               "−12/13",
@@ -7820,7 +9010,47 @@
               "5/13"
             ],
             1,
-            "The distance from the origin is 104. Use sin θ = y/r = −12/13."
+            [
+              "The point is ",
+              [
+                "ltr",
+                [
+                  "(40, −96)"
+                ]
+              ],
+              " and its distance from the origin is ",
+              [
+                "ltr",
+                [
+                  "104"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "sin θ = y/r = −",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "12"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "13"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -7830,13 +9060,45 @@
         },
         {
           "q": [
-            "True or false: tan 133° = −tan 47°.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "tan 133°"
+                ]
+              ],
+              " equals ",
+              [
+                "ltr",
+                [
+                  "−tan 47°"
+                ]
+              ],
+              "."
+            ],
             [
               "False",
               "True"
             ],
             1,
-            "The reference angle is 47°; tangent is negative in Quadrants II and IV."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "47°"
+                ]
+              ],
+              "; quadrant II determines the sign. Thus ",
+              [
+                "ltr",
+                [
+                  "tan 133° = −tan 47°"
+                ]
+              ],
+              ". "
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -9026,7 +10288,47 @@
         },
         {
           "q": [
-            "If θ is acute and tan θ = 12/5, find cos θ.",
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "tan θ = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "12"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " is an acute angle, then ",
+              [
+                "ltr",
+                [
+                  "cos θ"
+                ]
+              ],
+              " equals …"
+            ],
             [
               "13/5",
               "12/5",
@@ -9034,7 +10336,54 @@
               "5/13"
             ],
             3,
-            "Use opposite 96 and adjacent 40; the hypotenuse is 104. Cosine is adjacent over hypotenuse."
+            [
+              "The adjacent leg can be ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " and the opposite leg ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              ", giving a hypotenuse of ",
+              [
+                "ltr",
+                [
+                  "13"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "cos θ = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "5"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "13"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -9322,7 +10671,23 @@
         },
         {
           "q": [
-            "What is the acute reference angle of −5087°?",
+            [
+              "For the standard-position angle ",
+              [
+                "ltr",
+                [
+                  "−5087°"
+                ]
+              ],
+              ", find the acute angle between its terminal side and the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis."
+            ],
             [
               "43°",
               "47°",
@@ -9330,7 +10695,23 @@
               "313°"
             ],
             1,
-            "Add full turns to obtain 313°. The acute angle to the x-axis is 47°."
+            [
+              "The equivalent angle within one turn is ",
+              [
+                "ltr",
+                [
+                  "313°"
+                ]
+              ],
+              "; the acute angle to the axis is ",
+              [
+                "ltr",
+                [
+                  "47°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -9427,7 +10808,30 @@
         },
         {
           "q": [
-            "The terminal side of angle θ passes through (−7, −24). Find tan θ.",
+            [
+              "In standard position, the terminal side of angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " passes through ",
+              [
+                "ltr",
+                [
+                  "(−7, −24)"
+                ]
+              ],
+              ". Find ",
+              [
+                "ltr",
+                [
+                  "tan θ"
+                ]
+              ],
+              "."
+            ],
             [
               "−24/25",
               "24/7",
@@ -9435,7 +10839,47 @@
               "−7/25"
             ],
             1,
-            "The distance from the origin is 25. Use tan θ = y/x = 24/7."
+            [
+              "The point is ",
+              [
+                "ltr",
+                [
+                  "(−7, −24)"
+                ]
+              ],
+              " and its distance from the origin is ",
+              [
+                "ltr",
+                [
+                  "25"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "tan θ = y/x = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "24"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "7"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -9687,13 +11131,45 @@
         },
         {
           "q": [
-            "True or false: sin 98° = cos 8°.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "sin 98°"
+                ]
+              ],
+              " equals ",
+              [
+                "ltr",
+                [
+                  "cos 8°"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "Use the related-angle identity and the quadrant sign. The correct expression is cos 8°."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "82°"
+                ]
+              ],
+              "; sine and cosine at complementary angles agree. Thus ",
+              [
+                "ltr",
+                [
+                  "sin 98° = cos 8°"
+                ]
+              ],
+              ". "
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -9824,13 +11300,76 @@
         },
         {
           "q": [
-            "True or false: When the terminal side of θ passes through (40, −75), cos θ is negative.",
+            [
+              "True or false: In standard position, the terminal side of angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " passes through ",
+              [
+                "ltr",
+                [
+                  "(40, −75)"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "cos θ"
+                ]
+              ],
+              " is negative."
+            ],
             [
               "False",
               "True"
             ],
             0,
-            "The angle is in Quadrant IV. Its actual sign is positive."
+            [
+              "The point is ",
+              [
+                "ltr",
+                [
+                  "(40, −75)"
+                ]
+              ],
+              " and its distance from the origin is ",
+              [
+                "ltr",
+                [
+                  "85"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "cos θ = x/r = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "8"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "17"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -10945,7 +12484,30 @@
         },
         {
           "q": [
-            "The terminal side of angle θ passes through (80, 84). Find tan θ.",
+            [
+              "In standard position, the terminal side of angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " passes through ",
+              [
+                "ltr",
+                [
+                  "(80, 84)"
+                ]
+              ],
+              ". Find ",
+              [
+                "ltr",
+                [
+                  "tan θ"
+                ]
+              ],
+              "."
+            ],
             [
               "20/21",
               "21/29",
@@ -10953,7 +12515,47 @@
               "21/20"
             ],
             3,
-            "The distance from the origin is 116. Use tan θ = y/x = 21/20."
+            [
+              "The point is ",
+              [
+                "ltr",
+                [
+                  "(80, 84)"
+                ]
+              ],
+              " and its distance from the origin is ",
+              [
+                "ltr",
+                [
+                  "116"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "tan θ = y/x = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "21"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "20"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -11395,7 +12997,30 @@
         },
         {
           "q": [
-            "The terminal side of angle θ passes through (40, 75). Find cos θ.",
+            [
+              "In standard position, the terminal side of angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " passes through ",
+              [
+                "ltr",
+                [
+                  "(40, 75)"
+                ]
+              ],
+              ". Find ",
+              [
+                "ltr",
+                [
+                  "cos θ"
+                ]
+              ],
+              "."
+            ],
             [
               "15/8",
               "8/17",
@@ -11403,7 +13028,47 @@
               "8/15"
             ],
             1,
-            "The distance from the origin is 85. Use cos θ = x/r = 8/17."
+            [
+              "The point is ",
+              [
+                "ltr",
+                [
+                  "(40, 75)"
+                ]
+              ],
+              " and its distance from the origin is ",
+              [
+                "ltr",
+                [
+                  "85"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "cos θ = x/r = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "8"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "17"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -11571,15 +13236,132 @@
         },
         {
           "q": [
-            "Find the exact value of cos 6420°.",
             [
-              "√2/2",
+              "Find the exact value of ",
+              [
+                "ltr",
+                [
+                  "cos 6420°"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "2"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
               "−1/2",
               "1/2",
-              "√3/2"
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "3"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
             ],
             2,
-            "Remove full turns to get 300°. The reference angle is 60° and the sign is positive."
+            [
+              "An equivalent angle is ",
+              [
+                "ltr",
+                [
+                  "300°"
+                ]
+              ],
+              ", with related acute angle ",
+              [
+                "ltr",
+                [
+                  "60°"
+                ]
+              ],
+              ". Its quadrant gives ",
+              [
+                "ltr",
+                [
+                  "cos 6420° = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -12206,7 +13988,23 @@
         },
         {
           "q": [
-            "What is the acute reference angle of −653°?",
+            [
+              "For the standard-position angle ",
+              [
+                "ltr",
+                [
+                  "−653°"
+                ]
+              ],
+              ", find the acute angle between its terminal side and the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis."
+            ],
             [
               "157°",
               "67°",
@@ -12214,7 +14012,23 @@
               "23°"
             ],
             1,
-            "Add full turns to obtain 67°. The acute angle to the x-axis is 67°."
+            [
+              "The equivalent angle within one turn is ",
+              [
+                "ltr",
+                [
+                  "67°"
+                ]
+              ],
+              "; the acute angle to the axis is ",
+              [
+                "ltr",
+                [
+                  "67°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -12709,7 +14523,30 @@
         },
         {
           "q": [
-            "The terminal side of angle θ passes through (−80, 84). Find sin θ.",
+            [
+              "In standard position, the terminal side of angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " passes through ",
+              [
+                "ltr",
+                [
+                  "(−80, 84)"
+                ]
+              ],
+              ". Find ",
+              [
+                "ltr",
+                [
+                  "sin θ"
+                ]
+              ],
+              "."
+            ],
             [
               "−21/20",
               "−20/29",
@@ -12717,7 +14554,47 @@
               "−20/21"
             ],
             2,
-            "The distance from the origin is 116. Use sin θ = y/r = 21/29."
+            [
+              "The point is ",
+              [
+                "ltr",
+                [
+                  "(−80, 84)"
+                ]
+              ],
+              " and its distance from the origin is ",
+              [
+                "ltr",
+                [
+                  "116"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "sin θ = y/r = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "21"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "29"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -13300,15 +15177,132 @@
         },
         {
           "q": [
-            "Find the exact value of sin 3270°.",
             [
-              "√3/2",
+              "Find the exact value of ",
+              [
+                "ltr",
+                [
+                  "sin 3270°"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "3"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
               "1/2",
-              "√2/2",
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "2"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
               "−1/2"
             ],
             1,
-            "Remove full turns to get 30°. The reference angle is 30° and the sign is positive."
+            [
+              "An equivalent angle is ",
+              [
+                "ltr",
+                [
+                  "30°"
+                ]
+              ],
+              ", with related acute angle ",
+              [
+                "ltr",
+                [
+                  "30°"
+                ]
+              ],
+              ". Its quadrant gives ",
+              [
+                "ltr",
+                [
+                  "sin 3270° = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -13518,13 +15512,45 @@
         },
         {
           "q": [
-            "True or false: tan 338° = −tan 22°.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "tan 338°"
+                ]
+              ],
+              " equals ",
+              [
+                "ltr",
+                [
+                  "−tan 22°"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The reference angle is 22°; tangent is negative in Quadrants II and IV."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "22°"
+                ]
+              ],
+              "; quadrant IV determines the sign. Thus ",
+              [
+                "ltr",
+                [
+                  "tan 338° = −tan 22°"
+                ]
+              ],
+              ". "
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -13661,7 +15687,47 @@
         },
         {
           "q": [
-            "If θ is acute and tan θ = 35/12, find cos θ.",
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "tan θ = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "35"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "12"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " is an acute angle, then ",
+              [
+                "ltr",
+                [
+                  "cos θ"
+                ]
+              ],
+              " equals …"
+            ],
             [
               "37/12",
               "35/12",
@@ -13669,7 +15735,54 @@
               "12/37"
             ],
             3,
-            "Use opposite 35 and adjacent 12; the hypotenuse is 37. Cosine is adjacent over hypotenuse."
+            [
+              "The adjacent leg can be ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " and the opposite leg ",
+              [
+                "ltr",
+                [
+                  "35"
+                ]
+              ],
+              ", giving a hypotenuse of ",
+              [
+                "ltr",
+                [
+                  "37"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "cos θ = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "12"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "37"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -14202,13 +16315,45 @@
         },
         {
           "q": [
-            "True or false: tan 109° = −tan 71°.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "tan 109°"
+                ]
+              ],
+              " equals ",
+              [
+                "ltr",
+                [
+                  "−tan 71°"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "The reference angle is 71°; tangent is negative in Quadrants II and IV."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "71°"
+                ]
+              ],
+              "; quadrant II determines the sign. Thus ",
+              [
+                "ltr",
+                [
+                  "tan 109° = −tan 71°"
+                ]
+              ],
+              ". "
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -14487,7 +16632,47 @@
         },
         {
           "q": [
-            "If θ is acute and tan θ = 15/8, find cos θ.",
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "tan θ = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "15"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " is an acute angle, then ",
+              [
+                "ltr",
+                [
+                  "cos θ"
+                ]
+              ],
+              " equals …"
+            ],
             [
               "17/8",
               "15/8",
@@ -14495,7 +16680,54 @@
               "15/17"
             ],
             2,
-            "Use opposite 45 and adjacent 24; the hypotenuse is 51. Cosine is adjacent over hypotenuse."
+            [
+              "The adjacent leg can be ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " and the opposite leg ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              ", giving a hypotenuse of ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "cos θ = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "8"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "17"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -14972,13 +17204,45 @@
         },
         {
           "q": [
-            "True or false: sin 137° = cos 47°.",
+            [
+              "True or false: ",
+              [
+                "ltr",
+                [
+                  "sin 137°"
+                ]
+              ],
+              " equals ",
+              [
+                "ltr",
+                [
+                  "cos 47°"
+                ]
+              ],
+              "."
+            ],
             [
               "True",
               "False"
             ],
             0,
-            "Use the related-angle identity and the quadrant sign. The correct expression is cos 47°."
+            [
+              "The related acute angle is ",
+              [
+                "ltr",
+                [
+                  "43°"
+                ]
+              ],
+              "; sine and cosine at complementary angles agree. Thus ",
+              [
+                "ltr",
+                [
+                  "sin 137° = cos 47°"
+                ]
+              ],
+              ". "
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -14988,13 +17252,76 @@
         },
         {
           "q": [
-            "True or false: When the terminal side of θ passes through (−42, 144), cos θ is positive.",
+            [
+              "True or false: In standard position, the terminal side of angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " passes through ",
+              [
+                "ltr",
+                [
+                  "(−42, 144)"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "cos θ"
+                ]
+              ],
+              " is positive."
+            ],
             [
               "True",
               "False"
             ],
             1,
-            "The angle is in Quadrant II. Its actual sign is negative."
+            [
+              "The point is ",
+              [
+                "ltr",
+                [
+                  "(−42, 144)"
+                ]
+              ],
+              " and its distance from the origin is ",
+              [
+                "ltr",
+                [
+                  "150"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "cos θ = x/r = −",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "7"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "25"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -15902,7 +18229,30 @@
         },
         {
           "q": [
-            "The terminal side of angle θ passes through (−18, −24). Find tan θ.",
+            [
+              "In standard position, the terminal side of angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " passes through ",
+              [
+                "ltr",
+                [
+                  "(−18, −24)"
+                ]
+              ],
+              ". Find ",
+              [
+                "ltr",
+                [
+                  "tan θ"
+                ]
+              ],
+              "."
+            ],
             [
               "4/3",
               "−3/5",
@@ -15910,7 +18260,47 @@
               "−4/5"
             ],
             0,
-            "The distance from the origin is 30. Use tan θ = y/x = 4/3."
+            [
+              "The point is ",
+              [
+                "ltr",
+                [
+                  "(−18, −24)"
+                ]
+              ],
+              " and its distance from the origin is ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "tan θ = y/x = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
@@ -16640,7 +19030,23 @@
         },
         {
           "q": [
-            "What is the acute reference angle of −7987°?",
+            [
+              "For the standard-position angle ",
+              [
+                "ltr",
+                [
+                  "−7987°"
+                ]
+              ],
+              ", find the acute angle between its terminal side and the ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-axis."
+            ],
             [
               "293°",
               "113°",
@@ -16648,7 +19054,23 @@
               "23°"
             ],
             2,
-            "Add full turns to obtain 293°. The acute angle to the x-axis is 67°."
+            [
+              "The equivalent angle within one turn is ",
+              [
+                "ltr",
+                [
+                  "293°"
+                ]
+              ],
+              "; the acute angle to the axis is ",
+              [
+                "ltr",
+                [
+                  "67°"
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -16726,15 +19148,132 @@
         },
         {
           "q": [
-            "Find the exact value of cos 5700°.",
+            [
+              "Find the exact value of ",
+              [
+                "ltr",
+                [
+                  "cos 5700°"
+                ]
+              ],
+              "."
+            ],
             [
               "−1/2",
               "1/2",
-              "√3/2",
-              "√2/2"
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "3"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "2"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
             ],
             1,
-            "Remove full turns to get 300°. The reference angle is 60° and the sign is positive."
+            [
+              "An equivalent angle is ",
+              [
+                "ltr",
+                [
+                  "300°"
+                ]
+              ],
+              ", with related acute angle ",
+              [
+                "ltr",
+                [
+                  "60°"
+                ]
+              ],
+              ". Its quadrant gives ",
+              [
+                "ltr",
+                [
+                  "cos 5700° = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 103,
           "unit": 4,
@@ -16821,7 +19360,30 @@
         },
         {
           "q": [
-            "The terminal side of angle θ passes through (−96, 280). Find cos θ.",
+            [
+              "In standard position, the terminal side of angle ",
+              [
+                "ltr",
+                [
+                  "θ"
+                ]
+              ],
+              " passes through ",
+              [
+                "ltr",
+                [
+                  "(−96, 280)"
+                ]
+              ],
+              ". Find ",
+              [
+                "ltr",
+                [
+                  "cos θ"
+                ]
+              ],
+              "."
+            ],
             [
               "−12/37",
               "−35/12",
@@ -16829,7 +19391,47 @@
               "−12/35"
             ],
             0,
-            "The distance from the origin is 296. Use cos θ = x/r = −12/37."
+            [
+              "The point is ",
+              [
+                "ltr",
+                [
+                  "(−96, 280)"
+                ]
+              ],
+              " and its distance from the origin is ",
+              [
+                "ltr",
+                [
+                  "296"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "cos θ = x/r = −",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "12"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "37"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
           ],
           "bookPage": 95,
           "unit": 4,
