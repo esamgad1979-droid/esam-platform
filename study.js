@@ -1,14 +1,31 @@
 'use strict';
 const root=document.querySelector('#study'),Q=new URLSearchParams(location.search),ar=n=>String(n).replace(/\d/g,x=>'٠١٢٣٤٥٦٧٨٩'[x]);
 const el=(tag,attrs,...cs)=>{const n=document.createElement(tag);for(const [k,v] of Object.entries(attrs||{})){if(v==null||v===false)continue;if(k.startsWith('on'))n.addEventListener(k.slice(2),v);else n.setAttribute(k,v===true?'':v);}for(const c of cs.flat(Infinity)){if(c!=null&&c!==false)n.append(c);}return n;};
-const E=(tag,c,...cs)=>el(tag,c?{class:c}:{},...cs),B=(label,fn,attrs)=>el('button',{type:'button',onclick:fn,...attrs},label),A=(txt,href,klass='sbtn')=>el('a',{href,class:klass},txt),P=(txt,klass)=>E('p',klass,txt),hub=(o)=>'study.html?'+new URLSearchParams(o),main=()=>hub({track:'subjects'});
+// A small nonbreaking gap between Arabic prose prefixes and displayed numerals.
+// Apply after rich text is rendered. Leave stored questions, grading and math nodes alone.
+const proseNumberMark=/((?<![\p{L}\p{M}\p{N}])(?:و|بـ|لـ|الـ|للـ|على))(?=[0-9٠-٩۰-۹])/gu;
+const proseNumberEnd=/(?<![\p{L}\p{M}\p{N}])(?:و|بـ|لـ|الـ|للـ|على)$/u;
+const proseNumberStart=/^[0-9٠-٩۰-۹]/u;
+const proseMathTree='math,svg,sup,sub,[role="math"],[aria-hidden="true"],.srtlm,.sratom,.sltr,.sq-eg-expression,.stahmath,.stahwide,.sfrac,.school-power,.sqnum,.sq-qud-power,code';
+function proseNumberGap(node){
+ const w=document.createTreeWalker(node,NodeFilter.SHOW_TEXT);
+ for(let t=w.nextNode();t;t=w.nextNode()){
+  if(t.parentElement?.closest(proseMathTree))continue;
+  t.data=t.data.replace(proseNumberMark,'$1\u202f');
+  if(!proseNumberEnd.test(t.data))continue;
+  const next=t.nextSibling;
+  if(next&&(next.nodeType===Node.TEXT_NODE||next.nodeType===Node.ELEMENT_NODE&&next.matches('bdi.sqnum,bdi.sq-eg-expression,.sq-qud-power'))&&proseNumberStart.test(next.textContent))t.appendData('\u202f');
+ }
+ return node;
+}
+const E=(tag,c,...cs)=>el(tag,c?{class:c}:{},...cs),B=(label,fn,attrs)=>el('button',{type:'button',onclick:fn,...attrs},label),A=(txt,href,klass='sbtn')=>el('a',{href,class:klass},txt),P=(txt,klass)=>proseNumberGap(E('p',klass,txt)),hub=(o)=>'study.html?'+new URLSearchParams(o),main=()=>hub({track:'subjects'});
 const gradeLabels=['','الأول الابتدائي','الثاني الابتدائي','الثالث الابتدائي','الرابع الابتدائي','الخامس الابتدائي','السادس الابتدائي','الأول المتوسط','الثاني المتوسط','الثالث المتوسط','الأول الثانوي','الثاني الثانوي','الثالث الثانوي'];
 const stages={primary:['المرحلة الابتدائية',[1,2,3,4,5,6]],middle:['المرحلة المتوسطة',[7,8,9]],secondary:['المرحلة الثانوية',[10,11,12]]};
 const mu='study-materials/',term='الفصل الدراسي الأول';
 const load=async(n,version='')=>{const r=await fetch(mu+n+'.json'+(version?'?v='+encodeURIComponent(version):/^sa7t1-l02-0[456]-(practice|scored)$/.test(n)?'?v=signed-options-1':''));if(!r.ok)throw Error('material');return r.json();};
-function frame(title,desc,parts=[]){const trail=[['الرئيسية','./'],...parts];root.replaceChildren(E('nav','sbread',trail.map(([t,u],i)=>[i?'‹ ':null,A(t,u,'sprint')])),E('h1',null,title),desc&&P(desc,'snote'));}
-function row(title,txt,items){root.append(E('h2',null,title),...(txt?[P(txt,'snote')]:[]),E('div','sgrid',items));}
-function card(title,desc,action){return E('article','scell',E('h3',null,title),desc&&P(desc),action);}
+function frame(title,desc,parts=[]){const trail=[['الرئيسية','./'],...parts];root.replaceChildren(E('nav','sbread',trail.map(([t,u],i)=>[i?'‹ ':null,A(t,u,'sprint')])),proseNumberGap(E('h1',null,title)),desc&&P(desc,'snote'));}
+function row(title,txt,items){root.append(proseNumberGap(E('h2',null,title)),...(txt?[P(txt,'snote')]:[]),E('div','sgrid',items));}
+function card(title,desc,action){return E('article','scell',proseNumberGap(E('h3',null,title)),desc&&P(desc),action);}
 function pair(title,desc,url){return card(title,desc,el('a',{href:url,class:'sbtn','aria-label':'افتح '+title},Q.get('track')==='qudurat'?'افتح '+title:'افتح'));}
 function chip(label,url){return A(label,url,'sbtn primary');}
 function external(label,url){const u=new URL(url);if(!['https:','http:'].includes(u.protocol))throw Error('link');return el('a',{href:u.href,class:'sbtn',target:'_blank',rel:'noopener noreferrer'},label);}
@@ -1337,7 +1354,7 @@ const parts=[timedOut&&el('p',{role:'status',class:'snote'},'انتهت مدة �
  const revealBtn=d.reveal&&!feedback&&B('إظهار الحل',()=>{revealed.add(at);feedback=true;draw(false);area.querySelector('#sq-feedback')?.focus();});
  if(d.practice&&!d.auto&&!d.instant)checkBtn=B(d.reveal?'تحقّق من الإجابة':tr('تحقق من الإجابة','Check answer'),()=>{if(d.reveal)checked.add(at);feedback=true;draw(false);if(d.reveal)area.querySelector('#sq-feedback')?.focus();},{disabled:!answered(at)||d.reveal&&feedback});
  parts.push(E('div','sactions',d.reveal&&checkBtn,revealBtn,B(tr('السابق','Previous'),()=>move(at-1),{disabled:at===0}),B(tr('التالي','Next'),()=>move(at+1),{disabled:at===total-1}),!d.reveal&&checkBtn,!d.practice&&!submitted&&B(confirm?tr('تأكيد التسليم','Confirm submission'):tr('سلّم الاختبار','Submit test'),submit,{id:'study-submit'})),confirm&&el('p',{class:'salert',role:'alert'},tr('بعض الأسئلة بلا إجابة. يمكنك الرجوع إليها أو تأكيد التسليم.','Some questions are unanswered. Go back or confirm submission.')));
- area.replaceChildren(...parts.filter(Boolean).map(n=>n instanceof Node?n:document.createTextNode(n)));if(pilot)fitPilotQuestion(head);if(focus)(passage||head).focus();}
+ area.replaceChildren(...parts.filter(Boolean).map(n=>n instanceof Node?n:document.createTextNode(n)));for(const n of area.querySelectorAll('.sqtitle,.sopts button > span,.sfeedback p,section[aria-label="القطعة المقروءة"] p'))proseNumberGap(n);if(pilot)fitPilotQuestion(head);if(focus)(passage||head).focus();}
  if(timer){tick();if(!submitted)timerId=setInterval(tick,250);}
  draw(true);}
  if(target)run(target);else if(!qCompactMode(k)&&(d.auto||d.direct)&&d.models.length===1)run(d.models[0]);else list();}
