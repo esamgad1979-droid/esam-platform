@@ -1,7 +1,7 @@
 const grades={10:['الأول الثانوي','السنة الأولى المشتركة','1-1'],11:['الثاني الثانوي','المسار العام','2-1'],12:['الثالث الثانوي','المسار العام','3-1']};
 const bankPattern=/^sareview(10|11|12)-c([1-4])-(practice|scored)$/;
 const kindName={mcq:'اختر الإجابة',tf:'صواب أم خطأ',fill:'أكمل',written:'مسألة مقالية'};
-const bookByGrade={10:'رياضيات 1-1',11:'رياضيات 2-1',12:'رياضيات 3-1'};
+const bookByGrade={10:'1-1',11:'2-1',12:'3-1'};
 const western=/[٠-٩۰-۹]/u;
 export function createSecondaryReview({root,el,E,B,A,P,hub,frame,load,board}){
  const loaded=new Map();
@@ -44,7 +44,6 @@ export function createSecondaryReview({root,el,E,B,A,P,hub,frame,load,board}){
  const radicals=/[\uE000-\uE03F]/gu;
  const fracUnit=String.raw`[−-]?(?:\((?:[^()]|\([^()]*\))*\)|[\uE000-\uE03F]|(?:sin|cos|tan|cot|sec|csc)(?:[⁰¹²³⁴⁵⁶⁷⁸⁹]+)?\s*θ|[0-9]+(?:\.[0-9]+)?|[A-Za-zθ])(?:[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+)?`;
  const fractions=()=>new RegExp(`(${fracUnit})\\s*/\\s*(${fracUnit})(?![0-9A-Za-zθ⁰¹²³⁴⁵⁶⁷⁸⁹])`,'gu');
- const simpleSigned=/^[−-]\d+(?:\.\d+)?(?:\/\d+)?$/u;
  const isolates=/(?:\u2066([^\u2069]*)\u2069|\([−-]?\d+(?:\.\d+)?\s*[،,]\s*[−-]?\d+(?:\.\d+)?\))/gu;
  function equationBody(src){
   // Temporarily treat each entire radical as one atom; this keeps any inner division inside its bar.
@@ -80,14 +79,13 @@ export function createSecondaryReview({root,el,E,B,A,P,hub,frame,load,board}){
   return out;
  }
  function equation(src){
-  if(simpleSigned.test(src))return ['ltr',[src]]; // shared Arabic sign placement
   return ['srformula',equationBody(src),src];
  }
  function markup(text){
   if(typeof text!=='string')return text;
   let end=0;const tokens=[];
   for(const m of text.matchAll(isolates)){
-   const content=(m[1]??m[0]).replace(/([0-9])،\s*(?=[−-]?\d)/gu,'$1, ');
+   const content=(m[1]??m[0]).replace(/([0-9])،\s*(?=[−-]?\d)/gu,'$1, ').replace(/\)؛(?=\s*\()/gu,');');
    tokens.push(text.slice(end,m.index),equation(content));end=m.index+m[0].length;
   }
   if(!tokens.length)return text;
@@ -105,7 +103,7 @@ export function createSecondaryReview({root,el,E,B,A,P,hub,frame,load,board}){
   frame('مراجعة الرياضيات بالحل','',[[label+' · الفصل الأول',grade(g)]]);
   const title=root.querySelector('h1');title.className='r8-title';
   root.append(E('section','r8-hero',E('span','r8-tag',label+' · الفصل الدراسي الأول'),title,
-   E('div','r8-credits',E('strong',null,teacher),P('معلم رياضيات ومدرب قدرات وموهبة'),P('الرياضيات '+code+' · '+track)),
+   E('div','r8-credits',E('strong',null,teacher),P('معلم رياضيات ومدرب قدرات وموهبة'),E('p',null,'الرياضيات ',el('bdi',{dir:'ltr'},code),' · '+track)),
    P('تدرّب على أمثلة كل فصل، واكتب خطوات الحل على السبورة، ثم اختبر نفسك.','r8-intro'),
    E('div','r8-hero-links',A('ابدأ مراجعة الفصول','#sr-chapters','r8-primary'))));
   root.append(E('div','r8-stats',...[[4,'فصول'],[240,'سؤالًا تدريبيًا'],[8,'اختبارات تفاعلية']].map(([n,t])=>E('div',null,E('strong',null,String(n)),E('span',null,t)))));
@@ -122,7 +120,7 @@ export function createSecondaryReview({root,el,E,B,A,P,hub,frame,load,board}){
    note:'30 سؤالًا · اختيار من متعدد، وصواب أو خطأ، وأكمل، ومسائل مقالية بسيطة.',
    items:model.items.map(x=>({stem:markup(kindName[x.kind]+': '+x.stem),options:x.options?.map(markup)||null,key:x.key,display:markup(x.answer),points:1,
     label:x.kind==='written'?'اكتب خطواتك على السبورة، وأدخل الناتج النهائي هنا':x.kind==='fill'?'أكمل الإجابة هنا':undefined,
-    exp:markup(`${x.explanation} المرجع: ${bookByGrade[g]}، ص ${x.page} · ${x.anchor}.`)}))}));
+    exp:markup(`${x.explanation} المرجع: رياضيات \u2066${bookByGrade[g]}\u2069، ص ${x.page} · ${x.anchor}.`)}))}));
   return {title:`${practice?'تدريبات':'اختبارات'} الفصل ${c} · ${chapter.title}`,models,practice,numerals:'western'};
  }
  return {landing,bank,ready,top:()=>board.top(),home,grade,isBank:k=>bankPattern.test(k)};
