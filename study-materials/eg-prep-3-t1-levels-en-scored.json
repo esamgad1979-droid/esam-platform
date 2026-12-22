@@ -1,0 +1,5885 @@
+{
+  "title": "Prep 3 Mathematics | Leveled Models",
+  "note": "Term 1, 2026/2027. Start with direct application, then move to linked steps and extended reasoning. These textbook-based questions are not official exams.",
+  "numerals": "western",
+  "language": "en",
+  "mode": "scored",
+  "release": "eg-prep-3-levels-t1-v2",
+  "source": {
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/Math_EN_prep3_t1.pdf",
+    "edition": "2026/2027",
+    "term": 1
+  },
+  "models": [
+    {
+      "id": "eg-prep-3-t1-levels-en-scored-l1-m1",
+      "title": "Level 1 · Model 1",
+      "note": "Direct application · 10 questions",
+      "level": 1,
+      "items": [
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m1-q01",
+          "skill": "negative-exponent-reciprocal",
+          "bookUnit": 1,
+          "bookPage": 2,
+          "bookPdfPage": 6,
+          "q": [
+            [
+              "Evaluate ",
+              [
+                "ltr",
+                [
+                  "5",
+                  [
+                    "sup",
+                    [
+                      "−2"
+                    ]
+                  ]
+                ]
+              ],
+              " exactly.",
+              " Enter a number only."
+            ],
+            [],
+            "1/25",
+            [
+              "A negative exponent gives the reciprocal: ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5",
+                          [
+                            "sup",
+                            [
+                              "2"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "25"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m1-q02",
+          "skill": "read-quadratic-constant",
+          "bookUnit": 2,
+          "bookPage": 14,
+          "bookPdfPage": 18,
+          "q": [
+            [
+              "At which vertical coordinate does the graph of ",
+              [
+                "ltr",
+                [
+                  "y = ",
+                  "3x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4x + 8"
+                ]
+              ],
+              " cross the vertical axis?",
+              " Enter a number only."
+            ],
+            [],
+            "8",
+            [
+              "At the vertical axis, ",
+              [
+                "ltr",
+                "x = 0"
+              ],
+              ". Only the constant term remains: ",
+              [
+                "ltr",
+                "8"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m1-q03",
+          "skill": "read-zeros-from-intersections",
+          "bookUnit": 2,
+          "bookPage": 24,
+          "bookPdfPage": 28,
+          "q": [
+            [
+              "A polynomial graph meets the horizontal axis at ",
+              [
+                "ltr",
+                "(−4, 0)"
+              ],
+              " and ",
+              [
+                "ltr",
+                "(3, 0)"
+              ],
+              ". What is its set of real zeros?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "{4, −3}"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "{0}"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "{−4, 0, 3}"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "{−4, 3}"
+                ]
+              ]
+            ],
+            3,
+            [
+              "Real zeros are the horizontal coordinates where the vertical coordinate is zero: ",
+              [
+                "ltr",
+                "{−4, 3}"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m1-q04",
+          "skill": "subtract-same-denominator",
+          "bookUnit": 2,
+          "bookPage": 38,
+          "bookPdfPage": 42,
+          "q": [
+            [
+              "Find the numerator of ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "11"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x − 2"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " − ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x − 2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " when written with denominator ",
+              [
+                "ltr",
+                "x − 2"
+              ],
+              ".",
+              " Enter a number only."
+            ],
+            [],
+            "7",
+            [
+              "The denominators already match. Subtract the numerators: ",
+              [
+                "ltr",
+                "11 − 4 = 7"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m1-q05",
+          "skill": "recognise-aa",
+          "bookUnit": 3,
+          "bookPage": 55,
+          "bookPdfPage": 59,
+          "q": [
+            [
+              "Two triangles have matching angles of ",
+              [
+                "ltr",
+                "38°"
+              ],
+              " and ",
+              [
+                "ltr",
+                "67°"
+              ],
+              ". Which criterion guarantees their similarity from the information given?"
+            ],
+            [
+              [
+                "Side-angle-side"
+              ],
+              [
+                "Side-side-side"
+              ],
+              [
+                "Angle-angle"
+              ],
+              [
+                "Equal perimeters"
+              ]
+            ],
+            2,
+            [
+              "Two equal corresponding angles are enough for angle-angle similarity."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m1-q06",
+          "skill": "tangent-no-hypotenuse",
+          "bookUnit": 3,
+          "bookPage": 68,
+          "bookPdfPage": 72,
+          "q": [
+            [
+              "For the acute angle ",
+              [
+                "ltr",
+                "θ"
+              ],
+              " in a right triangle, the opposite leg is ",
+              [
+                "ltr",
+                "8"
+              ],
+              " and the adjacent leg is ",
+              [
+                "ltr",
+                "15"
+              ],
+              ". Find ",
+              [
+                "ltr",
+                "tan θ"
+              ],
+              ".",
+              " Enter a number only."
+            ],
+            [],
+            "8/15",
+            [
+              "Tangent is opposite over adjacent: ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "8"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "15"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m1-q07",
+          "skill": "horizontal-slope",
+          "bookUnit": 3,
+          "bookPage": 80,
+          "bookPdfPage": 84,
+          "q": [
+            [
+              "What is the slope of the horizontal line through ",
+              [
+                "ltr",
+                "(−2, 3)"
+              ],
+              " and ",
+              [
+                "ltr",
+                "(5, 3)"
+              ],
+              "?",
+              " Enter a number only."
+            ],
+            [],
+            "0",
+            [
+              "Both vertical coordinates equal ",
+              [
+                "ltr",
+                "3"
+              ],
+              ", so the change vertically is zero. The slope is ",
+              [
+                "ltr",
+                "0"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m1-q08",
+          "skill": "iqr-from-quartiles",
+          "bookUnit": 4,
+          "bookPage": 98,
+          "bookPdfPage": 102,
+          "q": [
+            [
+              "The lower quartile is ",
+              [
+                "ltr",
+                "8"
+              ],
+              ", the median is ",
+              [
+                "ltr",
+                "15"
+              ],
+              ", and the upper quartile is ",
+              [
+                "ltr",
+                "22"
+              ],
+              ". Find the interquartile range.",
+              " Enter a number only."
+            ],
+            [],
+            "14",
+            [
+              "Subtract the lower quartile from the upper quartile: ",
+              [
+                "ltr",
+                "22 − 8 = 14"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m1-q09",
+          "skill": "class-centre-from-boundaries",
+          "bookUnit": 4,
+          "bookPage": 100,
+          "bookPdfPage": 104,
+          "q": [
+            [
+              "One group covers values from ",
+              [
+                "ltr",
+                "12"
+              ],
+              " up to ",
+              [
+                "ltr",
+                "20"
+              ],
+              ". What class centre is used in the grouped calculation?",
+              " Enter a number only."
+            ],
+            [],
+            "16",
+            [
+              "The class centre is midway between the boundaries: ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "12 + 20"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " = ",
+              [
+                "ltr",
+                "16"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m1-q10",
+          "skill": "identify-every-real-domain",
+          "bookUnit": 2,
+          "bookPage": 29,
+          "bookPdfPage": 33,
+          "q": [
+            [
+              "Which of these rational functions is defined for every real ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "x"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "x² − 1"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "x + 1"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "x² + 1"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The denominator ",
+              [
+                "ltr",
+                [
+                  "x² + 1"
+                ]
+              ],
+              " is always positive, so it never excludes a real value. Each other denominator has at least one real zero."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-3-t1-levels-en-scored-l1-m2",
+      "title": "Level 1 · Model 2",
+      "note": "Direct application · 10 questions",
+      "level": 1,
+      "items": [
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m2-q01",
+          "skill": "match-rewritten-base",
+          "bookUnit": 1,
+          "bookPage": 8,
+          "bookPdfPage": 12,
+          "q": [
+            [
+              "Find ",
+              [
+                "ltr",
+                "x"
+              ],
+              " in ",
+              [
+                "ltr",
+                [
+                  "4",
+                  [
+                    "sup",
+                    [
+                      "x"
+                    ]
+                  ],
+                  " = 16"
+                ]
+              ],
+              ".",
+              " Enter a number only."
+            ],
+            [],
+            "2",
+            [
+              "Write ",
+              [
+                "ltr",
+                "16"
+              ],
+              " as ",
+              [
+                "ltr",
+                [
+                  "4",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ]
+                ]
+              ],
+              ". Equal powers with the same base have equal exponents, so ",
+              [
+                "ltr",
+                "x = 2"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m2-q02",
+          "skill": "vertex-of-vertex-form",
+          "bookUnit": 2,
+          "bookPage": 17,
+          "bookPdfPage": 21,
+          "q": [
+            [
+              "What is the vertex of the graph ",
+              [
+                "ltr",
+                [
+                  "y = −3",
+                  "(x + 2)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 7"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "(7, −2)"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "(2, 7)"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "(−2, 7)"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "(−2, −7)"
+                ]
+              ]
+            ],
+            2,
+            [
+              "The squared term is zero at ",
+              [
+                "ltr",
+                "x = −2"
+              ],
+              "; the graph has its vertex at ",
+              [
+                "ltr",
+                "(−2, 7)"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m2-q03",
+          "skill": "reciprocal-excluded-numerator",
+          "bookUnit": 2,
+          "bookPage": 41,
+          "bookPdfPage": 45,
+          "q": [
+            [
+              "For ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "x + 4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x − 3"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ", which value would make its reciprocal undefined even though the original fraction is defined?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "4"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "−4"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "−5"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "−3"
+                ]
+              ]
+            ],
+            1,
+            [
+              "The reciprocal divides by the original numerator. It becomes zero when ",
+              [
+                "ltr",
+                "x = −4"
+              ],
+              ", while the original denominator there is nonzero."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m2-q04",
+          "skill": "corresponding-angle",
+          "bookUnit": 3,
+          "bookPage": 49,
+          "bookPdfPage": 53,
+          "q": [
+            [
+              "Similar quadrilaterals ",
+              [
+                "ltr",
+                "ABCD"
+              ],
+              " and ",
+              [
+                "ltr",
+                "EFGH"
+              ],
+              " list their corresponding vertices in order. Angle ",
+              [
+                "ltr",
+                "C"
+              ],
+              " is ",
+              [
+                "ltr",
+                "82°"
+              ],
+              ". What is angle ",
+              [
+                "ltr",
+                "G"
+              ],
+              " in degrees?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "−82"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "84"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "82"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "80"
+                ]
+              ]
+            ],
+            2,
+            [
+              "Third vertex corresponds to third vertex, and corresponding angles are equal: ",
+              [
+                "ltr",
+                "82°"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m2-q05",
+          "skill": "identify-dilation-kind",
+          "bookUnit": 3,
+          "bookPage": 62,
+          "bookPdfPage": 66,
+          "q": [
+            [
+              "A dilation has positive scale factor ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Which description is correct?"
+            ],
+            [
+              [
+                "Lengths and angles both decrease."
+              ],
+              [
+                "Lengths decrease and angles stay the same."
+              ],
+              [
+                "Lengths increase and angles stay the same."
+              ],
+              [
+                "Lengths stay the same and angles decrease."
+              ]
+            ],
+            1,
+            [
+              "A positive scale factor smaller than 1 yields a reduction; it preserves angle measures."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m2-q06",
+          "skill": "special-angle-identification",
+          "bookUnit": 3,
+          "bookPage": 74,
+          "bookPdfPage": 78,
+          "q": [
+            [
+              "An acute angle has cosine ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Which listed degree measure is that angle?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "60"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "45"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "75"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "30"
+                ]
+              ]
+            ],
+            0,
+            [
+              "Only ",
+              [
+                "ltr",
+                "60°"
+              ],
+              " has cosine ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " among the listed angles."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m2-q07",
+          "skill": "intercept-form-to-equation",
+          "bookUnit": 3,
+          "bookPage": 86,
+          "bookPdfPage": 90,
+          "q": [
+            [
+              "A line has slope ",
+              [
+                "ltr",
+                "−4"
+              ],
+              " and vertical intercept ",
+              [
+                "ltr",
+                "7"
+              ],
+              ". Which equation matches?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "y = −4x − 7"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "y = −4x + 7"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "y = 4x + 7"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "y = 7x − 4"
+                ]
+              ]
+            ],
+            1,
+            [
+              "In ",
+              [
+                "ltr",
+                "y = mx + c"
+              ],
+              ", replace ",
+              [
+                "ltr",
+                "m"
+              ],
+              " with ",
+              [
+                "ltr",
+                "−4"
+              ],
+              " and ",
+              [
+                "ltr",
+                "c"
+              ],
+              " with ",
+              [
+                "ltr",
+                "7"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m2-q08",
+          "skill": "recognise-zero-spread",
+          "bookUnit": 4,
+          "bookPage": 99,
+          "bookPdfPage": 103,
+          "q": [
+            [
+              "What is the population standard deviation of ",
+              [
+                "ltr",
+                "9, 9, 9, 9"
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "0"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "3"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "4"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "−3"
+                ]
+              ]
+            ],
+            0,
+            [
+              "All values equal the mean, so all deviations from it are zero. The standard deviation is ",
+              [
+                "ltr",
+                "0"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m2-q09",
+          "skill": "read-vertex-on-graph",
+          "bookUnit": 2,
+          "bookPage": 15,
+          "bookPdfPage": 19,
+          "q": [
+            [
+              "Read the graph. What is the minimum value of the function?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "−3"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "−2"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "2"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "3"
+                ]
+              ]
+            ],
+            0,
+            [
+              "The lowest marked point is ",
+              [
+                "ltr",
+                "(2, −3)"
+              ],
+              ". Its vertical coordinate is the minimum function value: ",
+              [
+                "ltr",
+                "−3"
+              ],
+              "."
+            ]
+          ],
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 193 221",
+              "aria-label": "An upward parabola. The lowest marked point lies at (2, −3)."
+            },
+            [
+              [
+                "line",
+                {
+                  "x1": "28",
+                  "y1": "20",
+                  "x2": "28",
+                  "y2": "200",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "43",
+                  "y1": "20",
+                  "x2": "43",
+                  "y2": "200",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "58",
+                  "y1": "20",
+                  "x2": "58",
+                  "y2": "200",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "73",
+                  "y1": "20",
+                  "x2": "73",
+                  "y2": "200",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "88",
+                  "y1": "20",
+                  "x2": "88",
+                  "y2": "200",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "103",
+                  "y1": "20",
+                  "x2": "103",
+                  "y2": "200",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "118",
+                  "y1": "20",
+                  "x2": "118",
+                  "y2": "200",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "133",
+                  "y1": "20",
+                  "x2": "133",
+                  "y2": "200",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "148",
+                  "y1": "20",
+                  "x2": "148",
+                  "y2": "200",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "163",
+                  "y1": "20",
+                  "x2": "163",
+                  "y2": "200",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "28",
+                  "y1": "200",
+                  "x2": "163",
+                  "y2": "200",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "28",
+                  "y1": "185",
+                  "x2": "163",
+                  "y2": "185",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "28",
+                  "y1": "170",
+                  "x2": "163",
+                  "y2": "170",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "28",
+                  "y1": "155",
+                  "x2": "163",
+                  "y2": "155",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "28",
+                  "y1": "140",
+                  "x2": "163",
+                  "y2": "140",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "28",
+                  "y1": "125",
+                  "x2": "163",
+                  "y2": "125",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "28",
+                  "y1": "110",
+                  "x2": "163",
+                  "y2": "110",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "28",
+                  "y1": "95",
+                  "x2": "163",
+                  "y2": "95",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "28",
+                  "y1": "80",
+                  "x2": "163",
+                  "y2": "80",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "28",
+                  "y1": "65",
+                  "x2": "163",
+                  "y2": "65",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "28",
+                  "y1": "50",
+                  "x2": "163",
+                  "y2": "50",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "28",
+                  "y1": "35",
+                  "x2": "163",
+                  "y2": "35",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "28",
+                  "y1": "20",
+                  "x2": "163",
+                  "y2": "20",
+                  "stroke": "#cfdbd9",
+                  "stroke-width": "1"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "20",
+                  "y1": "125",
+                  "x2": "175",
+                  "y2": "125",
+                  "stroke": "#203638",
+                  "stroke-width": "1.6"
+                },
+                [],
+                ""
+              ],
+              [
+                "line",
+                {
+                  "x1": "73",
+                  "y1": "208",
+                  "x2": "73",
+                  "y2": "12",
+                  "stroke": "#203638",
+                  "stroke-width": "1.6"
+                },
+                [],
+                ""
+              ],
+              [
+                "text",
+                {
+                  "x": "28",
+                  "y": "137",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "−3"
+              ],
+              [
+                "text",
+                {
+                  "x": "43",
+                  "y": "137",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "−2"
+              ],
+              [
+                "text",
+                {
+                  "x": "58",
+                  "y": "137",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "−1"
+              ],
+              [
+                "text",
+                {
+                  "x": "88",
+                  "y": "137",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "1"
+              ],
+              [
+                "text",
+                {
+                  "x": "103",
+                  "y": "137",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "2"
+              ],
+              [
+                "text",
+                {
+                  "x": "118",
+                  "y": "137",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "3"
+              ],
+              [
+                "text",
+                {
+                  "x": "133",
+                  "y": "137",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "4"
+              ],
+              [
+                "text",
+                {
+                  "x": "148",
+                  "y": "137",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "5"
+              ],
+              [
+                "text",
+                {
+                  "x": "163",
+                  "y": "137",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "6"
+              ],
+              [
+                "text",
+                {
+                  "x": "68",
+                  "y": "203",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "−5"
+              ],
+              [
+                "text",
+                {
+                  "x": "68",
+                  "y": "188",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "−4"
+              ],
+              [
+                "text",
+                {
+                  "x": "68",
+                  "y": "173",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "−3"
+              ],
+              [
+                "text",
+                {
+                  "x": "68",
+                  "y": "158",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "−2"
+              ],
+              [
+                "text",
+                {
+                  "x": "68",
+                  "y": "143",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "−1"
+              ],
+              [
+                "text",
+                {
+                  "x": "68",
+                  "y": "113",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "1"
+              ],
+              [
+                "text",
+                {
+                  "x": "68",
+                  "y": "98",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "2"
+              ],
+              [
+                "text",
+                {
+                  "x": "68",
+                  "y": "83",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "3"
+              ],
+              [
+                "text",
+                {
+                  "x": "68",
+                  "y": "68",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "4"
+              ],
+              [
+                "text",
+                {
+                  "x": "68",
+                  "y": "53",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "5"
+              ],
+              [
+                "text",
+                {
+                  "x": "68",
+                  "y": "38",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "6"
+              ],
+              [
+                "text",
+                {
+                  "x": "68",
+                  "y": "23",
+                  "text-anchor": "end",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "7"
+              ],
+              [
+                "text",
+                {
+                  "x": "80",
+                  "y": "120",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "0"
+              ],
+              [
+                "text",
+                {
+                  "x": "183",
+                  "y": "129",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "x"
+              ],
+              [
+                "text",
+                {
+                  "x": "82",
+                  "y": "15",
+                  "text-anchor": "middle",
+                  "font-size": "10",
+                  "fill": "#203638",
+                  "direction": "ltr",
+                  "unicode-bidi": "bidi-override"
+                },
+                [],
+                "y"
+              ],
+              [
+                "path",
+                {
+                  "d": "M 55.656 20.571 L 56.125 23.516 L 56.594 26.431 L 57.062 29.316 L 57.531 32.173 L 58.000 35.000 L 58.469 37.798 L 58.938 40.566 L 59.406 43.306 L 59.875 46.016 L 60.344 48.696 L 60.812 51.348 L 61.281 53.970 L 61.750 56.562 L 62.219 59.126 L 62.688 61.660 L 63.156 64.165 L 63.625 66.641 L 64.094 69.087 L 64.562 71.504 L 65.031 73.892 L 65.500 76.250 L 65.969 78.579 L 66.438 80.879 L 66.906 83.149 L 67.375 85.391 L 67.844 87.603 L 68.312 89.785 L 68.781 91.938 L 69.250 94.062 L 69.719 96.157 L 70.188 98.223 L 70.656 100.259 L 71.125 102.266 L 71.594 104.243 L 72.062 106.191 L 72.531 108.110 L 73.000 110.000 L 73.469 111.860 L 73.938 113.691 L 74.406 115.493 L 74.875 117.266 L 75.344 119.009 L 75.812 120.723 L 76.281 122.407 L 76.750 124.062 L 77.219 125.688 L 77.688 127.285 L 78.156 128.853 L 78.625 130.391 L 79.094 131.899 L 79.562 133.379 L 80.031 134.829 L 80.500 136.250 L 80.969 137.642 L 81.438 139.004 L 81.906 140.337 L 82.375 141.641 L 82.844 142.915 L 83.312 144.160 L 83.781 145.376 L 84.250 146.562 L 84.719 147.720 L 85.188 148.848 L 85.656 149.946 L 86.125 151.016 L 86.594 152.056 L 87.062 153.066 L 87.531 154.048 L 88.000 155.000 L 88.469 155.923 L 88.938 156.816 L 89.406 157.681 L 89.875 158.516 L 90.344 159.321 L 90.812 160.098 L 91.281 160.845 L 91.750 161.562 L 92.219 162.251 L 92.688 162.910 L 93.156 163.540 L 93.625 164.141 L 94.094 164.712 L 94.562 165.254 L 95.031 165.767 L 95.500 166.250 L 95.969 166.704 L 96.438 167.129 L 96.906 167.524 L 97.375 167.891 L 97.844 168.228 L 98.312 168.535 L 98.781 168.813 L 99.250 169.062 L 99.719 169.282 L 100.188 169.473 L 100.656 169.634 L 101.125 169.766 L 101.594 169.868 L 102.062 169.941 L 102.531 169.985 L 103.000 170.000 L 103.469 169.985 L 103.938 169.941 L 104.406 169.868 L 104.875 169.766 L 105.344 169.634 L 105.812 169.473 L 106.281 169.282 L 106.750 169.062 L 107.219 168.813 L 107.688 168.535 L 108.156 168.228 L 108.625 167.891 L 109.094 167.524 L 109.562 167.129 L 110.031 166.704 L 110.500 166.250 L 110.969 165.767 L 111.438 165.254 L 111.906 164.712 L 112.375 164.141 L 112.844 163.540 L 113.312 162.910 L 113.781 162.251 L 114.250 161.562 L 114.719 160.845 L 115.188 160.098 L 115.656 159.321 L 116.125 158.516 L 116.594 157.681 L 117.062 156.816 L 117.531 155.923 L 118.000 155.000 L 118.469 154.048 L 118.938 153.066 L 119.406 152.056 L 119.875 151.016 L 120.344 149.946 L 120.812 148.848 L 121.281 147.720 L 121.750 146.562 L 122.219 145.376 L 122.688 144.160 L 123.156 142.915 L 123.625 141.641 L 124.094 140.337 L 124.562 139.004 L 125.031 137.642 L 125.500 136.250 L 125.969 134.829 L 126.438 133.379 L 126.906 131.899 L 127.375 130.391 L 127.844 128.853 L 128.312 127.285 L 128.781 125.688 L 129.250 124.062 L 129.719 122.407 L 130.188 120.723 L 130.656 119.009 L 131.125 117.266 L 131.594 115.493 L 132.062 113.691 L 132.531 111.860 L 133.000 110.000 L 133.469 108.110 L 133.938 106.191 L 134.406 104.243 L 134.875 102.266 L 135.344 100.259 L 135.812 98.223 L 136.281 96.157 L 136.750 94.062 L 137.219 91.938 L 137.688 89.785 L 138.156 87.603 L 138.625 85.391 L 139.094 83.149 L 139.562 80.879 L 140.031 78.579 L 140.500 76.250 L 140.969 73.892 L 141.438 71.504 L 141.906 69.087 L 142.375 66.641 L 142.844 64.165 L 143.312 61.660 L 143.781 59.126 L 144.250 56.562 L 144.719 53.970 L 145.188 51.348 L 145.656 48.696 L 146.125 46.016 L 146.594 43.306 L 147.062 40.566 L 147.531 37.798 L 148.000 35.000 L 148.469 32.173 L 148.938 29.316 L 149.406 26.431 L 149.875 23.516 L 150.344 20.571",
+                  "fill": "none",
+                  "stroke": "#8c304b",
+                  "stroke-width": "2.4",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                ""
+              ],
+              [
+                "circle",
+                {
+                  "cx": "103",
+                  "cy": "170",
+                  "r": "3.4",
+                  "fill": "#8c304b",
+                  "stroke": "white",
+                  "stroke-width": "0.8",
+                  "data-landmark": "1"
+                },
+                [],
+                ""
+              ]
+            ],
+            null
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l1-m2-q10",
+          "skill": "cancel-single-variable-with-original-domain",
+          "bookUnit": 2,
+          "bookPage": 35,
+          "bookPdfPage": 39,
+          "q": [
+            [
+              "Which choice simplifies ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3x"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "6x"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and keeps its original domain?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ],
+                ", for every real ",
+                [
+                  "ltr",
+                  [
+                    "x"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ],
+                ", with ",
+                [
+                  "ltr",
+                  [
+                    "x ≠ 0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ],
+                ", with ",
+                [
+                  "ltr",
+                  [
+                    "x ≠ 0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "x"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ],
+                ", with ",
+                [
+                  "ltr",
+                  [
+                    "x ≠ 0"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Cancelling ",
+              [
+                "ltr",
+                [
+                  "3x"
+                ]
+              ],
+              " leaves ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ", but the original denominator ",
+              [
+                "ltr",
+                [
+                  "6x"
+                ]
+              ],
+              " excludes ",
+              [
+                "ltr",
+                [
+                  "x = 0"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-3-t1-levels-en-scored-l2-m1",
+      "title": "Level 2 · Model 1",
+      "note": "Two-step reasoning · 10 questions",
+      "level": 2,
+      "items": [
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m1-q01",
+          "skill": "axis-from-zeros",
+          "bookUnit": 2,
+          "bookPage": 24,
+          "bookPdfPage": 28,
+          "q": [
+            [
+              "A quadratic graph crosses the horizontal axis at ",
+              [
+                "ltr",
+                "(−4, 0)"
+              ],
+              " and ",
+              [
+                "ltr",
+                "(8, 0)"
+              ],
+              ". Find the horizontal coordinate of its axis of symmetry.",
+              " Enter a number only."
+            ],
+            [],
+            "2",
+            [
+              "The graph is symmetric, so its axis lies halfway between the two intercepts: ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "−4 + 8"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " = ",
+              [
+                "ltr",
+                "2"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m1-q02",
+          "skill": "product-coefficient",
+          "bookUnit": 2,
+          "bookPage": 40,
+          "bookPdfPage": 44,
+          "q": [
+            [
+              "Simplify ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "7x"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x + 3"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "x + 3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " for ",
+              [
+                "ltr",
+                "x ≠ −3"
+              ],
+              ". What is the coefficient of ",
+              [
+                "ltr",
+                "x"
+              ],
+              " in the result?",
+              " Enter a number only."
+            ],
+            [],
+            "7/5",
+            [
+              "Cancel the common nonzero factor ",
+              [
+                "ltr",
+                "x + 3"
+              ],
+              ". The result is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "7x"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "; the coefficient is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "7"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m1-q03",
+          "skill": "sss-only-matching-triangle",
+          "bookUnit": 3,
+          "bookPage": 56,
+          "bookPdfPage": 60,
+          "q": [
+            [
+              "A triangle has side lengths ",
+              [
+                "ltr",
+                "5, 7, 9"
+              ],
+              ". Which set of side lengths guarantees a similar triangle?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "10, 12, 18"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "10, 14, 18"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "10, 14, 16"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "11, 14, 18"
+                ]
+              ]
+            ],
+            1,
+            [
+              "Each corresponding length in ",
+              [
+                "ltr",
+                "10, 14, 18"
+              ],
+              " is double the original length. The three equal ratios prove similarity."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m1-q04",
+          "skill": "opposite-from-adjacent-and-cosine",
+          "bookUnit": 3,
+          "bookPage": 69,
+          "bookPdfPage": 73,
+          "q": [
+            [
+              "An acute angle in a right triangle has cosine ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "9"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "41"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". The adjacent leg is ",
+              [
+                "ltr",
+                "9"
+              ],
+              " cm. Find the opposite leg in centimetres."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "37"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "40"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "43"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "−40"
+                ]
+              ]
+            ],
+            1,
+            [
+              "Cosine is adjacent divided by hypotenuse, so the hypotenuse is ",
+              [
+                "ltr",
+                "41"
+              ],
+              " cm. Pythagoras gives the opposite leg: ",
+              [
+                "ltr",
+                [
+                  [
+                    "rad",
+                    [
+                      "√",
+                      [
+                        "radicand",
+                        [
+                          "41",
+                          [
+                            "sup",
+                            [
+                              "2"
+                            ]
+                          ],
+                          " − ",
+                          "9",
+                          [
+                            "sup",
+                            [
+                              "2"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 40"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m1-q05",
+          "skill": "perpendicular-vertical-horizontal",
+          "bookUnit": 3,
+          "bookPage": 80,
+          "bookPdfPage": 84,
+          "q": [
+            [
+              "A line is perpendicular to the vertical line ",
+              [
+                "ltr",
+                "x = −2"
+              ],
+              " and passes through ",
+              [
+                "ltr",
+                "(6, 3)"
+              ],
+              ". Which is its equation?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "x = 6"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "y = 6"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "y = 3"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "x = −2"
+                ]
+              ]
+            ],
+            2,
+            [
+              "A perpendicular to a vertical line is horizontal. Every point has vertical coordinate ",
+              [
+                "ltr",
+                "3"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m1-q06",
+          "skill": "grouped-standard-deviation-exact",
+          "bookUnit": 4,
+          "bookPage": 100,
+          "bookPdfPage": 104,
+          "q": [
+            [
+              "The four observations are grouped at class centres ",
+              [
+                "ltr",
+                "14, 18, 22"
+              ],
+              " with frequencies ",
+              [
+                "ltr",
+                "1, 2, 1"
+              ],
+              " respectively. Using the centres, find the exact estimated population standard deviation."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "4"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2",
+                    [
+                      "rad",
+                      [
+                        "√",
+                        [
+                          "radicand",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "rad",
+                      [
+                        "√",
+                        [
+                          "radicand",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "rad",
+                      [
+                        "√",
+                        [
+                          "radicand",
+                          [
+                            "18"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The estimated mean is ",
+              [
+                "ltr",
+                "18"
+              ],
+              ". The weighted mean squared deviation is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "16 + 0 + 0 + 16"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " = ",
+              [
+                "ltr",
+                "8"
+              ],
+              ", so its square root is ",
+              [
+                "ltr",
+                [
+                  "2",
+                  [
+                    "rad",
+                    [
+                      "√",
+                      [
+                        "radicand",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m1-q07",
+          "skill": "reciprocal-after-cancelling-powers",
+          "bookUnit": 1,
+          "bookPage": 5,
+          "bookPdfPage": 9,
+          "q": [
+            [
+              "For ",
+              [
+                "ltr",
+                [
+                  "a ≠ 0"
+                ]
+              ],
+              ", simplify ",
+              [
+                "ltr",
+                [
+                  "(",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "(a²)³"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "(a³)²"
+                        ]
+                      ]
+                    ]
+                  ],
+                  ")⁻²"
+                ]
+              ],
+              ".",
+              " Enter a number only."
+            ],
+            [],
+            "1",
+            [
+              "Both the numerator and denominator inside the parentheses equal ",
+              [
+                "ltr",
+                [
+                  "a⁶"
+                ]
+              ],
+              ". The quotient is ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              ", and raising ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " to a negative exponent still gives ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m1-q08",
+          "skill": "recover-quadratic-maximum-from-axis",
+          "bookUnit": 2,
+          "bookPage": 14,
+          "bookPdfPage": 18,
+          "q": [
+            [
+              "The axis of symmetry of ",
+              [
+                "ltr",
+                [
+                  "f(x) = ax² − 4x + 3"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "x = −1"
+                ]
+              ],
+              ". Find the maximum value of ",
+              [
+                "ltr",
+                [
+                  "f"
+                ]
+              ],
+              ".",
+              " Enter a number only."
+            ],
+            [],
+            "5",
+            [
+              "In standard form, the axis is ",
+              [
+                "ltr",
+                [
+                  "x = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "−b"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2a"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Here ",
+              [
+                "ltr",
+                [
+                  "b = −4"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2a"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = −1"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "a = −2"
+                ]
+              ],
+              ". The parabola opens downwards. At the vertex, ",
+              [
+                "ltr",
+                [
+                  "f(−1) = −2 + 4 + 3 = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m1-q09",
+          "skill": "factor-before-preserving-two-holes",
+          "bookUnit": 2,
+          "bookPage": 35,
+          "bookPdfPage": 39,
+          "q": [
+            [
+              "Which choice simplifies ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "(x − 2)(x + 5)"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "(x − 2)(x + 1)"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and keeps both original restrictions?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "x + 1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "x + 5"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ],
+                "; exclude ",
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ],
+                " and ",
+                [
+                  "ltr",
+                  [
+                    "−1"
+                  ]
+                ],
+                "."
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "x + 5"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "x + 1"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ],
+                "; exclude only ",
+                [
+                  "ltr",
+                  [
+                    "−1"
+                  ]
+                ],
+                "."
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "x + 5"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "x + 1"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ],
+                "; exclude only ",
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ],
+                "."
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "x + 5"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "x + 1"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ],
+                "; exclude ",
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ],
+                " and ",
+                [
+                  "ltr",
+                  [
+                    "−1"
+                  ]
+                ],
+                "."
+              ]
+            ],
+            3,
+            [
+              "Cancel ",
+              [
+                "ltr",
+                [
+                  "x − 2"
+                ]
+              ],
+              " where the original fraction is defined. The two original denominator factors had zeros at ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−1"
+                ]
+              ],
+              ", so neither value may be restored."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m1-q10",
+          "skill": "dilation-ratio-from-aligned-segments",
+          "bookUnit": 3,
+          "bookPage": 64,
+          "bookPdfPage": 68,
+          "q": [
+            [
+              "A dilation with centre ",
+              [
+                "ltr",
+                [
+                  "O"
+                ]
+              ],
+              " maps ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              " to ",
+              [
+                "ltr",
+                [
+                  "P′"
+                ]
+              ],
+              " between ",
+              [
+                "ltr",
+                [
+                  "O"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "OP′ = 6"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "P′P = 9"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AB = 20"
+                ]
+              ],
+              ", find the length of the image of ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              ".",
+              " Enter a number only."
+            ],
+            [],
+            "8",
+            [
+              "The original distance is ",
+              [
+                "ltr",
+                [
+                  "OP = 6 + 9 = 15"
+                ]
+              ],
+              ". The scale factor is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "6"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "15"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ", so the image length is ",
+              [
+                "ltr",
+                [
+                  "20 × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-3-t1-levels-en-scored-l2-m2",
+      "title": "Level 2 · Model 2",
+      "note": "Two-step reasoning · 8 questions",
+      "level": 2,
+      "items": [
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m2-q01",
+          "skill": "division-quotient-value",
+          "bookUnit": 2,
+          "bookPage": 41,
+          "bookPdfPage": 45,
+          "q": [
+            [
+              "Find the exact value of ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x + 2"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " ÷ ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "6"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x + 1"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " at ",
+              [
+                "ltr",
+                "x = 0"
+              ],
+              ".",
+              " Enter a number only."
+            ],
+            [],
+            "1/4",
+            [
+              "Multiply by the reciprocal of the second fraction. At ",
+              [
+                "ltr",
+                "x = 0"
+              ],
+              ", this gives ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " × ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "6"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " = ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m2-q02",
+          "skill": "opposite-angle-special",
+          "bookUnit": 3,
+          "bookPage": 74,
+          "bookPdfPage": 78,
+          "q": [
+            [
+              "In a right triangle, one acute angle is ",
+              [
+                "ltr",
+                "30°"
+              ],
+              ". Find the exact cosine of the other acute angle."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "1"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "3"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            [
+                              "rad",
+                              [
+                                "√",
+                                [
+                                  "radicand",
+                                  [
+                                    "2"
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The acute angles add to ",
+              [
+                "ltr",
+                "90°"
+              ],
+              "; the other is ",
+              [
+                "ltr",
+                "60°"
+              ],
+              ". Its cosine is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m2-q03",
+          "skill": "inverse-linear-coordinate",
+          "bookUnit": 3,
+          "bookPage": 86,
+          "bookPdfPage": 90,
+          "q": [
+            [
+              "The line ",
+              [
+                "ltr",
+                "y = −3x + 5"
+              ],
+              " contains a point with vertical coordinate ",
+              [
+                "ltr",
+                "−10"
+              ],
+              ". Find its horizontal coordinate.",
+              " Enter a number only."
+            ],
+            [],
+            "5",
+            [
+              "Substitute the vertical coordinate: ",
+              [
+                "ltr",
+                "−10 = −3x + 5"
+              ],
+              ". Subtract ",
+              [
+                "ltr",
+                "5"
+              ],
+              " and divide by ",
+              [
+                "ltr",
+                "−3"
+              ],
+              " to get ",
+              [
+                "ltr",
+                "x = 5"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m2-q04",
+          "skill": "unequal-weight-mean",
+          "bookUnit": 4,
+          "bookPage": 100,
+          "bookPdfPage": 104,
+          "q": [
+            [
+              "In grouped data, the class centred at ",
+              [
+                "ltr",
+                "12"
+              ],
+              " occurs ",
+              [
+                "ltr",
+                "3"
+              ],
+              " times. The classes centred at ",
+              [
+                "ltr",
+                "17"
+              ],
+              " and ",
+              [
+                "ltr",
+                "22"
+              ],
+              " occur once each. Find the estimated mean.",
+              " Enter a number only."
+            ],
+            [],
+            "15",
+            [
+              "Multiply each centre by its frequency and divide by the total frequency: ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3 × 12 + 17 + 22"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " = ",
+              [
+                "ltr",
+                "15"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m2-q05",
+          "skill": "polynomial-no-real-zero",
+          "bookUnit": 2,
+          "bookPage": 23,
+          "bookPdfPage": 27,
+          "q": [
+            [
+              "Which statement about the real zeros of ",
+              [
+                "ltr",
+                [
+                  "f(x) = ",
+                  "(x − 2)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " + 7"
+                ]
+              ],
+              " is correct?"
+            ],
+            [
+              [
+                "There are exactly two."
+              ],
+              [
+                "There are no real zeros."
+              ],
+              [
+                "Every real number is a zero."
+              ],
+              [
+                "There is exactly one, at 2."
+              ]
+            ],
+            1,
+            [
+              "The square is nonnegative for every real ",
+              [
+                "ltr",
+                "x"
+              ],
+              "; adding ",
+              [
+                "ltr",
+                "7"
+              ],
+              " makes the function strictly positive."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m2-q06",
+          "skill": "collect-identical-powers-to-solve",
+          "bookUnit": 1,
+          "bookPage": 8,
+          "bookPdfPage": 12,
+          "q": [
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "3ˣ + 3ˣ + 3ˣ = 81"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "9ˣ"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "727"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "731"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "729"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "−729"
+                ]
+              ]
+            ],
+            2,
+            [
+              "The left side is ",
+              [
+                "ltr",
+                [
+                  "3 × 3ˣ"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "3ˣ = 27 = 3³"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "x = 3"
+                ]
+              ],
+              ". Then ",
+              [
+                "ltr",
+                [
+                  "9³ = 729"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m2-q07",
+          "skill": "count-integers-in-rational-domain",
+          "bookUnit": 2,
+          "bookPage": 29,
+          "bookPdfPage": 33,
+          "q": [
+            [
+              "How many of the integers from ",
+              [
+                "ltr",
+                [
+                  "−6"
+                ]
+              ],
+              " to ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ", including both endpoints, belong to the domain of ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "x"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x² − 25"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "−11"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "11"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "8"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "14"
+                ]
+              ]
+            ],
+            1,
+            [
+              "There are ",
+              [
+                "ltr",
+                [
+                  "13"
+                ]
+              ],
+              " integers in the interval. The denominator is zero only at ",
+              [
+                "ltr",
+                [
+                  "−5"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "13 − 2 = 11"
+                ]
+              ],
+              " are allowed."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l2-m2-q08",
+          "skill": "infer-corresponding-quadrilateral-angle",
+          "bookUnit": 3,
+          "bookPage": 49,
+          "bookPdfPage": 53,
+          "q": [
+            [
+              "Quadrilaterals ",
+              [
+                "ltr",
+                [
+                  "ABCD"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "PQRS"
+                ]
+              ],
+              " are similar in that order. If ",
+              [
+                "ltr",
+                [
+                  "∠A = 110°"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "∠C = 85°"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "∠D = 100°"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "∠Q"
+                ]
+              ],
+              " in degrees."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "−65"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "64"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "65"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "66"
+                ]
+              ]
+            ],
+            2,
+            [
+              "The angles of ",
+              [
+                "ltr",
+                [
+                  "ABCD"
+                ]
+              ],
+              " sum to ",
+              [
+                "ltr",
+                [
+                  "360°"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "∠B = 360° − 110° − 85° − 100° = 65°"
+                ]
+              ],
+              ". Angle ",
+              [
+                "ltr",
+                [
+                  "B"
+                ]
+              ],
+              " corresponds to ",
+              [
+                "ltr",
+                [
+                  "Q"
+                ]
+              ],
+              ", so both measure ",
+              [
+                "ltr",
+                [
+                  "65°"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-3-t1-levels-en-scored-l3-m1",
+      "title": "Level 3 · Model 1",
+      "note": "Extended reasoning · 10 questions",
+      "level": 3,
+      "items": [
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m1-q01",
+          "skill": "quadratic-from-vertex-and-origin",
+          "bookUnit": 2,
+          "bookPage": 17,
+          "bookPdfPage": 21,
+          "q": [
+            [
+              "A quadratic graph has vertex ",
+              [
+                "ltr",
+                "(2, −4)"
+              ],
+              " and passes through the origin. Find the value of the function at ",
+              [
+                "ltr",
+                "x = 5"
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "3"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "7"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "−5"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "5"
+                ]
+              ]
+            ],
+            3,
+            [
+              "Its vertex form is ",
+              [
+                "ltr",
+                [
+                  "f(x) = a",
+                  "(x − 2)",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4"
+                ]
+              ],
+              ". At the origin, ",
+              [
+                "ltr",
+                "0 = 4a − 4"
+              ],
+              ", so ",
+              [
+                "ltr",
+                "a = 1"
+              ],
+              ". At ",
+              [
+                "ltr",
+                "x = 5"
+              ],
+              " the function is ",
+              [
+                "ltr",
+                "9 − 4 = 5"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m1-q02",
+          "skill": "quotient-three-restrictions",
+          "bookUnit": 2,
+          "bookPage": 41,
+          "bookPdfPage": 45,
+          "q": [
+            [
+              "Consider this quotient: ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "x − 1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x + 2"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " ÷ ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "(x − 1)(x + 3)"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x + 2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " Which list gives exactly the values where it is undefined?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "−2, 1"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "−3, −2, 1"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "−3, −2"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "−3"
+                ]
+              ]
+            ],
+            1,
+            [
+              "Both input fractions exclude ",
+              [
+                "ltr",
+                "x = −2"
+              ],
+              ". Also exclude ",
+              [
+                "ltr",
+                "x = 1"
+              ],
+              " and ",
+              [
+                "ltr",
+                "x = −3"
+              ],
+              ", where the divisor equals zero. Cancellation cannot restore any of these values."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m1-q03",
+          "skill": "altitude-geometric-mean-from-whole",
+          "bookUnit": 3,
+          "bookPage": 57,
+          "bookPdfPage": 61,
+          "q": [
+            [
+              "In a right triangle, the altitude from the right angle divides the hypotenuse of length ",
+              [
+                "ltr",
+                "25"
+              ],
+              " into two segments. The shorter segment is ",
+              [
+                "ltr",
+                "9"
+              ],
+              ". Find the altitude.",
+              " Enter a number only."
+            ],
+            [],
+            "12",
+            [
+              "The second segment is ",
+              [
+                "ltr",
+                "16"
+              ],
+              ". The two smaller triangles are similar, so the square of the altitude is the product of the segments: ",
+              [
+                "ltr",
+                "9 × 16 = 144"
+              ],
+              ". The altitude is ",
+              [
+                "ltr",
+                "12"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m1-q04",
+          "skill": "recover-dilation-centre-next-point",
+          "bookUnit": 3,
+          "bookPage": 63,
+          "bookPdfPage": 67,
+          "q": [
+            [
+              "A dilation with scale factor ",
+              [
+                "ltr",
+                "2"
+              ],
+              " maps ",
+              [
+                "ltr",
+                "(3, 4)"
+              ],
+              " to ",
+              [
+                "ltr",
+                "(8, 10)"
+              ],
+              ". It also maps ",
+              [
+                "ltr",
+                "(1, 2)"
+              ],
+              " to another point. What is that image’s horizontal coordinate?",
+              " Enter a number only."
+            ],
+            [],
+            "4",
+            [
+              "With scale factor 2, the original point is the midpoint of the centre and its image. This gives centre ",
+              [
+                "ltr",
+                "(−2, −2)"
+              ],
+              ". From that centre, double the second point’s horizontal displacement to obtain horizontal coordinate ",
+              [
+                "ltr",
+                "4"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m1-q05",
+          "skill": "perpendicular-parameter-from-point",
+          "bookUnit": 3,
+          "bookPage": 82,
+          "bookPdfPage": 86,
+          "q": [
+            [
+              "Points ",
+              [
+                "ltr",
+                "(2, 5)"
+              ],
+              " and ",
+              [
+                "ltr",
+                "(6, 13)"
+              ],
+              " determine a line. A perpendicular line passes through both ",
+              [
+                "ltr",
+                "(8, 7)"
+              ],
+              " and ",
+              [
+                "ltr",
+                "(a, 1)"
+              ],
+              ". Find ",
+              [
+                "ltr",
+                "a"
+              ],
+              ".",
+              " Enter a number only."
+            ],
+            [],
+            "20",
+            [
+              "The first slope is ",
+              [
+                "ltr",
+                "2"
+              ],
+              ", so the second slope is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "−1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Since the second vertical change is ",
+              [
+                "ltr",
+                "−6"
+              ],
+              ", its horizontal change must be ",
+              [
+                "ltr",
+                "12"
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                "a = 20"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m1-q06",
+          "skill": "even-list-outlier-iqr-and-range",
+          "bookUnit": 4,
+          "bookPage": 98,
+          "bookPdfPage": 102,
+          "q": [
+            [
+              "The value ",
+              [
+                "ltr",
+                "24"
+              ],
+              " is added to the sorted data ",
+              [
+                "ltr",
+                "2, 4, 5, 7, 8, 10, 13"
+              ],
+              ". By how much does the interquartile range increase? Use the median of each half.",
+              " Enter a number only."
+            ],
+            [],
+            "1",
+            [
+              "Before the addition, the quartiles are ",
+              [
+                "ltr",
+                "4"
+              ],
+              " and ",
+              [
+                "ltr",
+                "10"
+              ],
+              ", so the interquartile range is ",
+              [
+                "ltr",
+                "6"
+              ],
+              ". Afterwards the two groups of four give quartiles ",
+              [
+                "ltr",
+                "4.5"
+              ],
+              " and ",
+              [
+                "ltr",
+                "11.5"
+              ],
+              ", so the new interquartile range is ",
+              [
+                "ltr",
+                "7"
+              ],
+              ", up by ",
+              [
+                "ltr",
+                "1"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m1-q07",
+          "skill": "fit-dilation-with-area-constraint",
+          "bookUnit": 3,
+          "bookPage": 67,
+          "bookPdfPage": 71,
+          "q": [
+            [
+              "A rectangle has dimensions ",
+              [
+                "ltr",
+                "8"
+              ],
+              " by ",
+              [
+                "ltr",
+                "12"
+              ],
+              ". Enlarge it without rotating so it fits in a rectangle ",
+              [
+                "ltr",
+                "21"
+              ],
+              " by ",
+              [
+                "ltr",
+                "30"
+              ],
+              ", first side matching first side. What is the maximum enlarged area in square units?",
+              " Enter a number only."
+            ],
+            [],
+            "600",
+            [
+              "The scale factor must be at most ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "21"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and at most ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "30"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "12"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". The smaller bound ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "5"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " limits the scale. The result is ",
+              [
+                "ltr",
+                "20"
+              ],
+              " by ",
+              [
+                "ltr",
+                "30"
+              ],
+              ", so its area is ",
+              [
+                "ltr",
+                "600"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m1-q08",
+          "skill": "evaluate-from-two-known-powers",
+          "bookUnit": 1,
+          "bookPage": 5,
+          "bookPdfPage": 9,
+          "q": [
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "3ᵃ = 4"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "3ᵇ = 2"
+                ]
+              ],
+              ", evaluate ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "27ᵃ"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "9ᵇ"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ".",
+              " Enter a number only."
+            ],
+            [],
+            "16",
+            [
+              "Rewrite ",
+              [
+                "ltr",
+                [
+                  "27ᵃ = (3ᵃ)³ = 4³ = 64"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "9ᵇ = (3ᵇ)² = 2² = 4"
+                ]
+              ],
+              ". The quotient is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "64"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = 16"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m1-q09",
+          "skill": "differentiate-two-sets-of-domain-exclusions",
+          "bookUnit": 2,
+          "bookPage": 29,
+          "bookPdfPage": 33,
+          "q": [
+            [
+              "Let ",
+              [
+                "ltr",
+                [
+                  "f(x) = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x² − x − 6"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "g(x) = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "x"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x² + 5x + 6"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Which real value is excluded from the domain of ",
+              [
+                "ltr",
+                [
+                  "f"
+                ]
+              ],
+              " but allowed in the domain of ",
+              [
+                "ltr",
+                [
+                  "g"
+                ]
+              ],
+              "?",
+              " Enter a number only."
+            ],
+            [],
+            "3",
+            [
+              "Factor the first denominator as ",
+              [
+                "ltr",
+                [
+                  "(x − 3)(x + 2)"
+                ]
+              ],
+              ", so its exclusions are ",
+              [
+                "ltr",
+                [
+                  "3, −2"
+                ]
+              ],
+              ". The second is ",
+              [
+                "ltr",
+                [
+                  "(x + 3)(x + 2)"
+                ]
+              ],
+              ", so its exclusions are ",
+              [
+                "ltr",
+                [
+                  "−3, −2"
+                ]
+              ],
+              ". Therefore ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " is excluded only from ",
+              [
+                "ltr",
+                [
+                  "f"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m1-q10",
+          "skill": "perimeter-ratio-recover-two-lengths",
+          "bookUnit": 3,
+          "bookPage": 51,
+          "bookPdfPage": 55,
+          "q": [
+            [
+              "Two similar polygons have perimeter ratio ",
+              [
+                "ltr",
+                [
+                  "3 : 2"
+                ]
+              ],
+              ", larger to smaller. A pair of corresponding sides differs in length by ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " units. Find the sum of those two lengths.",
+              " Enter a number only."
+            ],
+            [],
+            "20",
+            [
+              "The side ratio is also ",
+              [
+                "ltr",
+                [
+                  "3 : 2"
+                ]
+              ],
+              ". The difference is one ratio part, so one part is ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". The two lengths are ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              ", with sum ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-3-t1-levels-en-scored-l3-m2",
+      "title": "Level 3 · Model 2",
+      "note": "Extended reasoning · 10 questions",
+      "level": 3,
+      "items": [
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m2-q01",
+          "skill": "zero-of-sum-distinct-denominators",
+          "bookUnit": 2,
+          "bookPage": 39,
+          "bookPdfPage": 43,
+          "q": [
+            [
+              "For which real value is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x − 2"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " + ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "x"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x",
+                          [
+                            "sup",
+                            [
+                              "2"
+                            ]
+                          ],
+                          " − 4"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " equal to zero?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "−2"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "−1"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "2"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "1"
+                ]
+              ]
+            ],
+            1,
+            [
+              "The common denominator is ",
+              [
+                "ltr",
+                [
+                  "x",
+                  [
+                    "sup",
+                    [
+                      "2"
+                    ]
+                  ],
+                  " − 4"
+                ]
+              ],
+              ", with ",
+              [
+                "ltr",
+                "−2, 2"
+              ],
+              " excluded. Combining the fractions gives numerator ",
+              [
+                "ltr",
+                "2x + 2"
+              ],
+              ", which is zero at the allowed value ",
+              [
+                "ltr",
+                "x = −1"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m2-q02",
+          "skill": "rebase-three-terms",
+          "bookUnit": 1,
+          "bookPage": 8,
+          "bookPdfPage": 12,
+          "q": [
+            [
+              "Solve ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "9",
+                          [
+                            "sup",
+                            [
+                              "x"
+                            ]
+                          ]
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3",
+                          [
+                            "sup",
+                            [
+                              "x − 3"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = ",
+                  "27",
+                  [
+                    "sup",
+                    [
+                      "x − 1"
+                    ]
+                  ]
+                ]
+              ],
+              " for ",
+              [
+                "ltr",
+                "x"
+              ],
+              ".",
+              " Enter a number only."
+            ],
+            [],
+            "3",
+            [
+              "Rewrite every power with base ",
+              [
+                "ltr",
+                "3"
+              ],
+              ". The exponents must satisfy ",
+              [
+                "ltr",
+                "2x − (x − 3) = 3(x − 1)"
+              ],
+              ". This gives ",
+              [
+                "ltr",
+                "x = 3"
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m2-q03",
+          "skill": "shadow-similarity-plus-height",
+          "bookUnit": 3,
+          "bookPage": 58,
+          "bookPdfPage": 62,
+          "q": [
+            [
+              "On level ground at the same moment, a ",
+              [
+                "ltr",
+                "2"
+              ],
+              " m pole casts a ",
+              [
+                "ltr",
+                "3"
+              ],
+              " m shadow. A tower with an antenna on its top casts a total shadow of ",
+              [
+                "ltr",
+                "30"
+              ],
+              " m. The tower alone is ",
+              [
+                "ltr",
+                "4"
+              ],
+              " m tall. What is the antenna’s height in metres?",
+              " Enter a number only."
+            ],
+            [],
+            "16",
+            [
+              "The height-to-shadow ratio is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Total height is ",
+              [
+                "ltr",
+                "30 × 2/3 = 20"
+              ],
+              "; subtract the tower height ",
+              [
+                "ltr",
+                "4"
+              ],
+              " to get ",
+              [
+                "ltr",
+                "16"
+              ],
+              " m."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m2-q04",
+          "skill": "exact-trig-expression",
+          "bookUnit": 3,
+          "bookPage": 74,
+          "bookPdfPage": 78,
+          "q": [
+            [
+              "Find the exact value of ",
+              [
+                "ltr",
+                [
+                  "sin 45° × cos 45° − tan 30° × tan 60°"
+                ]
+              ],
+              ".",
+              " Enter a number only."
+            ],
+            [],
+            "-1/2",
+            [
+              "The first product is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". The second product is ",
+              [
+                "ltr",
+                "1"
+              ],
+              ". Subtract to get ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "−1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m2-q05",
+          "skill": "frequency-from-target-spread",
+          "bookUnit": 4,
+          "bookPage": 100,
+          "bookPdfPage": 104,
+          "q": [
+            [
+              "In grouped data, the classes centred at ",
+              [
+                "ltr",
+                "8"
+              ],
+              " and ",
+              [
+                "ltr",
+                "16"
+              ],
+              " each have frequency ",
+              [
+                "ltr",
+                "2"
+              ],
+              ". The class centred at ",
+              [
+                "ltr",
+                "12"
+              ],
+              " has unknown frequency. Using the class centres, the estimated population standard deviation is exactly ",
+              [
+                "ltr",
+                "2"
+              ],
+              ". Find the unknown frequency.",
+              " Enter a number only."
+            ],
+            [],
+            "12",
+            [
+              "The values balance about ",
+              [
+                "ltr",
+                "12"
+              ],
+              ", the mean. The total squared deviation is ",
+              [
+                "ltr",
+                "64"
+              ],
+              ". A standard deviation of ",
+              [
+                "ltr",
+                "2"
+              ],
+              " means a variance of ",
+              [
+                "ltr",
+                "4"
+              ],
+              "; hence total frequency is ",
+              [
+                "ltr",
+                "16"
+              ],
+              ", of which ",
+              [
+                "ltr",
+                "12"
+              ],
+              " belongs to the centre class."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m2-q06",
+          "skill": "compare-spread-same-mean-and-range",
+          "bookUnit": 4,
+          "bookPage": 99,
+          "bookPdfPage": 103,
+          "q": [
+            [
+              "Set A is ",
+              [
+                "ltr",
+                "0, 4, 4, 8"
+              ],
+              " and set B is ",
+              [
+                "ltr",
+                "0, 0, 8, 8"
+              ],
+              ". The sets have the same mean and range. Which statement about the population standard deviation is true?"
+            ],
+            [
+              [
+                "They have the same nonzero standard deviation."
+              ],
+              [
+                "Set B has the greater standard deviation."
+              ],
+              [
+                "Both standard deviations are zero."
+              ],
+              [
+                "Set A has the greater standard deviation."
+              ]
+            ],
+            1,
+            [
+              "Both means are ",
+              [
+                "ltr",
+                "4"
+              ],
+              ". The mean squared deviation is ",
+              [
+                "ltr",
+                "8"
+              ],
+              " for A and ",
+              [
+                "ltr",
+                "16"
+              ],
+              " for B, so B has the greater standard deviation."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m2-q07",
+          "skill": "compare-ladder-ground-tangents",
+          "bookUnit": 3,
+          "bookPage": 69,
+          "bookPdfPage": 73,
+          "q": [
+            [
+              "Two ladders reach the same height of ",
+              [
+                "ltr",
+                "8"
+              ],
+              " m on a vertical wall. Their lengths are ",
+              [
+                "ltr",
+                "17"
+              ],
+              " m and ",
+              [
+                "ltr",
+                "10"
+              ],
+              " m. For each ladder, consider its acute angle with the level ground. By how much does the shorter ladder’s tangent exceed the longer ladder’s tangent?",
+              " Enter a number only."
+            ],
+            [],
+            "4/5",
+            [
+              "By Pythagoras, the horizontal distances are ",
+              [
+                "ltr",
+                "15"
+              ],
+              " for the longer ladder and ",
+              [
+                "ltr",
+                "6"
+              ],
+              " for the shorter. Divide the common height by each horizontal distance and subtract: ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "8"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "6"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " − ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "8"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "15"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m2-q08",
+          "skill": "shared-zero-and-sum",
+          "bookUnit": 2,
+          "bookPage": 25,
+          "bookPdfPage": 29,
+          "q": [
+            [
+              "For a positive number ",
+              [
+                "ltr",
+                [
+                  "m"
+                ]
+              ],
+              ", the functions ",
+              [
+                "ltr",
+                [
+                  "f(x) = (x − m)(x + 1)"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "g(x) = x² − 9"
+                ]
+              ],
+              " have a common zero. Find the sum of the two zeros of ",
+              [
+                "ltr",
+                [
+                  "f"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  "4"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "0"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "2"
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  "−2"
+                ]
+              ]
+            ],
+            2,
+            [
+              "The zeros of ",
+              [
+                "ltr",
+                [
+                  "g"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "−3"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". The zeros of ",
+              [
+                "ltr",
+                [
+                  "f"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "−1"
+                ]
+              ],
+              " and the positive ",
+              [
+                "ltr",
+                [
+                  "m"
+                ]
+              ],
+              ". The only possible common zero is ",
+              [
+                "ltr",
+                [
+                  "m = 3"
+                ]
+              ],
+              ", making the sum ",
+              [
+                "ltr",
+                [
+                  "3 − 1 = 2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m2-q09",
+          "skill": "common-domain-after-symbolic-equivalence",
+          "bookUnit": 2,
+          "bookPage": 35,
+          "bookPdfPage": 39,
+          "q": [
+            [
+              "Let ",
+              [
+                "ltr",
+                [
+                  "f(x) = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "x² − 9"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x² − 3x"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "g(x) = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "x + 3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "x"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              ". Which statement about equality on the common domain is correct?"
+            ],
+            [
+              [
+                "Equal with only ",
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ],
+                " excluded."
+              ],
+              [
+                "Different everywhere on the common domain."
+              ],
+              [
+                "Equal on all real numbers."
+              ],
+              [
+                "Equal with both ",
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ],
+                " and ",
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ],
+                " excluded."
+              ]
+            ],
+            3,
+            [
+              "Factoring gives numerator ",
+              [
+                "ltr",
+                [
+                  "(x − 3)(x + 3)"
+                ]
+              ],
+              " and denominator ",
+              [
+                "ltr",
+                [
+                  "x(x − 3)"
+                ]
+              ],
+              ". Cancelling ",
+              [
+                "ltr",
+                [
+                  "x − 3"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "g(x)"
+                ]
+              ],
+              " on the common domain, which still excludes both ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-prep-3-t1-levels-en-scored-l3-m2-q10",
+          "skill": "two-intercepts-constrain-line",
+          "bookUnit": 3,
+          "bookPage": 90,
+          "bookPdfPage": 94,
+          "q": [
+            [
+              "A line passes through ",
+              [
+                "ltr",
+                [
+                  "(2,3)"
+                ]
+              ],
+              ". Its positive ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "-intercept is twice its positive ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              "-intercept. Find its slope."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "−3"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "−1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "3"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "2"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Write its intercepts as ",
+              [
+                "ltr",
+                [
+                  "(2b,0)"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "(0,b)"
+                ]
+              ],
+              ", with ",
+              [
+                "ltr",
+                [
+                  "b > 0"
+                ]
+              ],
+              ". The slope is ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "0 − b"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2b − 0"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = −1/2"
+                ]
+              ],
+              ". Using ",
+              [
+                "ltr",
+                [
+                  "(2,3)"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "b = 4"
+                ]
+              ],
+              ", which fits the positive intercepts."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
