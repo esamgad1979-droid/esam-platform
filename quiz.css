@@ -305,3 +305,9 @@
 
 .study-page .sq-eg-prep1-levels:not(.senglish) #sq-feedback .sltr { display:inline-block; max-inline-size:100%; white-space:nowrap; vertical-align:baseline; }
 .study-page .sq-eg-prep1-levels:not(.senglish) #sq-feedback .sltr:has(.sfrac) { vertical-align:middle; }
+
+/* On phones, the countdown stays above the question grid in normal flow.
+   A sticky bar can cover an entire row of touch targets while scrolling. */
+@media (max-width: 768px), (hover: none) and (pointer: coarse) {
+ .study-page #maw-clock { position: static !important; }
+}
