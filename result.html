@@ -332,7 +332,10 @@ body.home .hero .peek{display:none}
   if (!card) return;
   var b = card.querySelector('b'), par = card.querySelector('p'), cta = card.querySelector('.btn');
   if (b) b.innerHTML = 'درجتك <span class="num">' + sc + '</span> من <span class="num">' + tot + '</span>';
-  if (par) par.textContent = 'خلّصت الاختبار. تقدر تعيده في أي وقت عشان تحسّن درجتك.';
+  if (par) {
+    if (p.get('time') === 'expired') par.setAttribute('role', 'status');
+    par.textContent = p.get('time') === 'expired' ? 'انتهت مدة الاختبار وسُلّمت الإجابات المحددة تلقائيًا.' : 'خلّصت الاختبار. تقدر تعيده في أي وقت عشان تحسّن درجتك.';
+  }
   if (cta && cta.childNodes.length) cta.childNodes[0].nodeValue = 'أعد الاختبار ';
 })();
 </script>
