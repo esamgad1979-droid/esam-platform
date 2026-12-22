@@ -259,6 +259,10 @@ body{color:#214d84}
  .quiz-mode {display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;margin:0 0 .8rem;color:#423d34;font-size:.95rem;line-height:1.6}
  .quiz-mode a, .hint summary {display:inline-flex;align-items:center;min-height:44px;padding:.35rem .75rem;border:1px solid #715322;border-radius:.6rem;background:#fffaf0;color:#4b3515;font-weight:800;text-decoration:none;cursor:pointer}
  .quiz-mode a:focus-visible,.hint summary:focus-visible {outline:2px solid #2b4f91;outline-offset:3px}
+ .exam-time {position:sticky;top:0;z-index:3;background:#f9f3e1;border:1px solid #b0a78b;border-radius:.5rem;margin:.55rem 0;padding:.55rem .75rem;color:#26341e;font-weight:700}
+ .exam-time bdi {font-variant-numeric:tabular-nums}
+ .exam-ready {padding:1rem;background:#fffaf0;border:1px solid #b0a78b;border-radius:.65rem;color:#26341e}
+ .exam-ready button {min-height:44px;padding:.45rem 1rem;border-radius:.5rem;border:1px solid #455c32;background:#455c32;color:white;font:inherit;font-weight:800;cursor:pointer}
  .hint {margin-top:.75rem;text-align:start}
  .hint:not([open]) > .eq {display:none}
  .hint .eq {margin-top:.45rem}
@@ -276,6 +280,8 @@ body{color:#214d84}
         <span id="quiz-mode-label">اختبار قصير دون تلميحات</span>
         <a id="quiz-mode-switch" href="exam.html?mode=practice">ابدأ تدريبًا بالتلميحات</a>
       </nav>
+      <div class="exam-ready" id="exam-ready" hidden></div>
+      <p class="exam-time" id="exam-clock" role="timer" aria-live="off" hidden>الوقت المتبقي: <bdi dir="ltr"></bdi></p>
       <div class="rv" style="--i:0">
         <p class="kick" id="kick">النسب والتناسب</p>
         <h1 class="h1" id="qh">سؤال <em><span class="num">1</span></em> من <span class="num">10</span></h1>
@@ -364,6 +370,8 @@ body{color:#214d84}
   var feedback = document.getElementById('practice-feedback'), hint = document.getElementById('quiz-hint'), modeLabel = document.getElementById('quiz-mode-label'),
       modeSwitch = document.getElementById('quiz-mode-switch');
   if (!qh || !optsBox || !nextBtn || !skipBtn || !hint || !qeq || !QS.length) return;
+  var ready = document.getElementById('exam-ready'), timer = document.getElementById('exam-clock'),
+      steps = document.querySelectorAll('#quiz-section > .rv'), deadline = 0, timerId, done = false;
   if (practice) {
     modeLabel.textContent = 'تدريب اختياري بالتلميحات. لا تُحفظ نتيجة.';
     modeSwitch.href = 'exam.html';
@@ -433,7 +441,7 @@ body{color:#214d84}
 
   optsBox.addEventListener('click', function (e) {
     var o = e.target.closest('.opt');
-    if (!o) return;
+    if (!o || done || (!practice && (!deadline || expire()))) return;
     Array.prototype.forEach.call(optsBox.querySelectorAll('.opt'), function (x) { x.classList.remove('sel'); });
     o.classList.add('sel');
     chosen = parseInt(o.getAttribute('data-k'), 10);
@@ -447,7 +455,30 @@ body{color:#214d84}
     setNext(true);
   });
 
-  function finish() {
+  function expire() {
+    if (done || !deadline || Date.now() < deadline) return false;
+    if (chosen >= 0 && i < QS.length) {
+      var correct = Number(chosen === QS[i].a);
+      res.push(correct);
+      score += correct;
+    }
+    while (res.length < QS.length) res.push(0);
+    finish(true);
+    return true;
+  }
+
+  function tick() {
+    if (done || !deadline || expire()) return;
+    var seconds = Math.ceil((deadline - Date.now()) / 1000);
+    timer.querySelector('bdi').textContent = Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0');
+  }
+
+  function finish(expired) {
+    if (done) return;
+    done = true;
+    clearInterval(timerId);
+    document.removeEventListener('visibilitychange', tick);
+    window.removeEventListener('pageshow', tick);
     if (practice) {
       var end = document.createElement('div');
       end.className = 'practice-complete';
@@ -462,12 +493,12 @@ body{color:#214d84}
     try { localStorage.setItem('esam_last_exam', rec); } catch (err) {}
     try { sessionStorage.setItem('esam_last_exam', rec); } catch (err) {}
     window.location.href = 'result.html?s=' + res.join(',') +
-      '&score=' + score + '&total=' + QS.length;
+      '&score=' + score + '&total=' + QS.length + (expired ? '&time=expired' : '');
   }
 
   nextBtn.addEventListener('click', function (e) {
     e.preventDefault();
-    if (chosen < 0) return;
+    if (done || (!practice && (!deadline || expire())) || chosen < 0) return;
     if (chosen === QS[i].a) { score++; res.push(1); } else { res.push(0); }
     i++;
     if (i >= QS.length) { finish(); return; }
@@ -476,13 +507,30 @@ body{color:#214d84}
 
   skipBtn.addEventListener('click', function (e) {
     e.preventDefault();
+    if (done || (!practice && (!deadline || expire()))) return;
     res.push(0);
     i++;
     if (i >= QS.length) { finish(); return; }
     render();
   });
 
-  render();
+  if (practice) { render(); return; }
+  var minutes = Math.max(5, 5 * Math.ceil(QS.length * 2 / 5));
+  steps.forEach(function (x) { x.hidden = true; });
+  var instructions = document.createElement('p'), start = document.createElement('button');
+  instructions.textContent = 'المدة: ' + minutes + ' دقيقة. يبدأ المؤقت عند الضغط على «ابدأ الاختبار». تُسلَّم الإجابات تلقائيًا عند انتهاء الوقت. إذا أعدت تحميل الصفحة، عليك بدء محاولة جديدة.';
+  start.textContent = 'ابدأ الاختبار'; start.type = 'button';
+  ready.replaceChildren(instructions, start); ready.hidden = false;
+  start.addEventListener('click', function () {
+    if (deadline || done) return;
+    deadline = Date.now() + minutes * 60000;
+    ready.hidden = true; timer.hidden = false;
+    steps.forEach(function (x) { x.hidden = false; });
+    render(); tick(); timerId = setInterval(tick, 250);
+    document.addEventListener('visibilitychange', tick);
+    window.addEventListener('pageshow', tick);
+    qh.tabIndex = -1; qh.focus();
+  });
 })();
 </script>
 <script src="assets/avatar.js?v=69" defer></script>
