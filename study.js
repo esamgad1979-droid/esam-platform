@@ -9,7 +9,7 @@ const load=async(n,version='')=>{const r=await fetch(mu+n+'.json'+(version?'?v='
 function frame(title,desc,parts=[]){const trail=[['الرئيسية','./'],...parts];root.replaceChildren(E('nav','sbread',trail.map(([t,u],i)=>[i?'‹ ':null,A(t,u,'sprint')])),E('h1',null,title),desc&&P(desc,'snote'));}
 function row(title,txt,items){root.append(E('h2',null,title),...(txt?[P(txt,'snote')]:[]),E('div','sgrid',items));}
 function card(title,desc,action){return E('article','scell',E('h3',null,title),desc&&P(desc),action);}
-function pair(title,desc,url){return card(title,desc,A('افتح',url));}
+function pair(title,desc,url){return card(title,desc,el('a',{href:url,class:'sbtn','aria-label':'افتح '+title},Q.get('track')==='qudurat'?'افتح '+title:'افتح'));}
 function chip(label,url){return A(label,url,'sbtn primary');}
 function external(label,url){const u=new URL(url);if(!['https:','http:'].includes(u.protocol))throw Error('link');return el('a',{href:u.href,class:'sbtn',target:'_blank',rel:'noopener noreferrer'},label);}
 const chapterUrl='https://www.youtube.com/playlist?list=PLbRw65pY3pQ8';
@@ -32,8 +32,8 @@ const qVerbalSkills=()=>pair('تدريبات لفظية حسب المهارة','
 const qNewSectionsTitle='الأقسام الجديدة',qNewSectionsBank=k=>k==='qud-new-sections-practice'||k==='qud-new-sections-scored';
 const sim1Title='المحاكي الأول – الكمي', sim1Route=()=>qRoute('quant-sim1'), sim1Bank=k=>/^qudurat-sim1-(practice|scored)$/.test(k);
 const qReviewedPresentation=k=>qPathBank(k)||sim1Bank(k)||qCompactMode(k)||qNewSectionsBank(k)||decemberBank(k)||december20Bank(k)||original2026Bank(k)||['qud-full','verbal','verbal-skills'].includes(k)||qVideoActivity.test(k);
-const qNewPractice=()=>pair(qNewSectionsTitle,'تحقّق من إجابتك واقرأ الشرح بعد كل محاولة.',tests('qud-new-sections-practice'));
-const qNewScored=()=>pair(qNewSectionsTitle,'نموذجان. يظهر عدد الأسئلة في كل نموذج، وتظهر الدرجة والشرح بعد التسليم.',tests('qud-new-sections-scored'));
+const qNewPractice=()=>pair(qNewSectionsTitle+' · تدريب','تحقّق من إجابتك واقرأ الشرح بعد كل محاولة.',tests('qud-new-sections-practice'));
+const qNewScored=()=>pair(qNewSectionsTitle+' · اختبار تفاعلي','نموذجان. يظهر عدد الأسئلة في كل نموذج، وتظهر الدرجة والشرح بعد التسليم.',tests('qud-new-sections-scored'));
 const qQuantTests=()=>['shahd-original'].map(k=>pair(banks[k],k==='shahd-original'?'من ٣٨ إلى ٤٠ سؤالًا حسب النموذج. تظهر الدرجة بعد التسليم.':null,tests(k)));
 const qQuantTestsWithCompact=()=>[...qQuantTests(),qCompactScoreCard()];
 const qMixedTests=()=>[pair(original2026Title,original2026Notice,original2026Route()),pair('اختبار مطابق للاختبار الكمي واللفظي','نماذج تدريبية · ٢٠ نموذجًا × ١٠٠ سؤال، ٥٠ كميًا و٥٠ لفظيًا.',tests('qud-full'))];
@@ -721,7 +721,7 @@ async function egyptLanding(){
  if(Q.get('section')==='books')return egyptBooksLanding();
  const st=Q.get('stage'), section=Q.get('section'), data=Object.hasOwn(egStages,st)?egStages[st]:null,t=Number(Q.get('term')),g=Number(Q.get('grade'));
  if(!section&&!st){
-  frame('المنهج المصري','اختر القسم الدراسي، ثم المرحلة والصف.',[['المراحل والموارد',gradeRoute()]]);
+  frame('رياضيات المنهج المصري · عربي ولغات','اختر القسم، ثم المرحلة والصف. المتاح هنا رياضيات الفصل الدراسي الأول.',[['المراحل والموارد',gradeRoute()]]);
   egPathCards('اختر القسم',Object.entries(egSections).map(([id,d])=>card(d.title,d.detail,E('div','seg-choice',el('span',{class:'seg-tag','aria-hidden':'true'},d.mark),el('a',{href:egPart(id),class:'sbtn primary','aria-label':'افتح '+d.short},'افتح القسم')))));row('مسارات مستقلة',null,[egOpen(egPastTitle,'الصف الثالث الإعدادي · الفصل الدراسي الأول · ورقة الامتحان بجانب الحل المراجع.',egPastRoute()),egOpen(egGovTitle,'الصف الثالث الإعدادي · الفصل الدراسي الأول · اختبر نفسك أو تدرّب مع التصحيح.',egGovRoute()),ebEntry()]);return;
  }
  if(st==='secondary'&&Object.hasOwn(egBookGrades.secondary,g)){if((g===3?Q.get('scope')==='annual':t!==2)&&egSecondaryRows('arabic',g).length)return egSecondaryLanding('arabic',g);return egyptBooksLanding();}
@@ -1340,7 +1340,63 @@ const parts=[timedOut&&el('p',{role:'status',class:'snote'},'انتهت مدة �
  if(timer){tick();if(!submitted)timerId=setInterval(tick,250);}
  draw(true);}
  if(target)run(target);else if(!qCompactMode(k)&&(d.auto||d.direct)&&d.models.length===1)run(d.models[0]);else list();}
-const views={'egypt-chapter-review':egChapterLanding,baccalaureate:ebLanding,'secondary-review':async()=> (await secondaryReviewLoad()).landing(Q.get('grade')),'grade8-review':async()=> (await grade8ReviewLoad()).landing(),grades:gradeLanding,egypt:egyptLanding,qudurat:qLanding,math:mathLanding,mawhiba:mawLanding,subjects,central,review,quiz,tahseeli};
+const searchTypes={courses:'كورسات',lessons:'دروس',practice:'تدريبات',scored:'اختبارات ونماذج',booklets:'كتب ومذكرات'};
+const searchPalettes={courses:'sky',lessons:'sky',practice:'mint',scored:'violet',booklets:'sun'};
+function studySearchItems(){
+ const v=[],add=(type,title,section,level,href,detail='')=>v.push({type,title,section,level,href,detail});
+ for(const c of window.CATALOG??[])add('courses',c.title,c.subject,'كورس',c.href,c.note);
+ for(const id of ['quant','verbal']){
+  const kind=qFolderTitles[id==='quant'?qQuantFolder:qVerbalFolder],type='تأسيس';
+  add('courses',foundation[id][0],kind,type,qRoute(id),ar(foundationRoster(id).length)+' درسًا');
+  for(const [title,slug,time] of foundationRoster(id))add('lessons',title,kind,type,qRoute(id)+'#'+slug,'فيديو '+time+' · تدريب واختبار');
+ }
+ add('scored','اختبار تشخيصي قصير للقدرات','القدرات','قياس البداية',tests('qudurat-start-check'),'٨ أسئلة كمية ولفظية');
+ add('scored','نماذج قدرات كمية بوقت','قدرات كمي','تدريب بالوقت',tests('qudurat-timed-models'),'٤ نماذج · ٣٠ دقيقة لكل نموذج');
+ add('practice','تدريب كمي إضافي','قدرات كمي','متنوع',tests(qCompactPractice),'١٥ سؤالًا');
+ add('practice','الأقسام الجديدة · تدريب كمي','قدرات كمي','متنوع',tests('qud-new-sections-practice'));
+ add('scored','الأقسام الجديدة · اختبار كمي','قدرات كمي','متنوع',tests('qud-new-sections-scored'));
+ add('practice','تدريبات لفظية حسب المهارة','قدرات لفظي','متنوع',tests('verbal-skills'),'٥ مجموعات');
+ add('scored','نماذج القدرات اللفظية','قدرات لفظي','متنوع',tests('verbal'));
+ add('scored',sim1Title,'قدرات كمي','محاكاة كاملة',sim1Route(),'٥٥ سؤالًا · تدريب واختبار');
+ add('scored',original2026Title,'قدرات كمي ولفظي','متنوع',original2026Route(),'نماذج غير رسمية');
+ add('scored','اختبارات ديسمبر','قدرات كمي','متنوع',decemberRoute(),'٤٣ نموذجًا · تدريب واختبار');
+ add('booklets','مذكرة الشهد ٢ · قدرات كمي · ديسمبر ٢٠٢٦','القدرات','مهارات متنوعة',qRoute('booklets'),'٣٢٦ سؤالًا · إجابات مشروحة منفصلة');
+ add('lessons','شرح رياضيات الأول المتوسط','المنهج السعودي','الأول المتوسط',grade7Folder('lessons'),'الفصل الدراسي الأول');
+ add('scored','اختبارات فصول الرياضيات','المنهج السعودي','الثالث المتوسط',gradeRoute({stage:'middle',grade:9,term:1,section:'interactive'}));
+ add('scored','مراجعة الرياضيات بالحل','المنهج السعودي','الثاني المتوسط',hub({track:'grade8-review'}));
+ add('scored',egGovTitle,'رياضيات المنهج المصري','الثالث الإعدادي',egGovRoute());
+ add('booklets',egPastTitle,'رياضيات المنهج المصري','الثالث الإعدادي',egPastRoute());
+ for(const [grade,label] of Object.entries(egStages.middle[1]))add('booklets','مذكرة مراجعة الرياضيات · '+label,'رياضيات المنهج المصري',label,egPart('arabic',{stage:'middle',grade,term:1}));
+ add('scored','اختبارات التحصيلي للمسار العلمي','التحصيلي','الثانوي',hub({track:'tahseeli'}),'رياضيات، فيزياء، كيمياء، أحياء');
+ for(const [l,[grades,detail]] of Object.entries(mawLevelInfo)){
+  add('courses','موهبة '+ar(l),'الموهبة',grades,mawRoute(l),detail);
+  add('scored','موهبة '+ar(l)+' · النماذج الكاملة','الموهبة',grades,tests('m'+l+'-full'));
+  for(const [i,domain] of mawDomainNames.entries())add('scored','موهبة '+ar(l)+' · '+domain,'الموهبة',grades,tests('m'+l+'-session-'+(i+1)));
+ }
+ return v;
+}
+function studySearchNormalize(v){return String(v??'').toLowerCase().normalize('NFKC').replace(/[\u064b-\u065f\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/[ىي]/g,'ي').replace(/ة/g,'ه').replace(/[٠-٩]/g,x=>'٠١٢٣٤٥٦٧٨٩'.indexOf(x)).replace(/[^\p{L}\p{N}]+/gu,' ').trim();}
+function studySearch(){
+ document.title='بحث · منصة الشهد';frame('البحث في المنصة','ابحث في الدروس والتدريبات والاختبارات والمذكرات المتاحة في الفهرس.');
+ const items=studySearchItems(),query=el('input',{id:'study-search',type:'search',placeholder:'مثال: المتوسط أو مذكرة ديسمبر',value:(Q.get('q')??'').slice(0,160),maxlength:'160',autocomplete:'off'}),types=el('select',{id:'study-search-kind'},el('option',{value:''},'كل الأنواع'),Object.entries(searchTypes).map(([id,t])=>el('option',{value:id},t))),status=el('p',{role:'status',class:'snote'}),hits=E('div','sgrid');
+ const form=el('form',{class:'study-search-fields',onsubmit:e=>{e.preventDefault();draw();}},el('label',{for:'study-search'},'موضوع البحث'),query,el('label',{for:'study-search-kind'},'نوع المحتوى'),types,el('button',{type:'submit',class:'sbtn primary'},'ابحث'));
+ root.append(form,status,hits);root.classList.add('study-search-page');
+ function draw(){
+  const needle=studySearchNormalize(query.value), words=needle.split(' ').filter(Boolean),selected=types.value;
+  const filtered=items.filter(x=>!selected||x.type===selected).map(x=>{
+   const title=studySearchNormalize(x.title),body=studySearchNormalize([x.section,x.level,x.detail].join(' '));
+   return [x,!needle?0:title.includes(needle)?10:words.every(w=>title.includes(w))?7:words.every(w=>`${title} ${body}`.includes(w))?3:-1];
+  }).filter(([,score])=>score>=0).sort((a,b)=>b[1]-a[1]);
+  hits.replaceChildren(...filtered.slice(0,36).map(([x])=>{
+   const y=card(x.title,[searchTypes[x.type],x.section,x.level,x.detail].filter(Boolean).join(' · '),el('a',{href:x.href,class:'sbtn','aria-label':'افتح '+x.title},({courses:'افتح الكورس',lessons:'افتح الدرس',practice:'افتح التدريب',scored:'افتح النموذج',booklets:'افتح المصدر'})[x.type]));
+   y.dataset.palette=searchPalettes[x.type];return y;
+  }));
+  status.textContent=filtered.length===0?'لم نجد نتيجة. جرّب كلمة أقصر أو اختر كل الأنواع.':filtered.length>36?'نعرض أول ٣٦ من '+ar(filtered.length)+' نتيجة. اكتب كلمة أدق أو اختر نوعًا.':ar(filtered.length)+' نتيجة.';
+ }
+ query.addEventListener('input',draw);types.addEventListener('change',draw);draw();
+}
+
+const views={search:studySearch,'egypt-chapter-review':egChapterLanding,baccalaureate:ebLanding,'secondary-review':async()=> (await secondaryReviewLoad()).landing(Q.get('grade')),'grade8-review':async()=> (await grade8ReviewLoad()).landing(),grades:gradeLanding,egypt:egyptLanding,qudurat:qLanding,math:mathLanding,mawhiba:mawLanding,subjects,central,review,quiz,tahseeli};
 const requested=Q.get('track');
 const headingTones=['red','green','blue','purple','teal'];
 const headingTone=(label,fallback)=>{
@@ -1349,12 +1405,13 @@ const headingTone=(label,fallback)=>{
  return headingTones[no?(no-1)%headingTones.length:fallback%headingTones.length];
 };
 function applyCurriculumColors(){
+ if(requested==='qudurat')root.classList.add('study-qudurat');
  if(requested==='quiz')return;
  root.classList.add('study-colors');
  const h1=root.querySelector(':scope > h1,.r8-hero > h1');
  const title=h1?.textContent??'';
  const mawTone=Object.hasOwn(mawLevels,Number(Q.get('level')))?['blue','teal','red'][Number(Q.get('level'))-1]:'purple';
- const tone=title==='المنهج السعودي'||requested==='subjects'?'green':requested==='math'?'purple':['grade8-review','secondary-review'].includes(requested)?'red':requested==='tahseeli'?'teal':requested==='qudurat'?'red':requested==='mawhiba'?mawTone:'blue';
+ const tone=title==='المنهج السعودي'||requested==='subjects'?'green':requested==='math'?'purple':['grade8-review','secondary-review'].includes(requested)?'red':requested==='tahseeli'?'teal':requested==='qudurat'?'blue':requested==='mawhiba'?mawTone:'blue';
  h1?.style.setProperty('--tone',`var(--study-${tone})`);
  root.querySelectorAll(':scope > h2,.seg-tree > h2,.r8-section-head h2,.r8-chapter').forEach((h,i)=>{
   const label=h.matches('.r8-chapter')?(h.querySelector('.r8-eyebrow')?.textContent??''):h.textContent;
@@ -1366,7 +1423,7 @@ function applyCurriculumColors(){
   ['التدريبات','mint'],['الاختبارات التفاعلية','rose'],['موهبة ١','sky'],['موهبة ٢','mint'],['موهبة ٣','rose'],
   ['شرح المنهج','sky'],['تدريبات على المنهج','mint'],['اختبارات تفاعلية','rose'],
  ]);
- const headingFor=group=>group.previousElementSibling?.matches('h2')?group.previousElementSibling.textContent:'';
+ const headingFor=group=>{const h=group.previousElementSibling;return h?.matches('h2')?h.textContent:h?.previousElementSibling?.matches('h2')?h.previousElementSibling.textContent:'';};
  root.querySelectorAll('.sgrid,.schips,.r8-chapter-grid').forEach(group=>{
   const children=[...group.children];
   const stageOf=node=>{
@@ -1381,7 +1438,10 @@ function applyCurriculumColors(){
    const label=node.querySelector('h3')?.textContent??'';
    const stage=stageOf(node)[0];
    const sectionPalette=({'القدرات':'rose','الموهبة':'violet','التحصيلي':'mint'})[label];
-   const palette=(stage&&stagePalettes.get(stage))||roles.get(label)||sectionPalette
+   const groupLabel=headingFor(group),copy=label+' '+groupLabel;
+   const contentTone=requested!=='qudurat'?null:
+    /مذكر|الكتب/.test(copy)?'sun':/تأسيس|^الدرس|فيديو|شروح/.test(copy)?'sky':/اختبار|محاكا|نماذج بوقت/.test(copy)?'violet':/تدريب/.test(copy)?'mint':null;
+   const palette=node.dataset.palette||(stage&&stagePalettes.get(stage))||contentTone||roles.get(label)||sectionPalette
     ||((/^كتب(?: |$)|^كتاب(?: |$)/u.test(headingFor(group))||/^كتب(?: |$)|^كتاب(?: |$)/u.test(label))?'sun':null)
     ||(node.querySelector('a[href$=".pdf"]')?'sun':null)
     ||(['sky','mint','rose','sun','violet'][i%5]);
