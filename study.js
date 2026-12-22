@@ -142,7 +142,7 @@ async function qLanding(){
  if(section==='quant-sim1'){
   document.title=sim1Title+' · منصة الشهد';
   frame(sim1Title,'٥ أقسام · ١١ سؤالًا في كل قسم · ٥٥ سؤالًا في النموذج. الأسئلة نفسها في التدريب والاختبار. نموذج محاكاة غير رسمي.',[...trail,['القدرات',qRoute()],[qFolderTitles[qQuantFolder],qRoute(qQuantFolder)]]);
-  row('اختر طريقة الحل',null,[pair('تدريب المحاكي الأول','يظهر التصحيح والشرح فور اختيار الإجابة، دون درجة.',tests('qudurat-sim1-practice')),pair('اختبار المحاكي الأول','اختبار تفاعلي من ٥٥ درجة؛ تظهر النتيجة والحلول بعد التسليم.',tests('qudurat-sim1-scored'))]);return;
+  row('اختر طريقة الحل',null,[pair('تدريب المحاكي الأول','يظهر التصحيح والشرح فور اختيار الإجابة، دون درجة.',tests('qudurat-sim1-practice')),pair('اختبار المحاكي الأول','اختبار تفاعلي من ٥٥ درجة دون مؤقت إلزامي؛ تظهر النتيجة والحلول بعد التسليم.',tests('qudurat-sim1-scored'))]);return;
  }
  if(section==='december-quant-20-12'){
   document.title=december20Title+' · منصة الشهد';
@@ -1169,7 +1169,7 @@ async function getQuiz(k){
  if(k==='qudurat-timed-models'){
   const b=await load(qCompactScored,'reviewed-1');
   if(b.models.length!==4||b.models.some(x=>x.items.length<28||x.items.length>32))throw Error('timed models coverage');
-  const title='نماذج قدرات كمية بوقت',note='يبدأ مؤقت التدريب عند الضغط على زر البدء. عند انتهاء ٣٠ دقيقة تُسلَّم الإجابات المحددة تلقائيًا. الوقت مقترح وليس زمنًا رسميًا.';
+  const title='نماذج قدرات كمية بوقت',note='المدة التدريبية ٣٠ دقيقة لكل نموذج، وليست مدة رسمية.';
   return{title,note,practice:false,duration:30,models:b.models.map(z=>({...classic(z),id:z.id+'-timed',note:ar(z.items.length)+' سؤالًا · ٣٠ دقيقة'}))};
  }
 
@@ -1179,7 +1179,7 @@ async function getQuiz(k){
   const title=(practice?'تدريب':'اختبار تفاعلي')+' · '+v.title;
   const z=classic({id:k,title,items:v.items});
   const domains=v.sections.map((name,i)=>'القسم '+ar(i+1)+' · '+name);
-  return {title,numerals:v.numerals,note:'٥ أقسام من ١١ سؤالًا، دون مراقبة.',practice,instant:practice,blocks:5,blockSize:11,domainNames:domains,blockNavLabels:domains.map((_,i)=>'القسم '+ar(i+1)),models:[{...z,items:z.items.map((item,i)=>({...item,section:domains[Math.floor(i/11)]}))}]};
+  return {title,numerals:v.numerals,note:'٥ أقسام من ١١ سؤالًا، دون مراقبة أو مؤقت إلزامي.',practice,instant:practice,blocks:5,blockSize:11,domainNames:domains,blockNavLabels:domains.map((_,i)=>'القسم '+ar(i+1)),models:[{...z,items:z.items.map((item,i)=>({...item,section:domains[Math.floor(i/11)]}))}]};
  }
  if(qCompactMode(k)){
   const v=await load(k,'reviewed-1'),practice=k===qCompactPractice;
@@ -1327,7 +1327,7 @@ async function quiz(){const k=Q.get('bank')||'';
  const sa7VideoLesson=grade7LessonBank(k),sa7VideoUrl=sa7VideoLesson&&grade7LessonWatchUrls[`${sa7VideoLesson[1]}-${sa7VideoLesson[2]}`];
  if(!mawQuiz)root.classList.add('study-colors');
  if(/^egm2t1-review-activities-(?:practice|scored)$/.test(k))root.classList.add('eg-prep2-review-activities');
- function list(){if(mawQuiz){root.classList.remove('maw-run');root.classList.add('study-colors','maw-selector');}frame(eb&&english?el('span',{dir:'ltr',lang:'en'},d.title):d.title,sec?.source.volumeScope==='annual-volume'?egAnnualLabel(sec.part)+' · '+(d.practice?'جرب إجابتك قبل عرض التصحيح. لا تُحسب درجة اختبار.':'تقييم ذاتي من غير مراقبة. تظهر الدرجة بعد التسليم.'):d.practice?'جرب إجابتك قبل عرض التصحيح. لا تُحسب درجة اختبار.':'تقييم ذاتي من غير مراقبة. تظهر الدرجة بعد التسليم. التصحيح بحسب الإجابة النهائية في متصفحك.',base);if(egChapterEn||upperEn){egChapterBread(true);root.querySelector('p.snote').textContent=d.practice?'Check your answer after each attempt.':'Answers and your score appear after submission.';}if(r8)root.append(boardTop());if(sa7VideoUrl)root.append(P(grade7Watch(sa7VideoUrl)));if(d.note&&!d.reviewCount)root.append(P(d.note,'snote'));if(d.sourceBook)root.append(E('div','schips',external('افتح كتاب الوزارة',d.sourceBook)));if(d.duration)root.append(P('يبدأ المؤقت عند فتح النموذج. التنقل بين المجالات مسموح. تُسلّم الإجابات عند انتهاء الوقت؛ إعادة تحميل الصفحة تبدأ محاولة جديدة.','snote'));if(qCompactMode(k)&&qRetiredCompactKeys.has(Q.get('from'))){
+ function list(){if(mawQuiz){root.classList.remove('maw-run');root.classList.add('study-colors','maw-selector');}frame(eb&&english?el('span',{dir:'ltr',lang:'en'},d.title):d.title,sec?.source.volumeScope==='annual-volume'?egAnnualLabel(sec.part)+' · '+(d.practice?'جرب إجابتك قبل عرض التصحيح. لا تُحسب درجة اختبار.':'تقييم ذاتي من غير مراقبة. تظهر الدرجة بعد التسليم.'):d.practice?'جرب إجابتك قبل عرض التصحيح. لا تُحسب درجة اختبار.':'تقييم ذاتي من غير مراقبة. تظهر الدرجة بعد التسليم. التصحيح بحسب الإجابة النهائية في متصفحك.',base);if(egChapterEn||upperEn){egChapterBread(true);root.querySelector('p.snote').textContent=d.practice?'Check your answer after each attempt.':'Answers and your score appear after submission.';}if(r8)root.append(boardTop());if(sa7VideoUrl)root.append(P(grade7Watch(sa7VideoUrl)));if(d.note&&!d.reviewCount)root.append(P(d.note,'snote'));if(d.sourceBook)root.append(E('div','schips',external('افتح كتاب الوزارة',d.sourceBook)));if(d.duration)root.append(P('يبدأ المؤقت عند الضغط على «ابدأ الاختبار». يمكنك التنقل أثناء المحاولة. تُسلَّم الإجابات تلقائيًا عند انتهاء الوقت. إذا أعدت تحميل الصفحة، عليك بدء محاولة جديدة.','snote'));if(qCompactMode(k)&&qRetiredCompactKeys.has(Q.get('from'))){
  root.append(el('aside',{class:'snote',role:'status'},P(qCompactNotice),E('div','sactions',A('الاختبارات المركزة',tests(qCompactScored)),A('التدريب الإضافي',tests(qCompactPractice)))));
  }
  const tiles=d.models.map((m,i)=>{
