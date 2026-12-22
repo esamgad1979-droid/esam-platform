@@ -2419,7 +2419,7 @@
     {
       "id": "eg-bacc-g11-math-p1-en-scored-03",
       "title": "Scored model 3",
-      "note": "12 questions · 10 concept groups",
+      "note": "13 questions · 11 concept groups",
       "items": [
         {
           "id": "eb11-p1-scored-03-06",
@@ -3229,6 +3229,122 @@
           "lesson": "Arithmetic Sequences",
           "questionType": "mcq",
           "template": "eb11.2-3"
+        },
+        {
+          "id": "eb11-p1-r1-scored-03-4-13",
+          "q": [
+            [
+              "Find the altitude from ",
+              [
+                "ltr",
+                [
+                  "C"
+                ]
+              ],
+              " to line ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              ", then the area, given vertices ",
+              [
+                "ltr",
+                [
+                  "A(1, −2)"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "B(4, 2)"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "C(−1, 7)"
+                ]
+              ],
+              ". Choices are ordered (altitude, area)."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(7, 35/2)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(5, 35/2)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(7, 35)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(−7, 35/2)"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The equation of the base line is: ",
+              [
+                "ltr",
+                [
+                  "4x − 3y − 10 = 0"
+                ]
+              ],
+              ". The base length is ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " and the altitude is: ",
+              [
+                "ltr",
+                [
+                  "|−35| ÷ 5 = 7"
+                ]
+              ],
+              ". The area is: ",
+              [
+                "ltr",
+                [
+                  "5 × 7 ÷ 2 = 35/2"
+                ]
+              ]
+            ]
+          ],
+          "bookPage": 178,
+          "bookPageType": "pdf-index-1-based",
+          "unit": 4,
+          "conceptId": "4.2",
+          "lessonId": "4-13",
+          "lesson": "Triangles and Lines",
+          "questionType": "mcq",
+          "template": "eb11.4-13.textbook-r1"
         },
         {
           "id": "eb11-p1-scored-03-24",
@@ -7875,7 +7991,7 @@
     {
       "id": "eg-bacc-g11-math-p1-en-scored-08",
       "title": "Scored model 8",
-      "note": "15 questions · 14 concept groups",
+      "note": "16 questions · 14 concept groups",
       "items": [
         {
           "id": "eb11-p1-scored-08-03",
@@ -8826,6 +8942,108 @@
           "lesson": "Geometric Sequences",
           "questionType": "mcq",
           "template": "eb11.2-7"
+        },
+        {
+          "id": "eb11-p1-r1-scored-08-4-4",
+          "q": [
+            [
+              "Find the coordinates of point ",
+              [
+                "ltr",
+                [
+                  "P"
+                ]
+              ],
+              " on the line ",
+              [
+                "ltr",
+                [
+                  "y = 2x − 1"
+                ]
+              ],
+              " equidistant from ",
+              [
+                "ltr",
+                [
+                  "A(−2, 1)"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "B(2, 5)"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(1, 1)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(4/3, 5/3)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(5/3, 4/3)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(0, 3)"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Set the two squared distances equal and simplify: ",
+              [
+                "ltr",
+                [
+                  "x + y = 3"
+                ]
+              ],
+              ". Substitute from the given line: ",
+              [
+                "ltr",
+                [
+                  "y = 2x − 1"
+                ]
+              ],
+              ". The point is: ",
+              [
+                "ltr",
+                [
+                  "P(4/3, 5/3)"
+                ]
+              ]
+            ]
+          ],
+          "bookPage": 159,
+          "bookPageType": "pdf-index-1-based",
+          "unit": 4,
+          "conceptId": "4.1",
+          "lessonId": "4-4",
+          "lesson": "Coordinate Geometry Basics",
+          "questionType": "mcq",
+          "template": "eb11.4-4.textbook-r1"
         },
         {
           "id": "eb11-p1-scored-08-21",
