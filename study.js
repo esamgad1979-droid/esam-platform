@@ -445,7 +445,11 @@ async function gradeLanding(){
   if(g>=3&&g<=9)practice.push(pair('النموذج المركزي السابق والروابط','نماذج تدريبية وروابط التجميع حسب الصف.',hub({track:'central',grade:g})));
   if([3,4,5,6,9,10].includes(g))for(const [a,title] of [['notes','مذكرة مراجعة'],['a','النموذج الورقي الأول'],['b','النموذج الورقي الثاني']])library.push(pair(title,'ملف الطالب (PDF).',mu+`g${g}-${a}.pdf`));
   if(g===7){scored.push(pair('اختبارات تفاعلية من المراجعة العامة','١٠ نماذج بأرقام جديدة · تظهر الدرجة والتصحيح بعد التسليم.',tests('sa7-review-t1-scored')));practice.push(pair('تدريبات من المراجعة العامة','١٠ نماذج بأسئلة مختلفة · تحقق من إجابتك بعد كل محاولة.',tests('sa7-review-t1-practice')));}
-  if(g===7){videos.push(videoLesson(...schoolVideo),videoLesson(...schoolVideoNext),videoLesson(...schoolVideoSeventh),videoLesson(...schoolVideoEighth));library.push(pair('مراجعة عامة للكتاب','١٢ صفحة و١١٧ سؤالًا · نسخة الطالب.',hub({track:'review'})));}
+  if(g===7){
+   videos.push(videoLesson(...schoolVideo),videoLesson(...schoolVideoNext),videoLesson(...schoolVideoSeventh),videoLesson(...schoolVideoEighth));
+   if(st==='middle')videos.push(videoLesson('فيديو لدرس النسبة الدرس الأخير','sa-middle1-term1-04-08-supplement','٢:٤٠'));
+   library.push(pair('مراجعة عامة للكتاب','١٢ صفحة و١١٧ سؤالًا · نسخة الطالب.',hub({track:'review'})));
+  }
   if(g===8){videos.push(card('مراجعة الصف الثاني المتوسط','قائمة الشرح المرتبة.',external('افتح قائمة يوتيوب',chapterUrl)));const vv=(await load('library-videos')).filter(x=>x.group==='grade8'||x.group==='start');videos.push(...vv.map(x=>card(x.title,x.desc,external('شاهد على يوتيوب',x.url))));library.push(card('مذكرة المراجعة الشاملة','نسخة الطالب.',external('افتح المذكرة','https://drive.google.com/file/d/1_28G5v_DbazITPmu097wLw_CxG1mDa2h/view?usp=sharing')));}
  }
  if(g===10&&t===1){pastScored.push(pair('اختبارات الرياضيات السابقة','10 نماذج أصلية · 29 أو 30 سؤالًا حسب النموذج.',tests('sa10')));pastPractice.push(pair('التدريب على النماذج السابقة','نفس النماذج السابقة · تصحيح بعد كل محاولة.',hub({track:'quiz',bank:'sa10',practice:1})));}
