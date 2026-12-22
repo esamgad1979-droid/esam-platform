@@ -335,3 +335,8 @@
 .study-page .sreview :is(button,summary,h2):focus-visible {outline:2px solid #25486e;outline-offset:2px}
 .study-page .sreview .sreview-perfect {font-weight:700;color:#275c39}
 .study-page .sfeedback .sreview-answer {overflow-wrap:anywhere}
+
+/* Keep Preparatory 2 notation grouping local to its leveled models. */
+.study-page .sq-eg-prep2-levels #sq-feedback .sltr { display:inline-block; max-inline-size:100%; overflow-wrap:anywhere; direction:ltr; unicode-bidi:isolate; }
+.study-page .sq-eg-prep2-levels:not(.senglish) :is(.sqtitle,#sq-feedback) .sltr { margin-inline:.12em; }
+.study-page .sq-eg-prep2-levels .eg-prep2-prose-math { display:inline-block; max-inline-size:100%; white-space:nowrap; }
