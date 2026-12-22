@@ -1024,6 +1024,7 @@ function saFractionForm(k,q){
  const tail=q.stem.at(-1);
  if(/^sa12t1-(?:practice|scored)$/.test(k)&&tail===' اكتب الناتج ككسر في أبسط صورة.')return 'fraction';
  if((/^sa8(?:t1-(?:practice|scored)|-wizari-t1)$/.test(k)||grade8ReviewBank(k))&&tail===' في أبسط صورة.')return 'simplest';
+ if(k==='c8scored'&&tail===' في أبسط صورة تساوي:'&&q.stem[1]?.[0]==='rtlm')return 'simplest';
  return '';
 }
 function saFractionFormOkay(form,v){
