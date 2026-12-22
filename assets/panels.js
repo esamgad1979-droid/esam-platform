@@ -135,7 +135,9 @@
   [].slice.call(document.querySelectorAll('[data-panel]')).forEach(function (b) {
     b.addEventListener('click', function (e) {
       e.preventDefault();
-      open(b.getAttribute('data-panel'), b);
+      var panel=b.getAttribute('data-panel');
+      if(panel==='search'){window.location.assign('study.html?track=search');return;}
+      open(panel, b);
     });
   });
 })();
