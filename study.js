@@ -678,13 +678,13 @@ function ebLanding(){
  const found=Object.entries(ebG11Banks).find(([,book])=>book.part===part&&book.lang===lang);
  if(!found){
   frame(ebGradeTitle,ebHint,trail);
-  for(const p of Object.keys(ebParts))row(ebPartLabel(p,'en'),null,Object.values(ebG11Banks).filter(book=>book.part===p).map(book=>card(ebLangs[book.lang],'كتاب الوزارة · 10 تدريبات · 10 اختبارات · 30 سؤالًا في كل نموذج.',E('div','seg-choice',chip('النماذج',ebPartRoute(book.part,book.lang)),external('افتح كتاب الوزارة',book.url)))));
+  for(const p of Object.keys(ebParts))row(ebPartLabel(p,'en'),null,Object.values(ebG11Banks).filter(book=>book.part===p).map(book=>card(ebLangs[book.lang],'كتاب الوزارة · 10 تدريبات · 10 اختبارات · عدد الأسئلة يختلف حسب النموذج.',E('div','seg-choice',chip('النماذج',ebPartRoute(book.part,book.lang)),external('افتح كتاب الوزارة',book.url)))));
   return;
  }
  const [key,book]=found;
  frame(ebGradeTitle+' · '+ebPartLabel(part,lang),ebHint+' · '+ebLangs[lang],[...trail,[ebGradeTitle,ebRoute({grade:11})]]);
  row('كتاب الوزارة',null,[card(ebLangs[lang]+' · '+ebPartLabel(part,lang),null,external('افتح كتاب الوزارة',book.url))]);
- row('النماذج',null,[pair('تدريبات على المنهج','10 نماذج · 30 سؤالًا في النموذج · يظهر التصحيح عند التحقق.',tests(key+'-practice')),pair('اختبارات تفاعلية','10 نماذج · 30 سؤالًا في النموذج · تظهر الدرجة بعد التسليم.',tests(key+'-scored'))]);
+ row('النماذج',null,[pair('تدريبات على المنهج','10 نماذج · عدد الأسئلة يختلف حسب النموذج · يظهر التصحيح عند التحقق.',tests(key+'-practice')),pair('اختبارات تفاعلية','10 نماذج · عدد الأسئلة يختلف حسب النموذج · تظهر الدرجة بعد التسليم.',tests(key+'-scored'))]);
 }
 
 const egGovTitle='امتحانات المحافظات التفاعلية';
