@@ -340,3 +340,8 @@
 .study-page .sq-eg-prep2-levels #sq-feedback .sltr { display:inline-block; max-inline-size:100%; overflow-wrap:anywhere; direction:ltr; unicode-bidi:isolate; }
 .study-page .sq-eg-prep2-levels:not(.senglish) :is(.sqtitle,#sq-feedback) .sltr { margin-inline:.12em; }
 .study-page .sq-eg-prep2-levels .eg-prep2-prose-math { display:inline-block; max-inline-size:100%; white-space:nowrap; }
+
+/* Prep 3 new leveled forms only. Existing bank styling stays unchanged. */
+.study-page .sq-eg-prep3-levels #sq-feedback .sltr { display:inline-block; max-inline-size:100%; overflow-wrap:anywhere; direction:ltr; unicode-bidi:isolate; }
+.study-page .sq-eg-prep3-levels:not(.senglish) :is(.sqtitle,#sq-feedback) .sltr { margin-inline:.12em; }
+.study-page .sq-eg-prep3-levels .eg-prep2-prose-math { display:inline-block; max-inline-size:100%; white-space:nowrap; }
