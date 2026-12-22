@@ -311,3 +311,14 @@
 @media (max-width: 768px), (hover: none) and (pointer: coarse) {
  .study-page #maw-clock { position: static !important; }
 }
+
+/* Start each Baccalaureate feedback formula as a unit. Long runs can still
+   wrap within the card; do not force them onto an overflowing single line. */
+.study-page .seb-quiz #sq-feedback :is(.sltr,.sq-eg-expression) {
+ display: inline-block;
+ /* Leave a little room for punctuation outside the isolated formula. */
+ max-inline-size: calc(100% - .65em);
+ white-space: normal;
+ overflow-wrap: anywhere;
+ vertical-align: baseline;
+}
