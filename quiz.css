@@ -322,3 +322,16 @@
  overflow-wrap: anywhere;
  vertical-align: baseline;
 }
+
+.study-page .sreview {margin:.75rem 0;padding:.8rem clamp(.65rem,3vw,1rem);border:1px solid #9daec3;border-inline-start:4px solid #385a83;border-radius:.75rem;background:#f6f9ff;color:#243a54;min-inline-size:0}
+.study-page .sreview h2 {margin:0;font-size:1.18rem;color:#24476e;scroll-margin-block-start:5rem}
+.study-page .sreview p {margin:.25rem 0 .5rem;line-height:1.65}
+.study-page .sreview h3 {margin:.65rem 0 .3rem;font-size:1rem;color:#243a54}
+.study-page .sreview details summary {padding:.55rem 0;font-weight:700;cursor:pointer;min-block-size:44px}
+.study-page .sreview ul {display:flex;flex-wrap:wrap;gap:.38rem;margin:0;padding:0;list-style:none}
+.study-page .sreview button {min-width:44px;min-height:44px;padding:.25rem .5rem;border:1px solid #97605b;border-radius:.55rem;color:#652c26;background:#fff5f1;font:inherit;font-weight:700;cursor:pointer}
+.study-page .sreview button[data-review-kind="unanswered"] {color:#634519;border-color:#9e7f47;background:#fff8e4}
+.study-page .sreview button[aria-current="true"] {box-shadow:inset 0 0 0 1px currentColor}
+.study-page .sreview :is(button,summary,h2):focus-visible {outline:2px solid #25486e;outline-offset:2px}
+.study-page .sreview .sreview-perfect {font-weight:700;color:#275c39}
+.study-page .sfeedback .sreview-answer {overflow-wrap:anywhere}

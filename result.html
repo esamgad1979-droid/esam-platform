@@ -77,6 +77,8 @@ body{background:var(--cream);color:var(--ink);font-family:'Cairo',system-ui,-app
 .ecard b{display:block;font-size:20px;font-weight:900;letter-spacing:-.3px}
 .ecard p{margin:9px 0 0;font-size:13px;line-height:1.85;font-weight:600;color:var(--muted)}
 .ecard .btn{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:16px;height:52px;border-radius:18px;background:var(--coral);color:#fff;font-size:16px;font-weight:800;text-decoration:none;box-shadow:0 16px 30px -14px rgba(244,63,94,.85),0 0 0 0 rgba(244,63,94,.45);animation:pulse 2.6s ease-in-out infinite}
+.answer-review{margin:14px 0 0;padding:14px;background:#fffdf8;border:1px solid #b8a98a;border-radius:18px;color:#29392d;overflow-wrap:anywhere}
+.answer-review h2{margin:0 0 4px;font-size:1.25rem;color:#334d3c}.answer-review p{margin:.4rem 0;line-height:1.65}.answer-review details{margin:.55rem 0 0;border:1px solid #d9cbb0;border-radius:.65rem;background:#fff;padding:0 .7rem}.answer-review summary{cursor:pointer;min-height:44px;padding:.55rem 0;font-weight:700;line-height:1.45}.answer-review summary:focus-visible{outline:2px solid #304d68;outline-offset:2px}.answer-review .review-q{font-weight:800}.answer-review .review-key{color:#21613a}
 .ecard .btn svg{width:21px;height:21px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 @keyframes pulse{0%,100%{box-shadow:0 16px 30px -14px rgba(244,63,94,.85),0 0 0 0 rgba(244,63,94,.42)}50%{box-shadow:0 16px 30px -14px rgba(244,63,94,.85),0 0 0 12px rgba(244,63,94,0)}}
 .pv{display:flex;align-items:center;gap:12px;background:var(--paper);border-radius:22px;padding:13px 14px;margin-top:11px;box-shadow:0 14px 26px -22px rgba(35,40,47,.8)}
@@ -248,6 +250,7 @@ body.home .hero .peek{display:none}
           <a class="btn" href="exam.html">ابدأ أول اختبار <svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
         </div>
       </div></div>
+      <section class="answer-review" id="exam-answer-review" aria-labelledby="exam-review-title" hidden></section>
       <div class="rv" style="--i:2">
         <h2 class="h2">هتلاقي <em>هنا</em></h2>
         <svg class="sq" width="120" height="14" viewBox="0 0 120 14"><path d="M4 9c14-7 26 5 38-1s26 6 38-1 18 3 36-1"/></svg>
@@ -311,6 +314,7 @@ body.home .hero .peek{display:none}
 })();
 </script>
 
+<script src="assets/qbank.js?v=69"></script>
 <script id="scoreScript">
 /* the score the exam sends here; with no score the page keeps its empty state */
 (function () {
@@ -319,13 +323,16 @@ body.home .hero .peek{display:none}
   if (isNaN(sc) || isNaN(tot) || tot <= 0) return;
   if (sc < 0) sc = 0;
   if (sc > tot) sc = tot;
-  var sflags = (p.get('s') || '').split(',').filter(function (x) { return x === '0' || x === '1'; });
-  if (sflags.length === tot) {
+  var sflags = (p.get('s') || '').split(','), qs = window.QB || [], why = window.QWHY || [], responses;
+  var validFlags = sflags.length === qs.length && qs.length === tot && sflags.every(function (x) { return x === '0' || x === '1'; }) && sflags.filter(function (x) { return x === '1'; }).length === sc;
+  if (validFlags) {
     try {
-      sessionStorage.setItem('esam_last_exam', JSON.stringify({
-        score: sc, total: tot,
-        res: sflags.map(function (x) { return x === '1' ? 1 : 0; }), at: Date.now()
-      }));
+      var rec = JSON.parse(sessionStorage.getItem('esam_last_exam') || 'null');
+      if (rec && String(rec.at) === p.get('attempt') && rec.score === sc && rec.total === tot && Array.isArray(rec.res) && rec.res.join(',') === sflags.join(',') && Array.isArray(rec.responses)) {
+        responses = rec.responses;
+      } else if (!rec) {
+        sessionStorage.setItem('esam_last_exam', JSON.stringify({ score: sc, total: tot, res: sflags.map(Number), at: Date.now() }));
+      }
     } catch (err) {}
   }
   var card = document.querySelector('.ecard');
@@ -337,6 +344,41 @@ body.home .hero .peek{display:none}
     par.textContent = p.get('time') === 'expired' ? 'انتهت مدة الاختبار وسُلّمت الإجابات المحددة تلقائيًا.' : 'خلّصت الاختبار. تقدر تعيده في أي وقت عشان تحسّن درجتك.';
   }
   if (cta && cta.childNodes.length) cta.childNodes[0].nodeValue = 'أعد الاختبار ';
+  var review = document.getElementById('exam-answer-review');
+  if (!review || !validFlags) return;
+  function element(tag, value, klass) {
+    var node = document.createElement(tag);
+    if (value) node.textContent = value;
+    if (klass) node.className = klass;
+    return node;
+  }
+  function showMath(html) {
+    return html.replace(/<span class="num">\d+\/\d+<\/span>\s*\+\s*<span class="num">\d+\/\d+<\/span>/g,
+      function (sum) { return '<bdi dir="ltr">' + sum + '</bdi>'; })
+      .replace(/<span class="num">(\d+)\/(\d+)<\/span>/g, '<math dir="ltr" displaystyle="true" aria-label="$1/$2"><mfrac><mn>$1</mn><mn>$2</mn></mfrac></math>');
+  }
+  function answer(text, source, klass) {
+    var line = element('p', text, klass), value = element('span');
+    // Only authored markup from the platform's question bank goes through this renderer.
+    value.innerHTML = showMath(source);
+    line.append(value);
+    return line;
+  }
+  var missed = sflags.flatMap(function (flag, i) { return flag === '0' ? [i] : []; });
+  var heading = element('h2', 'مراجعة إجاباتك');
+  heading.id = 'exam-review-title';
+  review.append(heading, element('p', missed.length ? 'أسئلة تحتاج مراجعة: ' + missed.length + '. افتح السؤال لتشوف الإجابة الصح والشرح.' : 'أحسنت! كل إجاباتك صحيحة.'));
+  missed.forEach(function (i) {
+    var q = qs[i], selected = responses && responses[i], details = element('details');
+    var hasSelection = Number.isInteger(selected) && selected >= 0 && selected < q.opts.length && selected !== q.a;
+    var state = !responses || selected === q.a ? 'تحتاج مراجعة' : hasSelection ? 'إجابة غير صحيحة' : 'لم تُجب';
+    details.append(element('summary', 'السؤال ' + (i + 1) + ' · ' + state), answer('', q.q, 'review-q'));
+    if (hasSelection) details.append(answer('إجابتك: ', q.opts[selected]));
+    details.append(answer('الإجابة الصحيحة: ', q.opts[q.a], 'review-key'));
+    if (why[i]) details.append(answer('الشرح: ', why[i]));
+    review.append(details);
+  });
+  review.hidden = false;
 })();
 </script>
 <script src="assets/avatar.js?v=69" defer></script>
