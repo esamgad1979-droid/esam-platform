@@ -1,0 +1,1186 @@
+{
+  "title": "Preparatory 1 · Term 1 · Practice",
+  "short": "Practice",
+  "numerals": "western",
+  "mode": "practice",
+  "release": "eg-prep-1-levels-t1-v1",
+  "source": {
+    "title": "Ministry of Education Mathematics Student Book · Preparatory 1 · Term 1 · 2026/2027",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-prep-1-t1-levels-en-practice-l1-f1",
+      "title": "Level 1 · Practice 1",
+      "level": 1,
+      "items": [
+        {
+          "id": "unit-rate-at-museum",
+          "bookPage": 3,
+          "bookUnit": 1,
+          "lesson": "1-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 3,
+            "pdfPage": 10,
+            "skillAnchor": "Equivalent ratios and unit-rate reasoning",
+            "lessonStart": 2,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Six museum tickets cost 42 pounds. What is the cost of one ticket in pounds?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "42 ÷ 6 = 7 pounds."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "term-coefficient",
+          "bookPage": 34,
+          "bookUnit": 2,
+          "lesson": "2-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 34,
+            "pdfPage": 41,
+            "skillAnchor": "Algebraic terms and their coefficients",
+            "lessonStart": 32,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "What is the coefficient of x in −7x + 12?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−12"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "The number multiplying x is −7."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "tally-literal",
+          "bookPage": 48,
+          "bookUnit": 3,
+          "lesson": "3-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 48,
+            "pdfPage": 55,
+            "skillAnchor": "Organizing recorded values into frequencies",
+            "lessonStart": 47,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "The recorded colors are blue, green, blue, red, blue, green. What is the frequency of blue?"
+                ]
+              ]
+            ],
+            [],
+            "3",
+            [
+              [
+                "ltr",
+                [
+                  "Blue occurs 3 times."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "angle-types",
+          "bookPage": 69,
+          "bookUnit": 4,
+          "lesson": "4-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 69,
+            "pdfPage": 76,
+            "skillAnchor": "Classification of angle types",
+            "lessonStart": 69,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Of the angles measuring 35°, 90°, 138° and 72°, how many are acute?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "Only 35° and 72° are less than 90°."
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-1-t1-levels-en-practice-l1-f2",
+      "title": "Level 1 · Practice 2",
+      "level": 1,
+      "items": [
+        {
+          "id": "intersection-schedule",
+          "bookPage": 16,
+          "bookUnit": 1,
+          "lesson": "1-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 16,
+            "pdfPage": 23,
+            "skillAnchor": "Set intersection",
+            "lessonStart": 14,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Robotics meets on days {1, 3, 4, 6} and art on days {2, 3, 4, 5}. On how many days do both meet?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "The intersection is {3, 4}, which has 2 elements."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "unknown-payment",
+          "bookPage": 41,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 41,
+            "pdfPage": 48,
+            "skillAnchor": "Equivalent equations and subtraction from both sides",
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Solve x + 18 = 31."
+                ]
+              ]
+            ],
+            [],
+            "13",
+            [
+              [
+                "ltr",
+                [
+                  "Subtract 18 from both sides to get x = 13."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "mean-plant-heights",
+          "bookPage": 55,
+          "bookUnit": 3,
+          "lesson": "3-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 55,
+            "pdfPage": 62,
+            "skillAnchor": "Arithmetic mean of a list",
+            "lessonStart": 55,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Four seedlings measure 9, 12, 14 and 17 cm. What is their arithmetic mean in centimetres?"
+                ]
+              ]
+            ],
+            [],
+            "13",
+            [
+              [
+                "ltr",
+                [
+                  "The lengths sum to 52 cm. 52 ÷ 4 = 13 cm."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "heptagon-sum",
+          "bookPage": 99,
+          "bookUnit": 4,
+          "lesson": "4-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 99,
+            "pdfPage": 106,
+            "skillAnchor": "Formula and table of interior angle sums",
+            "lessonStart": 98,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "What is the sum in degrees of the interior angles of a heptagon?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "720"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1080"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1260"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "900"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "(7 − 2) × 180 = 900."
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-1-t1-levels-en-practice-l2-f1",
+      "title": "Level 2 · Practice 1",
+      "level": 2,
+      "items": [
+        {
+          "id": "recover-marked-price",
+          "bookPage": 10,
+          "bookUnit": 1,
+          "lesson": "1-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 10,
+            "pdfPage": 17,
+            "skillAnchor": "Sale, purchase and percentage discount examples",
+            "lessonStart": 7,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "An appliance sold at 20% off its marked price. The buyer paid 200 pounds. What was the marked price in pounds?"
+                ]
+              ]
+            ],
+            [],
+            "250",
+            [
+              [
+                "ltr",
+                [
+                  "The buyer paid 80% of the marked price. 200 ÷ 0.8 = 250."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "two-ticket-plans",
+          "bookPage": 43,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 43,
+            "pdfPage": 50,
+            "skillAnchor": "Training: equations with variable terms on both sides",
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Plan A costs 25 pounds upfront and 4 per visit. Plan B costs 9 pounds upfront and 6 per visit. At how many visits do they cost the same?"
+                ]
+              ]
+            ],
+            [],
+            "8",
+            [
+              [
+                "ltr",
+                [
+                  "25 + 4x = 9 + 6x, so 16 = 2x and x = 8."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "frequency-missing-group",
+          "bookPage": 57,
+          "bookUnit": 3,
+          "lesson": "3-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 57,
+            "pdfPage": 64,
+            "skillAnchor": "Example: recover a missing frequency given the mean",
+            "lessonStart": 55,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Two students scored 5 and all the other students scored 7. The mean score was ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "19"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ],
+                  ". How many students scored 7?"
+                ]
+              ]
+            ],
+            [],
+            "4",
+            [
+              [
+                "ltr",
+                [
+                  "If x scored 7, then 3(10 + 7x) = 19(2 + x). Thus 2x = 8, so x = 4."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "parallel-angle-difference",
+          "bookPage": 79,
+          "bookUnit": 4,
+          "lesson": "4-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 79,
+            "pdfPage": 86,
+            "skillAnchor": "Same-side interior angles and solving angle relations",
+            "lessonStart": 77,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Two interior angles are on the same side of a transversal across parallel lines. One angle is 44° greater than the other. What is the larger angle in degrees?"
+                ]
+              ]
+            ],
+            [],
+            "112",
+            [
+              [
+                "ltr",
+                [
+                  "The sum is 180°. Let the smaller be x. Then x + (x + 44) = 180 and the larger is 112°."
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-1-t1-levels-en-practice-l2-f2",
+      "title": "Level 2 · Practice 2",
+      "level": 2,
+      "items": [
+        {
+          "id": "only-one-club",
+          "bookPage": 16,
+          "bookUnit": 1,
+          "lesson": "1-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 16,
+            "pdfPage": 23,
+            "skillAnchor": "Union and intersection with distinct and shared regions",
+            "lessonStart": 14,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "In a class of 30, 16 students join science club, 14 join art club, and 11 join both. How many join exactly one club?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "19"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "Science only: 16 − 11 = 5. Art only: 14 − 11 = 3. Total: 8."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "combine-before-substitution",
+          "bookPage": 36,
+          "bookUnit": 2,
+          "lesson": "2-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 36,
+            "pdfPage": 43,
+            "skillAnchor": "Example: simplify an expression and evaluate at a given value",
+            "lessonStart": 32,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Simplify 4(2x − 1) − 3(x + 5), then evaluate it at x = 7."
+                ]
+              ]
+            ],
+            [],
+            "16",
+            [
+              [
+                "ltr",
+                [
+                  "The expression is 8x − 4 − 3x − 15 = 5x − 19. At x = 7 the value is 16."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "pie-count-after-known",
+          "bookPage": 61,
+          "bookUnit": 3,
+          "lesson": "3-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 61,
+            "pdfPage": 68,
+            "skillAnchor": "Determine a sector frequency and use the total",
+            "lessonStart": 60,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "A survey had 60 students. The first choice occupies 150° of the pie chart and 17 students made the second choice. How many made the third and final choice?"
+                ]
+              ]
+            ],
+            [],
+            "18",
+            [
+              [
+                "ltr",
+                [
+                  "First choice: (150 ÷ 360) × 60 = 25. The remaining count is 60 − 25 − 17 = 18."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "triangle-exterior-before-interior",
+          "bookPage": 85,
+          "bookUnit": 4,
+          "lesson": "4-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 85,
+            "pdfPage": 92,
+            "skillAnchor": "Exterior angle theorem",
+            "lessonStart": 84,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "In a triangle, the exterior angle at C is 125° and the interior angle at A is 53°. What is the interior angle at B in degrees?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "53"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "72"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "55"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "125"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "The exterior angle equals the sum of the remote interior angles, so B = 125 − 53 = 72°."
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-1-t1-levels-en-practice-l3-f1",
+      "title": "Level 3 · Practice 1",
+      "level": 3,
+      "items": [
+        {
+          "id": "successive-equal-rates",
+          "bookPage": 10,
+          "bookUnit": 1,
+          "lesson": "1-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 10,
+            "pdfPage": 17,
+            "skillAnchor": "Sale and discount examples; apply successive percentages to different bases",
+            "lessonStart": 7,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "A 200-pound price increased by 15%, then the new price decreased by 15%. By how many pounds is the final price below the original?"
+                ]
+              ]
+            ],
+            [],
+            "4.5",
+            [
+              [
+                "ltr",
+                [
+                  "After the rise the price is 230, then 230 × 0.85 = 195.5. It is 4.5 pounds below the start."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "integer-gap-infers-equation",
+          "bookPage": 43,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 43,
+            "pdfPage": 50,
+            "skillAnchor": "Training: form an equation from two related whole numbers",
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "A positive whole number is tripled and then decreased by 2. The result exceeds the original number by more than 9 and less than 11. What is the original number?"
+                ]
+              ]
+            ],
+            [],
+            "6",
+            [
+              [
+                "ltr",
+                [
+                  "The difference is a whole number strictly between 9 and 11, so it is 10. Thus (3x − 2) − x = 10, so 2x = 12 and x = 6."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "recover-two-group-total",
+          "bookPage": 57,
+          "bookUnit": 3,
+          "lesson": "3-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 57,
+            "pdfPage": 64,
+            "skillAnchor": "Weighted mean and reverse-engineering frequency",
+            "lessonStart": 55,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Group A has 8 students and a mean score of 14. Group B has a mean score of 9. Their combined mean is 11. How many students are in Group B?"
+                ]
+              ]
+            ],
+            [],
+            "12",
+            [
+              [
+                "ltr",
+                [
+                  "Let x be the count. Then 112 + 9x = 11(8 + x), so 24 = 2x and x = 12."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "largest-angle-and-exterior",
+          "bookPage": 85,
+          "bookUnit": 4,
+          "lesson": "4-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 85,
+            "pdfPage": 92,
+            "skillAnchor": "Exterior angle theorem and supplementary angles",
+            "lessonStart": 84,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "In triangle ABC, the exterior angle at C is 34° larger than interior angle C. Angle A is 32° larger than B. What is A in degrees?"
+                ]
+              ]
+            ],
+            [],
+            "69.5",
+            [
+              [
+                "ltr",
+                [
+                  "The two angles at C are supplementary, so the exterior is (180 + 34) ÷ 2 = 107°. Then A + B = 107 and A − B = 32, giving A = 69.5°."
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-1-t1-levels-en-practice-l3-f2",
+      "title": "Level 3 · Practice 2",
+      "level": 3,
+      "items": [
+        {
+          "id": "neither-union-inverse",
+          "bookPage": 16,
+          "bookUnit": 1,
+          "lesson": "1-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 16,
+            "pdfPage": 23,
+            "skillAnchor": "Union and intersection; add one inferred count",
+            "lessonStart": 14,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Of 34 students, 6 pick neither of two activities. 18 pick the first and 19 pick the second. How many pick both?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "The union has 34 − 6 = 28 students. The intersection is 18 + 19 − 28 = 9."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "constant-difference-coefficient",
+          "bookPage": 36,
+          "bookUnit": 2,
+          "lesson": "2-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 36,
+            "pdfPage": 43,
+            "skillAnchor": "Simplify like terms of expressions before reasoning about their values",
+            "lessonStart": 32,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "The value of k(2x − 3) − (10x − 7) is independent of x. What is k?"
+                ]
+              ]
+            ],
+            [],
+            "5",
+            [
+              [
+                "ltr",
+                [
+                  "It simplifies to (2k − 10)x + 7 − 3k. Independence of x requires 2k − 10 = 0, so k = 5."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "pie-recover-n-and-ratio",
+          "bookPage": 61,
+          "bookUnit": 3,
+          "lesson": "3-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 61,
+            "pdfPage": 68,
+            "skillAnchor": "Relate angle to frequency and total",
+            "lessonStart": 60,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "A pie chart has exactly three categories. Sector A has angle 72° and represents 10 people. B has 10 more people than C. How many people are in C?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "The total is 10 × 360 ÷ 72 = 50. B and C total 40 and differ by 10, so C = (40 − 10) ÷ 2 = 15."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "parallelogram-perimeter-from-angle",
+          "bookPage": 92,
+          "bookUnit": 4,
+          "lesson": "4-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 92,
+            "pdfPage": 99,
+            "skillAnchor": "Parallelogram opposite sides and supplementary adjacent angles",
+            "lessonStart": 90,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "In a parallelogram, an acute angle is (3x + 5)° and an obtuse angle is (5x − 1)°. Adjacent sides have lengths x cm and (x − 3) cm. What is its perimeter in centimetres?"
+                ]
+              ]
+            ],
+            [],
+            "82",
+            [
+              [
+                "ltr",
+                [
+                  "The angles are supplementary, so 8x + 4 = 180 and x = 22. The perimeter is 2(22 + 19) = 82 cm."
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
