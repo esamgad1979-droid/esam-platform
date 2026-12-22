@@ -243,7 +243,7 @@ body{color:#214d84}
 #skip,.cp {color:#415b89}
 .credit,.cwa,.kick,#qh em {color:#a63245}
 #qtext[data-question-tone] {color:var(--question-tone,#6d3047)}
-#qtext[data-question-tone] + .eq {color:var(--question-tone,#6d3047);background:color-mix(in srgb,var(--question-tone,#6d3047) 11%,#fffaf0);border:1px solid currentColor}
+#qtext[data-question-tone] + .hint .eq {color:var(--question-tone,#6d3047);background:color-mix(in srgb,var(--question-tone,#6d3047) 11%,#fffaf0);border:1px solid currentColor}
 .qcard .q {color:#6d3047;font-size:24px;line-height:1.52;font-weight:800;text-align:center;text-wrap:balance;overflow-wrap:anywhere}
 .qcard .q.long {font-size:18px;text-align:start;text-wrap:wrap}
 .qcard .q .num,.opts .v .num {color:inherit;font-size:1.15em;line-height:1}
@@ -256,13 +256,26 @@ body{color:#214d84}
 .opts .opt .l {width:34px;height:34px;color:#fff;background:var(--badge);font-size:15px}
 .opts .opt .v {color:#3a5689;min-width:0;overflow-wrap:anywhere}
 .opts .opt.sel {outline:2px solid var(--badge);outline-offset:1px;border-color:var(--badge)}
+ .quiz-mode {display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;margin:0 0 .8rem;color:#423d34;font-size:.95rem;line-height:1.6}
+ .quiz-mode a, .hint summary {display:inline-flex;align-items:center;min-height:44px;padding:.35rem .75rem;border:1px solid #715322;border-radius:.6rem;background:#fffaf0;color:#4b3515;font-weight:800;text-decoration:none;cursor:pointer}
+ .quiz-mode a:focus-visible,.hint summary:focus-visible {outline:2px solid #2b4f91;outline-offset:3px}
+ .hint {margin-top:.75rem;text-align:start}
+ .hint:not([open]) > .eq {display:none}
+ .hint .eq {margin-top:.45rem}
+ .practice-feedback {margin:.7rem 0;padding:.75rem;background:#eef1e8;border:1px solid #9aa582;border-radius:.6rem;color:#243020;font-size:1rem;line-height:1.65}
+ .practice-feedback p {margin:.25rem 0 0}
+ .practice-complete {padding:1rem;background:#fff9ee;border-radius:.7rem;color:#23282f}
 </style>
 </head>
 <body>
 <div class="app">
   <header class="htb"><div class="wm"><svg class="hex" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#D9A03C" stroke-width="1.9" stroke-linejoin="round"><polygon points="43.00,32.00 37.50,41.53 26.50,41.53 21.00,32.00 26.50,22.47 37.50,22.47"/><polygon points="59.50,41.53 54.00,51.05 43.00,51.05 37.50,41.53 43.00,32.00 54.00,32.00"/><polygon points="43.00,51.05 37.50,60.58 26.50,60.58 21.00,51.05 26.50,41.53 37.50,41.53"/><polygon points="26.50,41.53 21.00,51.05 10.00,51.05 4.50,41.53 10.00,32.00 21.00,32.00"/><polygon points="26.50,22.47 21.00,32.00 10.00,32.00 4.50,22.47 10.00,12.95 21.00,12.95"/><polygon points="43.00,12.95 37.50,22.47 26.50,22.47 21.00,12.95 26.50,3.42 37.50,3.42"/><polygon points="59.50,22.47 54.00,32.00 43.00,32.00 37.50,22.47 43.00,12.95 54.00,12.95"/></g><g fill="#E8AE4A"><path d="M32 21.6 45 27 32 32.4 19 27Z"/><path d="M25.6 29.2v4.9c0 2.3 12.8 2.3 12.8 0v-4.9l-6.4 2.8z"/></g><path d="M45 27v6.4" stroke="#E8AE4A" stroke-width="1.6" fill="none"/><circle cx="45" cy="34.6" r="1.6" fill="#E8AE4A"/></svg><span class="wmT"><span class="wtx">منصة الشهد</span><span class="wsub">Al-Shahd Educational Platform</span></span></div><div class="end"><button class="sp hbtn" type="button" data-panel="sugg" aria-label="اقتراحات"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3.5l1.9 4.9 4.9 1.9-4.9 1.9L12 17.1l-1.9-4.9L5.2 10.3l4.9-1.9z"/><path d="M18.5 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></button><button class="sp hbtn" type="button" data-panel="search" aria-label="بحث"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.4"/><path d="M20 20l-4.4-4.4"/></svg></button><a class="pf" href="signup.html" aria-label="سجّل بياناتك"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8.4" r="3.7"/><path d="M4.8 20c.7-3.7 3.7-5.7 7.2-5.7s6.5 2 7.2 5.7"/></svg></a></div></header>
   <div class="below">
-    <section class="sec">
+    <section class="sec" id="quiz-section">
+      <nav class="quiz-mode" aria-label="وضع الحل">
+        <span id="quiz-mode-label">اختبار قصير دون تلميحات</span>
+        <a id="quiz-mode-switch" href="exam.html?mode=practice">ابدأ تدريبًا بالتلميحات</a>
+      </nav>
       <div class="rv" style="--i:0">
         <p class="kick" id="kick">النسب والتناسب</p>
         <h1 class="h1" id="qh">سؤال <em><span class="num">1</span></em> من <span class="num">10</span></h1>
@@ -271,11 +284,15 @@ body{color:#214d84}
       <div class="rv" style="--i:1"><div class="sway">
         <div class="qcard">
           <div class="q" id="qtext"></div>
-          <div class="eq" id="qeq"></div>
+          <details class="hint" id="quiz-hint" hidden>
+            <summary>أحتاج تلميحًا</summary>
+            <div class="eq" id="qeq"></div>
+          </details>
         </div>
       </div></div>
       <div class="rv" style="--i:2">
         <div class="opts" id="opts"></div>
+        <div class="practice-feedback" id="practice-feedback" aria-live="polite" hidden></div>
       </div>
       <div class="rv" style="--i:3"><button type="button" class="skip" id="skip">تخطي السؤال</button></div>
       <div class="rv" style="--i:4"><button type="button" class="next" id="next">التالي <svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button></div>
@@ -337,13 +354,21 @@ body{color:#214d84}
    own isolated .num span. */
 (function () {
   var QS = (window.QB || []);
+  var practice = new URLSearchParams(location.search).get('mode') === 'practice';
   var LETTERS = ['أ', 'ب', 'ج', 'د'];
   var i = 0, chosen = -1, score = 0, res = [];
   var kick = document.getElementById('kick'), qh = document.getElementById('qh'),
       prog = document.getElementById('prog'), qtext = document.getElementById('qtext'),
       qeq = document.getElementById('qeq'), optsBox = document.getElementById('opts'),
       nextBtn = document.getElementById('next'), skipBtn = document.getElementById('skip');
-  if (!qh || !optsBox || !nextBtn || !skipBtn) return;
+  var feedback = document.getElementById('practice-feedback'), hint = document.getElementById('quiz-hint'), modeLabel = document.getElementById('quiz-mode-label'),
+      modeSwitch = document.getElementById('quiz-mode-switch');
+  if (!qh || !optsBox || !nextBtn || !skipBtn || !hint || !qeq || !QS.length) return;
+  if (practice) {
+    modeLabel.textContent = 'تدريب اختياري بالتلميحات. لا تُحفظ نتيجة.';
+    modeSwitch.href = 'exam.html';
+    modeSwitch.textContent = 'ابدأ اختبارًا دون تلميحات';
+  }
 
   function setNext(enabled) {
     nextBtn.setAttribute('aria-disabled', enabled ? 'false' : 'true');
@@ -392,14 +417,17 @@ body{color:#214d84}
     qtext.dataset.questionTone = '';
     qtext.innerHTML = examDisplay(q.q);
     fitQuestion();
-    if (q.eq) { qeq.style.display = ''; qeq.textContent = q.eq; }
-    else { qeq.style.display = 'none'; qeq.textContent = ''; }
+    hint.open = false;
+    hint.hidden = !(practice && q.eq);
+    qeq.textContent = hint.hidden ? '' : q.eq;
     var html = '';
     for (var j = 0; j < q.opts.length; j++) {
       html += '<div class="opt" data-k="' + j + '"><span class="l">' + LETTERS[j] + '</span><span class="v">' + examDisplay(q.opts[j]) + '</span></div>';
     }
     optsBox.innerHTML = html;
     chosen = -1;
+    feedback.hidden = true;
+    feedback.replaceChildren();
     setNext(false);
   }
 
@@ -409,10 +437,25 @@ body{color:#214d84}
     Array.prototype.forEach.call(optsBox.querySelectorAll('.opt'), function (x) { x.classList.remove('sel'); });
     o.classList.add('sel');
     chosen = parseInt(o.getAttribute('data-k'), 10);
+    if (practice) {
+      var title = document.createElement('strong'), note = document.createElement('p');
+      title.textContent = chosen === QS[i].a ? 'إجابة صحيحة.' : 'إجابة غير صحيحة.';
+      note.innerHTML = examDisplay((window.QWHY || [])[i] || '');
+      feedback.hidden = false;
+      feedback.replaceChildren(title, note);
+    }
     setNext(true);
   });
 
   function finish() {
+    if (practice) {
+      var end = document.createElement('div');
+      end.className = 'practice-complete';
+      end.innerHTML = '<h1 tabindex="-1">اكتمل التدريب</h1><p>لم تُحفظ نتيجة لهذا التدريب.</p><div class="quiz-mode"><a href="exam.html">ابدأ اختبارًا دون تلميحات</a><a href="exam.html?mode=practice">أعد التدريب</a></div>';
+      document.getElementById('quiz-section').replaceChildren(end);
+      end.querySelector('h1').focus();
+      return;
+    }
     /* the per-question outcome travels with the score, so the progress page can
        show the skills and the questions that need review */
     var rec = JSON.stringify({ score: score, total: QS.length, res: res, at: Date.now() });
