@@ -1,0 +1,4861 @@
+{
+  "title": "Preparatory 2 · Term 1 · Practice",
+  "short": "Practice",
+  "numerals": "western",
+  "mode": "practice",
+  "release": "eg-prep-2-levels-t1-v1",
+  "source": {
+    "title": "Ministry of Education Mathematics Student Book · Preparatory 2 · Term 1 · 2026/2027",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-prep-2-t1-levels-en-practice-l1-f1",
+      "title": "Level 1 · Practice",
+      "level": 1,
+      "items": [
+        {
+          "id": "prep2-practice-l1-1-1",
+          "bookPage": 3,
+          "bookUnit": 1,
+          "lesson": "1-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 3,
+            "pdfPage": 8,
+            "skillAnchor": "Example 1: distinguish rational and irrational numbers",
+            "relatedPages": [],
+            "lessonStart": 2,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Which number is irrational?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "0.125"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "√11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "∛(−8)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "√49"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "√11 has a nonsquare radicand. The others equal 7, −2 and 1/8."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-1-2",
+          "bookPage": 9,
+          "bookUnit": 1,
+          "lesson": "1-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 9,
+            "pdfPage": 14,
+            "skillAnchor": "Bounded interval definitions and endpoint brackets",
+            "relatedPages": [],
+            "lessonStart": 8,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Which interval represents ",
+              [
+                "ltr",
+                [
+                  "−3 ≤ x < 4"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[−3,4]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(−3,4]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[−3,4)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(−3,4)"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The point ",
+              [
+                "ltr",
+                [
+                  "−3"
+                ]
+              ],
+              " is included and ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " is excluded."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-1-3",
+          "bookPage": 15,
+          "bookUnit": 1,
+          "lesson": "1-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 15,
+            "pdfPage": 20,
+            "skillAnchor": "Example 1 and self-evaluation: combine like radicals",
+            "relatedPages": [],
+            "lessonStart": 14,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Simplify ",
+              [
+                "ltr",
+                [
+                  "7√3 − 2√3"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5√6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "√15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5√3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9√3"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Subtract the coefficients of the like radicals: ",
+              [
+                "ltr",
+                [
+                  "(7 − 2)√3 = 5√3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-1-4",
+          "bookPage": 21,
+          "bookUnit": 1,
+          "lesson": "1-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 21,
+            "pdfPage": 26,
+            "skillAnchor": "Example 1 and self-evaluation: extract perfect-square or perfect-cube factors",
+            "relatedPages": [],
+            "lessonStart": 20,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Write ",
+              [
+                "ltr",
+                [
+                  "√45"
+                ]
+              ],
+              " in simplest form."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "√15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5√3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9√5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3√5"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Since ",
+              [
+                "ltr",
+                [
+                  "45 = 9 × 5"
+                ]
+              ],
+              ", take the factor ",
+              [
+                "ltr",
+                [
+                  "√9 = 3"
+                ]
+              ],
+              " outside the root."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-1-5",
+          "bookPage": 25,
+          "bookUnit": 1,
+          "lesson": "1-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 25,
+            "pdfPage": 30,
+            "skillAnchor": "Multiply powers of the same base",
+            "relatedPages": [],
+            "lessonStart": 25,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Write ",
+              [
+                "ltr",
+                [
+                  "b⁴ × b³"
+                ]
+              ],
+              " as a single power of ",
+              [
+                "ltr",
+                [
+                  "b"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "b⁴"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "b"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "b¹²"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "b⁷"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The bases are the same, so add the exponents: ",
+              [
+                "ltr",
+                [
+                  "4 + 3 = 7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-2-1",
+          "bookPage": 34,
+          "bookUnit": 2,
+          "lesson": "2-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 34,
+            "pdfPage": 39,
+            "skillAnchor": "Example 1: greatest common monomial factor and divide each term",
+            "relatedPages": [],
+            "lessonStart": 33,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Find the greatest common monomial factor of ",
+              [
+                "ltr",
+                [
+                  "18x³"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "24x²"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12x²"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "42x²"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6x³"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6x²"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The greatest common factor of 18 and 24 is 6. The lower power of ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "x²"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-2-2",
+          "bookPage": 40,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 40,
+            "pdfPage": 45,
+            "skillAnchor": "Monic trinomial model: product and sum of constants",
+            "relatedPages": [],
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Factorize ",
+              [
+                "ltr",
+                [
+                  "x² + 9x + 20"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(x + 4)(x + 5)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(x + 1)(x + 20)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(x − 4)(x − 5)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(x + 2)(x + 10)"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The numbers 4 and 5 give both the sum 9 and the product 20."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-2-3",
+          "bookPage": 48,
+          "bookUnit": 2,
+          "lesson": "2-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 48,
+            "pdfPage": 53,
+            "skillAnchor": "Example 2 and rule: difference of squares",
+            "relatedPages": [],
+            "lessonStart": 46,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Factorize ",
+              [
+                "ltr",
+                [
+                  "x² − 81"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(x + 9)²"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(x − 81)(x + 1)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(x − 9)(x + 9)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(x − 9)²"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "It is the difference of the squares ",
+              [
+                "ltr",
+                [
+                  "x²"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "9²"
+                ]
+              ],
+              ". Multiply their difference and sum."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-2-4",
+          "bookPage": 54,
+          "bookUnit": 2,
+          "lesson": "2-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 54,
+            "pdfPage": 59,
+            "skillAnchor": "Example 1: group pairs and extract common binomial",
+            "relatedPages": [],
+            "lessonStart": 53,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "ax + ay + bx + by"
+                ]
+              ],
+              ", which binomial remains common when the first two and last two terms are grouped?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "a − b"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "a + b"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x + y"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x − y"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The two groups are ",
+              [
+                "ltr",
+                [
+                  "a(x + y)"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "b(x + y)"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-3-1",
+          "bookPage": 63,
+          "bookUnit": 3,
+          "lesson": "3-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 63,
+            "pdfPage": 68,
+            "skillAnchor": "Correspondence of congruent parts in the same order",
+            "relatedPages": [],
+            "lessonStart": 62,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "△ABC ≅ △PQR"
+                ]
+              ],
+              ", which side corresponds to ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "PQ"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "QR"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "PR"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "AC"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The orders give ",
+              [
+                "ltr",
+                [
+                  "B ↔ Q"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "C ↔ R"
+                ]
+              ],
+              ", so the side is ",
+              [
+                "ltr",
+                [
+                  "QR"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-3-2",
+          "bookPage": 71,
+          "bookUnit": 3,
+          "lesson": "3-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 71,
+            "pdfPage": 76,
+            "skillAnchor": "Pythagorean examples: determine missing length",
+            "relatedPages": [],
+            "lessonStart": 70,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "The legs of a right triangle are 12 and 35 units. Find the hypotenuse. Enter the number only."
+            ],
+            [],
+            "37",
+            [
+              "The sum of the squares is ",
+              [
+                "ltr",
+                [
+                  "12² + 35² = 1369"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "√1369 = 37"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-3-3",
+          "bookPage": 80,
+          "bookUnit": 3,
+          "lesson": "3-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 80,
+            "pdfPage": 85,
+            "skillAnchor": "Theorem 3-3: midpoint segment equals half the third side",
+            "relatedPages": [],
+            "lessonStart": 78,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              " are the midpoints of ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "BC = 18"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The segment joining the two midpoints is half as long as the third side."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-3-4",
+          "bookPage": 84,
+          "bookUnit": 3,
+          "lesson": "3-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 84,
+            "pdfPage": 89,
+            "skillAnchor": "Centroid theorem and examples, 2:1 vertex-first ratio",
+            "relatedPages": [],
+            "lessonStart": 83,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "AD"
+                ]
+              ],
+              " is a median and ",
+              [
+                "ltr",
+                [
+                  "G"
+                ]
+              ],
+              " the centroid, find ",
+              [
+                "ltr",
+                [
+                  "AG"
+                ]
+              ],
+              " when ",
+              [
+                "ltr",
+                [
+                  "AD = 21"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10.5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The vertex-to-centroid length is two thirds of the median: ",
+              [
+                "ltr",
+                [
+                  "AG = 2 × 21 ÷ 3 = 14"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-3-5",
+          "bookPage": 90,
+          "bookUnit": 3,
+          "lesson": "3-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 90,
+            "pdfPage": 95,
+            "skillAnchor": "Base-angle theorem and converse, Example 1",
+            "relatedPages": [],
+            "lessonStart": 89,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "AB = AC"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "∠B = 53°"
+                ]
+              ],
+              ". Find ",
+              [
+                "ltr",
+                [
+                  "∠C"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "53°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "74°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "26.5°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "127°"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The angles opposite the equal sides are equal. They are ",
+              [
+                "ltr",
+                [
+                  "∠B"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "∠C"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-3-6",
+          "bookPage": 97,
+          "bookUnit": 3,
+          "lesson": "3-6",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 97,
+            "pdfPage": 102,
+            "skillAnchor": "Interior angles of a polygon; worked triangulation on p. 98",
+            "relatedPages": [],
+            "lessonStart": 97,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Find the sum of the interior angles of a hexagon."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "540°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "900°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "720°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "360°"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "A hexagon can be divided into ",
+              [
+                "ltr",
+                [
+                  "6 − 2 = 4"
+                ]
+              ],
+              " triangles from one vertex. Four times 180° is 720°."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-4-1",
+          "bookPage": 107,
+          "bookUnit": 4,
+          "lesson": "4-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 107,
+            "pdfPage": 112,
+            "skillAnchor": "Build ascending cumulative table",
+            "relatedPages": [],
+            "lessonStart": 106,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "The frequencies of three consecutive intervals are ",
+              [
+                "ltr",
+                [
+                  "4, 7, 9"
+                ]
+              ],
+              ". Find the cumulative frequency at the end of the second interval."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Add the first two frequencies only: ",
+              [
+                "ltr",
+                [
+                  "4 + 7 = 11"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l1-4-2",
+          "bookPage": 112,
+          "bookUnit": 4,
+          "lesson": "4-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 112,
+            "pdfPage": 117,
+            "skillAnchor": "Class midpoint as mean of boundaries",
+            "relatedPages": [],
+            "lessonStart": 112,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Find the class midpoint for the interval from 15 to less than 25. Enter the number only."
+            ],
+            [],
+            "20",
+            [
+              "Average the boundaries: ",
+              [
+                "ltr",
+                [
+                  "(15 + 25) ÷ 2 = 20"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-2-t1-levels-en-practice-l2-f1",
+      "title": "Level 2 · Practice",
+      "level": 2,
+      "items": [
+        {
+          "id": "prep2-practice-l2-1-1",
+          "bookPage": 4,
+          "bookUnit": 1,
+          "lesson": "1-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 4,
+            "pdfPage": 9,
+            "skillAnchor": "Example 2: bound roots with consecutive perfect powers; also Example 1 p. 3",
+            "relatedPages": [],
+            "lessonStart": 2,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Which integer lies immediately to the right of ",
+              [
+                "ltr",
+                [
+                  "√31"
+                ]
+              ],
+              " on the number line? Enter the number only."
+            ],
+            [],
+            "6",
+            [
+              "Since ",
+              [
+                "ltr",
+                [
+                  "25 < 31 < 36"
+                ]
+              ],
+              ", we have ",
+              [
+                "ltr",
+                [
+                  "5 < √31 < 6"
+                ]
+              ],
+              ". The next integer is 6."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-1-2",
+          "bookPage": 11,
+          "bookUnit": 1,
+          "lesson": "1-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 11,
+            "pdfPage": 16,
+            "skillAnchor": "Operations on intervals: union, intersection and difference",
+            "relatedPages": [],
+            "lessonStart": 8,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Which interval contains the numbers in ",
+              [
+                "ltr",
+                [
+                  "[−4,3]"
+                ]
+              ],
+              " that are not in ",
+              [
+                "ltr",
+                [
+                  "(−1,3]"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[−4,3)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[−4,−1]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(−1,3]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[−4,−1)"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Remove the numbers greater than ",
+              [
+                "ltr",
+                [
+                  "−1"
+                ]
+              ],
+              " through ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". The point ",
+              [
+                "ltr",
+                [
+                  "−1"
+                ]
+              ],
+              " stays because it was not included in the interval being removed."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-1-3",
+          "bookPage": 15,
+          "bookUnit": 1,
+          "lesson": "1-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 15,
+            "pdfPage": 20,
+            "skillAnchor": "Example 1 and self-evaluation: combine like radicals",
+            "relatedPages": [],
+            "lessonStart": 14,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "What is the perimeter, in cm, of a rectangle with sides ",
+              [
+                "ltr",
+                [
+                  "3√7"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "2√7"
+                ]
+              ],
+              " cm?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12√7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2√7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10√7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5√7"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Add the adjacent sides, ",
+              [
+                "ltr",
+                [
+                  "3√7 + 2√7 = 5√7"
+                ]
+              ],
+              ", then double the sum."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-1-4",
+          "bookPage": 21,
+          "bookUnit": 1,
+          "lesson": "1-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 21,
+            "pdfPage": 26,
+            "skillAnchor": "Example 1 and self-evaluation: extract perfect-square or perfect-cube factors",
+            "relatedPages": [],
+            "lessonStart": 20,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Simplify ",
+              [
+                "ltr",
+                [
+                  "∛54 ÷ ∛2"
+                ]
+              ],
+              ". Enter the number only."
+            ],
+            [],
+            "3",
+            [
+              "Use the quotient rule: ",
+              [
+                "ltr",
+                [
+                  "∛(54 ÷ 2) = ∛27 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-1-5",
+          "bookPage": 26,
+          "bookUnit": 1,
+          "lesson": "1-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 26,
+            "pdfPage": 31,
+            "skillAnchor": "Example 1 with reciprocal, quotient and power-of-power rules",
+            "relatedPages": [],
+            "lessonStart": 25,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Write ",
+              [
+                "ltr",
+                [
+                  "(a³)² ÷ a⁴"
+                ]
+              ],
+              ", where ",
+              [
+                "ltr",
+                [
+                  "a ≠ 0"
+                ]
+              ],
+              ", as one power."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "a⁶"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "a²"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "a⁵"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "a¹⁰"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "A power raised to a power multiplies the exponents, giving ",
+              [
+                "ltr",
+                [
+                  "a⁶"
+                ]
+              ],
+              ". Division subtracts them: ",
+              [
+                "ltr",
+                [
+                  "6 − 4 = 2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-2-1",
+          "bookPage": 34,
+          "bookUnit": 2,
+          "lesson": "2-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 34,
+            "pdfPage": 39,
+            "skillAnchor": "Example 1: greatest common monomial factor and divide each term",
+            "relatedPages": [],
+            "lessonStart": 33,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Factorize ",
+              [
+                "ltr",
+                [
+                  "15x²y − 10xy²"
+                ]
+              ],
+              " by taking out the greatest common monomial factor."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5xy(3x + 2y)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5xy(3xy − 2xy)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5xy(2x − 3y)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5xy(3x − 2y)"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The greatest common factor is ",
+              [
+                "ltr",
+                [
+                  "5xy"
+                ]
+              ],
+              ". Dividing each term by it gives ",
+              [
+                "ltr",
+                [
+                  "3x"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "−2y"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-2-2",
+          "bookPage": 40,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 40,
+            "pdfPage": 45,
+            "skillAnchor": "Monic trinomial model: product and sum of constants",
+            "relatedPages": [],
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "The area of a rectangle is ",
+              [
+                "ltr",
+                [
+                  "x² + 2x − 15"
+                ]
+              ],
+              ". Its length is ",
+              [
+                "ltr",
+                [
+                  "x + 5"
+                ]
+              ],
+              " with ",
+              [
+                "ltr",
+                [
+                  "x > 3"
+                ]
+              ],
+              ". Find the width."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "x + 3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x − 3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x − 5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x + 2"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The numbers 5 and −3 give sum 2 and product −15. The factorization is ",
+              [
+                "ltr",
+                [
+                  "(x + 5)(x − 3)"
+                ]
+              ],
+              ", so division by the length gives the width."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-2-3",
+          "bookPage": 47,
+          "bookUnit": 2,
+          "lesson": "2-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 47,
+            "pdfPage": 52,
+            "skillAnchor": "Example 1: perfect-square trinomial",
+            "relatedPages": [],
+            "lessonStart": 46,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "What value of ",
+              [
+                "ltr",
+                [
+                  "k"
+                ]
+              ],
+              " makes ",
+              [
+                "ltr",
+                [
+                  "x² + kx + 36 = (x − 6)²"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−12"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The middle term in ",
+              [
+                "ltr",
+                [
+                  "(x − 6)²"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "2 × x × (−6) = −12x"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-2-4",
+          "bookPage": 54,
+          "bookUnit": 2,
+          "lesson": "2-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 54,
+            "pdfPage": 59,
+            "skillAnchor": "Example 1: group pairs and extract common binomial",
+            "relatedPages": [],
+            "lessonStart": 53,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Factorize ",
+              [
+                "ltr",
+                [
+                  "x² + 4x − 3x − 12"
+                ]
+              ],
+              " by grouping."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(x + 3)(x + 4)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(x − 3)(x − 4)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(x − 3)(x + 4)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(x + 3)(x − 4)"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The grouped terms are ",
+              [
+                "ltr",
+                [
+                  "x(x + 4) − 3(x + 4)"
+                ]
+              ],
+              ". Extract ",
+              [
+                "ltr",
+                [
+                  "x + 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-3-1",
+          "bookPage": 63,
+          "bookUnit": 3,
+          "lesson": "3-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 63,
+            "pdfPage": 68,
+            "skillAnchor": "Correspondence of congruent parts in the same order",
+            "relatedPages": [],
+            "lessonStart": 62,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Triangles ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "DEF"
+                ]
+              ],
+              " are congruent in that order. If ",
+              [
+                "ltr",
+                [
+                  "AB = 2x + 1"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "DE = 13"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Corresponding sides ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "DE"
+                ]
+              ],
+              " are equal. Solve ",
+              [
+                "ltr",
+                [
+                  "2x + 1 = 13"
+                ]
+              ],
+              ", which gives ",
+              [
+                "ltr",
+                [
+                  "2x = 12"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "x = 6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-3-2",
+          "bookPage": 73,
+          "bookUnit": 3,
+          "lesson": "3-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 73,
+            "pdfPage": 78,
+            "skillAnchor": "Example 5: the converse and comparing squares",
+            "relatedPages": [],
+            "lessonStart": 70,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Does a triangle with sides 9, 12 and 16 have a right angle?"
+            ],
+            [
+              [
+                "No, because ",
+                [
+                  "ltr",
+                  [
+                    "225 ≠ 256"
+                  ]
+                ]
+              ],
+              [
+                "No, because ",
+                [
+                  "ltr",
+                  [
+                    "9 + 12 < 16"
+                  ]
+                ]
+              ],
+              [
+                "Yes, because ",
+                [
+                  "ltr",
+                  [
+                    "9 + 12 = 21"
+                  ]
+                ]
+              ],
+              [
+                "Yes, because ",
+                [
+                  "ltr",
+                  [
+                    "225 = 256"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The longest side is 16. The sum of the smaller squares is ",
+              [
+                "ltr",
+                [
+                  "9² + 12² = 225"
+                ]
+              ],
+              ", not ",
+              [
+                "ltr",
+                [
+                  "16² = 256"
+                ]
+              ],
+              ", so the converse rules out a right angle."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-3-3",
+          "bookPage": 79,
+          "bookUnit": 3,
+          "lesson": "3-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 79,
+            "pdfPage": 84,
+            "skillAnchor": "Theorem 3-2 and Example 1: parallel through midpoint",
+            "relatedPages": [],
+            "lessonStart": 78,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "PQR"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "M"
+                ]
+              ],
+              " is the midpoint of ",
+              [
+                "ltr",
+                [
+                  "PQ"
+                ]
+              ],
+              ". The line through ",
+              [
+                "ltr",
+                [
+                  "M"
+                ]
+              ],
+              " parallel to ",
+              [
+                "ltr",
+                [
+                  "QR"
+                ]
+              ],
+              " meets ",
+              [
+                "ltr",
+                [
+                  "PR"
+                ]
+              ],
+              " at ",
+              [
+                "ltr",
+                [
+                  "N"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "PN = 7"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "PR"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3.5"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The parallel through one midpoint meets the other side at its midpoint. Thus ",
+              [
+                "ltr",
+                [
+                  "PN = NR = 7"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "PR = 14"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-3-4",
+          "bookPage": 84,
+          "bookUnit": 3,
+          "lesson": "3-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 84,
+            "pdfPage": 89,
+            "skillAnchor": "Centroid theorem and examples, 2:1 vertex-first ratio",
+            "relatedPages": [],
+            "lessonStart": 83,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " is the midpoint of ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "G"
+                ]
+              ],
+              " is the centroid. If ",
+              [
+                "ltr",
+                [
+                  "AG = 2x + 4"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "GD = x + 1"
+                ]
+              ],
+              ", can both lengths describe this median?"
+            ],
+            [
+              [
+                "Yes, because ",
+                [
+                  "ltr",
+                  [
+                    "x = 1"
+                  ]
+                ]
+              ],
+              [
+                "No, because ",
+                [
+                  "ltr",
+                  [
+                    "AG = GD"
+                  ]
+                ]
+              ],
+              [
+                "Yes, because ",
+                [
+                  "ltr",
+                  [
+                    "x = 2"
+                  ]
+                ]
+              ],
+              [
+                "No, because ",
+                [
+                  "ltr",
+                  [
+                    "4 ≠ 2"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The theorem requires ",
+              [
+                "ltr",
+                [
+                  "AG = 2GD"
+                ]
+              ],
+              ". Substitution gives ",
+              [
+                "ltr",
+                [
+                  "2x + 4 = 2x + 2"
+                ]
+              ],
+              ", which would imply ",
+              [
+                "ltr",
+                [
+                  "4 = 2"
+                ]
+              ],
+              ". No ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " works."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-3-5",
+          "bookPage": 90,
+          "bookUnit": 3,
+          "lesson": "3-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 90,
+            "pdfPage": 95,
+            "skillAnchor": "Base-angle theorem and converse, Example 1",
+            "relatedPages": [],
+            "lessonStart": 89,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "An isosceles triangle has vertex angle 46°. Find one base angle."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "67°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "23°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "46°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "134°"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The equal base angles add to ",
+              [
+                "ltr",
+                [
+                  "180° − 46° = 134°"
+                ]
+              ],
+              ". Each is 67°."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-3-6",
+          "bookPage": 100,
+          "bookUnit": 3,
+          "lesson": "3-6",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 100,
+            "pdfPage": 105,
+            "skillAnchor": "Example 4: recover side count from exterior/interior angle",
+            "relatedPages": [],
+            "lessonStart": 97,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "The exterior angle of a regular polygon is 24°. How many sides does it have?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The equal exterior angles total 360°. So the number of sides is ",
+              [
+                "ltr",
+                [
+                  "360 ÷ 24 = 15"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-4-1",
+          "bookPage": 109,
+          "bookUnit": 4,
+          "lesson": "4-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 109,
+            "pdfPage": 114,
+            "skillAnchor": "Ascending cumulative curve and related assessment items",
+            "relatedPages": [],
+            "lessonStart": 106,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "The graph shows the count of values below each threshold ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              ". How many observations are at least 20 but less than 30? Enter the number only."
+            ],
+            [],
+            "7",
+            [
+              "The points at 20 and 30 give cumulative counts 13 and 20. Subtract the number below 20 from the number below 30: ",
+              [
+                "ltr",
+                [
+                  "20 − 13 = 7"
+                ]
+              ],
+              "."
+            ]
+          ],
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 290 168",
+              "aria-label": "Ascending cumulative frequency curve. Threshold, cumulative count: (0, 0), (10, 5), (20, 13), (30, 20), (40, 24)",
+              "role": "img",
+              "direction": "ltr"
+            },
+            [
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "142.0",
+                  "x2": "270",
+                  "y2": "142.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "145.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "0"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "123.0",
+                  "x2": "270",
+                  "y2": "123.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "126.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "5"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "104.0",
+                  "x2": "270",
+                  "y2": "104.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "107.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "10"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "85.0",
+                  "x2": "270",
+                  "y2": "85.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "88.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "15"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "66.0",
+                  "x2": "270",
+                  "y2": "66.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "69.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "20"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "47.0",
+                  "x2": "270",
+                  "y2": "47.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "50.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "25"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "28.0",
+                  "x2": "270",
+                  "y2": "28.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "31.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "30"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "20",
+                  "x2": "30",
+                  "y2": "142",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "30",
+                  "y": "157",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "0"
+              ],
+              [
+                "line",
+                {
+                  "x1": "90",
+                  "y1": "20",
+                  "x2": "90",
+                  "y2": "142",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "90",
+                  "y": "157",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "10"
+              ],
+              [
+                "line",
+                {
+                  "x1": "150",
+                  "y1": "20",
+                  "x2": "150",
+                  "y2": "142",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "150",
+                  "y": "157",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "20"
+              ],
+              [
+                "line",
+                {
+                  "x1": "210",
+                  "y1": "20",
+                  "x2": "210",
+                  "y2": "142",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "210",
+                  "y": "157",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "30"
+              ],
+              [
+                "line",
+                {
+                  "x1": "270",
+                  "y1": "20",
+                  "x2": "270",
+                  "y2": "142",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "270",
+                  "y": "157",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "40"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "142",
+                  "x2": "276",
+                  "y2": "142",
+                  "stroke": "#294453",
+                  "stroke-width": "1"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "142",
+                  "x2": "30",
+                  "y2": "20",
+                  "stroke": "#294453",
+                  "stroke-width": "1"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "281",
+                  "y": "145",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "x"
+              ],
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "20",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "y"
+              ],
+              [
+                "polyline",
+                {
+                  "points": "30,142.0 90,123.0 150,92.6 210,66.0 270,50.80000000000001",
+                  "fill": "none",
+                  "stroke": "#176271",
+                  "stroke-width": "2"
+                },
+                [],
+                null
+              ],
+              [
+                "circle",
+                {
+                  "cx": "30",
+                  "cy": "142.0",
+                  "r": "3.2",
+                  "fill": "#7d2750"
+                },
+                [],
+                null
+              ],
+              [
+                "circle",
+                {
+                  "cx": "90",
+                  "cy": "123.0",
+                  "r": "3.2",
+                  "fill": "#7d2750"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "94",
+                  "y": "116.0",
+                  "text-anchor": "start",
+                  "fill": "#7d2750",
+                  "font-size": "11",
+                  "direction": "ltr"
+                },
+                [],
+                "5"
+              ],
+              [
+                "circle",
+                {
+                  "cx": "150",
+                  "cy": "92.6",
+                  "r": "3.2",
+                  "fill": "#7d2750"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "154",
+                  "y": "85.6",
+                  "text-anchor": "start",
+                  "fill": "#7d2750",
+                  "font-size": "11",
+                  "direction": "ltr"
+                },
+                [],
+                "13"
+              ],
+              [
+                "circle",
+                {
+                  "cx": "210",
+                  "cy": "66.0",
+                  "r": "3.2",
+                  "fill": "#7d2750"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "214",
+                  "y": "59.0",
+                  "text-anchor": "start",
+                  "fill": "#7d2750",
+                  "font-size": "11",
+                  "direction": "ltr"
+                },
+                [],
+                "20"
+              ],
+              [
+                "circle",
+                {
+                  "cx": "270",
+                  "cy": "50.80000000000001",
+                  "r": "3.2",
+                  "fill": "#7d2750"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "266",
+                  "y": "43.80000000000001",
+                  "text-anchor": "end",
+                  "fill": "#7d2750",
+                  "font-size": "11",
+                  "direction": "ltr"
+                },
+                [],
+                "24"
+              ]
+            ],
+            null
+          ]
+        },
+        {
+          "id": "prep2-practice-l2-4-2",
+          "bookPage": 113,
+          "bookUnit": 4,
+          "lesson": "4-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 113,
+            "pdfPage": 118,
+            "skillAnchor": "Example 1: weighted midpoint mean",
+            "relatedPages": [],
+            "lessonStart": 112,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Three classes have midpoints ",
+              [
+                "ltr",
+                [
+                  "5, 15, 25"
+                ]
+              ],
+              " and frequencies ",
+              [
+                "ltr",
+                [
+                  "2, 5, 3"
+                ]
+              ],
+              ", respectively. Find the estimated mean."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The weighted total is ",
+              [
+                "ltr",
+                [
+                  "5 × 2 + 15 × 5 + 25 × 3 = 160"
+                ]
+              ],
+              ". The total frequency is ",
+              [
+                "ltr",
+                [
+                  "2 + 5 + 3 = 10"
+                ]
+              ],
+              ", so the estimated mean is 16."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-2-t1-levels-en-practice-l3-f1",
+      "title": "Level 3 · Practice",
+      "level": 3,
+      "items": [
+        {
+          "id": "prep2-practice-l3-1-1",
+          "bookPage": 4,
+          "bookUnit": 1,
+          "lesson": "1-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 4,
+            "pdfPage": 9,
+            "skillAnchor": "Example 2: bound roots with consecutive perfect powers; also Example 1 p. 3",
+            "relatedPages": [],
+            "lessonStart": 2,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "How many integers ",
+              [
+                "ltr",
+                [
+                  "n"
+                ]
+              ],
+              " make ",
+              [
+                "ltr",
+                [
+                  "√n"
+                ]
+              ],
+              " irrational and satisfy ",
+              [
+                "ltr",
+                [
+                  "4 < √n < 5"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Squaring gives ",
+              [
+                "ltr",
+                [
+                  "16 < n < 25"
+                ]
+              ],
+              ", so the integers are 17 through 24. None is a perfect square."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-1-2",
+          "bookPage": 11,
+          "bookUnit": 1,
+          "lesson": "1-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 11,
+            "pdfPage": 16,
+            "skillAnchor": "Operations on intervals: union, intersection and difference",
+            "relatedPages": [],
+            "lessonStart": 8,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "The union of ",
+              [
+                "ltr",
+                [
+                  "[−2,a)"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "[2,7]"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "[−2,7]"
+                ]
+              ],
+              ", and their intersection is ",
+              [
+                "ltr",
+                [
+                  "[2,5)"
+                ]
+              ],
+              ". Find ",
+              [
+                "ltr",
+                [
+                  "a"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The first interval must extend above 2. Because the overlap ends at 5 without including it, the open right endpoint of the first interval is ",
+              [
+                "ltr",
+                [
+                  "a = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-1-3",
+          "bookPage": 15,
+          "bookUnit": 1,
+          "lesson": "1-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 15,
+            "pdfPage": 20,
+            "skillAnchor": "Example 1 and self-evaluation: combine like radicals",
+            "relatedPages": [],
+            "lessonStart": 14,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Which value of ",
+              [
+                "ltr",
+                [
+                  "k"
+                ]
+              ],
+              " makes ",
+              [
+                "ltr",
+                [
+                  "(k√5 + 2√3) − (3√5 − √3) = 4√5 + 3√3"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Distribute the minus sign. The left side becomes ",
+              [
+                "ltr",
+                [
+                  "(k − 3)√5 + 3√3"
+                ]
+              ],
+              ". Subtract ",
+              [
+                "ltr",
+                [
+                  "3√3"
+                ]
+              ],
+              " from both sides and divide by ",
+              [
+                "ltr",
+                [
+                  "√5"
+                ]
+              ],
+              " to obtain ",
+              [
+                "ltr",
+                [
+                  "k − 3 = 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-1-4",
+          "bookPage": 21,
+          "bookUnit": 1,
+          "lesson": "1-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 21,
+            "pdfPage": 26,
+            "skillAnchor": "Example 1 and self-evaluation: extract perfect-square or perfect-cube factors",
+            "relatedPages": [],
+            "lessonStart": 20,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Which positive integer ",
+              [
+                "ltr",
+                [
+                  "n"
+                ]
+              ],
+              " satisfies ",
+              [
+                "ltr",
+                [
+                  "√(6n) = 6√5"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "180"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Both sides are nonnegative. Squaring gives ",
+              [
+                "ltr",
+                [
+                  "6n = 36 × 5 = 180"
+                ]
+              ],
+              ". Divide by 6 to get 30, which gives ",
+              [
+                "ltr",
+                [
+                  "√180 = 6√5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-1-5",
+          "bookPage": 26,
+          "bookUnit": 1,
+          "lesson": "1-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 26,
+            "pdfPage": 31,
+            "skillAnchor": "Example 1 with reciprocal, quotient and power-of-power rules",
+            "relatedPages": [],
+            "lessonStart": 25,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "For which integer ",
+              [
+                "ltr",
+                [
+                  "n"
+                ]
+              ],
+              " does ",
+              [
+                "ltr",
+                [
+                  "4ⁿ ÷ 2³ = 2⁵"
+                ]
+              ],
+              " hold?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Write ",
+              [
+                "ltr",
+                [
+                  "4ⁿ = 2",
+                  [
+                    "sup",
+                    [
+                      "2n"
+                    ]
+                  ]
+                ]
+              ],
+              ". Comparing exponents gives ",
+              [
+                "ltr",
+                [
+                  "2n − 3 = 5"
+                ]
+              ],
+              ", hence ",
+              [
+                "ltr",
+                [
+                  "n = 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-2-1",
+          "bookPage": 35,
+          "bookUnit": 2,
+          "lesson": "2-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 35,
+            "pdfPage": 40,
+            "skillAnchor": "Example 2: using GCF; procedure p. 34",
+            "relatedPages": [],
+            "lessonStart": 33,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "The terms ",
+              [
+                "ltr",
+                [
+                  "12x³y²"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "kx²y³"
+                ]
+              ],
+              " have greatest common monomial factor ",
+              [
+                "ltr",
+                [
+                  "4x²y²"
+                ]
+              ],
+              ". Which value can ",
+              [
+                "ltr",
+                [
+                  "k"
+                ]
+              ],
+              " have?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The lowest exponents already give ",
+              [
+                "ltr",
+                [
+                  "x²y²"
+                ]
+              ],
+              ". We need a greatest common factor of 4 with 12. For 20 it is 4, while 18, 24 and 10 give 6, 12 and 2, respectively."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-2-2",
+          "bookPage": 41,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 41,
+            "pdfPage": 46,
+            "skillAnchor": "Examples: integer factor pairs and signed sum/product",
+            "relatedPages": [],
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "The trinomial ",
+              [
+                "ltr",
+                [
+                  "x² + mx − 28"
+                ]
+              ],
+              " has two integer binomial factors. One constant is positive and is 3 more than the absolute value of the negative constant. What is ",
+              [
+                "ltr",
+                [
+                  "m"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The magnitudes must multiply to 28 and differ by 3. Of the pairs ",
+              [
+                "ltr",
+                [
+                  "(1,28)"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "(2,14)"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "(4,7)"
+                ]
+              ],
+              ", only 4 and 7 work. The signed constants are 7 and −4, so their sum is 3."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-2-3",
+          "bookPage": 49,
+          "bookUnit": 2,
+          "lesson": "2-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 49,
+            "pdfPage": 54,
+            "skillAnchor": "Examples 5–6 and self-evaluation: special factors and complete factorization by applying the rules more than once",
+            "relatedPages": [],
+            "lessonStart": 46,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Which expression is the complete factorization of ",
+              [
+                "ltr",
+                [
+                  "x⁴ − 81"
+                ]
+              ],
+              " over the integers?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(x² − 9)(x² + 9)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(x − 3)²(x + 3)²"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(x − 9)(x + 9)(x² + 1)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(x − 3)(x + 3)(x² + 9)"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "First use difference of squares to get ",
+              [
+                "ltr",
+                [
+                  "(x² − 9)(x² + 9)"
+                ]
+              ],
+              ". Factor ",
+              [
+                "ltr",
+                [
+                  "x² − 9"
+                ]
+              ],
+              " again. The sum ",
+              [
+                "ltr",
+                [
+                  "x² + 9"
+                ]
+              ],
+              " cannot factor into integer linear factors: two constants with zero sum have a nonpositive product."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-2-4",
+          "bookPage": 54,
+          "bookUnit": 2,
+          "lesson": "2-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 54,
+            "pdfPage": 59,
+            "skillAnchor": "Example 1: group pairs and extract common binomial",
+            "relatedPages": [],
+            "lessonStart": 53,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Which value of ",
+              [
+                "ltr",
+                [
+                  "k"
+                ]
+              ],
+              " makes ",
+              [
+                "ltr",
+                [
+                  "2x² + kx + 3x − 15"
+                ]
+              ],
+              " factorize as ",
+              [
+                "ltr",
+                [
+                  "(2x + 3)(x − 5)"
+                ]
+              ],
+              " after splitting it into two groups?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The last group is ",
+              [
+                "ltr",
+                [
+                  "3(x − 5)"
+                ]
+              ],
+              ". For the first group to have the same binomial it must be ",
+              [
+                "ltr",
+                [
+                  "2x(x − 5) = 2x² − 10x"
+                ]
+              ],
+              ". Therefore ",
+              [
+                "ltr",
+                [
+                  "k = −10"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-3-1",
+          "bookPage": 64,
+          "bookUnit": 3,
+          "lesson": "3-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 64,
+            "pdfPage": 69,
+            "skillAnchor": "Triangle congruence cases; corresponding order p. 63",
+            "relatedPages": [],
+            "lessonStart": 62,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Two triangles have ",
+              [
+                "ltr",
+                [
+                  "AB = RP"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AC = RQ"
+                ]
+              ],
+              ". Which extra fact proves ",
+              [
+                "ltr",
+                [
+                  "△ABC ≅ △RPQ"
+                ]
+              ],
+              " by the side-angle-side rule?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "∠C = ∠Q"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "AB = RQ"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "∠A = ∠R"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "∠B = ∠P"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The two given sides meet at ",
+              [
+                "ltr",
+                [
+                  "A"
+                ]
+              ],
+              " and at ",
+              [
+                "ltr",
+                [
+                  "R"
+                ]
+              ],
+              ". Side-angle-side needs the included angles, not one of the other two angles."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-3-2",
+          "bookPage": 71,
+          "bookUnit": 3,
+          "lesson": "3-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 71,
+            "pdfPage": 76,
+            "skillAnchor": "Pythagorean examples: determine missing length",
+            "relatedPages": [
+              40,
+              41
+            ],
+            "lessonStart": 70,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "A right triangle has perimeter 30 units. One leg is 5 units. What is the hypotenuse?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Let the other leg be ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              ". The hypotenuse is ",
+              [
+                "ltr",
+                [
+                  "25 − x"
+                ]
+              ],
+              ". Then ",
+              [
+                "ltr",
+                [
+                  "x² + 25 = (25 − x)²"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "50x = 600"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "x = 12"
+                ]
+              ],
+              ". The hypotenuse is ",
+              [
+                "ltr",
+                [
+                  "25 − 12 = 13"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-3-3",
+          "bookPage": 80,
+          "bookUnit": 3,
+          "lesson": "3-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 80,
+            "pdfPage": 85,
+            "skillAnchor": "Theorem 3-3: midpoint segment equals half the third side",
+            "relatedPages": [],
+            "lessonStart": 78,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", the midpoints of ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "E"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "DE = x + 2"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "BC = 3x − 1"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              ". Enter the number only."
+            ],
+            [],
+            "14",
+            [
+              "Use ",
+              [
+                "ltr",
+                [
+                  "BC = 2DE"
+                ]
+              ],
+              ". Then ",
+              [
+                "ltr",
+                [
+                  "3x − 1 = 2(x + 2)"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "x = 5"
+                ]
+              ],
+              ". Substituting in ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              " gives 14."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-3-4",
+          "bookPage": 84,
+          "bookUnit": 3,
+          "lesson": "3-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 84,
+            "pdfPage": 89,
+            "skillAnchor": "Centroid theorem and examples, 2:1 vertex-first ratio",
+            "relatedPages": [],
+            "lessonStart": 83,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Medians ",
+              [
+                "ltr",
+                [
+                  "AD"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "BE"
+                ]
+              ],
+              " meet at ",
+              [
+                "ltr",
+                [
+                  "G"
+                ]
+              ],
+              ". If ",
+              [
+                "ltr",
+                [
+                  "AG + BG = 18"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "GD = 4"
+                ]
+              ],
+              ", find ",
+              [
+                "ltr",
+                [
+                  "BE"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "From the ratio, ",
+              [
+                "ltr",
+                [
+                  "AG = 2GD = 8"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "BG = 18 − 8 = 10"
+                ]
+              ],
+              ". Then ",
+              [
+                "ltr",
+                [
+                  "GE = BG ÷ 2 = 5"
+                ]
+              ],
+              ", giving ",
+              [
+                "ltr",
+                [
+                  "BE = 10 + 5 = 15"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-3-5",
+          "bookPage": 90,
+          "bookUnit": 3,
+          "lesson": "3-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 90,
+            "pdfPage": 95,
+            "skillAnchor": "Base-angle theorem and converse, Example 1",
+            "relatedPages": [],
+            "lessonStart": 89,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "In triangle ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "AB = AC"
+                ]
+              ],
+              ". An exterior angle at ",
+              [
+                "ltr",
+                [
+                  "B"
+                ]
+              ],
+              " is 122°. Find the vertex angle at ",
+              [
+                "ltr",
+                [
+                  "A"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "122°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "116°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "58°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "64°"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The interior angle at ",
+              [
+                "ltr",
+                [
+                  "B"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "180° − 122° = 58°"
+                ]
+              ],
+              ". The angle at ",
+              [
+                "ltr",
+                [
+                  "C"
+                ]
+              ],
+              " is also 58°. Thus ",
+              [
+                "ltr",
+                [
+                  "∠A = 180° − 2 × 58° = 64°"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-3-6",
+          "bookPage": 100,
+          "bookUnit": 3,
+          "lesson": "3-6",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 100,
+            "pdfPage": 105,
+            "skillAnchor": "Example 4: recover side count from exterior/interior angle",
+            "relatedPages": [],
+            "lessonStart": 97,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Each interior angle of a regular polygon is 8 times its exterior angle. How many sides are there? Enter the number only."
+            ],
+            [],
+            "18",
+            [
+              "If the exterior angle is ",
+              [
+                "ltr",
+                [
+                  "e"
+                ]
+              ],
+              ", the adjacent angles give ",
+              [
+                "ltr",
+                [
+                  "8e + e = 180°"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "e = 20°"
+                ]
+              ],
+              ". The number of sides is ",
+              [
+                "ltr",
+                [
+                  "360 ÷ 20 = 18"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-4-1",
+          "bookPage": 108,
+          "bookUnit": 4,
+          "lesson": "4-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 108,
+            "pdfPage": 113,
+            "skillAnchor": "Example 1: differences of consecutive cumulative counts",
+            "relatedPages": [],
+            "lessonStart": 106,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "The successive cumulative counts are ",
+              [
+                "ltr",
+                [
+                  "5, a, 23, 30"
+                ]
+              ],
+              ". The third interval has twice the frequency of the second. Find ",
+              [
+                "ltr",
+                [
+                  "a"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Consecutive differences give the second and third frequencies: ",
+              [
+                "ltr",
+                [
+                  "a − 5"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "23 − a"
+                ]
+              ],
+              ". So ",
+              [
+                "ltr",
+                [
+                  "23 − a = 2(a − 5)"
+                ]
+              ],
+              ", which gives ",
+              [
+                "ltr",
+                [
+                  "3a = 33"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "a = 11"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-practice-l3-4-2",
+          "bookPage": 113,
+          "bookUnit": 4,
+          "lesson": "4-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 113,
+            "pdfPage": 118,
+            "skillAnchor": "Example 1: weighted midpoint mean",
+            "relatedPages": [],
+            "lessonStart": 112,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          },
+          "q": [
+            [
+              "Class midpoints are ",
+              [
+                "ltr",
+                [
+                  "5, 15, 25"
+                ]
+              ],
+              ". The first two frequencies are 4 and 5, and the estimated mean is 15. Find the third frequency."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Let the missing frequency be ",
+              [
+                "ltr",
+                [
+                  "f"
+                ]
+              ],
+              ". The weighted-mean equation is ",
+              [
+                "ltr",
+                [
+                  "95 + 25f = 15(9 + f)"
+                ]
+              ],
+              ", since ",
+              [
+                "ltr",
+                [
+                  "5 × 4 + 15 × 5 = 95"
+                ]
+              ],
+              ". Thus ",
+              [
+                "ltr",
+                [
+                  "10f = 40"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "f = 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

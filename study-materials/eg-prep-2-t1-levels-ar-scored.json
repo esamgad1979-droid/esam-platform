@@ -1,0 +1,5833 @@
+{
+  "title": "الثاني الإعدادي · الفصل الدراسي الأول · اختبار تفاعلي",
+  "short": "اختبار تفاعلي",
+  "numerals": "western",
+  "mode": "scored",
+  "release": "eg-prep-2-levels-t1-v1",
+  "source": {
+    "title": "كتاب الرياضيات للصف الثاني الإعدادي · الفصل الأول · 2026/2027",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-prep-2-t1-levels-ar-scored-l1-f1",
+      "title": "المستوى الأول · اختبار تفاعلي",
+      "level": 1,
+      "items": [
+        {
+          "id": "prep2-scored-l1-1-1",
+          "bookPage": 4,
+          "bookUnit": 1,
+          "lesson": "1-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 4,
+            "pdfPage": 9,
+            "skillAnchor": "Example 2: bound roots with consecutive perfect powers; also Example 1 p. 3",
+            "relatedPages": [],
+            "lessonStart": 2,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أي جذر تكعيبي مما يأتي عدد نسبي؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "∛(65)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "∛(−10)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "∛(40)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "∛(−64)"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "العدد ",
+              [
+                "ltr",
+                [
+                  "−64"
+                ]
+              ],
+              " يساوي ",
+              [
+                "ltr",
+                [
+                  "(−4)³"
+                ]
+              ],
+              ". الأعداد الأخرى تحت الجذر ليست مكعبات صحيحة."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-1-2",
+          "bookPage": 9,
+          "bookUnit": 1,
+          "lesson": "1-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 9,
+            "pdfPage": 14,
+            "skillAnchor": "Bounded interval definitions and endpoint brackets",
+            "relatedPages": [],
+            "lessonStart": 8,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "في أي فترة ينتمي إليها ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " ولا ينتمي إليها ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[2,6]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[2,6)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(2,6]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(2,6)"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "القوس المغلق يشمل ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              "، والقوس المفتوح يستبعد ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-1-3",
+          "bookPage": 15,
+          "bookUnit": 1,
+          "lesson": "1-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 15,
+            "pdfPage": 20,
+            "skillAnchor": "Example 1 and self-evaluation: combine like radicals",
+            "relatedPages": [],
+            "lessonStart": 14,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أي زوج يتكوّن من حدين جذريين متشابهين؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(2√6, 2√5)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(2√6, −5√6)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(3√5, 3√7)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(√6, ∛6)"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "للحدود الجذرية المتشابهة دليل الجذر نفسه والعدد نفسه تحت الجذر، حتى إذا اختلف المعاملان."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-1-4",
+          "bookPage": 20,
+          "bookUnit": 1,
+          "lesson": "1-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 20,
+            "pdfPage": 25,
+            "skillAnchor": "Root laws: square-root products and cube roots",
+            "relatedPages": [],
+            "lessonStart": 20,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أوجد قيمة ",
+              [
+                "ltr",
+                [
+                  "∛(−125)"
+                ]
+              ],
+              ". اكتب العدد فقط."
+            ],
+            [],
+            "-5",
+            [
+              "مكعب العدد ",
+              [
+                "ltr",
+                [
+                  "−5"
+                ]
+              ],
+              " هو ",
+              [
+                "ltr",
+                [
+                  "−125"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-1-5",
+          "bookPage": 26,
+          "bookUnit": 1,
+          "lesson": "1-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 26,
+            "pdfPage": 31,
+            "skillAnchor": "Example 1 with reciprocal, quotient and power-of-power rules",
+            "relatedPages": [],
+            "lessonStart": 25,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أوجد قيمة ",
+              [
+                "ltr",
+                [
+                  "5⁻²"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "25"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "10"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "الأُس السالب يعني أخذ المقلوب: ",
+              [
+                "ltr",
+                [
+                  "5⁻² = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5²"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "25"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-2-1",
+          "bookPage": 34,
+          "bookUnit": 2,
+          "lesson": "2-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 34,
+            "pdfPage": 39,
+            "skillAnchor": "Example 1: greatest common monomial factor and divide each term",
+            "relatedPages": [],
+            "lessonStart": 33,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أي مقدار ينتج من إخراج العامل المشترك الأكبر من ",
+              [
+                "ltr",
+                [
+                  "14x² + 21x"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7x(3x + 2)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7x(2x − 3)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7x(2x + 21)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7x(2x + 3)"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "العامل ",
+              [
+                "ltr",
+                [
+                  "7x"
+                ]
+              ],
+              " موجود في الحدين. ناتجا القسمة عليه هما ",
+              [
+                "ltr",
+                [
+                  "2x"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "، إذن التحليل ",
+              [
+                "ltr",
+                [
+                  "7x(2x + 3)"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-2-2",
+          "bookPage": 41,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 41,
+            "pdfPage": 46,
+            "skillAnchor": "Examples: integer factor pairs and signed sum/product",
+            "relatedPages": [],
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أي زوج يمكن أن يمثل الثابتين في عاملي ",
+              [
+                "ltr",
+                [
+                  "x² − 11x + 28"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(−4, −7)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(−7, 4)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(−2, −14)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(4, 7)"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "حاصل الضرب يجب أن يكون ",
+              [
+                "ltr",
+                [
+                  "28"
+                ]
+              ],
+              " والمجموع ",
+              [
+                "ltr",
+                [
+                  "−11"
+                ]
+              ],
+              ". يحقق العددان ",
+              [
+                "ltr",
+                [
+                  "−4"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "−7"
+                ]
+              ],
+              " الشرطين."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-2-3",
+          "bookPage": 47,
+          "bookUnit": 2,
+          "lesson": "2-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 47,
+            "pdfPage": 52,
+            "skillAnchor": "Example 1: perfect-square trinomial",
+            "relatedPages": [],
+            "lessonStart": 46,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أي ثلاثية حدود تساوي مربع ",
+              [
+                "ltr",
+                [
+                  "x + 7"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "x² − 14x + 49"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x² + 14x + 49"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x² + 49"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x² + 7x + 49"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نربّع الحدين الأول والأخير، ونضيف ضعف حاصل ضربهما، وهو ",
+              [
+                "ltr",
+                [
+                  "14x"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-2-4",
+          "bookPage": 54,
+          "bookUnit": 2,
+          "lesson": "2-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 54,
+            "pdfPage": 59,
+            "skillAnchor": "Example 1: group pairs and extract common binomial",
+            "relatedPages": [],
+            "lessonStart": 53,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أي مقدار بعد التقسيم يساوي ",
+              [
+                "ltr",
+                [
+                  "xy − 3x + 2y − 6"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "x(y − 3) − 2(y − 3)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "y(x + 2) + 3(x + 2)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x(y − 3) + 2(y − 3)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x(y + 3) + 2(y − 3)"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نخرج ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " من الحدين الأولين و",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " من الحدين الأخيرين. يظهر العامل ",
+              [
+                "ltr",
+                [
+                  "y − 3"
+                ]
+              ],
+              " في المجموعتين."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-3-1",
+          "bookPage": 63,
+          "bookUnit": 3,
+          "lesson": "3-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 63,
+            "pdfPage": 68,
+            "skillAnchor": "Correspondence of congruent parts in the same order",
+            "relatedPages": [],
+            "lessonStart": 62,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "إذا كان ",
+              [
+                "ltr",
+                [
+                  "△XZY ≅ △MNO"
+                ]
+              ],
+              "، فأي زاوية تناظر ",
+              [
+                "ltr",
+                [
+                  "∠Y"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "∠Z"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "∠O"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "∠N"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "∠M"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "الرأس الثالث ",
+              [
+                "ltr",
+                [
+                  "Y"
+                ]
+              ],
+              " يناظر الرأس الثالث ",
+              [
+                "ltr",
+                [
+                  "O"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-3-2",
+          "bookPage": 71,
+          "bookUnit": 3,
+          "lesson": "3-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 71,
+            "pdfPage": 76,
+            "skillAnchor": "Pythagorean examples: determine missing length",
+            "relatedPages": [],
+            "lessonStart": 70,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "في مثلث قائم، طول الوتر ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              " وطول أحد ضلعي القائمة ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              ". أوجد طول الضلع الآخر."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "64"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "مربع الطول المجهول ",
+              [
+                "ltr",
+                [
+                  "17² − 15² = 64"
+                ]
+              ],
+              ". نأخذ الجذر التربيعي الموجب، وهو ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-3-3",
+          "bookPage": 78,
+          "bookUnit": 3,
+          "lesson": "3-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 78,
+            "pdfPage": 83,
+            "skillAnchor": "Theorem 3-1: equal intercepts on two transversals",
+            "relatedPages": [],
+            "lessonStart": 78,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "قطع ثلاثة مستقيمات متوازية قطعتين متساويتين على قاطع. ماذا نستنتج عن القطعتين المناظرتين على قاطع آخر؟"
+            ],
+            [
+              [
+                "متساويتان في الطول"
+              ],
+              [
+                "كلتاهما عمودية على المستقيمات المتوازية"
+              ],
+              [
+                "طول إحداهما ضعف طول الأخرى"
+              ],
+              [
+                "مجموع طولي القطعتين يساوي ",
+                [
+                  "ltr",
+                  [
+                    "180"
+                  ]
+                ],
+                " وحدة"
+              ]
+            ],
+            0,
+            [
+              "تساوي القطعتين على قاطع يستلزم تساوي القطعتين المناظرتين على القاطع الآخر."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-3-4",
+          "bookPage": 83,
+          "bookUnit": 3,
+          "lesson": "3-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 83,
+            "pdfPage": 88,
+            "skillAnchor": "Median definition",
+            "relatedPages": [],
+            "lessonStart": 83,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "إذا كانت ",
+              [
+                "ltr",
+                [
+                  "M"
+                ]
+              ],
+              " منتصف ",
+              [
+                "ltr",
+                [
+                  "PQ"
+                ]
+              ],
+              " في المثلث ",
+              [
+                "ltr",
+                [
+                  "PQR"
+                ]
+              ],
+              "، فأي قطعة مستقيمة تمثل متوسطًا؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "PQ"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "QM"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "PM"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "RM"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "المتوسط يصل رأسًا بمنتصف الضلع المقابل له. هنا يصل ",
+              [
+                "ltr",
+                [
+                  "R"
+                ]
+              ],
+              " بـ ",
+              [
+                "ltr",
+                [
+                  "M"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-3-5",
+          "bookPage": 90,
+          "bookUnit": 3,
+          "lesson": "3-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 90,
+            "pdfPage": 95,
+            "skillAnchor": "Base-angle theorem and converse, Example 1",
+            "relatedPages": [],
+            "lessonStart": 89,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "في المثلث ",
+              [
+                "ltr",
+                [
+                  "PQR"
+                ]
+              ],
+              "، إذا كان ",
+              [
+                "ltr",
+                [
+                  "∠P = ∠Q"
+                ]
+              ],
+              "، فأي ضلعين يجب أن يتساويا؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "QR = PR"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "PQ = PR"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "PQ = 2QR"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "PQ = QR"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "يقابل ",
+              [
+                "ltr",
+                [
+                  "∠P"
+                ]
+              ],
+              " الضلع ",
+              [
+                "ltr",
+                [
+                  "QR"
+                ]
+              ],
+              " ويقابل ",
+              [
+                "ltr",
+                [
+                  "∠Q"
+                ]
+              ],
+              " الضلع ",
+              [
+                "ltr",
+                [
+                  "PR"
+                ]
+              ],
+              ". وبعكس نظرية المثلث متساوي الساقين، يتساوى الضلعان."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-3-6",
+          "bookPage": 99,
+          "bookUnit": 3,
+          "lesson": "3-6",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 99,
+            "pdfPage": 104,
+            "skillAnchor": "Exterior-angle sum and regular exterior angles",
+            "relatedPages": [],
+            "lessonStart": 97,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أوجد قياس زاوية خارجية لمضلع منتظم تساعي."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "45°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "140°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40°"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نقسم مجموع الزوايا الخارجية ",
+              [
+                "ltr",
+                [
+                  "360°"
+                ]
+              ],
+              " على ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " زوايا متساوية، فنحصل على ",
+              [
+                "ltr",
+                [
+                  "40°"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-4-1",
+          "bookPage": 107,
+          "bookUnit": 4,
+          "lesson": "4-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 107,
+            "pdfPage": 112,
+            "skillAnchor": "Build ascending cumulative table",
+            "relatedPages": [],
+            "lessonStart": 106,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "يسجل جدول التكرار المتجمع الصاعد القيم ",
+              [
+                "ltr",
+                [
+                  "6, 15, 24, 31"
+                ]
+              ],
+              " بالترتيب. كم عدد المشاهدات في مجموعة البيانات كلها؟ اكتب العدد فقط."
+            ],
+            [],
+            "31",
+            [
+              "آخر تكرار متجمع يشمل جميع المشاهدات، فيكون المجموع ",
+              [
+                "ltr",
+                [
+                  "31"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l1-4-2",
+          "bookPage": 115,
+          "bookUnit": 4,
+          "lesson": "4-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 115,
+            "pdfPage": 120,
+            "skillAnchor": "Locate median class from cumulative frequencies and modal class from frequency",
+            "relatedPages": [],
+            "lessonStart": 112,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "تكرارات أربع فئات متتالية متساوية العرض هي ",
+              [
+                "ltr",
+                [
+                  "4, 9, 7, 5"
+                ]
+              ],
+              ". أي فئة هي الفئة المنوالية؟"
+            ],
+            [
+              [
+                "الفئة الثالثة"
+              ],
+              [
+                "الفئة الرابعة"
+              ],
+              [
+                "الفئة الأولى"
+              ],
+              [
+                "الفئة الثانية"
+              ]
+            ],
+            3,
+            [
+              "أكبر تكرار هو ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              "، وهو تكرار الفئة الثانية."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-2-t1-levels-ar-scored-l2-f1",
+      "title": "المستوى الثاني · اختبار تفاعلي",
+      "level": 2,
+      "items": [
+        {
+          "id": "prep2-scored-l2-1-1",
+          "bookPage": 3,
+          "bookUnit": 1,
+          "lesson": "1-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 3,
+            "pdfPage": 8,
+            "skillAnchor": "Example 1: distinguish rational and irrational numbers",
+            "relatedPages": [],
+            "lessonStart": 2,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أي مقدار مما يأتي يعطي عددًا غير نسبي يقع بين ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " دون الطرفين؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "√9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "√4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "√7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "√10"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "العدد ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " فقط يقع بين ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " دون أن يكون مربعًا كاملًا، و",
+              [
+                "ltr",
+                [
+                  "√10"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-1-2",
+          "bookPage": 11,
+          "bookUnit": 1,
+          "lesson": "1-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 11,
+            "pdfPage": 16,
+            "skillAnchor": "Operations on intervals: union, intersection and difference",
+            "relatedPages": [],
+            "lessonStart": 8,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أوجد اتحاد الفترتين ",
+              [
+                "ltr",
+                [
+                  "[0,4)"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "[4,9)"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[0,9)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(0,9)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "{4}"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[0,9]"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "لا توجد فجوة عند ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " لأن الفترة الثانية تشمله. يشمل الاتحاد ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              " ولا يشمل ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-1-3",
+          "bookPage": 15,
+          "bookUnit": 1,
+          "lesson": "1-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 15,
+            "pdfPage": 20,
+            "skillAnchor": "Example 1 and self-evaluation: combine like radicals",
+            "relatedPages": [],
+            "lessonStart": 14,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "بسّط ",
+              [
+                "ltr",
+                [
+                  "(2√5 + 4√2) − (√5 + 7√2)"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3√5 − 3√2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "√5 − 3√2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "√5 + 3√2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "√5 + 11√2"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نطرح كل حد داخل القوس الثاني. معامل ",
+              [
+                "ltr",
+                [
+                  "√5"
+                ]
+              ],
+              " هو ",
+              [
+                "ltr",
+                [
+                  "2 − 1 = 1"
+                ]
+              ],
+              "، ومعامل ",
+              [
+                "ltr",
+                [
+                  "√2"
+                ]
+              ],
+              " هو ",
+              [
+                "ltr",
+                [
+                  "4 − 7 = −3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-1-4",
+          "bookPage": 20,
+          "bookUnit": 1,
+          "lesson": "1-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 20,
+            "pdfPage": 25,
+            "skillAnchor": "Root laws: square-root products and cube roots",
+            "relatedPages": [],
+            "lessonStart": 20,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "بسّط ",
+              [
+                "ltr",
+                [
+                  "√6 × √24"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "144"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "√30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "العددان تحت الجذر غير سالبين، لذا ",
+              [
+                "ltr",
+                [
+                  "√6 × √24 = √144 = 12"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-1-5",
+          "bookPage": 26,
+          "bookUnit": 1,
+          "lesson": "1-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 26,
+            "pdfPage": 31,
+            "skillAnchor": "Example 1 with reciprocal, quotient and power-of-power rules",
+            "relatedPages": [],
+            "lessonStart": 25,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أي قوة واحدة تساوي ",
+              [
+                "ltr",
+                [
+                  "3⁻² × 3⁵"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3⁻³"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3⁻¹⁰"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3³"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3⁷"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نجمع الأُسَّين بإشارتيهما: ",
+              [
+                "ltr",
+                [
+                  "−2 + 5 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-2-1",
+          "bookPage": 35,
+          "bookUnit": 2,
+          "lesson": "2-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 35,
+            "pdfPage": 40,
+            "skillAnchor": "Example 2: using GCF; procedure p. 34",
+            "relatedPages": [],
+            "lessonStart": 33,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "مساحة مستطيل ",
+              [
+                "ltr",
+                [
+                  "12x² + 8x"
+                ]
+              ],
+              " وحدة مربعة وعرضه ",
+              [
+                "ltr",
+                [
+                  "4x"
+                ]
+              ],
+              " وحدات، حيث ",
+              [
+                "ltr",
+                [
+                  "x > 0"
+                ]
+              ],
+              ". ما طوله؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12x + 2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3x + 8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5x"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3x + 2"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نقسم المساحة على ",
+              [
+                "ltr",
+                [
+                  "4x"
+                ]
+              ],
+              ". يعطي الحد الأول ",
+              [
+                "ltr",
+                [
+                  "3x"
+                ]
+              ],
+              " ويعطي الحد الثاني ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-2-2",
+          "bookPage": 41,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 41,
+            "pdfPage": 46,
+            "skillAnchor": "Examples: integer factor pairs and signed sum/product",
+            "relatedPages": [],
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أحد عاملي ",
+              [
+                "ltr",
+                [
+                  "x² − 2x − 35"
+                ]
+              ],
+              " هو ",
+              [
+                "ltr",
+                [
+                  "x + 5"
+                ]
+              ],
+              ". ما العامل الآخر؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "x − 5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x − 7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x − 2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x + 7"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "ثابت العامل الآخر هو ",
+              [
+                "ltr",
+                [
+                  "−35 ÷ 5 = −7"
+                ]
+              ],
+              ". وللتحقق نجد أن ",
+              [
+                "ltr",
+                [
+                  "5 + (−7) = −2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-2-3",
+          "bookPage": 49,
+          "bookUnit": 2,
+          "lesson": "2-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 49,
+            "pdfPage": 54,
+            "skillAnchor": "Examples 5–6 and self-evaluation: special factors and complete factorization by applying the rules more than once",
+            "relatedPages": [],
+            "lessonStart": 46,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "حلّل ",
+              [
+                "ltr",
+                [
+                  "a³ + 64"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(a + 4)(a² − 4a + 16)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(a − 4)(a² + 4a + 16)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(a + 4)(a² + 4a + 16)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(a + 4)(a² − 16)"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "بما أن ",
+              [
+                "ltr",
+                [
+                  "64 = 4³"
+                ]
+              ],
+              "، نستخدم قاعدة مجموع المكعبين. إشارة العامل الثنائي موجبة، والحد الأوسط في العامل الثلاثي ",
+              [
+                "ltr",
+                [
+                  "−4a"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-2-4",
+          "bookPage": 54,
+          "bookUnit": 2,
+          "lesson": "2-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 54,
+            "pdfPage": 59,
+            "skillAnchor": "Example 1: group pairs and extract common binomial",
+            "relatedPages": [],
+            "lessonStart": 53,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "حلّل ",
+              [
+                "ltr",
+                [
+                  "ab − ac − 4b + 4c"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(a − 4)(b + c)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(a − 4)(b − c)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(a + 4)(b − c)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(a + 4)(b + c)"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "العامل في المجموعة الثانية هو ",
+              [
+                "ltr",
+                [
+                  "−4"
+                ]
+              ],
+              "؛ إذن بعد التقسيم نحصل على ",
+              [
+                "ltr",
+                [
+                  "a(b − c) − 4(b − c)"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-3-1",
+          "bookPage": 63,
+          "bookUnit": 3,
+          "lesson": "3-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 63,
+            "pdfPage": 68,
+            "skillAnchor": "Correspondence of congruent parts in the same order",
+            "relatedPages": [],
+            "lessonStart": 62,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "إذا كان ",
+              [
+                "ltr",
+                [
+                  "△ABC ≅ △FDE"
+                ]
+              ],
+              " وكانت ",
+              [
+                "ltr",
+                [
+                  "AB = 7"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "BC = 8"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "CA = 10"
+                ]
+              ],
+              "، فما قيمة ",
+              [
+                "ltr",
+                [
+                  "FE + FD"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "من ترتيب الرؤوس نجد ",
+              [
+                "ltr",
+                [
+                  "FE = CA = 10"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "FD = AB = 7"
+                ]
+              ],
+              ". مجموع الطولين ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-3-2",
+          "bookPage": 73,
+          "bookUnit": 3,
+          "lesson": "3-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 73,
+            "pdfPage": 78,
+            "skillAnchor": "Example 5: the converse and comparing squares",
+            "relatedPages": [],
+            "lessonStart": 70,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أي مجموعة يمكن أن تمثل أطوال أضلاع مثلث قائم الزاوية؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(8, 15, 17)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(7, 10, 12)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(8, 15, 18)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(10, 12, 14)"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "في المجموعة الأولى ",
+              [
+                "ltr",
+                [
+                  "8² + 15² = 289 = 17²"
+                ]
+              ],
+              ". وفي المجموعات الأخرى مجموع مربعي الضلعين الأقصر ",
+              [
+                "ltr",
+                [
+                  "289"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "244"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "149"
+                ]
+              ],
+              " على الترتيب، ولا يساوي مربع الضلع الأطول."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-3-3",
+          "bookPage": 80,
+          "bookUnit": 3,
+          "lesson": "3-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 80,
+            "pdfPage": 85,
+            "skillAnchor": "Theorem 3-3: midpoint segment equals half the third side",
+            "relatedPages": [],
+            "lessonStart": 78,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "في المثلث ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              "، طول القطعة الواصلة بين منتصفي ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              " يساوي ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " وحدات، وطول القطعة الواصلة بين منتصفي ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "AC"
+                ]
+              ],
+              " يساوي ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " وحدات. أوجد ",
+              [
+                "ltr",
+                [
+                  "AC + BC"
+                ]
+              ],
+              ". اكتب العدد فقط."
+            ],
+            [],
+            "28",
+            [
+              "كل قطعة تصل بين منتصفي ضلعين تساوي نصف الضلع الثالث. إذن ",
+              [
+                "ltr",
+                [
+                  "AC = 12"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "BC = 16"
+                ]
+              ],
+              "، ومجموعهما ",
+              [
+                "ltr",
+                [
+                  "28"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-3-4",
+          "bookPage": 84,
+          "bookUnit": 3,
+          "lesson": "3-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 84,
+            "pdfPage": 89,
+            "skillAnchor": "Centroid theorem and examples, 2:1 vertex-first ratio",
+            "relatedPages": [],
+            "lessonStart": 83,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "النقطة ",
+              [
+                "ltr",
+                [
+                  "G"
+                ]
+              ],
+              " هي نقطة تقاطع المتوسطات وتقع على المتوسط ",
+              [
+                "ltr",
+                [
+                  "AD"
+                ]
+              ],
+              ". طول ",
+              [
+                "ltr",
+                [
+                  "AG"
+                ]
+              ],
+              " يزيد على طول ",
+              [
+                "ltr",
+                [
+                  "GD"
+                ]
+              ],
+              " بمقدار ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " وحدات. أوجد ",
+              [
+                "ltr",
+                [
+                  "AD"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "بما أن ",
+              [
+                "ltr",
+                [
+                  "AG = 2GD"
+                ]
+              ],
+              "، فالفرق بين الطولين يساوي ",
+              [
+                "ltr",
+                [
+                  "GD"
+                ]
+              ],
+              ". إذن ",
+              [
+                "ltr",
+                [
+                  "GD = 6"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "AG = 12"
+                ]
+              ],
+              "، ومن ثم ",
+              [
+                "ltr",
+                [
+                  "AD = 18"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-3-5",
+          "bookPage": 90,
+          "bookUnit": 3,
+          "lesson": "3-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 90,
+            "pdfPage": 95,
+            "skillAnchor": "Base-angle theorem and converse, Example 1",
+            "relatedPages": [],
+            "lessonStart": 89,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "زاوية الرأس في مثلث متساوي الساقين تساوي ضعف إحدى زاويتي القاعدة. أوجد قياس إحدى زاويتي القاعدة."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "30°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "45°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60°"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "ليكن قياس زاوية القاعدة ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              ". مجموع الزوايا يعطي ",
+              [
+                "ltr",
+                [
+                  "x + x + 2x = 180°"
+                ]
+              ],
+              "، ومنه ",
+              [
+                "ltr",
+                [
+                  "x = 45°"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-3-6",
+          "bookPage": 98,
+          "bookUnit": 3,
+          "lesson": "3-6",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 98,
+            "pdfPage": 103,
+            "skillAnchor": "Example 1: triangulate and find interior angle sum",
+            "relatedPages": [],
+            "lessonStart": 97,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "مجموع قياسات الزوايا الداخلية لمضلع محدب ",
+              [
+                "ltr",
+                [
+                  "1440°"
+                ]
+              ],
+              ". كم مثلثًا ينتج من رسم جميع الأقطار من رأس واحد؟ اكتب العدد فقط."
+            ],
+            [],
+            "8",
+            [
+              "مجموع زوايا كل مثلث ",
+              [
+                "ltr",
+                [
+                  "180°"
+                ]
+              ],
+              ". إذن عدد المثلثات ",
+              [
+                "ltr",
+                [
+                  "1440 ÷ 180 = 8"
+                ]
+              ],
+              "، أما عدد الأضلاع فهو ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-4-1",
+          "bookPage": 109,
+          "bookUnit": 4,
+          "lesson": "4-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 109,
+            "pdfPage": 114,
+            "skillAnchor": "Ascending cumulative curve and related assessment items",
+            "relatedPages": [],
+            "lessonStart": 106,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "يبين المنحنى عدد المشاهدات الأقل من كل قيمة معلّمة. كم مشاهدة قيمتها ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " فأكثر وأقل من ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نقرأ ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " لمشاهدات أقل من ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "24"
+                ]
+              ],
+              " لمشاهدات أقل من ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              ". العدد المطلوب ",
+              [
+                "ltr",
+                [
+                  "24 − 4 = 20"
+                ]
+              ],
+              "."
+            ]
+          ],
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 290 168",
+              "aria-label": "منحنى التكرار المتجمع الصاعد. عتبات القيم والتكرارات المتجمعة المقابلة: (0, 0), (10, 4), (20, 11), (30, 17), (40, 24)",
+              "role": "img",
+              "direction": "ltr"
+            },
+            [
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "142.0",
+                  "x2": "270",
+                  "y2": "142.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "145.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "0"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "123.0",
+                  "x2": "270",
+                  "y2": "123.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "126.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "5"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "104.0",
+                  "x2": "270",
+                  "y2": "104.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "107.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "10"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "85.0",
+                  "x2": "270",
+                  "y2": "85.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "88.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "15"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "66.0",
+                  "x2": "270",
+                  "y2": "66.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "69.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "20"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "47.0",
+                  "x2": "270",
+                  "y2": "47.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "50.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "25"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "28.0",
+                  "x2": "270",
+                  "y2": "28.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "31.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "30"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "20",
+                  "x2": "30",
+                  "y2": "142",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "30",
+                  "y": "157",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "0"
+              ],
+              [
+                "line",
+                {
+                  "x1": "90",
+                  "y1": "20",
+                  "x2": "90",
+                  "y2": "142",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "90",
+                  "y": "157",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "10"
+              ],
+              [
+                "line",
+                {
+                  "x1": "150",
+                  "y1": "20",
+                  "x2": "150",
+                  "y2": "142",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "150",
+                  "y": "157",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "20"
+              ],
+              [
+                "line",
+                {
+                  "x1": "210",
+                  "y1": "20",
+                  "x2": "210",
+                  "y2": "142",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "210",
+                  "y": "157",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "30"
+              ],
+              [
+                "line",
+                {
+                  "x1": "270",
+                  "y1": "20",
+                  "x2": "270",
+                  "y2": "142",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "270",
+                  "y": "157",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "40"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "142",
+                  "x2": "276",
+                  "y2": "142",
+                  "stroke": "#294453",
+                  "stroke-width": "1"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "142",
+                  "x2": "30",
+                  "y2": "20",
+                  "stroke": "#294453",
+                  "stroke-width": "1"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "281",
+                  "y": "145",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "x"
+              ],
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "20",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "y"
+              ],
+              [
+                "polyline",
+                {
+                  "points": "30,142.0 90,126.8 150,100.2 210,77.4 270,50.80000000000001",
+                  "fill": "none",
+                  "stroke": "#176271",
+                  "stroke-width": "2"
+                },
+                [],
+                null
+              ],
+              [
+                "circle",
+                {
+                  "cx": "30",
+                  "cy": "142.0",
+                  "r": "3.2",
+                  "fill": "#7d2750"
+                },
+                [],
+                null
+              ],
+              [
+                "circle",
+                {
+                  "cx": "90",
+                  "cy": "126.8",
+                  "r": "3.2",
+                  "fill": "#7d2750"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "94",
+                  "y": "119.8",
+                  "text-anchor": "start",
+                  "fill": "#7d2750",
+                  "font-size": "11",
+                  "direction": "ltr"
+                },
+                [],
+                "4"
+              ],
+              [
+                "circle",
+                {
+                  "cx": "150",
+                  "cy": "100.2",
+                  "r": "3.2",
+                  "fill": "#7d2750"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "154",
+                  "y": "93.2",
+                  "text-anchor": "start",
+                  "fill": "#7d2750",
+                  "font-size": "11",
+                  "direction": "ltr"
+                },
+                [],
+                "11"
+              ],
+              [
+                "circle",
+                {
+                  "cx": "210",
+                  "cy": "77.4",
+                  "r": "3.2",
+                  "fill": "#7d2750"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "214",
+                  "y": "70.4",
+                  "text-anchor": "start",
+                  "fill": "#7d2750",
+                  "font-size": "11",
+                  "direction": "ltr"
+                },
+                [],
+                "17"
+              ],
+              [
+                "circle",
+                {
+                  "cx": "270",
+                  "cy": "50.80000000000001",
+                  "r": "3.2",
+                  "fill": "#7d2750"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "266",
+                  "y": "43.80000000000001",
+                  "text-anchor": "end",
+                  "fill": "#7d2750",
+                  "font-size": "11",
+                  "direction": "ltr"
+                },
+                [],
+                "24"
+              ]
+            ],
+            null
+          ]
+        },
+        {
+          "id": "prep2-scored-l2-4-2",
+          "bookPage": 115,
+          "bookUnit": 4,
+          "lesson": "4-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 115,
+            "pdfPage": 120,
+            "skillAnchor": "Locate median class from cumulative frequencies and modal class from frequency",
+            "relatedPages": [],
+            "lessonStart": 112,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "تكرارات أربع فئات متتالية متساوية العرض هي ",
+              [
+                "ltr",
+                [
+                  "3, 8, 4, 6"
+                ]
+              ],
+              ". أي فئة تحتوي المشاهدة الوسيطة؟"
+            ],
+            [
+              [
+                "الفئة الأولى"
+              ],
+              [
+                "الفئة الرابعة"
+              ],
+              [
+                "الفئة الثانية"
+              ],
+              [
+                "الفئة الثالثة"
+              ]
+            ],
+            2,
+            [
+              "المجموع ",
+              [
+                "ltr",
+                [
+                  "21"
+                ]
+              ],
+              "، فالمشاهدة الوسيطة في الترتيب ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              ". التكرار المتجمع للفئة الأولى ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " وللثانية ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              "، إذن المشاهدة في الفئة الثانية."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-2-t1-levels-ar-scored-l3-f1",
+      "title": "المستوى الثالث · اختبار تفاعلي",
+      "level": 3,
+      "items": [
+        {
+          "id": "prep2-scored-l3-1-1",
+          "bookPage": 4,
+          "bookUnit": 1,
+          "lesson": "1-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 4,
+            "pdfPage": 9,
+            "skillAnchor": "Example 2: bound roots with consecutive perfect powers; also Example 1 p. 3",
+            "relatedPages": [],
+            "lessonStart": 2,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أي عدد صحيح موجب ",
+              [
+                "ltr",
+                [
+                  "n"
+                ]
+              ],
+              " يحقق ",
+              [
+                "ltr",
+                [
+                  "6 < ∛n < 7"
+                ]
+              ],
+              " ويكون مربعًا كاملًا؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "343"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "216"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "361"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "289"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "بالتكعيب نحصل على ",
+              [
+                "ltr",
+                [
+                  "216 < n < 343"
+                ]
+              ],
+              ". من الاختيارات يقع المربع ",
+              [
+                "ltr",
+                [
+                  "289 = 17²"
+                ]
+              ],
+              " داخل المجال، أما ",
+              [
+                "ltr",
+                [
+                  "361 = 19²"
+                ]
+              ],
+              " فخارج المجال، والطرفان ",
+              [
+                "ltr",
+                [
+                  "216"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "343"
+                ]
+              ],
+              " مستبعدان."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-1-2",
+          "bookPage": 11,
+          "bookUnit": 1,
+          "lesson": "1-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 11,
+            "pdfPage": 16,
+            "skillAnchor": "Operations on intervals: union, intersection and difference",
+            "relatedPages": [],
+            "lessonStart": 8,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "اختر الفترة ",
+              [
+                "ltr",
+                [
+                  "B"
+                ]
+              ],
+              " بحيث يكون ",
+              [
+                "ltr",
+                [
+                  "[−1,5] ∩ B = {5}"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "[−1,5] ∪ B = [−1,8)"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[5,8]"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[5,8)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(5,8)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[4,8)"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "يجب أن تشمل الفترة ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " حتى يظهر في التقاطع، وأن تبدأ عنده حتى لا يتسع التقاطع، وأن تستبعد ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " ليطابق الاتحاد الفترة المطلوبة."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-1-3",
+          "bookPage": 15,
+          "bookUnit": 1,
+          "lesson": "1-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 15,
+            "pdfPage": 20,
+            "skillAnchor": "Example 1 and self-evaluation: combine like radicals",
+            "relatedPages": [],
+            "lessonStart": 14,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "إذا كان ",
+              [
+                "ltr",
+                [
+                  "A = 4√7 − √3"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "B = √7 + 2√3"
+                ]
+              ],
+              "، فما قيمة ",
+              [
+                "ltr",
+                [
+                  "2A − B"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7√7 − 4√3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7√7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3√7 − 3√3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9√7 − 4√3"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "أولًا ",
+              [
+                "ltr",
+                [
+                  "2A = 8√7 − 2√3"
+                ]
+              ],
+              ". ثم نطرح حدي ",
+              [
+                "ltr",
+                [
+                  "B"
+                ]
+              ],
+              "؛ فيصبح المعاملان ",
+              [
+                "ltr",
+                [
+                  "8 − 1 = 7"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "−2 − 2 = −4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-1-4",
+          "bookPage": 21,
+          "bookUnit": 1,
+          "lesson": "1-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 21,
+            "pdfPage": 26,
+            "skillAnchor": "Example 1 and self-evaluation: extract perfect-square or perfect-cube factors",
+            "relatedPages": [
+              15
+            ],
+            "lessonStart": 20,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "مساحتا مربعين ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "50"
+                ]
+              ],
+              " وحدة مربعة. ما مساحة مربع طول ضلعه يساوي مجموع طولي ضلعيهما؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "128"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "64"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "68"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "98"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "طولا الضلعين هما ",
+              [
+                "ltr",
+                [
+                  "√18 = 3√2"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "√50 = 5√2"
+                ]
+              ],
+              ". مجموعهما ",
+              [
+                "ltr",
+                [
+                  "8√2"
+                ]
+              ],
+              "، ومساحة المربع الجديد ",
+              [
+                "ltr",
+                [
+                  "(8√2)² = 128"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-1-5",
+          "bookPage": 26,
+          "bookUnit": 1,
+          "lesson": "1-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 26,
+            "pdfPage": 31,
+            "skillAnchor": "Example 1 with reciprocal, quotient and power-of-power rules",
+            "relatedPages": [],
+            "lessonStart": 25,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أي قيمة تساوي ",
+              [
+                "ltr",
+                [
+                  "(2³ × 4⁻²) ÷ 8⁻¹"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "4"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "1"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "16"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحوّل إلى قوى للأساس ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ". البسط ",
+              [
+                "ltr",
+                [
+                  "2³ × 2⁻⁴ = 2⁻¹"
+                ]
+              ],
+              " والمقام ",
+              [
+                "ltr",
+                [
+                  "2⁻³"
+                ]
+              ],
+              ". نطرح الأُسَّين فنحصل على ",
+              [
+                "ltr",
+                [
+                  "2",
+                  [
+                    "sup",
+                    [
+                      "−1 − (−3)"
+                    ]
+                  ],
+                  " = 2² = 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-2-1",
+          "bookPage": 35,
+          "bookUnit": 2,
+          "lesson": "2-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 35,
+            "pdfPage": 40,
+            "skillAnchor": "Example 2: using GCF; procedure p. 34",
+            "relatedPages": [],
+            "lessonStart": 33,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أي حد يمكن إضافته إلى ",
+              [
+                "ltr",
+                [
+                  "18x³ + 24x²"
+                ]
+              ],
+              " ليصبح العامل المشترك الأكبر ",
+              [
+                "ltr",
+                [
+                  "6x"
+                ]
+              ],
+              " بالضبط؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "15x"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8x"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30x²"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30x"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "العامل المشترك الأصلي ",
+              [
+                "ltr",
+                [
+                  "6x²"
+                ]
+              ],
+              ". يجب أن يخفض الحد الجديد أصغر قوة للمتغير إلى ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " دون تغيير العامل العددي ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "؛ وهذا ينطبق على ",
+              [
+                "ltr",
+                [
+                  "30x"
+                ]
+              ],
+              ". أما البدائل فتبقي ",
+              [
+                "ltr",
+                [
+                  "x²"
+                ]
+              ],
+              " أو تخفض العامل العددي."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-2-2",
+          "bookPage": 41,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 41,
+            "pdfPage": 46,
+            "skillAnchor": "Examples: integer factor pairs and signed sum/product",
+            "relatedPages": [],
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أي ثلاثية حدود لها عاملان بثابتين صحيحين سالبين، والفرق بين قيمتيهما المطلقتين ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "x² + 13x + 42"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x² − 13x + 42"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x² − 13x − 42"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x² − 13x + 36"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "إذا كان مجموع الثابتين ",
+              [
+                "ltr",
+                [
+                  "−13"
+                ]
+              ],
+              " والفرق بين قيمتيهما المطلقتين ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              "، فالثابتان هما ",
+              [
+                "ltr",
+                [
+                  "−6"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "−7"
+                ]
+              ],
+              "، وحاصل ضربهما ",
+              [
+                "ltr",
+                [
+                  "42"
+                ]
+              ],
+              ". أما البدائل فيختلف فيها حاصل الضرب أو المجموع."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-2-3",
+          "bookPage": 49,
+          "bookUnit": 2,
+          "lesson": "2-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 49,
+            "pdfPage": 54,
+            "skillAnchor": "Examples 5–6 and self-evaluation: special factors and complete factorization by applying the rules more than once",
+            "relatedPages": [],
+            "lessonStart": 46,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أي مقدار يساوي ",
+              [
+                "ltr",
+                [
+                  "(x + 2)² − (x − 2)²"
+                ]
+              ],
+              " لكل عدد حقيقي ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8x"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4x"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "x² − 4"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نعدّ كل قوس حدًّا كاملًا. الفرق ",
+              [
+                "ltr",
+                [
+                  "(x + 2) − (x − 2) = 4"
+                ]
+              ],
+              " والمجموع ",
+              [
+                "ltr",
+                [
+                  "2x"
+                ]
+              ],
+              "؛ وبالضرب نحصل على ",
+              [
+                "ltr",
+                [
+                  "8x"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-2-4",
+          "bookPage": 54,
+          "bookUnit": 2,
+          "lesson": "2-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 54,
+            "pdfPage": 59,
+            "skillAnchor": "Example 1: group pairs and extract common binomial",
+            "relatedPages": [],
+            "lessonStart": 53,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "عوّض عن الحد الناقص في ",
+              [
+                "ltr",
+                [
+                  "3xy + 6x − 5y + ?"
+                ]
+              ],
+              " بحيث يظهر العامل ",
+              [
+                "ltr",
+                [
+                  "y + 2"
+                ]
+              ],
+              " بالتقسيم ويظل معامل ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              " مساويًا لـ ",
+              [
+                "ltr",
+                [
+                  "3x − 5"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "تعطي المجموعة الأولى ",
+              [
+                "ltr",
+                [
+                  "3x(y + 2)"
+                ]
+              ],
+              ". ويجب أن تكون المجموعة الثانية ",
+              [
+                "ltr",
+                [
+                  "−5(y + 2)"
+                ]
+              ],
+              " لأن حد ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              " فيها هو ",
+              [
+                "ltr",
+                [
+                  "−5y"
+                ]
+              ],
+              ". إذن حدها الثابت ",
+              [
+                "ltr",
+                [
+                  "−10"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-3-1",
+          "bookPage": 63,
+          "bookUnit": 3,
+          "lesson": "3-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 63,
+            "pdfPage": 68,
+            "skillAnchor": "Correspondence of congruent parts in the same order",
+            "relatedPages": [],
+            "lessonStart": 62,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "في المثلثين ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "DEF"
+                ]
+              ],
+              " لدينا ",
+              [
+                "ltr",
+                [
+                  "AB = EF"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "BC = FD"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "CA = DE"
+                ]
+              ],
+              ". أي عبارة تطابق ترتّب الرؤوس المتناظرة ترتيبًا صحيحًا؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "△ABC ≅ △FED"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "△ABC ≅ △EFD"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "△ABC ≅ △DEF"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "△ABC ≅ △DFE"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "الرأس ",
+              [
+                "ltr",
+                [
+                  "B"
+                ]
+              ],
+              " مشترك بين ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              "، ويقابله ",
+              [
+                "ltr",
+                [
+                  "F"
+                ]
+              ],
+              " المشترك بين الضلعين المناظرين. ومن الطرفين الآخرين نحصل على ",
+              [
+                "ltr",
+                [
+                  "A ↔ E"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "C ↔ D"
+                ]
+              ],
+              "، فالترتيب ",
+              [
+                "ltr",
+                [
+                  "EFD"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-3-2",
+          "bookPage": 71,
+          "bookUnit": 3,
+          "lesson": "3-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 71,
+            "pdfPage": 76,
+            "skillAnchor": "Pythagorean examples: determine missing length",
+            "relatedPages": [
+              40,
+              41
+            ],
+            "lessonStart": 70,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "طول قطر مستطيل ",
+              [
+                "ltr",
+                [
+                  "13"
+                ]
+              ],
+              " وحدة، وطوله يزيد على عرضه بمقدار ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " وحدات. ما مساحته؟ اكتب العدد فقط."
+            ],
+            [],
+            "60",
+            [
+              "ليكن العرض ",
+              [
+                "ltr",
+                [
+                  "w"
+                ]
+              ],
+              ". من القطر نحصل على ",
+              [
+                "ltr",
+                [
+                  "w² + (w + 7)² = 169"
+                ]
+              ],
+              ". بالتبسيط والتحليل ",
+              [
+                "ltr",
+                [
+                  "(w − 5)(w + 12) = 0"
+                ]
+              ],
+              ". نأخذ الحل الموجب ",
+              [
+                "ltr",
+                [
+                  "w = 5"
+                ]
+              ],
+              "، فيكون الطول ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " والمساحة ",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-3-3",
+          "bookPage": 80,
+          "bookUnit": 3,
+          "lesson": "3-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 80,
+            "pdfPage": 85,
+            "skillAnchor": "Theorem 3-3: midpoint segment equals half the third side",
+            "relatedPages": [],
+            "lessonStart": 78,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "وصلُ منتصفات أضلاع مثلث كوّن مثلثًا أصغر محيطه ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " وحدة. أطول أضلاع المثلث الأصلي طوله ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " وحدة. ما مجموع طولي ضلعيه الآخرين؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "33"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "كل ضلع داخلي يساوي نصف الضلع الخارجي المناظر. نضاعف ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " فنجد المحيط الأصلي ",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              "، ثم نطرح ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " فنحصل على ",
+              [
+                "ltr",
+                [
+                  "21"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-3-4",
+          "bookPage": 84,
+          "bookUnit": 3,
+          "lesson": "3-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 84,
+            "pdfPage": 89,
+            "skillAnchor": "Centroid theorem and examples, 2:1 vertex-first ratio",
+            "relatedPages": [],
+            "lessonStart": 83,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "يتقاطع المتوسطان ",
+              [
+                "ltr",
+                [
+                  "AD"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "BE"
+                ]
+              ],
+              " عند ",
+              [
+                "ltr",
+                [
+                  "G"
+                ]
+              ],
+              ". إذا كان ",
+              [
+                "ltr",
+                [
+                  "AD + BE = 27"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "AG − BG = 4"
+                ]
+              ],
+              "، فأوجد ",
+              [
+                "ltr",
+                [
+                  "GD"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4.5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5.5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "مجموع القطعتين من الرأسين ثلثا ",
+              [
+                "ltr",
+                [
+                  "27"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "AG + BG = 18"
+                ]
+              ],
+              ". وباستخدام الفرق ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " نجد ",
+              [
+                "ltr",
+                [
+                  "AG = 11"
+                ]
+              ],
+              ". القطعة الأقصر ",
+              [
+                "ltr",
+                [
+                  "GD = AG ÷ 2 = 5.5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-3-5",
+          "bookPage": 90,
+          "bookUnit": 3,
+          "lesson": "3-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 90,
+            "pdfPage": 95,
+            "skillAnchor": "Base-angle theorem and converse, Example 1",
+            "relatedPages": [
+              64
+            ],
+            "lessonStart": 89,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "في المثلث ",
+              [
+                "ltr",
+                [
+                  "ABC"
+                ]
+              ],
+              "، ",
+              [
+                "ltr",
+                [
+                  "AB = AC"
+                ]
+              ],
+              " والنقطة ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " منتصف ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              ". إذا كان ",
+              [
+                "ltr",
+                [
+                  "∠BAD = 34°"
+                ]
+              ],
+              "، فأوجد ",
+              [
+                "ltr",
+                [
+                  "∠ABC"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "56°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "68°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "73°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "34°"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "لدينا ",
+              [
+                "ltr",
+                [
+                  "AB = AC"
+                ]
+              ],
+              "، و",
+              [
+                "ltr",
+                [
+                  "BD = DC"
+                ]
+              ],
+              " لأن ",
+              [
+                "ltr",
+                [
+                  "D"
+                ]
+              ],
+              " منتصف ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              "، والضلع ",
+              [
+                "ltr",
+                [
+                  "AD"
+                ]
+              ],
+              " مشترك. إذن ",
+              [
+                "ltr",
+                [
+                  "△ABD ≅ △ACD"
+                ]
+              ],
+              " لتساوي الأضلاع الثلاثة. إذن زاويتاهما عند ",
+              [
+                "ltr",
+                [
+                  "A"
+                ]
+              ],
+              " متساويتان و",
+              [
+                "ltr",
+                [
+                  "∠BAC = 68°"
+                ]
+              ],
+              ". قياس كل زاوية قاعدة ",
+              [
+                "ltr",
+                [
+                  "(180° − 68°) ÷ 2 = 56°"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-3-6",
+          "bookPage": 100,
+          "bookUnit": 3,
+          "lesson": "3-6",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 100,
+            "pdfPage": 105,
+            "skillAnchor": "Example 4: recover side count from exterior/interior angle",
+            "relatedPages": [],
+            "lessonStart": 97,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "يزيد عدد أضلاع مضلع منتظم على عدد أضلاع السداسي المنتظم بمقدار ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". بكم يزيد قياس زاويته الداخلية على قياس زاوية داخلية في السداسي؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "144°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "36°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24°"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60°"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "الزاوية الخارجية للعشاري ",
+              [
+                "ltr",
+                [
+                  "360 ÷ 10 = 36°"
+                ]
+              ],
+              "، إذن الداخلية ",
+              [
+                "ltr",
+                [
+                  "144°"
+                ]
+              ],
+              ". والخارجية للسداسي ",
+              [
+                "ltr",
+                [
+                  "360 ÷ 6 = 60°"
+                ]
+              ],
+              "، إذن الداخلية ",
+              [
+                "ltr",
+                [
+                  "120°"
+                ]
+              ],
+              ". الفرق ",
+              [
+                "ltr",
+                [
+                  "24°"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-4-1",
+          "bookPage": 109,
+          "bookUnit": 4,
+          "lesson": "4-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 109,
+            "pdfPage": 114,
+            "skillAnchor": "Ascending cumulative curve and related assessment items",
+            "relatedPages": [],
+            "lessonStart": 106,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "أي فئة لها أكبر تكرار وفقًا لمنحنى التكرار المتجمع الصاعد؟ تشمل كل فئة طرفها الأيسر ولا تشمل طرفها الأيمن."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "[0,10)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[10,20)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[20,30)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "[30,40)"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "التكرارات المتجمعة هي ",
+              [
+                "ltr",
+                [
+                  "0, 6, 12, 23, 30"
+                ]
+              ],
+              ". بطرح القيم المتتالية نحصل على ",
+              [
+                "ltr",
+                [
+                  "6, 6, 11, 7"
+                ]
+              ],
+              ". أكبر زيادة بين ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              "، وليست عند آخر نقطة."
+            ]
+          ],
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 290 168",
+              "aria-label": "منحنى التكرار المتجمع الصاعد. عتبات القيم والتكرارات المتجمعة المقابلة: (0, 0), (10, 6), (20, 12), (30, 23), (40, 30)",
+              "role": "img",
+              "direction": "ltr"
+            },
+            [
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "142.0",
+                  "x2": "270",
+                  "y2": "142.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "145.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "0"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "123.0",
+                  "x2": "270",
+                  "y2": "123.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "126.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "5"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "104.0",
+                  "x2": "270",
+                  "y2": "104.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "107.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "10"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "85.0",
+                  "x2": "270",
+                  "y2": "85.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "88.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "15"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "66.0",
+                  "x2": "270",
+                  "y2": "66.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "69.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "20"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "47.0",
+                  "x2": "270",
+                  "y2": "47.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "50.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "25"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "28.0",
+                  "x2": "270",
+                  "y2": "28.0",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "24",
+                  "y": "31.0",
+                  "text-anchor": "end",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "30"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "20",
+                  "x2": "30",
+                  "y2": "142",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "30",
+                  "y": "157",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "0"
+              ],
+              [
+                "line",
+                {
+                  "x1": "90",
+                  "y1": "20",
+                  "x2": "90",
+                  "y2": "142",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "90",
+                  "y": "157",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "10"
+              ],
+              [
+                "line",
+                {
+                  "x1": "150",
+                  "y1": "20",
+                  "x2": "150",
+                  "y2": "142",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "150",
+                  "y": "157",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "20"
+              ],
+              [
+                "line",
+                {
+                  "x1": "210",
+                  "y1": "20",
+                  "x2": "210",
+                  "y2": "142",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "210",
+                  "y": "157",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "30"
+              ],
+              [
+                "line",
+                {
+                  "x1": "270",
+                  "y1": "20",
+                  "x2": "270",
+                  "y2": "142",
+                  "stroke": "#c9d8df",
+                  "stroke-width": "0.7"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "270",
+                  "y": "157",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "40"
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "142",
+                  "x2": "276",
+                  "y2": "142",
+                  "stroke": "#294453",
+                  "stroke-width": "1"
+                },
+                [],
+                null
+              ],
+              [
+                "line",
+                {
+                  "x1": "30",
+                  "y1": "142",
+                  "x2": "30",
+                  "y2": "20",
+                  "stroke": "#294453",
+                  "stroke-width": "1"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "281",
+                  "y": "145",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "x"
+              ],
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "20",
+                  "text-anchor": "middle",
+                  "fill": "#213d4d",
+                  "font-size": "10",
+                  "direction": "ltr"
+                },
+                [],
+                "y"
+              ],
+              [
+                "polyline",
+                {
+                  "points": "30,142.0 90,119.2 150,96.4 210,54.60000000000001 270,28.0",
+                  "fill": "none",
+                  "stroke": "#176271",
+                  "stroke-width": "2"
+                },
+                [],
+                null
+              ],
+              [
+                "circle",
+                {
+                  "cx": "30",
+                  "cy": "142.0",
+                  "r": "3.2",
+                  "fill": "#7d2750"
+                },
+                [],
+                null
+              ],
+              [
+                "circle",
+                {
+                  "cx": "90",
+                  "cy": "119.2",
+                  "r": "3.2",
+                  "fill": "#7d2750"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "94",
+                  "y": "112.2",
+                  "text-anchor": "start",
+                  "fill": "#7d2750",
+                  "font-size": "11",
+                  "direction": "ltr"
+                },
+                [],
+                "6"
+              ],
+              [
+                "circle",
+                {
+                  "cx": "150",
+                  "cy": "96.4",
+                  "r": "3.2",
+                  "fill": "#7d2750"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "154",
+                  "y": "89.4",
+                  "text-anchor": "start",
+                  "fill": "#7d2750",
+                  "font-size": "11",
+                  "direction": "ltr"
+                },
+                [],
+                "12"
+              ],
+              [
+                "circle",
+                {
+                  "cx": "210",
+                  "cy": "54.60000000000001",
+                  "r": "3.2",
+                  "fill": "#7d2750"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "214",
+                  "y": "47.60000000000001",
+                  "text-anchor": "start",
+                  "fill": "#7d2750",
+                  "font-size": "11",
+                  "direction": "ltr"
+                },
+                [],
+                "23"
+              ],
+              [
+                "circle",
+                {
+                  "cx": "270",
+                  "cy": "28.0",
+                  "r": "3.2",
+                  "fill": "#7d2750"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "266",
+                  "y": "21.0",
+                  "text-anchor": "end",
+                  "fill": "#7d2750",
+                  "font-size": "11",
+                  "direction": "ltr"
+                },
+                [],
+                "30"
+              ]
+            ],
+            null
+          ]
+        },
+        {
+          "id": "prep2-scored-l3-4-2",
+          "bookPage": 113,
+          "bookUnit": 4,
+          "lesson": "4-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 113,
+            "pdfPage": 118,
+            "skillAnchor": "Example 1: weighted midpoint mean",
+            "relatedPages": [],
+            "lessonStart": 112,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          },
+          "q": [
+            [
+              "مراكز فئات جدول تكراري هي ",
+              [
+                "ltr",
+                [
+                  "10, 20, 30"
+                ]
+              ],
+              " وتكراراتها ",
+              [
+                "ltr",
+                [
+                  "4, 5, 3"
+                ]
+              ],
+              ". نُقلت مشاهدتان من الفئة الأولى إلى الثالثة. بكم يزيد الوسط الحسابي التقديري؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "5"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "3"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "20"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "3"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    [
+                      "frac",
+                      [
+                        [
+                          "top",
+                          [
+                            "10"
+                          ]
+                        ],
+                        [
+                          "bot",
+                          [
+                            "3"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "ترفع كل مشاهدة منقولة مجموع حاصل ضرب المراكز في التكرارات بمقدار ",
+              [
+                "ltr",
+                [
+                  "30 − 10 = 20"
+                ]
+              ],
+              ". الزيادة الكلية ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              "، ومجموع التكرارات يبقى ",
+              [
+                "ltr",
+                [
+                  "4 + 5 + 3 = 12"
+                ]
+              ],
+              ". إذن يزيد الوسط بمقدار ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "40"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "12"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "10"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
