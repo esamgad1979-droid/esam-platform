@@ -31,7 +31,7 @@ const qPracticeLink=(k,label=banks[k])=>pair(label,'تحقّق من إجابتك
 const qVerbalSkills=()=>pair('تدريبات لفظية حسب المهارة','٥ تدريبات جديدة · ٦٠ سؤالًا أصليًا مع شرح لكل إجابة.',tests('verbal-skills'));
 const qNewSectionsTitle='الأقسام الجديدة',qNewSectionsBank=k=>k==='qud-new-sections-practice'||k==='qud-new-sections-scored';
 const sim1Title='المحاكي الأول – الكمي', sim1Route=()=>qRoute('quant-sim1'), sim1Bank=k=>/^qudurat-sim1-(practice|scored)$/.test(k);
-const qReviewedPresentation=k=>sim1Bank(k)||qCompactMode(k)||qNewSectionsBank(k)||decemberBank(k)||december20Bank(k)||original2026Bank(k)||['qud-full','verbal','verbal-skills'].includes(k)||qVideoActivity.test(k);
+const qReviewedPresentation=k=>qPathBank(k)||sim1Bank(k)||qCompactMode(k)||qNewSectionsBank(k)||decemberBank(k)||december20Bank(k)||original2026Bank(k)||['qud-full','verbal','verbal-skills'].includes(k)||qVideoActivity.test(k);
 const qNewPractice=()=>pair(qNewSectionsTitle,'تحقّق من إجابتك واقرأ الشرح بعد كل محاولة.',tests('qud-new-sections-practice'));
 const qNewScored=()=>pair(qNewSectionsTitle,'نموذجان. يظهر عدد الأسئلة في كل نموذج، وتظهر الدرجة والشرح بعد التسليم.',tests('qud-new-sections-scored'));
 const qQuantTests=()=>['shahd-original'].map(k=>pair(banks[k],k==='shahd-original'?'من ٣٨ إلى ٤٠ سؤالًا حسب النموذج. تظهر الدرجة بعد التسليم.':null,tests(k)));
@@ -77,6 +77,29 @@ function qVideoButtons(title,slug,bank){
 }
 function videoLesson(title,slug,duration,activity){const path=mu+'video/'+slug,match=slug.startsWith('sa-middle1-')&&title.match(/^(الدرس )([٠-٩]+–[٠-٩]+)(:.*)$/);const heading=match?[match[1],el('bdi',{dir:'ltr',style:'display:inline-flex'},...match[2].split('–').flatMap((n,i)=>i?[el('span',{},'–'),el('span',{},n)]:[el('span',{},n)])),match[3]]:title;return card(heading,'المدة: '+duration,[el('video',{class:'slessonvideo',controls:true,playsinline:true,preload:'none',poster:path+'.jpg','aria-label':title},el('source',{src:path+'.mp4',type:'video/mp4'}),A('افتح الفيديو',path+'.mp4')),qVideoButtons(title,slug,activity)]);}
 const foundationSkillVideos={"quant":[["الدرس ١٣: المتوسط لمجموعتين: انتبه إلى العدد","qudurat-quant-13","٢:١٥"],["الدرس ١٤: الدائرة: المحيط أم المساحة؟","qudurat-quant-14","٢:١٥"],["الدرس ١٥: الإحداثيات: المسافة بين نقطتين","qudurat-quant-15","٢:٣٠"],["الدرس ١٦: المتباينات: متى نعكس اتجاه الإشارة؟","qudurat-quant-16","٢:٢٩"],["الدرس ١٧: المستقيمان المتوازيان: الزوايا مع القاطع","qudurat-quant-17","٢:٣١"],["الدرس ١٨: مخطط فن: التقاطع والاتحاد","qudurat-quant-18","٢:١٠"],["الدرس ١٩: قراءة البيانات: الجدول والخط والقطاعات","qudurat-quant-19","٢:٢٠"],["الدرس ٢٠: الجبر: التبسيط ومربع مجموع حدّين","qudurat-quant-20","٢:١١"],["الدرس ٢١: زوايا الأشكال الرباعية والمضلعات","qudurat-quant-21","٢:١٩"],["الدرس ٢٢: مقياس الرسم: من الخريطة إلى الواقع","qudurat-quant-22","١:٥٩"],["الدرس ٢٣: القيمة المكانية والتقدير وتحويل العملات","qudurat-quant-23","٢:٠٨"],["الدرس ٢٤: حجم المنشور والأسطوانة: القاعدة والارتفاع","qudurat-quant-24","٢:٠٢"]],"verbal":[["الدرس ١٠: استيعاب المقروء: غرض الكاتب","qudurat-verbal-10","٢:١٨"],["الدرس ١١: إكمال الجمل: فراغان ومعنى واحد","qudurat-verbal-11","٢:٢٠"],["الدرس ١٢: استيعاب المقروء: العلاقة بين فقرتين","qudurat-verbal-12","٢:١١"],["الدرس ١٣: استيعاب المقروء: حدود ما يقوله النص","qudurat-verbal-13","٢:١٦"],["الدرس ١٤: التناظر اللفظي: الترادف والتضاد","qudurat-verbal-14","٢:١٨"],["الدرس ١٥: الخطأ السياقي: هل الجملة تقابل أم تتابع؟","qudurat-verbal-15","٢:١٠"],["الدرس ١٦: إكمال الجمل: ترتيب الزمن والمكان","qudurat-verbal-16","٢:١٢"],["الدرس ١٧: إكمال الجمل: النفي والإثبات","qudurat-verbal-17","٢:٠٥"],["الدرس ١٨: إكمال الجمل: المعنى الصريح والمعنى الضمني","qudurat-verbal-18","٢:٠٦"],["الدرس ١٩: استيعاب المقروء: إلى ماذا يعود اسم الإشارة؟","qudurat-verbal-19","٢:٠٨"],["الدرس ٢٠: الخطأ السياقي: التوكيد والتكامل","qudurat-verbal-20","٢:١٦"]]};
+const qPathBank=k=>['qudurat-start-check','qudurat-timed-models'].includes(k);
+const qPathBlocks=['المهارات الكمية','المهارات اللفظية'];
+const qPathCheck=[
+ ['كتاب ثمنه ٨٠ ريالًا. خُفّض سعره بنسبة ٢٥٪. ما السعر بعد التخفيض؟',['٢٠','٥٥','٦٠','٧٥'],2,'ربع ٨٠ يساوي ٢٠؛ نطرح قيمة التخفيض من ٨٠، فيصبح السعر ٦٠ ريالًا.'],
+ ['مساحة مستطيل ٥٤ سم مربعًا، وطوله ٩ سم. ما محيطه بالسنتيمتر؟',['١٥','٣٠','٤٥','٥٤'],1,'العرض ٥٤ ÷ ٩ = ٦. المحيط ضعف مجموع الطول والعرض، أي ٢ × ١٥ = ٣٠.'],
+ ['تملأ مضخة واحدة خزانًا في ١٢ دقيقة. كم دقيقة تستغرق مضختان متماثلتان في ملء الخزان نفسه معًا؟',['٣','١٠','٢٤','٦'],3,'مضاعفة عدد المضخات المتماثلة تضاعف معدل الملء، لذلك ينخفض الزمن إلى النصف: ٦ دقائق.'],
+ ['متوسط الأعداد ٦ و٨ و١٠ وعدد رابع هو ٩. ما العدد الرابع؟',['١٢','٩','١٥','٣٦'],0,'مجموع الأعداد الأربعة ٤ × ٩ = ٣٦. مجموع الثلاثة المعروفة ٢٤؛ فالعدد الرابع ١٢.'],
+ ['معجم : كلمة. اختر الزوج الذي يبيّن علاقة مماثلة.',['مطر : مظلة','مفتاح : باب','أطلس : خريطة','بريد : عنوان'],2,'المعجم مرجع يجمع الكلمات كما أن الأطلس مرجع يجمع الخرائط.'],
+ ['اختر ما يكمل المعنى: راجع الفريق القياسات مرة أخرى ليتأكد من ___ النتائج قبل نشرها.',['طول','دقّة','شهرة','لون'],1,'السياق يتحدث عن إعادة القياس للتحقق؛ لذا المقصود دقّة النتائج لا شهرتها أو شكلها.'],
+ ['اختر الكلمة غير الملائمة: غطّى سالم الشتلة مساءً كي يحميها من دفء الصقيع.',['مساءً','الشتلة','يحميها','دفء'],3,'الصقيع يدلّ على شدة البرد، فلا يصح وصفه بالدفء في هذا السياق.'],
+ ['لماذا مدّدت المكتبة ساعات عملها يوم الخميس؟',['لتخفيف الازدحام بعد المدرسة','لشراء كتب إضافية','لتغيير نظام الإعارة','لإغلاق المكتبة صباحًا'],0,'يذكر النص أن التمديد تجربة لتوزيع الزيارات على وقت أطول وتخفيف ازدحام ما بعد المدرسة.']
+];
+const qPathPassage={title:'تجربة في المكتبة',paragraphs:['كانت مكتبة الحي تزدحم فور انتهاء الدوام المدرسي، فيضطر بعض الطلاب إلى الانتظار عند مكتب الإعارة حتى تتاح لهم فرصة استعارة الكتب.','مدّدت المكتبة ساعات عملها يوم الخميس تجريبيًا، حتى يستطيع الطلاب توزيع زياراتهم على وقت أطول. وستقارن المكتبة عدد المنتظرين قبل التجربة وبعدها لتقرر إن كانت ستكررها.']};
+function qPathCards(){
+ const link=(label,url)=>el('a',{class:'sbtn',href:url},label);
+ return [
+  card('١. اختبار تشخيصي قصير','٨ أسئلة: ٤ كمية و٤ لفظية. ابدأ من دون مساعدة، ثم راجع نتيجتك في كل جانب.',chip('ابدأ الاختبار التشخيصي',tests('qudurat-start-check'))),
+  card('٢. كورسات التأسيس','ابدأ من الدرس الأول في الكمي أو اللفظي، ثم حلّ تدريب الدرس.',E('div','schips',link('التأسيس الكمي',qRoute('quant')),link('التأسيس اللفظي',qRoute('verbal')))),
+  card('٣. تدريب على الموضوعات','درّب المهارات التي تحتاج إلى مراجعة، من دون ضغط الوقت.',E('div','schips',link('الدروس والتدريبات الكمية حسب المهارة',qRoute('quant')),link('تدريبات المهارات اللفظية',tests('verbal-skills')))),
+  card('٤. نماذج بوقت','٤ نماذج كمية من ٢٨ إلى ٣٢ سؤالًا. مؤقت تدريبي: ٣٠ دقيقة للنموذج، وليس موعدًا رسميًا.',link('افتح النماذج بوقت',tests('qudurat-timed-models'))),
+  card('٥. حلّ محاكاة كاملة','بعد التدريب بالوقت، انتقل إلى محاكاة كمي كاملة أو نموذج يجمع الكمي واللفظي.',E('div','schips',link('المحاكي الأول الكمي',sim1Route()),link('النماذج الكمية واللفظية',tests('qud-full'))))
+ ];
+}
 function foundationRoster(section){
  const [,lesson,slug,duration]=foundation[section];
  const core=[[lesson,slug,duration],...[foundationNext,foundationThird,foundationFourth,foundationFifth,foundationSixth,foundationSeventh,foundationEighth,foundationNinth].map(v=>v[section]),...(section==='quant'?[foundationTenth,foundationEleventh,foundationTwelfth]:[])];
@@ -135,17 +158,19 @@ async function qLanding(){
  if(section===qQuantFolder){
   document.title=qFolderTitles[section]+' · منصة الشهد';
   frame(qFolderTitles[section],'تدرّب على أسئلة الكمي، أو حلّ نموذجًا كاملًا وشاهد درجتك بعد التسليم.',qTrail);
+  row('دروس التأسيس',null,[foundationLinks()[0]]);
   row('نماذج المحاكاة',null,[pair(sim1Title,'نموذج غير رسمي · ٥٥ سؤالًا · تدريب واختبار تفاعلي.',sim1Route())]);
   row('التدريبات',null,[decemberCard(),qCompactPracticeCard(),qNewPractice()]);
   row('الاختبارات التفاعلية',null,[...qQuantTestsWithCompact(),qNewScored()]);
-  row('دروس التأسيس',null,[foundationLinks()[0]]);return;
+  return;
  }
  if(section===qVerbalFolder){
   document.title=qFolderTitles[section]+' · منصة الشهد';
   frame(qFolderTitles[section],'تدرّب على مهارة بعينها أو حلّ نموذجًا لفظيًا متنوعًا.',qTrail);
+  row('دروس التأسيس',null,[foundationLinks()[1]]);
   row('التدريبات',null,[qVerbalSkills(),qPracticeLink('verbal','نماذج لفظية متنوعة')]);
   row('الاختبارات التفاعلية',null,[pair(banks.verbal,'١١ نموذجًا لفظيًا · تظهر الدرجة والشرح بعد التسليم.',tests('verbal'))]);
-  row('دروس التأسيس',null,[foundationLinks()[1]]);return;
+  return;
  }
  if(section===qMixed){
   document.title='نماذج كمي ولفظي معًا · منصة الشهد';
@@ -155,6 +180,7 @@ async function qLanding(){
  if(!Object.hasOwn(qSections,section)){
   document.title='القدرات · منصة الشهد';
   frame('القدرات','اختر القسم لتفتح تدريباته واختباراته.',trail);
+  row('ابدأ من هنا · مسار القدرات',null,qPathCards());
   row('أقسام القدرات',null,[
    card(qFolderTitles[qQuantFolder],'تدريبات واختبارات في الحساب والجبر والهندسة وبقية المهارات الكمية.',chip('افتح قدرات كمي',qRoute(qQuantFolder))),
    card(qFolderTitles[qVerbalFolder],'تدريبات على المهارات اللفظية ونماذج متنوعة. أُضيفت ٥ تدريبات جديدة مع الشرح.',chip('افتح قدرات لفظي',qRoute(qVerbalFolder)))
@@ -172,6 +198,20 @@ async function qLanding(){
  row('شروحات القدرات',null,clips.map(x=>card(x.title,x.desc,external('شاهد على يوتيوب',x.url))));
 }
 const mawLevels={1:'موهبة ١',2:'موهبة ٢',3:'موهبة ٣'};
+const mawLevelInfo={
+ 1:['الثالث والرابع والخامس الابتدائي','تمهيدي · ملاحظة الأنماط، والتصنيف، والاستدلال اللفظي والمكاني المباشر.','٢٠ إلى ٢٥ دقيقة','١٦'],
+ 2:['السادس الابتدائي والأول والثاني المتوسط','متوسط · ربط أكثر من خطوة، وتفسير العلاقات، وتطبيق الاستدلال العلمي.','٢٥ إلى ٣٠ دقيقة','٢٤'],
+ 3:['الثالث المتوسط والأول الثانوي','متقدم · فهم نصوص واستنتاجات أطول، ومسائل مكانية وميكانيكية متعددة الخطوات.','٣٠ إلى ٤٠ دقيقة','٣٠']
+};
+const mawOfficial='https://www.mawhiba.sa/services/the-national-program-for-gifted-identification/';
+const mawDomainNames=['الاستدلال اللغوي وفهم المقروء','الاستدلال الرياضي والمكاني','الاستدلال العلمي والميكانيكي','المرونة العقلية'];
+const mawSessions=k=>/^m([123])-session-([1-4])$/.exec(k);
+function mawGuide(level){const [grade,skills,time,n]=mawLevelInfo[level];return [
+  card('الصفوف المستهدفة: '+grade,skills),
+  card('ابدأ بجلسة قصيرة','الوقت المقترح على المنصة: '+time+' لكل جلسة من '+n+' سؤالًا. هذا وقت تدريب، وليس مدة المقياس الرسمي.'),
+  card('متى تنتقل داخل التدريب؟','اقتراح للمذاكرة: إذا حققت ٨٠٪ أو أكثر في كل مجال وراجعت أخطاءك، جرّب النموذج الكامل لمستواك. الانتقال بين مستويات المقياس يتبع صفّك، وليس نتيجة هذه التدريبات.',external('شروط البرنامج على موقع موهبة',mawOfficial))
+ ];}
+
 const mawRoute=(level)=>hub(level?{track:'mawhiba',level}:{track:'mawhiba'});
 const mawPrepRoute=()=>hub({track:'mawhiba',level:3,section:'prep10'});
 function mawPrepLanding(trail){
@@ -210,9 +250,16 @@ const mawEighth={"1":["اتجاه السهم بعد ربع دورة","mawhiba-qu
 async function mawLanding(){
  root.classList.add('maw-landing');
  const level=Number(Q.get('level')), trail=[['مكتبة التعلّم',gradeRoute()]];
- if(!Object.hasOwn(mawLevels,level)){frame('الموهبة','اختر المستوى لعرض التدريبات والاختبارات المتاحة.',trail);row('مستويات الموهبة',null,[1,2,3].map((n,i)=>pair(mawLevels[n],['المستوى الأول','المستوى الثاني','المستوى الثالث'][i],mawRoute(n))));return;}
+ if(!Object.hasOwn(mawLevels,level)){
+  frame('الموهبة','ابدأ بالمستوى المناسب لصفّك، ثم درّب كل مجال في جلسة قصيرة قبل النموذج الكامل.',trail);
+  row('مستويات الموهبة','الصفوف حسب برنامج موهبة. مستوى الصعوبة والوقت هنا إرشاد للتدريب على المنصة.',[1,2,3].map(n=>{const [grade,skills,time]=mawLevelInfo[n];return card(mawLevels[n]+' · '+grade,skills+' الوقت المقترح للجلسة: '+time+'.',chip('افتح '+mawLevels[n],mawRoute(n)));}));
+  root.append(external('شروط البرنامج على موقع موهبة',mawOfficial));return;
+ }
  frame(mawLevels[level],[1,2,3].includes(level)?'تدريبات بتصحيح فوري واختبارات تظهر درجتها بعد التسليم.':'تدريبات بتصحيح فوري بعد كل محاولة.',[...trail,['الموهبة',mawRoute()]]);
  if(level===3&&Q.get('section')==='prep10')return mawPrepLanding(trail);
+ row('كيف تبدأ؟',null,mawGuide(level));
+ row('جلسات قصيرة بحسب المجال','كل جلسة جزء مستقل من أحد النماذج الكاملة: اختر نموذجًا، ثم راجع درجة هذا المجال وإجاباته بعد التسليم.',mawDomainNames.map((name,i)=>card(name,mawLevelInfo[level][3]+' سؤالًا · الوقت المقترح: '+mawLevelInfo[level][2]+'.',chip('ابدأ جلسة '+name,tests(`m${level}-session-${i+1}`)))));
+
  if(level===3)row('استعداد في ١٠ أيام',null,[card('موهبة ٣ · نماذج وتدريبات العشرة أيام','ابدأ بالنموذجين اللفظيين أو بالمجموعات الخمس المتنوعة، ثم راجع خطة الأيام العشرة.',chip('افتح تدريبات العشرة أيام',mawPrepRoute()))]);
  if(level===3)row('النماذج الكاملة · المستوى الثالث',null,[pair('موهبة ٣ · النماذج الكاملة','نماذج تدريبية · ١٢٠ سؤالًا في ١٦٨ دقيقة · الدرجة بعد التسليم.',tests('m3-full'))]);
  if(level===3){row('النماذج الجديدة · المستوى الثالث','أول ثلاثة نماذج في كل قسم للبكرات والتروس فقط.',[pair('التدريبات','١٠ نماذج · من ٤٧ إلى ٥٠ سؤالًا حسب النموذج · تصحيح فوري.',tests('m3new-practice')),pair('الاختبارات التفاعلية','١٠ نماذج · ٥٠ سؤالًا لكل نموذج · الدرجة بعد التسليم.',tests('m3new-scored'))]);}
@@ -1096,6 +1143,18 @@ function sim1Math(value){
  });
 }
 async function getQuiz(k){
+ if(k==='qudurat-start-check'){
+  const title='اختبار تشخيصي قصير للقدرات',note='٨ أسئلة أصلية (٤ كمية و٤ لفظية) · لا يوجد مؤقت. راجع درجة كل جانب بعد التسليم. هذا تدريب، وليس مقياسًا معتمدًا.';
+  const z=classic({id:k,title,note,items:qPathCheck.map(q=>({q}))});
+  return {title,note,practice:false,blocks:2,blockSize:4,domainNames:qPathBlocks,models:[{...z,items:z.items.map((item,i)=>({...item,section:qPathBlocks[Math.floor(i/4)],passage:i===7?qPathPassage:null}))}]};
+ }
+ if(k==='qudurat-timed-models'){
+  const b=await load(qCompactScored,'reviewed-1');
+  if(b.models.length!==4||b.models.some(x=>x.items.length<28||x.items.length>32))throw Error('timed models coverage');
+  const title='نماذج قدرات كمية بوقت',note='يبدأ مؤقت التدريب عند الضغط على زر البدء. عند انتهاء ٣٠ دقيقة تُسلَّم الإجابات المحددة تلقائيًا. الوقت مقترح وليس زمنًا رسميًا.';
+  return{title,note,practice:false,duration:30,models:b.models.map(z=>({...classic(z),id:z.id+'-timed',note:ar(z.items.length)+' سؤالًا · ٣٠ دقيقة'}))};
+ }
+
  if(sim1Bank(k)){
   const v=await load('qudurat-sim1','sim1-dec22-1'),practice=k.endsWith('-practice');
   if(v.items.length!==55||v.sections.length!==5)throw Error('sim1 coverage');
@@ -1197,7 +1256,17 @@ async function getQuiz(k){
    return{...model,items:model.items.map((q,i)=>({...q,section:tahs[z.items[i].domain]}))};
   })};
  }
-if(k==='m3-full'||k==='m1-full'||k==='m2-full'){const d=await load('mawhiba-level-'+k[1]+'-full');return{title:d.title,note:d.note,practice:false,blocks:4,blockSize:d.blockSize??30,domainNames:d.domains,duration:d.durationMinutes,models:d.sets.map(z=>({id:z.id,title:z.title,note:z.note,items:z.items.map(q=>({stem:q.prompt.split(/(\([−٠-٩]+، [−٠-٩]+\))/u).map((v,i)=>i%2?['ltr',[v.replace('، ','‎، ‎')]]:v),options:q.choices,key:q.correctIndex,exp:q.explanation,points:1,section:d.domains[q.domain],passage:q.passage,figure:q.figure,symbol:q.symbol}))}))};}if(k==='qud-full'){const v=await load('qud-full');return{title:v.title,note:v.note,practice:false,blocks:5,models:v.models.map(z=>{const base=classic(z);return{...base,items:base.items.map((q,i)=>{const x=z.items[i];return{...q,section:x.band+' · '+x.domain,passage:x.passage};})}})};}if(files[k]){const v=await load(files[k]);return {title:banks[k],note:v.note,models:v.models.map(z=>{const model=classic(z);return k==='verbal'?{...model,items:model.items.map((q,i)=>{const parts=z.items[i].skill==='استيعاب المقروء'&&typeof q.stem==='string'?q.stem.split(/\n\s*\n/u):[];return parts.length===2?{...q,stem:parts[1],passage:{title:'القطعة المقروءة',paragraphs:[parts[0]]}}:q;})}:model;})};}
+const session=mawSessions(k);
+ if(session||/^m[123]-full$/.test(k)){
+  const level=Number(k[1]),d=await load('mawhiba-level-'+level+'-full');
+  const models=d.sets.map(z=>({id:z.id,title:z.title,note:z.note,items:z.items.map(q=>({stem:q.prompt.split(/(\([−٠-٩]+، [−٠-٩]+\))/u).map((v,i)=>i%2?['ltr',[v.replace('، ','‎، ‎')]]:v),options:q.choices,key:q.correctIndex,exp:q.explanation,points:1,section:d.domains[q.domain],passage:q.passage,figure:q.figure,symbol:q.symbol}))}));
+  if(!session)return{title:d.title,note:d.note,practice:false,blocks:4,blockSize:d.blockSize??30,domainNames:d.domains,duration:d.durationMinutes,models};
+  const idx=Number(session[2])-1, name=mawDomainNames[idx],len=Number(mawLevelInfo[level][3].replace(/[٠-٩]/g,x=>'٠١٢٣٤٥٦٧٨٩'.indexOf(x)));
+  if(d.domains.some((v,i)=>v!==mawDomainNames[i])||models.some(z=>z.items.filter(q=>q.section===name).length!==len))throw Error('mawhiba session coverage');
+  const title=mawLevels[level]+' · جلسة '+name,note='الوقت المقترح: '+mawLevelInfo[level][2]+'. لا يوجد مؤقت إلزامي. الدرجة للتمرين على هذا المجال فقط.';
+  return {title,note,practice:false,models:models.map((z,i)=>({id:z.id+'-session-'+session[2],title:'الجلسة من النموذج '+ar(i+1),note:ar(len)+' سؤالًا · '+name,items:z.items.filter(q=>q.section===name)}))};
+ }
+ if(k==='qud-full'){const v=await load('qud-full');return{title:v.title,note:v.note,practice:false,blocks:5,models:v.models.map(z=>{const base=classic(z);return{...base,items:base.items.map((q,i)=>{const x=z.items[i];return{...q,section:x.band+' · '+x.domain,passage:x.passage};})}})};}if(files[k]){const v=await load(files[k]);return {title:banks[k],note:v.note,models:v.models.map(z=>{const model=classic(z);return k==='verbal'?{...model,items:model.items.map((q,i)=>{const parts=z.items[i].skill==='استيعاب المقروء'&&typeof q.stem==='string'?q.stem.split(/\n\s*\n/u):[];return parts.length===2?{...q,stem:parts[1],passage:{title:'القطعة المقروءة',paragraphs:[parts[0]]}}:q;})}:model;})};}
  let m=k.match(/^sa7-review-t1-(practice|scored)$/);if(m){const v=await load(`sa-middle-1-review-t1-${m[1]}`);return{title:v.title,note:v.note,practice:m[1]==='practice',models:v.models.map(classic)};}
  m=k.match(/^egp6t1-notes-review-(practice|scored)$/);if(m){const v=await load(`eg-primary-6-t1-notes-review-${m[1]}`);const names={mcq:'الاختيار من متعدد',complete:'أكمل','true-false':'الصواب والخطأ',problem:'مسائل تطبيقية'};return{title:v.title,note:v.note,numerals:v.numerals,practice:m[1]==='practice',models:v.models.map(raw=>{const m=classic(raw);return{...m,items:m.items.map((q,i)=>({...q,section:names[raw.items[i].questionType]}))};})};}
  m=k.match(/^egp([56])t1-review-book-(practice|scored)$/);if(m){const v=await load(`eg-primary-${m[1]}-t1-review-book-${m[2]}`);return{title:v.title,note:v.note,numerals:v.numerals,practice:m[2]==='practice',models:v.models.map(classic)};}
@@ -1235,7 +1304,7 @@ async function quiz(){const k=Q.get('bank')||'';
  if(qRetiredCompactKeys.has(k)){
   location.replace(hub({track:'quiz',bank:Q.get('practice')==='1'?qCompactPractice:qCompactScored,from:k}));return;
  }
- const upper=egUpperBank(k),upperEn=upper?.[2]==='en',egChapter=egChapterBank(k),egChapterEn=egChapter?.[1]==='en',tr=(ar,en)=>egChapterEn||upperEn?en:ar,chapterBoard=egChapter?await grade8ReviewLoad():null,sa9Chapter=grade9ChapterBank(k),sr=secondaryReviewBank(k)?await secondaryReviewLoad():null,r8=sr||(grade8ReviewBank(k)||sa9Chapter?await grade8ReviewLoad():null);if(r8)await r8.ready();if(chapterBoard)await chapterBoard.boardReady();egChapterEnglish(egChapterEn||upperEn);const d=r8&&!sa9Chapter?await r8.bank(k):await getQuiz(k),egyptArabic=upper?.[2]==='ar'||egChapter?.[1]==='ar'||Boolean(egPrimaryApplicationsBank(k))||Boolean(egGovBank(k))||/^eg(?:p[1-6]t1-(?:practice|scored)|p[56]t1-review-book-(?:practice|scored)|p6t1-notes-review-(?:practice|scored)|m[1-3]t1-(?:practice|scored)|m2t1-review-activities-(?:practice|scored)|[1-3])$/.test(k),egyptEnglish=upperEn||egChapterEn||Boolean(egLangBank(k)),mawQuiz=/^(?:m[1-3](?:-full|new-(?:practice|scored)|p[1-4])|maw1|m3-prep10-(?:practice|scored|verbal(?:-b)?|tasribat-2026))$/.test(k),tahQuiz=/^tahseeli-(?:math|mixed|(?:drills|instant)-(?:math|physics|chemistry|biology))$/.test(k),egyptSecondaryOrBac=Boolean(egSecondaryBank(k)||ebBank(k)),schoolTerm=Boolean(r8)||/^sa(?:[1-689]|1[012])t1-(practice|scored)$/.test(k)||Boolean(grade7LessonBank(k)||grade7ChapterBank(k)||/^sa7-review-t1-(?:practice|scored)$/.test(k))||/^sa(?:(?:10|[1-9])|[345689]-wizari-t1)$|^c(?:[38](?:practice|scored)|[3-9]legacy)$/.test(k),structured=k==='qud-full'||schoolTerm||egyptArabic||egyptEnglish||egyptSecondaryOrBac||mawQuiz||tahQuiz,western=d.numerals==='western',quizNum=western?String:ar,english=d.language==='en',pilot=(Boolean(d.lessonHref)||decemberBank(k)||december20Bank(k)||original2026Bank(k)||k==='verbal'||k==='verbal-skills'||k==='latest'||k==='shahd'||k==='shahd-original'||k==='red'||qReviewedPresentation(k)||structured),wordFractions=k!=='red'&&!structured,renderQuizText=sim1Bank(k)?sim1Math:qReviewedPresentation(k)?value=>qudReadable(value,wordFractions):(egyptArabic||egyptEnglish||egyptSecondaryOrBac)?value=>egyptMath(value,english,false,Boolean(ebBank(k)||/^eg-secondary-1-(?:lang-en-math-)?t1-(?:practice|scored)$/.test(k))):/^c8(?:practice|scored)$/.test(k)?central8Math:schoolTerm?value=>saSchoolMath(value):pilot?value=>pilotRich(value,wordFractions,structured):rich,renderExplanation=sim1Bank(k)?sim1Math:qReviewedPresentation(k)?value=>qudReadable(value,false):k==='shahd-original'?value=>pilotRich(value,false):renderQuizText,modelTitle=m=>english?el('span',{class:'sen-title',lang:'en',dir:'ltr'},m.title):m.title;if(/^(sa(10|[1-9])|eg[1-3]|shahd|latest|verbal)$/.test(k)&&Q.get('practice')==='1')d.practice=true;const sec=egSecondaryBank(k)?.[1],eb=ebBank(k);const target=upper&&d.models.find(m=>m.id===Q.get('launch')),upperLevel=target?.level||Number(Q.get('level'));const context=d.lessonHref?d.lessonHref:upper?egUpperPath(egUpperPart(upper[2]),upper[1],true,Object.hasOwn(egUpperLevels,upperLevel)?upperLevel:null):egChapter?egChapterHome(egChapter[1]):egGovBank(k)?egGovRoute():eb?ebPartRoute(eb.part,eb.lang):sec?egSecondaryRoute(sec.part,sec.grade):sr?sr.home(k.slice(8,10)):sa9Chapter?gradeRoute({stage:'middle',term:1,grade:9,section:d.practice?'practice':'interactive'}):r8?r8.home():sim1Bank(k)?sim1Route():december20Bank(k)?december20Route():decemberBank(k)?decemberRoute():original2026Bank(k)?original2026Route():english?egLangGrade(...egLangBankContext(k)):k.startsWith('tahseeli-')?hub({track:'tahseeli'}):/^sa(?:[123456]t1-|[4635]-wizari-t1$)/.test(k)?gradeRoute({stage:'primary',term:1,grade:Number(k[2])}):/^sa[89](t1-|-wizari-t1$)/.test(k)?gradeRoute({stage:'middle',term:1,grade:Number(k[2])}):/^sa1[012]t1-/.test(k)?gradeRoute({stage:'secondary',term:1,grade:Number(k.slice(2,4))}):grade7ChapterBank(k)?grade7TermOne():grade7LessonBank(k)?grade7Folder(k.endsWith('-practice')?'practice':'interactive'):/^sa7-review-t1-/.test(k)?grade7TermOne():k.startsWith('c')?hub({track:'central',grade:k[1]}):k.startsWith('m3-prep10-')?mawPrepRoute():k.startsWith('m')?mawRoute(k==='maw1'?1:Number(k[1])):/^egp[1-6]t1-/.test(k)?egTermOne('arabic','primary',Number(k[3])):k.startsWith('eg')?egTermOne('arabic','middle',k.startsWith('egm')?k[3]:k[2]):k.startsWith('sa')?gradeRoute({stage:Object.keys(stages).find(st=>stages[st][1].includes(Number(k.slice(2)))),term:1,grade:Number(k.slice(2))}):k==='verbal'||k==='verbal-skills'?qRoute(qVerbalFolder):k==='qud-full'?qRoute(qMixed):(qNewSectionsBank(k)||Object.hasOwn(files,k)||qCompactMode(k))?qRoute(qQuantFolder):qRoute(Q.get('practice')==='1'?'practice':'interactive');const base=[[d.lessonHref?'العودة إلى الفيديو':upper?tr('العودة إلى المستوى','Back to level'):egChapter?tr('العودة إلى مراجعة الفصل','Back to chapter review'):sr?'مراجعة الرياضيات للثانوي':sa9Chapter?'الثالث المتوسط · الفصل الدراسي الأول':r8?'مراجعة ثاني متوسط':sim1Bank(k)?sim1Title:december20Bank(k)?december20Title:decemberBank(k)?decemberTitle:k==='verbal'||k==='verbal-skills'?qFolderTitles[qVerbalFolder]:eb?'العودة إلى '+ebTitle+' · '+ebParts[eb.part][0]:sec?'العودة إلى '+egBookGrades.secondary[sec.grade]+' · '+egSections[sec.part].short:english?'العودة إلى '+egStages[egLangBankContext(k)[0]][1][egLangBankContext(k)[1]]+' · قسم اللغات':'رجوع إلى المسار',context]];
+ const upper=egUpperBank(k),upperEn=upper?.[2]==='en',egChapter=egChapterBank(k),egChapterEn=egChapter?.[1]==='en',tr=(ar,en)=>egChapterEn||upperEn?en:ar,chapterBoard=egChapter?await grade8ReviewLoad():null,sa9Chapter=grade9ChapterBank(k),sr=secondaryReviewBank(k)?await secondaryReviewLoad():null,r8=sr||(grade8ReviewBank(k)||sa9Chapter?await grade8ReviewLoad():null);if(r8)await r8.ready();if(chapterBoard)await chapterBoard.boardReady();egChapterEnglish(egChapterEn||upperEn);const d=r8&&!sa9Chapter?await r8.bank(k):await getQuiz(k),egyptArabic=upper?.[2]==='ar'||egChapter?.[1]==='ar'||Boolean(egPrimaryApplicationsBank(k))||Boolean(egGovBank(k))||/^eg(?:p[1-6]t1-(?:practice|scored)|p[56]t1-review-book-(?:practice|scored)|p6t1-notes-review-(?:practice|scored)|m[1-3]t1-(?:practice|scored)|m2t1-review-activities-(?:practice|scored)|[1-3])$/.test(k),egyptEnglish=upperEn||egChapterEn||Boolean(egLangBank(k)),mawQuiz=/^(?:m[1-3](?:-full|-session-[1-4]|new-(?:practice|scored)|p[1-4])|maw1|m3-prep10-(?:practice|scored|verbal(?:-b)?|tasribat-2026))$/.test(k),tahQuiz=/^tahseeli-(?:math|mixed|(?:drills|instant)-(?:math|physics|chemistry|biology))$/.test(k),egyptSecondaryOrBac=Boolean(egSecondaryBank(k)||ebBank(k)),schoolTerm=Boolean(r8)||/^sa(?:[1-689]|1[012])t1-(practice|scored)$/.test(k)||Boolean(grade7LessonBank(k)||grade7ChapterBank(k)||/^sa7-review-t1-(?:practice|scored)$/.test(k))||/^sa(?:(?:10|[1-9])|[345689]-wizari-t1)$|^c(?:[38](?:practice|scored)|[3-9]legacy)$/.test(k),structured=k==='qud-full'||schoolTerm||egyptArabic||egyptEnglish||egyptSecondaryOrBac||mawQuiz||tahQuiz,western=d.numerals==='western',quizNum=western?String:ar,english=d.language==='en',pilot=(Boolean(d.lessonHref)||decemberBank(k)||december20Bank(k)||original2026Bank(k)||k==='verbal'||k==='verbal-skills'||k==='latest'||k==='shahd'||k==='shahd-original'||k==='red'||qReviewedPresentation(k)||structured),wordFractions=k!=='red'&&!structured,renderQuizText=sim1Bank(k)?sim1Math:qReviewedPresentation(k)?value=>qudReadable(value,wordFractions):(egyptArabic||egyptEnglish||egyptSecondaryOrBac)?value=>egyptMath(value,english,false,Boolean(ebBank(k)||/^eg-secondary-1-(?:lang-en-math-)?t1-(?:practice|scored)$/.test(k))):/^c8(?:practice|scored)$/.test(k)?central8Math:schoolTerm?value=>saSchoolMath(value):pilot?value=>pilotRich(value,wordFractions,structured):rich,renderExplanation=sim1Bank(k)?sim1Math:qReviewedPresentation(k)?value=>qudReadable(value,false):k==='shahd-original'?value=>pilotRich(value,false):renderQuizText,modelTitle=m=>english?el('span',{class:'sen-title',lang:'en',dir:'ltr'},m.title):m.title;if(/^(sa(10|[1-9])|eg[1-3]|shahd|latest|verbal)$/.test(k)&&Q.get('practice')==='1')d.practice=true;const sec=egSecondaryBank(k)?.[1],eb=ebBank(k);const target=upper&&d.models.find(m=>m.id===Q.get('launch')),upperLevel=target?.level||Number(Q.get('level'));const context=d.lessonHref?d.lessonHref:upper?egUpperPath(egUpperPart(upper[2]),upper[1],true,Object.hasOwn(egUpperLevels,upperLevel)?upperLevel:null):egChapter?egChapterHome(egChapter[1]):egGovBank(k)?egGovRoute():eb?ebPartRoute(eb.part,eb.lang):sec?egSecondaryRoute(sec.part,sec.grade):sr?sr.home(k.slice(8,10)):sa9Chapter?gradeRoute({stage:'middle',term:1,grade:9,section:d.practice?'practice':'interactive'}):r8?r8.home():sim1Bank(k)?sim1Route():december20Bank(k)?december20Route():decemberBank(k)?decemberRoute():original2026Bank(k)?original2026Route():english?egLangGrade(...egLangBankContext(k)):k.startsWith('tahseeli-')?hub({track:'tahseeli'}):/^sa(?:[123456]t1-|[4635]-wizari-t1$)/.test(k)?gradeRoute({stage:'primary',term:1,grade:Number(k[2])}):/^sa[89](t1-|-wizari-t1$)/.test(k)?gradeRoute({stage:'middle',term:1,grade:Number(k[2])}):/^sa1[012]t1-/.test(k)?gradeRoute({stage:'secondary',term:1,grade:Number(k.slice(2,4))}):grade7ChapterBank(k)?grade7TermOne():grade7LessonBank(k)?grade7Folder(k.endsWith('-practice')?'practice':'interactive'):/^sa7-review-t1-/.test(k)?grade7TermOne():k.startsWith('c')?hub({track:'central',grade:k[1]}):k.startsWith('m3-prep10-')?mawPrepRoute():k.startsWith('m')?mawRoute(k==='maw1'?1:Number(k[1])):/^egp[1-6]t1-/.test(k)?egTermOne('arabic','primary',Number(k[3])):k.startsWith('eg')?egTermOne('arabic','middle',k.startsWith('egm')?k[3]:k[2]):k.startsWith('sa')?gradeRoute({stage:Object.keys(stages).find(st=>stages[st][1].includes(Number(k.slice(2)))),term:1,grade:Number(k.slice(2))}):k==='verbal'||k==='verbal-skills'?qRoute(qVerbalFolder):k==='qud-full'?qRoute(qMixed):(qNewSectionsBank(k)||Object.hasOwn(files,k)||qCompactMode(k))?qRoute(qQuantFolder):qRoute(Q.get('practice')==='1'?'practice':'interactive');const base=[[d.lessonHref?'العودة إلى الفيديو':upper?tr('العودة إلى المستوى','Back to level'):egChapter?tr('العودة إلى مراجعة الفصل','Back to chapter review'):sr?'مراجعة الرياضيات للثانوي':sa9Chapter?'الثالث المتوسط · الفصل الدراسي الأول':r8?'مراجعة ثاني متوسط':sim1Bank(k)?sim1Title:december20Bank(k)?december20Title:decemberBank(k)?decemberTitle:k==='verbal'||k==='verbal-skills'?qFolderTitles[qVerbalFolder]:eb?'العودة إلى '+ebTitle+' · '+ebParts[eb.part][0]:sec?'العودة إلى '+egBookGrades.secondary[sec.grade]+' · '+egSections[sec.part].short:english?'العودة إلى '+egStages[egLangBankContext(k)[0]][1][egLangBankContext(k)[1]]+' · قسم اللغات':'رجوع إلى المسار',context]];
  const boardTop=()=>{const toolbar=r8.top();if(sa9Chapter)toolbar.querySelector('.r8-board-open').classList.add('primary');return toolbar;};
  const sa7VideoLesson=grade7LessonBank(k),sa7VideoUrl=sa7VideoLesson&&grade7LessonWatchUrls[`${sa7VideoLesson[1]}-${sa7VideoLesson[2]}`];
  if(!mawQuiz)root.classList.add('study-colors');
