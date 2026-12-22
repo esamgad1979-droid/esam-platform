@@ -40,11 +40,11 @@ const qMixedTests=()=>[pair(original2026Title,original2026Notice,original2026Rou
 const qLegacyTests=()=>pair('اختبارات المنصة السابقة',null,'exam.html');
 const decemberRoute=()=>qRoute('december-quant');
 const original2026Route=()=>qRoute('original-2026');
-const original2026Title='آخر تسريبات 2026';
-const original2026Notice='نماذج تدريبية أصلية غير رسمية من منصة الشهد. لا تتضمن أسئلة رسمية أو مسرّبة.';
+const original2026Title='نماذج تدريبية حديثة بأسلوب اختبار القدرات';
+const original2026Notice='نماذج تدريبية أصلية غير رسمية من منصة الشهد · ٢٠٢٦.';
 const original2026Bank=k=>/^akher-tasreebat-2026-(practice|scored)$/.test(k);
 const decemberTitle='اختبارات ديسمبر';
-const december20Title='تسريبات ٢٠/١٢';
+const december20Title='تدريب القدرات الكمي · ٢٠ ديسمبر';
 const december20Route=()=>qRoute('december-quant-20-12');
 const december20Bank=k=>/^qudurat-dec20-(practice|scored)$/.test(k);
 const december20Notice='نماذج كمي أصلية على المهارات المتداولة. ليست أسئلة اختبار رسمي ولا نسخة من الأسئلة المتداولة.';
@@ -77,7 +77,12 @@ function qVideoButtons(title,slug,bank){
 }
 function videoLesson(title,slug,duration,activity){const path=mu+'video/'+slug,match=slug.startsWith('sa-middle1-')&&title.match(/^(الدرس )([٠-٩]+–[٠-٩]+)(:.*)$/);const heading=match?[match[1],el('bdi',{dir:'ltr',style:'display:inline-flex'},...match[2].split('–').flatMap((n,i)=>i?[el('span',{},'–'),el('span',{},n)]:[el('span',{},n)])),match[3]]:title;return card(heading,'المدة: '+duration,[el('video',{class:'slessonvideo',controls:true,playsinline:true,preload:'none',poster:path+'.jpg','aria-label':title},el('source',{src:path+'.mp4',type:'video/mp4'}),A('افتح الفيديو',path+'.mp4')),qVideoButtons(title,slug,activity)]);}
 const foundationSkillVideos={"quant":[["الدرس ١٣: المتوسط لمجموعتين: انتبه إلى العدد","qudurat-quant-13","٢:١٥"],["الدرس ١٤: الدائرة: المحيط أم المساحة؟","qudurat-quant-14","٢:١٥"],["الدرس ١٥: الإحداثيات: المسافة بين نقطتين","qudurat-quant-15","٢:٣٠"],["الدرس ١٦: المتباينات: متى نعكس اتجاه الإشارة؟","qudurat-quant-16","٢:٢٩"],["الدرس ١٧: المستقيمان المتوازيان: الزوايا مع القاطع","qudurat-quant-17","٢:٣١"],["الدرس ١٨: مخطط فن: التقاطع والاتحاد","qudurat-quant-18","٢:١٠"],["الدرس ١٩: قراءة البيانات: الجدول والخط والقطاعات","qudurat-quant-19","٢:٢٠"],["الدرس ٢٠: الجبر: التبسيط ومربع مجموع حدّين","qudurat-quant-20","٢:١١"],["الدرس ٢١: زوايا الأشكال الرباعية والمضلعات","qudurat-quant-21","٢:١٩"],["الدرس ٢٢: مقياس الرسم: من الخريطة إلى الواقع","qudurat-quant-22","١:٥٩"],["الدرس ٢٣: القيمة المكانية والتقدير وتحويل العملات","qudurat-quant-23","٢:٠٨"],["الدرس ٢٤: حجم المنشور والأسطوانة: القاعدة والارتفاع","qudurat-quant-24","٢:٠٢"]],"verbal":[["الدرس ١٠: استيعاب المقروء: غرض الكاتب","qudurat-verbal-10","٢:١٨"],["الدرس ١١: إكمال الجمل: فراغان ومعنى واحد","qudurat-verbal-11","٢:٢٠"],["الدرس ١٢: استيعاب المقروء: العلاقة بين فقرتين","qudurat-verbal-12","٢:١١"],["الدرس ١٣: استيعاب المقروء: حدود ما يقوله النص","qudurat-verbal-13","٢:١٦"],["الدرس ١٤: التناظر اللفظي: الترادف والتضاد","qudurat-verbal-14","٢:١٨"],["الدرس ١٥: الخطأ السياقي: هل الجملة تقابل أم تتابع؟","qudurat-verbal-15","٢:١٠"],["الدرس ١٦: إكمال الجمل: ترتيب الزمن والمكان","qudurat-verbal-16","٢:١٢"],["الدرس ١٧: إكمال الجمل: النفي والإثبات","qudurat-verbal-17","٢:٠٥"],["الدرس ١٨: إكمال الجمل: المعنى الصريح والمعنى الضمني","qudurat-verbal-18","٢:٠٦"],["الدرس ١٩: استيعاب المقروء: إلى ماذا يعود اسم الإشارة؟","qudurat-verbal-19","٢:٠٨"],["الدرس ٢٠: الخطأ السياقي: التوكيد والتكامل","qudurat-verbal-20","٢:١٦"]]};
-function foundationLinks(){return Object.entries(foundation).map(([id,[title]])=>pair(title,ar((id==='quant'?12:9)+foundationSkillVideos[id].length)+' درسًا متاحًا للمشاهدة.',qRoute(id)));}
+function foundationRoster(section){
+ const [,lesson,slug,duration]=foundation[section];
+ const core=[[lesson,slug,duration],...[foundationNext,foundationThird,foundationFourth,foundationFifth,foundationSixth,foundationSeventh,foundationEighth,foundationNinth].map(v=>v[section]),...(section==='quant'?[foundationTenth,foundationEleventh,foundationTwelfth]:[])];
+ return [...core.map(v=>[...v,false]),...foundationSkillVideos[section].map(v=>[...v,true])].sort((a,b)=>Number(a[1].slice(-2))-Number(b[1].slice(-2)));
+}
+function foundationLinks(){return Object.entries(foundation).map(([id,[title]])=>pair(title,ar(foundationRoster(id).length)+' درسًا منشورًا.',qRoute(id)));}
 
 async function qLanding(){
  const section=Q.get('section'), trail=[['مكتبة التعلّم',gradeRoute()]];
@@ -85,7 +90,9 @@ async function qLanding(){
   const title='مذكرات القدرات', file='qudurat-booklet-december.pdf';
   document.title=title+' · منصة الشهد';
   frame(title,'مذكرات القدرات للقراءة والتحميل.',[...trail,['القدرات',qRoute()]]);
-  row('المذكرات',null,[card('مذكرة شهر 12','مذكرة الشهد ٢ · اختبارات ديسمبر · ٤١ صفحة',E('div','schips',el('a',{href:file,target:'_blank',rel:'noopener',class:'sbtn primary'},'افتح المذكرة (PDF)'),el('a',{href:file,download:'',class:'sbtn'},'حمّل المذكرة (PDF)'),el('a',{href:'qudurat-booklet-december-answers.pdf',target:'_blank',rel:'noopener',class:'sbtn'},'نموذج الإجابة')))]);return;
+  const key='qudurat-booklet-december-answers.pdf';
+  row('المذكرات',null,[card('مذكرة الشهد ٢ · قدرات كمي · ديسمبر ٢٠٢٦','٤٣ مجموعة تدريبية متنوعة · ٣٢٦ سؤالًا في ٤١ صفحة. نموذج الإجابة المشروح منفصل (١٨ صفحة).',E('div','schips',el('a',{href:file,target:'_blank',rel:'noopener',class:'sbtn primary'},'اقرأ مذكرة الأسئلة (PDF)'),el('a',{href:file,download:'',class:'sbtn'},'حمّل مذكرة الأسئلة'),el('a',{href:key,target:'_blank',rel:'noopener',class:'sbtn'},'اقرأ الإجابات المشروحة (PDF)'),el('a',{href:key,download:'',class:'sbtn'},'حمّل الإجابات المشروحة'),A('تدرّب على الأسئلة داخل المنصة',tests('december-quant-practice'))))]);
+  root.append(P('إذا لم يعرض جهازك ملف PDF، استخدم زر التحميل أو افتح التدريب التفاعلي.','snote'));return;
  }
  if(section==='original-2026'){
   document.title=original2026Title+' · منصة الشهد';
@@ -99,23 +106,27 @@ async function qLanding(){
  }
  if(section==='december-quant-20-12'){
   document.title=december20Title+' · منصة الشهد';
-  frame(december20Title,december20Notice,[...trail,['القدرات',qRoute()],[qFolderTitles[qQuantFolder],qRoute(qQuantFolder)],['تسريبات ديسمبر',decemberRoute()]]);
+  frame(december20Title,december20Notice,[...trail,['القدرات',qRoute()],[qFolderTitles[qQuantFolder],qRoute(qQuantFolder)],['تدريبات ديسمبر الإضافية',decemberRoute()]]);
   row('اختر طريقة الحل',null,[pair('تدريب ٢٠/١٢','٣٢ سؤالًا. تحقّق من الإجابة واقرأ الشرح بعد المحاولة، من دون درجة.',tests('qudurat-dec20-practice')),pair('اختبار ٢٠/١٢','٣٢ سؤالًا تختلف عن التدريب. تظهر الدرجة والحلول بعد التسليم.',tests('qudurat-dec20-scored'))]);return;
  }
  if(section==='december-quant'){
   frame(decemberTitle,'٤٣ نموذجًا و٣٢٦ سؤالًا أصليًا في القدرات الكمية. الأسئلة نفسها في التدريب والاختبار للتدرّب ثم التأكد من مستواك.',[...trail,['القدرات',qRoute()],[qFolderTitles[qQuantFolder],qRoute(qQuantFolder)]]);
   row('اختر طريقة الحل',null,[pair('تدريب','تحقّق من إجابتك واقرأ الشرح بعد كل محاولة.',tests('december-quant-practice')),pair('اختبار','تظهر الدرجة وشرح الحل بعد تسليم النموذج.',tests('december-quant-scored'))]);
-  row('تسريبات ديسمبر',null,[pair(december20Title,'تدريب كمي واختبار بأسئلة أصلية على المهارات المتداولة.',december20Route())]);
+  row('تدريبات ديسمبر الإضافية',null,[pair(december20Title,'تدريب كمي واختبار بأسئلة أصلية على المهارات المتداولة.',december20Route())]);
   root.append(P('نماذج تدريبية من إعداد منصة الشهد، وليست أسئلة اختبار رسمية.','snote'));return;
  }
  if(Object.hasOwn(foundation,section)){
-  const [title,lesson,slug,duration]=foundation[section];
+  const [title]=foundation[section],lessons=foundationRoster(section);
   document.title=title+' · منصة الشهد';
-  frame(title,'ابدأ بالدروس الأساسية بالترتيب، أو اختر فيديو مستقلًا لمهارة تريد تقويتها.',[...trail,['القدرات',qRoute()],[qFolderTitles[section==='quant'?qQuantFolder:qVerbalFolder],qRoute(section==='quant'?qQuantFolder:qVerbalFolder)]]);
-  const skills=foundationSkillVideos[section],activities=await qVideoActivities(section).catch(()=>null);
-  const lessonCard=(label,id,time)=>{const tile=videoLesson(label,id,time,activities?.[id]);tile.id=id;return tile;};
-  if(skills.length)row('دروس جديدة حسب المهارة',null,skills.map(args=>lessonCard(...args)));
-  row('الدروس الأساسية',null,[lessonCard(lesson,slug,duration),lessonCard(...foundationNext[section]),lessonCard(...foundationThird[section]),lessonCard(...foundationFourth[section]),lessonCard(...foundationFifth[section]),lessonCard(...foundationSixth[section]),lessonCard(...foundationSeventh[section]),lessonCard(...foundationEighth[section]),lessonCard(...foundationNinth[section]),...(section==='quant'?[lessonCard(...foundationTenth),lessonCard(...foundationEleventh),lessonCard(...foundationTwelfth)]:[])]);
+  frame(title,ar(lessons.length)+' درسًا منشورًا بالترتيب. شاهد الدرس ثم جرّب التدريب أو الاختبار الخاص به.',[...trail,['القدرات',qRoute()],[qFolderTitles[section==='quant'?qQuantFolder:qVerbalFolder],qRoute(section==='quant'?qQuantFolder:qVerbalFolder)]]);
+  root.append(E('p','schips',chip('ابدأ من الدرس ١','#'+lessons[0][1])));
+  const activities=await qVideoActivities(section).catch(()=>null);
+  const lessonCard=([label,id,time,isNew])=>{
+   const tile=videoLesson(label,id,time,activities?.[id]);tile.id=id;
+   if(isNew)tile.querySelector('h3').append(' ',el('small',{class:'snote'},'جديد'));
+   tile.querySelector('video')?.setAttribute('tabindex','0');return tile;
+  };
+  row('دروس التأسيس بالترتيب',null,lessons.map(lessonCard));
   const asked=location.hash.slice(1);if(qVideoSlug.test(asked))document.getElementById(asked)?.scrollIntoView({block:'start'});
   return;
  }
@@ -262,12 +273,18 @@ const gradeFolderSpecs={
 };
 function gradeFolders(view,makeRoute,back,trail,gradeTitle,data,onlyFilled=false){
  if(!Object.hasOwn(gradeFolderSpecs,view)){
-  const items=Object.entries(gradeFolderSpecs).filter(([section])=>!onlyFilled||(data[section]??[]).some(([,items])=>items.length)).map(([section,[title,desc]])=>pair(title,desc,makeRoute(section)));
+  const hasContent=section=>(data[section]??[]).some(([,items])=>items.length);
+  const items=Object.entries(gradeFolderSpecs).filter(([section])=>(!onlyFilled&&section!=='lessons')||hasContent(section)).map(([section,[title,desc]])=>pair(title,desc,makeRoute(section)));
   root.append(E('div','sgrid sfolders',items));return false;
  }
  frame(gradeFolderSpecs[view][0],gradeTitle,[...trail,[gradeTitle,back]]);
  const groups=data[view]??[];
- if(!groups.some(([,items])=>items.length)){root.append(P(noMaterials,'snote'));return true;}
+ if(!groups.some(([,items])=>items.length)){
+  const alternative=['practice','interactive'].find(section=>(data[section]??[]).some(([,items])=>items.length));
+  if(view==='lessons'&&alternative)root.append(P('الشرح قيد الإعداد. يمكنك حل الأسئلة المتاحة الآن.','snote'),chip(alternative==='practice'?'جرّب تدريبات هذا الصف':'افتح اختبارات هذا الصف',makeRoute(alternative)));
+  else root.append(P(noMaterials,'snote'));
+  return true;
+ }
  for(const [title,items] of groups)if(items.length)row(title,null,items);
  return true;
 }
@@ -452,8 +469,6 @@ async function egUpperLanding(part,g,t){
   egUpperLinks(part,g,lang==='en');
   const legacy=await load(lang==='en'?`eg-primary-${g}-lang-en-math-t1-practice`:`eg-primary-${g}-t1-practice`).catch(()=>null);
   if(lang==='ar'){
-   const lessonsRoute=egPart(part,{stage:'primary',grade:g,term:1,view:'lessons'});
-   root.append(E('div','sgrid sfolders',[pair(...gradeFolderSpecs.lessons,lessonsRoute)]));
    if(g===6)row('مذكرة مراجعة الرياضيات',null,[pair('مراجعة الوحدات السبع','قواعد مختصرة وأمثلة محلولة وأسئلة قصيرة · الفصل الأول.','egypt-primary6-term1-math-review-book.html')]);
   }
   if(legacy?.source?.url)row(lang==='en'?'Student book':'الكتب وملفات الطالب',null,[card(lang==='en'?'Mathematics · Student book':'كتاب الرياضيات · نسخة الطالب',null,external(lang==='en'?'Open the book':'افتح الكتاب',legacy.source.url))]);
