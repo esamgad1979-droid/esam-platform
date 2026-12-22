@@ -302,3 +302,6 @@
 .study-page .eg-level-link[data-level='3']{border-inline-start:4px solid #85509f}
 .study-page .eg-level-link:focus-visible{outline:2px solid #2b4f91;outline-offset:2px}
 .study-page .eg-level-link:hover{background:#edf3fb}
+
+.study-page .sq-eg-prep1-levels:not(.senglish) #sq-feedback .sltr { display:inline-block; max-inline-size:100%; white-space:nowrap; vertical-align:baseline; }
+.study-page .sq-eg-prep1-levels:not(.senglish) #sq-feedback .sltr:has(.sfrac) { vertical-align:middle; }

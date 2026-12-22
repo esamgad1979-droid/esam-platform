@@ -1,0 +1,2256 @@
+{
+  "title": "الأول الإعدادي · الفصل الدراسي الأول · اختبار تفاعلي",
+  "short": "اختبار تفاعلي",
+  "numerals": "western",
+  "mode": "scored",
+  "release": "eg-prep-1-levels-t1-v1",
+  "source": {
+    "title": "كتاب الرياضيات للصف الأول الإعدادي · الفصل الأول · 2026/2027",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-prep-1-t1-levels-ar-scored-l1-f1",
+      "title": "المستوى الأول · اختبار تفاعلي 1",
+      "level": 1,
+      "items": [
+        {
+          "id": "change-floor",
+          "bookPage": 19,
+          "bookUnit": 1,
+          "lesson": "1-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 19,
+            "pdfPage": 26,
+            "skillAnchor": "Signed quantities and operations on integers",
+            "lessonStart": 19,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "انتقل مصعد من الطابق ",
+              [
+                "ltr",
+                [
+                  "−2"
+                ]
+              ],
+              " إلى الطابق ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". كم طابقًا صعد؟"
+            ],
+            [],
+            "5",
+            [
+              [
+                "ltr",
+                [
+                  "3 − (−2) = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "count-unlike",
+          "bookPage": 34,
+          "bookUnit": 2,
+          "lesson": "2-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 34,
+            "pdfPage": 41,
+            "skillAnchor": "Algebraic terms and like vs. unlike terms",
+            "lessonStart": 32,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "كم حدًا غير متشابه في المقدار ",
+              [
+                "ltr",
+                [
+                  "3a + 4b − 9"
+                ]
+              ],
+              " بعد التبسيط؟"
+            ],
+            [],
+            "3",
+            [
+              "الحدود هي ",
+              [
+                "ltr",
+                [
+                  "3a"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "4b"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "−9"
+                ]
+              ],
+              ". لا يمكن جمعها معًا."
+            ]
+          ]
+        },
+        {
+          "id": "quarter-sector",
+          "bookPage": 60,
+          "bookUnit": 3,
+          "lesson": "3-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 60,
+            "pdfPage": 67,
+            "skillAnchor": "Part-to-whole relationship in pie sectors",
+            "lessonStart": 60,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "يشغل قسم من مخطط دائري ربع الدائرة. ما قياس زاويته بالدرجات؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "120"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "270"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "360 ÷ 4 = 90"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "same-x-axis",
+          "bookPage": 105,
+          "bookUnit": 4,
+          "lesson": "4-6",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 105,
+            "pdfPage": 112,
+            "skillAnchor": "Reading coordinates and points on axes",
+            "lessonStart": 104,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "تقع النقطة ",
+              [
+                "ltr",
+                [
+                  "(k, 0)"
+                ]
+              ],
+              " على محور ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "، على بعد ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " وحدات يسار نقطة الأصل. ما قيمة ",
+              [
+                "ltr",
+                [
+                  "k"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−6"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "الانتقال إلى اليسار يجعل الإحداثي السيني سالبًا: ",
+              [
+                "ltr",
+                [
+                  "k = −6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-1-t1-levels-ar-scored-l1-f2",
+      "title": "المستوى الأول · اختبار تفاعلي 2",
+      "level": 1,
+      "items": [
+        {
+          "id": "rational-remainder",
+          "bookPage": 26,
+          "bookUnit": 1,
+          "lesson": "1-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 26,
+            "pdfPage": 33,
+            "skillAnchor": "Addition and subtraction of rational numbers",
+            "lessonStart": 24,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "كان في وعاء ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "7"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " لتر من الماء. سُكب ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " لتر. ما الكمية الباقية باللتر؟"
+            ],
+            [],
+            "3/8",
+            [
+              "نكتب ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "، ثم نطرح: ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "7"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " − ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "equal-groups",
+          "bookPage": 42,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 42,
+            "pdfPage": 49,
+            "skillAnchor": "Equivalent equations and division by coefficient",
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "ما العدد الذي يعطي ",
+              [
+                "ltr",
+                [
+                  "48"
+                ]
+              ],
+              " عند ضربه في ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "؟"
+            ],
+            [],
+            "16",
+            [
+              "قسمة الطرفين في ",
+              [
+                "ltr",
+                [
+                  "3x = 48"
+                ]
+              ],
+              " على ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " تعطي ",
+              [
+                "ltr",
+                [
+                  "x = 16"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "two-frequencies",
+          "bookPage": 48,
+          "bookUnit": 3,
+          "lesson": "3-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 48,
+            "pdfPage": 55,
+            "skillAnchor": "Frequency table and counts",
+            "lessonStart": 47,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "في جدول التكرار، تكرار الفئة الأولى ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " وتكرار الفئة الثانية ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              "، ولا توجد فئات أخرى. ما مجموع التكرارات؟"
+            ],
+            [],
+            "18",
+            [
+              [
+                "ltr",
+                [
+                  "8 + 10 = 18"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "parallelogram-opposite-angle",
+          "bookPage": 92,
+          "bookUnit": 4,
+          "lesson": "4-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 92,
+            "pdfPage": 99,
+            "skillAnchor": "Parallelogram properties",
+            "lessonStart": 90,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "في متوازي الأضلاع ",
+              [
+                "ltr",
+                [
+                  "ABCD"
+                ]
+              ],
+              "، قياس الزاوية ",
+              [
+                "ltr",
+                [
+                  "A"
+                ]
+              ],
+              " هو ",
+              [
+                "ltr",
+                [
+                  "115°"
+                ]
+              ],
+              ". ما قياس الزاوية ",
+              [
+                "ltr",
+                [
+                  "C"
+                ]
+              ],
+              " بالدرجات؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "65"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "115"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "130"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "180"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "الزاويتان المتقابلتان في متوازي الأضلاع متساويتان."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-1-t1-levels-ar-scored-l2-f1",
+      "title": "المستوى الثاني · اختبار تفاعلي 1",
+      "level": 2,
+      "items": [
+        {
+          "id": "convert-time-before-proportion",
+          "bookPage": 4,
+          "bookUnit": 1,
+          "lesson": "1-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 4,
+            "pdfPage": 11,
+            "skillAnchor": "Solve an unknown in equivalent ratios",
+            "lessonStart": 2,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "تقطع حافلة ",
+              [
+                "ltr",
+                [
+                  "42"
+                ]
+              ],
+              " كم في ",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              " دقيقة بسرعة ثابتة. كم كيلومترًا تقطع في ساعة ونصف؟"
+            ],
+            [],
+            "105",
+            [
+              "ساعة ونصف تساوي ",
+              [
+                "ltr",
+                [
+                  "90"
+                ]
+              ],
+              " دقيقة. المسافة ",
+              [
+                "ltr",
+                [
+                  "= 42 × 90 ÷ 36 = 105"
+                ]
+              ],
+              " كم."
+            ]
+          ]
+        },
+        {
+          "id": "consecutive-odd",
+          "bookPage": 43,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 43,
+            "pdfPage": 50,
+            "skillAnchor": "Training: consecutive numbers expressed by one variable",
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "مجموع ثلاثة أعداد فردية متتالية هو ",
+              [
+                "ltr",
+                [
+                  "87"
+                ]
+              ],
+              ". ما أكبرها؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "27"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "29"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "31"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "الأعداد هي ",
+              [
+                "ltr",
+                [
+                  "x − 2"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "x + 2"
+                ]
+              ],
+              ". من ",
+              [
+                "ltr",
+                [
+                  "3x = 87"
+                ]
+              ],
+              " نحصل على ",
+              [
+                "ltr",
+                [
+                  "x = 29"
+                ]
+              ],
+              "، فأكبرها ",
+              [
+                "ltr",
+                [
+                  "31"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "corrected-mean",
+          "bookPage": 56,
+          "bookUnit": 3,
+          "lesson": "3-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 56,
+            "pdfPage": 63,
+            "skillAnchor": "Example 1: recover total from arithmetic mean and count",
+            "lessonStart": 55,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "كان وسط ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " قياسات يساوي ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              ". تبيّن أن إحدى القيم سُجلت ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " بدلًا من ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              ". ما الوسط بعد التصحيح؟"
+            ],
+            [],
+            "16",
+            [
+              "المجموع المصحح ",
+              [
+                "ltr",
+                [
+                  "= 6 × 15 − 12 + 18 = 96"
+                ]
+              ],
+              ". إذن الوسط ",
+              [
+                "ltr",
+                [
+                  "96 ÷ 6 = 16"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "regular-exterior-to-count",
+          "bookPage": 100,
+          "bookUnit": 4,
+          "lesson": "4-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 100,
+            "pdfPage": 107,
+            "skillAnchor": "Regular polygons: interior angle formula; adjacent supplementary angles p. 70 where used",
+            "lessonStart": 98,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "قياس كل زاوية داخلية في مضلع منتظم هو ",
+              [
+                "ltr",
+                [
+                  "156°"
+                ]
+              ],
+              ". كم ضلعًا للمضلع؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "إذا كان عدد الأضلاع ",
+              [
+                "ltr",
+                [
+                  "n"
+                ]
+              ],
+              "، فإن ",
+              [
+                "ltr",
+                [
+                  "156n = 180(n − 2)"
+                ]
+              ],
+              ". بالتبسيط ",
+              [
+                "ltr",
+                [
+                  "24n = 360"
+                ]
+              ],
+              "، ومنه ",
+              [
+                "ltr",
+                [
+                  "n = 15"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-1-t1-levels-ar-scored-l2-f2",
+      "title": "المستوى الثاني · اختبار تفاعلي 2",
+      "level": 2,
+      "items": [
+        {
+          "id": "fraction-of-remainder",
+          "bookPage": 27,
+          "bookUnit": 1,
+          "lesson": "1-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 27,
+            "pdfPage": 34,
+            "skillAnchor": "Multiplication of rational numbers",
+            "lessonStart": 24,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "كان خزان ممتلئًا. استُخدم ثلث ما فيه صباحًا، ثم ربع الكمية المتبقية مساءً. ما الكسر الذي يمثّل الباقي من سعة الخزان؟"
+            ],
+            [],
+            "1/2",
+            [
+              "بعد الصباح بقي ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "، وبعد المساء بقي ",
+              [
+                "ltr",
+                [
+                  "(",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ],
+                  ") × (",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ],
+                  ") = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "reverse-perimeter-formula",
+          "bookPage": 44,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 44,
+            "pdfPage": 51,
+            "skillAnchor": "Training: recover rectangle dimensions from a perimeter and a side relation",
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "طول مستطيل يزيد على عرضه بـ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " سم. محيطه ",
+              [
+                "ltr",
+                [
+                  "62"
+                ]
+              ],
+              " سم. ما عرضه بالسنتيمتر؟"
+            ],
+            [],
+            "14",
+            [
+              "إذا كان العرض ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "، فإن ",
+              [
+                "ltr",
+                [
+                  "2(x + x + 3) = 62"
+                ]
+              ],
+              ". إذن ",
+              [
+                "ltr",
+                [
+                  "4x = 56"
+                ]
+              ],
+              "، ومنه ",
+              [
+                "ltr",
+                [
+                  "x = 14"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "pie-sector-difference",
+          "bookPage": 61,
+          "bookUnit": 3,
+          "lesson": "3-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 61,
+            "pdfPage": 68,
+            "skillAnchor": "Recover a frequency from total and angle",
+            "lessonStart": 60,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "أجاب ",
+              [
+                "ltr",
+                [
+                  "84"
+                ]
+              ],
+              " طالبًا عن استطلاع. زاويتا قطاعي الاختيارين ",
+              [
+                "ltr",
+                [
+                  "A"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "B"
+                ]
+              ],
+              " هما ",
+              [
+                "ltr",
+                [
+                  "90°"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "60°"
+                ]
+              ],
+              " على الترتيب. كم يزيد عدد من اختار ",
+              [
+                "ltr",
+                [
+                  "A"
+                ]
+              ],
+              " على عدد من اختار ",
+              [
+                "ltr",
+                [
+                  "B"
+                ]
+              ],
+              "؟"
+            ],
+            [],
+            "7",
+            [
+              "فرق الزاويتين ",
+              [
+                "ltr",
+                [
+                  "30°"
+                ]
+              ],
+              "، فيمثّل ",
+              [
+                "ltr",
+                [
+                  "(30 ÷ 360) × 84 = 7"
+                ]
+              ],
+              " طلاب."
+            ]
+          ]
+        },
+        {
+          "id": "axis-aligned-path",
+          "bookPage": 106,
+          "bookUnit": 4,
+          "lesson": "4-6",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 106,
+            "pdfPage": 113,
+            "skillAnchor": "Horizontal and vertical coordinate projections and length",
+            "lessonStart": 104,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "النقاط ",
+              [
+                "ltr",
+                [
+                  "A(−4, 2)"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "B(5, 2)"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "C(5, −2)"
+                ]
+              ],
+              " متصلة بالقطعتين ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              ". ما طول المسار من ",
+              [
+                "ltr",
+                [
+                  "A"
+                ]
+              ],
+              " إلى ",
+              [
+                "ltr",
+                [
+                  "C"
+                ]
+              ],
+              " عبر ",
+              [
+                "ltr",
+                [
+                  "B"
+                ]
+              ],
+              "؟"
+            ],
+            [],
+            "13",
+            [
+              "القطعة الأفقية ",
+              [
+                "ltr",
+                [
+                  "AB"
+                ]
+              ],
+              " طولها ",
+              [
+                "ltr",
+                [
+                  "5 − (−4) = 9"
+                ]
+              ],
+              "، والرأسية ",
+              [
+                "ltr",
+                [
+                  "BC"
+                ]
+              ],
+              " طولها ",
+              [
+                "ltr",
+                [
+                  "2 − (−2) = 4"
+                ]
+              ],
+              ". المجموع ",
+              [
+                "ltr",
+                [
+                  "13"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-1-t1-levels-ar-scored-l3-f1",
+      "title": "المستوى الثالث · اختبار تفاعلي 1",
+      "level": 3,
+      "items": [
+        {
+          "id": "map-scale-total-distance",
+          "bookPage": 8,
+          "bookUnit": 1,
+          "lesson": "1-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 8,
+            "pdfPage": 15,
+            "skillAnchor": "Scale drawing: recover actual distance",
+            "lessonStart": 7,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "على خريطة مقياسها ",
+              [
+                "ltr",
+                [
+                  "1 : 500000"
+                ]
+              ],
+              " يبلغ طول جزء من مسار ",
+              [
+                "ltr",
+                [
+                  "1.8"
+                ]
+              ],
+              " سم. هذا الجزء يساوي ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "7"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " المسار الحقيقي. ما طول المسار الحقيقي كله بالكيلومتر؟"
+            ],
+            [],
+            "21",
+            [
+              "الجزء الحقيقي ",
+              [
+                "ltr",
+                [
+                  "= 1.8 × 500000"
+                ]
+              ],
+              " سم ",
+              [
+                "ltr",
+                [
+                  "= 9"
+                ]
+              ],
+              " كم. المسار كله ",
+              [
+                "ltr",
+                [
+                  "= 9 × 7 ÷ 3 = 21"
+                ]
+              ],
+              " كم."
+            ]
+          ]
+        },
+        {
+          "id": "transfer-two-collections",
+          "bookPage": 43,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 43,
+            "pdfPage": 50,
+            "skillAnchor": "Training: express two related unknowns and form a linear equation",
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "مع مريم ضعف عدد الطوابع التي مع علي. أعطت مريم عليًّا ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " طوابع، فأصبح معه طوابع تزيد على ما معها بـ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". كم طابعًا كان مع علي أولًا؟"
+            ],
+            [],
+            "7",
+            [
+              "إذا بدأ علي بـ ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "، فبعد النقل يكون معه ",
+              [
+                "ltr",
+                [
+                  "x + 5"
+                ]
+              ],
+              " ومع مريم ",
+              [
+                "ltr",
+                [
+                  "2x − 5"
+                ]
+              ],
+              ". لذلك ",
+              [
+                "ltr",
+                [
+                  "x + 5 = 2x − 5 + 3"
+                ]
+              ],
+              "، ومنه ",
+              [
+                "ltr",
+                [
+                  "x = 7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "mean-reduce-hidden-maximum",
+          "bookPage": 59,
+          "bookUnit": 3,
+          "lesson": "3-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 59,
+            "pdfPage": 66,
+            "skillAnchor": "Training: infer a missing value from mean and evaluate effects of changing data",
+            "lessonStart": 55,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "الوسط الحسابي لأربعة أعداد صحيحة يساوي ",
+              [
+                "ltr",
+                [
+                  "16"
+                ]
+              ],
+              ". ثلاثة منها ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              ". نُقص أكبر الأعداد فقط حتى أصبح الوسط الحسابي ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              ". ما قيمة العدد الذي نُقص بعد التغيير؟"
+            ],
+            [],
+            "14",
+            [
+              "المجموع ",
+              [
+                "ltr",
+                [
+                  "64"
+                ]
+              ],
+              "، والعدد المجهول ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              "؛ إذن الأكبر ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              ". لكي يصبح المجموع ",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              " يُطرح ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " من ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              "، فيصبح ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "polygon-angle-difference",
+          "bookPage": 100,
+          "bookUnit": 4,
+          "lesson": "4-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 100,
+            "pdfPage": 107,
+            "skillAnchor": "Regular polygons: interior angle formula; adjacent supplementary angles p. 70 where used",
+            "lessonStart": 98,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "في مضلع منتظم، تزيد الزاوية الداخلية على الزاوية الخارجية المجاورة لها بـ",
+              [
+                "ltr",
+                [
+                  "120°"
+                ]
+              ],
+              ". كم ضلعًا للمضلع؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "إذا كانت الخارجية ",
+              [
+                "ltr",
+                [
+                  "x"
+                ]
+              ],
+              "، فإن ",
+              [
+                "ltr",
+                [
+                  "x + (x + 120) = 180"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "x = 30°"
+                ]
+              ],
+              ". الزاوية الداخلية ",
+              [
+                "ltr",
+                [
+                  "150°"
+                ]
+              ],
+              "، لذا ",
+              [
+                "ltr",
+                [
+                  "150n = 180(n − 2)"
+                ]
+              ],
+              "، ومنه ",
+              [
+                "ltr",
+                [
+                  "n = 12"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-1-t1-levels-ar-scored-l3-f2",
+      "title": "المستوى الثالث · اختبار تفاعلي 2",
+      "level": 3,
+      "items": [
+        {
+          "id": "rational-balance-unwind",
+          "bookPage": 27,
+          "bookUnit": 1,
+          "lesson": "1-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 27,
+            "pdfPage": 34,
+            "skillAnchor": "Rational multiplication and division; supplementary subtraction anchor p. 26",
+            "lessonStart": 24,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "كان في إناء مقدار مجهول من سائل. استُخدم خُمسه، ثم أضيف ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "10"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " لتر. أصبح فيه ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "5"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "6"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " لتر. كم لترًا كان فيه أولًا؟"
+            ],
+            [],
+            "11/12",
+            [
+              "قبل الإضافة كان فيه ",
+              [
+                "ltr",
+                [
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "5"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "6"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " − ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "10"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "11"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "15"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " لتر، وهذا يساوي أربعة أخماس الكمية الأصلية. نقسم لإيجاد الكمية الأصلية: ",
+              [
+                "ltr",
+                [
+                  "(",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "11"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "15"
+                        ]
+                      ]
+                    ]
+                  ],
+                  ") ÷ (",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ],
+                  ") = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "11"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "12"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              " لتر."
+            ]
+          ]
+        },
+        {
+          "id": "parameter-from-two-inputs",
+          "bookPage": 36,
+          "bookUnit": 2,
+          "lesson": "2-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 36,
+            "pdfPage": 43,
+            "skillAnchor": "Evaluate an expression after substituting a known value",
+            "lessonStart": 32,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "للمقدار ",
+              [
+                "ltr",
+                [
+                  "5x + k(x − 2)"
+                ]
+              ],
+              " القيمة نفسها عند ",
+              [
+                "ltr",
+                [
+                  "x = 3"
+                ]
+              ],
+              " وعند ",
+              [
+                "ltr",
+                [
+                  "x = 6"
+                ]
+              ],
+              ". ما قيمة ",
+              [
+                "ltr",
+                [
+                  "k"
+                ]
+              ],
+              "؟"
+            ],
+            [],
+            "-5",
+            [
+              "بالتعويض: ",
+              [
+                "ltr",
+                [
+                  "15 + k = 30 + 4k"
+                ]
+              ],
+              ". إذن ",
+              [
+                "ltr",
+                [
+                  "3k = −15"
+                ]
+              ],
+              " ومنه ",
+              [
+                "ltr",
+                [
+                  "k = −5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "pie-ratio-after-transfer",
+          "bookPage": 61,
+          "bookUnit": 3,
+          "lesson": "3-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 61,
+            "pdfPage": 68,
+            "skillAnchor": "Relate difference in sector measures to difference in frequency",
+            "lessonStart": 60,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "في استطلاع لثلاثة اختيارات، كانت زوايا ",
+              [
+                "ltr",
+                [
+                  "A"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "B"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "C"
+                ]
+              ],
+              " هي ",
+              [
+                "ltr",
+                [
+                  "120°"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "150°"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "90°"
+                ]
+              ],
+              ". غيّر ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " أشخاص إجابتهم من ",
+              [
+                "ltr",
+                [
+                  "B"
+                ]
+              ],
+              " إلى ",
+              [
+                "ltr",
+                [
+                  "C"
+                ]
+              ],
+              "، فأصبح عدد ",
+              [
+                "ltr",
+                [
+                  "B"
+                ]
+              ],
+              " يساوي عدد ",
+              [
+                "ltr",
+                [
+                  "A"
+                ]
+              ],
+              ". كم شخصًا شارك؟"
+            ],
+            [],
+            "60",
+            [
+              "كان الفرق ",
+              [
+                "ltr",
+                [
+                  "B − A"
+                ]
+              ],
+              " يساوي ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " أشخاص ويقابل زاوية ",
+              [
+                "ltr",
+                [
+                  "30°"
+                ]
+              ],
+              ". إذن العدد الكلي ",
+              [
+                "ltr",
+                [
+                  "= 5 × 360 ÷ 30 = 60"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "coordinate-rectangle-hidden-vertex",
+          "bookPage": 106,
+          "bookUnit": 4,
+          "lesson": "4-6",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 106,
+            "pdfPage": 113,
+            "skillAnchor": "Recover a coordinate from projection lengths; combines with rectangle perimeter",
+            "lessonStart": 104,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          },
+          "q": [
+            [
+              "أضلاع مستطيل ",
+              [
+                "ltr",
+                [
+                  "ABCD"
+                ]
+              ],
+              " موازية للمحورين. ",
+              [
+                "ltr",
+                [
+                  "A(−3, 2)"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "B(5, 2)"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "C(5, y)"
+                ]
+              ],
+              "، والنقطة ",
+              [
+                "ltr",
+                [
+                  "C"
+                ]
+              ],
+              " أسفل المحور السيني. محيط المستطيل ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " وحدة. ما قيمة ",
+              [
+                "ltr",
+                [
+                  "y"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "الطول ",
+              [
+                "ltr",
+                [
+                  "AB = 8"
+                ]
+              ],
+              "، ونصف المحيط ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              "، فيكون ",
+              [
+                "ltr",
+                [
+                  "BC = 7"
+                ]
+              ],
+              ". إحداثي ",
+              [
+                "ltr",
+                [
+                  "C"
+                ]
+              ],
+              " الرأسي ",
+              [
+                "ltr",
+                [
+                  "= 2 − 7 = −5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

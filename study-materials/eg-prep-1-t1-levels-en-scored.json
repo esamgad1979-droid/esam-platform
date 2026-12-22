@@ -1,0 +1,1444 @@
+{
+  "title": "Preparatory 1 · Term 1 · Interactive test",
+  "short": "Interactive test",
+  "numerals": "western",
+  "mode": "scored",
+  "release": "eg-prep-1-levels-t1-v1",
+  "source": {
+    "title": "Ministry of Education Mathematics Student Book · Preparatory 1 · Term 1 · 2026/2027",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-prep-1-t1-levels-en-scored-l1-f1",
+      "title": "Level 1 · Interactive test 1",
+      "level": 1,
+      "items": [
+        {
+          "id": "change-floor",
+          "bookPage": 19,
+          "bookUnit": 1,
+          "lesson": "1-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 19,
+            "pdfPage": 26,
+            "skillAnchor": "Signed quantities and operations on integers",
+            "lessonStart": 19,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "An elevator moves from floor −2 to floor 3. How many floors does it go up?"
+                ]
+              ]
+            ],
+            [],
+            "5",
+            [
+              [
+                "ltr",
+                [
+                  "3 − (−2) = 5."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "count-unlike",
+          "bookPage": 34,
+          "bookUnit": 2,
+          "lesson": "2-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 34,
+            "pdfPage": 41,
+            "skillAnchor": "Algebraic terms and like vs. unlike terms",
+            "lessonStart": 32,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "How many unlike terms are in the simplified expression 3a + 4b − 9?"
+                ]
+              ]
+            ],
+            [],
+            "3",
+            [
+              [
+                "ltr",
+                [
+                  "The terms are 3a, 4b and −9. None can be combined."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "quarter-sector",
+          "bookPage": 60,
+          "bookUnit": 3,
+          "lesson": "3-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 60,
+            "pdfPage": 67,
+            "skillAnchor": "Part-to-whole relationship in pie sectors",
+            "lessonStart": 60,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "A sector occupies one quarter of a pie chart. What is its angle in degrees?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "120"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "270"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "360 ÷ 4 = 90."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "same-x-axis",
+          "bookPage": 105,
+          "bookUnit": 4,
+          "lesson": "4-6",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 105,
+            "pdfPage": 112,
+            "skillAnchor": "Reading coordinates and points on axes",
+            "lessonStart": 104,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "The point (k, 0) is on the x-axis, 6 units left of the origin. What is k?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−6"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "Moving left gives a negative x-coordinate: k = −6."
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-1-t1-levels-en-scored-l1-f2",
+      "title": "Level 1 · Interactive test 2",
+      "level": 1,
+      "items": [
+        {
+          "id": "rational-remainder",
+          "bookPage": 26,
+          "bookUnit": 1,
+          "lesson": "1-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 26,
+            "pdfPage": 33,
+            "skillAnchor": "Addition and subtraction of rational numbers",
+            "lessonStart": 24,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "A container held ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "7"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " litre of water. Half a litre was poured out. How many litres remain?"
+                ]
+              ]
+            ],
+            [],
+            "3/8",
+            [
+              [
+                "ltr",
+                [
+                  "Write ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " as ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ],
+                  ", then subtract: ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "7"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " − ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "8"
+                        ]
+                      ]
+                    ]
+                  ],
+                  "."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "equal-groups",
+          "bookPage": 42,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 42,
+            "pdfPage": 49,
+            "skillAnchor": "Equivalent equations and division by coefficient",
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "What number gives 48 when multiplied by 3?"
+                ]
+              ]
+            ],
+            [],
+            "16",
+            [
+              [
+                "ltr",
+                [
+                  "Dividing both sides of 3x = 48 by 3 gives x = 16."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "two-frequencies",
+          "bookPage": 48,
+          "bookUnit": 3,
+          "lesson": "3-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 48,
+            "pdfPage": 55,
+            "skillAnchor": "Frequency table and counts",
+            "lessonStart": 47,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "A frequency table lists 8 in the first category and 10 in the second, with no other categories. What is the total frequency?"
+                ]
+              ]
+            ],
+            [],
+            "18",
+            [
+              [
+                "ltr",
+                [
+                  "8 + 10 = 18."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "parallelogram-opposite-angle",
+          "bookPage": 92,
+          "bookUnit": 4,
+          "lesson": "4-4",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 92,
+            "pdfPage": 99,
+            "skillAnchor": "Parallelogram properties",
+            "lessonStart": 90,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "In parallelogram ABCD, angle A is 115°. What is angle C in degrees?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "65"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "115"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "130"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "180"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "Opposite angles of a parallelogram are equal."
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-1-t1-levels-en-scored-l2-f1",
+      "title": "Level 2 · Interactive test 1",
+      "level": 2,
+      "items": [
+        {
+          "id": "convert-time-before-proportion",
+          "bookPage": 4,
+          "bookUnit": 1,
+          "lesson": "1-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 4,
+            "pdfPage": 11,
+            "skillAnchor": "Solve an unknown in equivalent ratios",
+            "lessonStart": 2,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "A bus travels 42 km in 36 minutes at constant speed. How far does it travel in one and a half hours, in kilometres?"
+                ]
+              ]
+            ],
+            [],
+            "105",
+            [
+              [
+                "ltr",
+                [
+                  "One and a half hours is 90 minutes. The distance is 42 × 90 ÷ 36 = 105 km."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "consecutive-odd",
+          "bookPage": 43,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 43,
+            "pdfPage": 50,
+            "skillAnchor": "Training: consecutive numbers expressed by one variable",
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Three consecutive odd numbers sum to 87. What is the largest?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "27"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "29"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "31"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "Write the numbers as x − 2, x and x + 2. Then 3x = 87, so x = 29 and the largest is 31."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "corrected-mean",
+          "bookPage": 56,
+          "bookUnit": 3,
+          "lesson": "3-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 56,
+            "pdfPage": 63,
+            "skillAnchor": "Example 1: recover total from arithmetic mean and count",
+            "lessonStart": 55,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "The mean of 6 measurements was 15. One value was recorded as 12 instead of 18. What is the corrected mean?"
+                ]
+              ]
+            ],
+            [],
+            "16",
+            [
+              [
+                "ltr",
+                [
+                  "The corrected sum is 6 × 15 − 12 + 18 = 96. The corrected mean is 96 ÷ 6 = 16."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "regular-exterior-to-count",
+          "bookPage": 100,
+          "bookUnit": 4,
+          "lesson": "4-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 100,
+            "pdfPage": 107,
+            "skillAnchor": "Regular polygons: interior angle formula; adjacent supplementary angles p. 70 where used",
+            "lessonStart": 98,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Each interior angle of a regular polygon is 156°. How many sides does it have?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "If there are n sides, then 156n = 180(n − 2). Thus 24n = 360 and n = 15."
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-1-t1-levels-en-scored-l2-f2",
+      "title": "Level 2 · Interactive test 2",
+      "level": 2,
+      "items": [
+        {
+          "id": "fraction-of-remainder",
+          "bookPage": 27,
+          "bookUnit": 1,
+          "lesson": "1-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 27,
+            "pdfPage": 34,
+            "skillAnchor": "Multiplication of rational numbers",
+            "lessonStart": 24,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "A tank was full. One third of its contents was used in the morning, then one quarter of the remainder in the evening. What fraction of the tank capacity remains?"
+                ]
+              ]
+            ],
+            [],
+            "1/2",
+            [
+              [
+                "ltr",
+                [
+                  "After the morning, ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " remained. After the evening, (",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "2"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "3"
+                        ]
+                      ]
+                    ]
+                  ],
+                  ") × (",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "4"
+                        ]
+                      ]
+                    ]
+                  ],
+                  ") = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "2"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " remained."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "reverse-perimeter-formula",
+          "bookPage": 44,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 44,
+            "pdfPage": 51,
+            "skillAnchor": "Training: recover rectangle dimensions from a perimeter and a side relation",
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "A rectangle is 3 cm longer than it is wide. Its perimeter is 62 cm. What is its width in centimetres?"
+                ]
+              ]
+            ],
+            [],
+            "14",
+            [
+              [
+                "ltr",
+                [
+                  "If the width is x, then 2(x + x + 3) = 62. Thus 4x = 56 and x = 14."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "pie-sector-difference",
+          "bookPage": 61,
+          "bookUnit": 3,
+          "lesson": "3-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 61,
+            "pdfPage": 68,
+            "skillAnchor": "Recover a frequency from total and angle",
+            "lessonStart": 60,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "A survey had 84 students. Sectors A and B have angles 90° and 60°, respectively. How many more students chose A than B?"
+                ]
+              ]
+            ],
+            [],
+            "7",
+            [
+              [
+                "ltr",
+                [
+                  "The difference is 30°, representing (30 ÷ 360) × 84 = 7 students."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "axis-aligned-path",
+          "bookPage": 106,
+          "bookUnit": 4,
+          "lesson": "4-6",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 106,
+            "pdfPage": 113,
+            "skillAnchor": "Horizontal and vertical coordinate projections and length",
+            "lessonStart": 104,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Points A(−4, 2), B(5, 2), and C(5, −2) are joined by AB and BC. How long is the route from A to C through B?"
+                ]
+              ]
+            ],
+            [],
+            "13",
+            [
+              [
+                "ltr",
+                [
+                  "The horizontal length is 5 − (−4) = 9 and the vertical length is 2 − (−2) = 4. Total: 13."
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-1-t1-levels-en-scored-l3-f1",
+      "title": "Level 3 · Interactive test 1",
+      "level": 3,
+      "items": [
+        {
+          "id": "map-scale-total-distance",
+          "bookPage": 8,
+          "bookUnit": 1,
+          "lesson": "1-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 8,
+            "pdfPage": 15,
+            "skillAnchor": "Scale drawing: recover actual distance",
+            "lessonStart": 7,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "On a 1 : 500000 map, part of a route is 1.8 cm long. This part represents ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "3"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "7"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " of the full route. What is the full route length in kilometres?"
+                ]
+              ]
+            ],
+            [],
+            "21",
+            [
+              [
+                "ltr",
+                [
+                  "The actual segment is 1.8 × 500000 cm = 9 km. The full route is 9 × 7 ÷ 3 = 21 km."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "transfer-two-collections",
+          "bookPage": 43,
+          "bookUnit": 2,
+          "lesson": "2-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 43,
+            "pdfPage": 50,
+            "skillAnchor": "Training: express two related unknowns and form a linear equation",
+            "lessonStart": 39,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Mariam has twice as many stamps as Ali. She gives him 5 stamps. He now has 3 more than she does. How many did Ali have at first?"
+                ]
+              ]
+            ],
+            [],
+            "7",
+            [
+              [
+                "ltr",
+                [
+                  "If Ali started with x, he now has x + 5 and Mariam has 2x − 5. So x + 5 = 2x − 5 + 3, giving x = 7."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "mean-reduce-hidden-maximum",
+          "bookPage": 59,
+          "bookUnit": 3,
+          "lesson": "3-2",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 59,
+            "pdfPage": 66,
+            "skillAnchor": "Training: infer a missing value from mean and evaluate effects of changing data",
+            "lessonStart": 55,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Four integers have a mean of 16. Three are 12, 17 and 18. Only the largest of the original numbers is reduced, and the mean becomes 15. What value did that number change to?"
+                ]
+              ]
+            ],
+            [],
+            "14",
+            [
+              [
+                "ltr",
+                [
+                  "The total is 64, so the unseen number is 17 and the largest is 18. To bring the total to 60, subtract 4 from 18, making it 14."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "polygon-angle-difference",
+          "bookPage": 100,
+          "bookUnit": 4,
+          "lesson": "4-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 100,
+            "pdfPage": 107,
+            "skillAnchor": "Regular polygons: interior angle formula; adjacent supplementary angles p. 70 where used",
+            "lessonStart": 98,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "In a regular polygon, each interior angle is 120° greater than its adjacent exterior angle. How many sides does the polygon have?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "If the exterior angle is x, then x + (x + 120) = 180, so x = 30°. The interior angle is 150°, so 150n = 180(n − 2), giving n = 12."
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-prep-1-t1-levels-en-scored-l3-f2",
+      "title": "Level 3 · Interactive test 2",
+      "level": 3,
+      "items": [
+        {
+          "id": "rational-balance-unwind",
+          "bookPage": 27,
+          "bookUnit": 1,
+          "lesson": "1-5",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 27,
+            "pdfPage": 34,
+            "skillAnchor": "Rational multiplication and division; supplementary subtraction anchor p. 26",
+            "lessonStart": 24,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "A container had an unknown amount of liquid. One fifth was used and then ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "10"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " litre was added. It now holds ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "5"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "6"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " litre. How many litres did it originally hold?"
+                ]
+              ]
+            ],
+            [],
+            "11/12",
+            [
+              [
+                "ltr",
+                [
+                  "Before the addition there was ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "5"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "6"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " − ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "1"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "10"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "11"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "15"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " litre, or four fifths of the original. The original amount was (",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "11"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "15"
+                        ]
+                      ]
+                    ]
+                  ],
+                  ") ÷ (",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "4"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "5"
+                        ]
+                      ]
+                    ]
+                  ],
+                  ") = ",
+                  [
+                    "frac",
+                    [
+                      [
+                        "top",
+                        [
+                          "11"
+                        ]
+                      ],
+                      [
+                        "bot",
+                        [
+                          "12"
+                        ]
+                      ]
+                    ]
+                  ],
+                  " litre."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "parameter-from-two-inputs",
+          "bookPage": 36,
+          "bookUnit": 2,
+          "lesson": "2-1",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 36,
+            "pdfPage": 43,
+            "skillAnchor": "Evaluate an expression after substituting a known value",
+            "lessonStart": 32,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "The expression 5x + k(x − 2) has the same value at x = 3 and x = 6. What is k?"
+                ]
+              ]
+            ],
+            [],
+            "-5",
+            [
+              [
+                "ltr",
+                [
+                  "Substitution gives 15 + k = 30 + 4k. So 3k = −15 and k = −5."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "pie-ratio-after-transfer",
+          "bookPage": 61,
+          "bookUnit": 3,
+          "lesson": "3-3",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 61,
+            "pdfPage": 68,
+            "skillAnchor": "Relate difference in sector measures to difference in frequency",
+            "lessonStart": 60,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "In a survey with three choices, angles A, B, and C were 120°, 150°, and 90°. Five people changed from B to C, making B's count equal to A's. How many people took part?"
+                ]
+              ]
+            ],
+            [],
+            "60",
+            [
+              [
+                "ltr",
+                [
+                  "The original difference B − A was 5 people, represented by 30°. The total was 5 × 360 ÷ 30 = 60."
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "coordinate-rectangle-hidden-vertex",
+          "bookPage": 106,
+          "bookUnit": 4,
+          "lesson": "4-6",
+          "sourceRef": {
+            "kind": "original-curriculum-parallel",
+            "printedPage": 106,
+            "pdfPage": 113,
+            "skillAnchor": "Recover a coordinate from projection lengths; combines with rectangle perimeter",
+            "lessonStart": 104,
+            "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          },
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "Rectangle ABCD has sides parallel to the axes. A(−3, 2), B(5, 2), and C(5, y) are vertices, and C is below the x-axis. The perimeter is 30 units. What is y?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "−7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "−5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "AB is 8 and the semiperimeter is 15, so BC is 7. The y-coordinate of C is 2 − 7 = −5."
+                ]
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
