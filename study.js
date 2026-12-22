@@ -241,7 +241,7 @@ let grade8ReviewModule;
 const grade8ReviewLoad=()=>grade8ReviewModule??=(import('./grade8-review.js?v=chapter-board-1').then(m=>m.createGrade8Review({root,ar,el,E,B,A,P,hub,frame,load,classic})));
 const secondaryReviewBank=k=>/^sareview(10|11|12)-c[1-4]-(?:practice|scored)$/.test(k);
 let secondaryReviewModule;
-const secondaryReviewLoad=()=>secondaryReviewModule??=Promise.all([import('./secondary-review.js?v=1'),grade8ReviewLoad()]).then(([m,board])=>m.createSecondaryReview({root,el,E,B,A,P,hub,frame,load,board}));
+const secondaryReviewLoad=()=>secondaryReviewModule??=Promise.all([import('./secondary-review.js?v=2-notation-dec22'),grade8ReviewLoad()]).then(([m,board])=>m.createSecondaryReview({root,el,E,B,A,P,hub,frame,load,board}));
 const grade8ReviewBank=k=>/^r8t1-(?:chapter[1-5]-(?:practice|scored)|(?:trial|final)[12])$/.test(k);
 const grade9Chapters=[['01','الفصل الأول','المعادلات الخطية'],['02','الفصل الثاني','العلاقات والدوال الخطية'],['03','الفصل الثالث','الدوال الخطية'],['04','الفصل الرابع','المتباينات الخطية'],['05','الفصل الخامس','أنظمة المعادلات الخطية']];
 const grade9ChapterBank=k=>/^sa9t1-c0[1-5]-(practice|scored)$/.test(k);
