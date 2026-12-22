@@ -362,7 +362,7 @@ body{color:#214d84}
   var QS = (window.QB || []);
   var practice = new URLSearchParams(location.search).get('mode') === 'practice';
   var LETTERS = ['أ', 'ب', 'ج', 'د'];
-  var i = 0, chosen = -1, score = 0, res = [];
+  var i = 0, chosen = -1, score = 0, res = [], responses = [];
   var kick = document.getElementById('kick'), qh = document.getElementById('qh'),
       prog = document.getElementById('prog'), qtext = document.getElementById('qtext'),
       qeq = document.getElementById('qeq'), optsBox = document.getElementById('opts'),
@@ -459,6 +459,7 @@ body{color:#214d84}
     if (done || !deadline || Date.now() < deadline) return false;
     if (chosen >= 0 && i < QS.length) {
       var correct = Number(chosen === QS[i].a);
+      responses[i] = chosen;
       res.push(correct);
       score += correct;
     }
@@ -489,16 +490,17 @@ body{color:#214d84}
     }
     /* the per-question outcome travels with the score, so the progress page can
        show the skills and the questions that need review */
-    var rec = JSON.stringify({ score: score, total: QS.length, res: res, at: Date.now() });
-    try { localStorage.setItem('esam_last_exam', rec); } catch (err) {}
-    try { sessionStorage.setItem('esam_last_exam', rec); } catch (err) {}
-    window.location.href = 'result.html?s=' + res.join(',') +
+    var at = Date.now(), record = { score: score, total: QS.length, res: res, at: at };
+    try { localStorage.setItem('esam_last_exam', JSON.stringify(record)); } catch (err) {}
+    try { sessionStorage.setItem('esam_last_exam', JSON.stringify(Object.assign({}, record, { responses: responses }))); } catch (err) {}
+    window.location.href = 'result.html?attempt=' + at + '&s=' + res.join(',') +
       '&score=' + score + '&total=' + QS.length + (expired ? '&time=expired' : '');
   }
 
   nextBtn.addEventListener('click', function (e) {
     e.preventDefault();
     if (done || (!practice && (!deadline || expire())) || chosen < 0) return;
+    responses[i] = chosen;
     if (chosen === QS[i].a) { score++; res.push(1); } else { res.push(0); }
     i++;
     if (i >= QS.length) { finish(); return; }
