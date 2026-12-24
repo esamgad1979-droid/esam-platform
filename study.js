@@ -1319,7 +1319,7 @@ const tahSubjectId=id=>`tahseeli-subject-${id}-01`;
 const tahSubjectData=()=>load('tahseeli-subject-practice','tah-subjects-01');
 const tahExamMode=k=>/^tahseeli-exam-(scored|practice)$/.exec(k)?.[1];
 const tahExamRoute=(id,practice=false)=>hub({track:'quiz',bank:'tahseeli-exam-'+(practice?'practice':'scored'),model:id});
-const tahExamData=()=>load('tahseeli-exams','tah-exam-01');
+const tahExamData=()=>load('tahseeli-exams','tah-exam-02');
 async function tahseeli(){
  const [short,practice,exam]=await Promise.all([load('tahseeli-models','tah-models-01').catch(()=>null),tahSubjectData().catch(()=>null),tahExamData().catch(()=>null)]);
  frame('التحصيلي','نماذج تدريبية للمسار العلمي في الرياضيات والفيزياء والكيمياء والأحياء.');
