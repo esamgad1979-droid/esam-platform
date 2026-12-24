@@ -489,7 +489,7 @@ async function gradeLanding(){
    const saudi=Q.get('section')==='saudi';
    frame(saudi?'المنهج السعودي':'المراحل الدراسية','اختر المرحلة، ثم الفصل الدراسي، ثم الصف.');
    row('المرحلة التعليمية',null,Object.entries(stages).map(([k,[name]])=>pair(name,null,gradeRoute({stage:k}))));
-   if(!saudi)row('موارد إضافية',null,[pair('القدرات','تدريبات واختبارات كمية ولفظية.',hub({track:'qudurat'})),pair('الموهبة','موهبة ١ و٢ و٣.',hub({track:'mawhiba'})),pair('المنهج المصري','كتب وتدريبات واختبارات للقسم العربي وقسم اللغات.',egRoute()),azharEntry()]);return;
+   if(!saudi)row('موارد إضافية',null,[pair('القدرات','تدريبات واختبارات كمية ولفظية.',hub({track:'qudurat'})),pair('الموهبة','موهبة ١ و٢ و٣.',hub({track:'mawhiba'})),pair('المنهج المصري','كتب وتدريبات واختبارات للقسم العربي وقسم اللغات.',egRoute())]);return;
  }
  const [stageName,grades]=data;trail.push([stageName,gradeRoute({stage:st})]);
  if(!valid){frame(stageName,'اختر الفصل الدراسي.',trail.slice(0,-1));row('الفصل الدراسي',null,[activeSchoolTerm].map(term=>pair(terms[term],null,gradeRoute({stage:st,term}))));return;}
@@ -877,7 +877,7 @@ async function egyptLanding(){
  const st=Q.get('stage'), section=Q.get('section'), data=Object.hasOwn(egStages,st)?egStages[st]:null,t=Number(Q.get('term')),g=Number(Q.get('grade'));
  if(!section&&!st){
   frame('رياضيات المنهج المصري · عربي ولغات','اختر القسم، ثم المرحلة والصف. المتاح هنا رياضيات الفصل الدراسي الأول.',[['المراحل والموارد',gradeRoute()]]);
-  egPathCards('اختر القسم',Object.entries(egSections).map(([id,d])=>card(d.title,d.detail,E('div','seg-choice',el('span',{class:'seg-tag','aria-hidden':'true'},d.mark),el('a',{href:egPart(id),class:'sbtn primary','aria-label':'افتح '+d.short},'افتح القسم')))));row('مسارات مستقلة',null,[ebEntry(),azharEntry()]);return;
+  egPathCards('اختر القسم',Object.entries(egSections).map(([id,d])=>card(d.title,d.detail,E('div','seg-choice',el('span',{class:'seg-tag','aria-hidden':'true'},d.mark),el('a',{href:egPart(id),class:'sbtn primary','aria-label':'افتح '+d.short},'افتح القسم')))));row('مسارات مستقلة',null,[ebEntry()]);return;
  }
  if(st==='secondary'&&Object.hasOwn(egBookGrades.secondary,g)){if((g===3?Q.get('scope')==='annual':t!==2)&&egSecondaryRows('arabic',g).length)return egSecondaryLanding('arabic',g);return egyptBooksLanding();}
  if(egUpperPrimary(st,g)&&await egUpperLanding('arabic',g,t))return;
@@ -1779,9 +1779,6 @@ function studySearchItems(){
  add('scored',original2026Title,'قدرات كمي ولفظي','متنوع',original2026Route(),'نماذج تدريبية');
  add('scored','اختبارات ديسمبر','قدرات كمي','متنوع',decemberRoute(),'٤٣ نموذجًا · تدريب واختبار');
  add('booklets','مذكرة الشهد ٢ · قدرات كمي · ديسمبر ٢٠٢٦','القدرات','مهارات متنوعة',qRoute('booklets'),'٣٢٦ سؤالًا · إجابات مشروحة منفصلة');
- add('lessons','شرح العروض والقافية','المنهج الأزهري','الثاني الثانوي الأزهري · القسم الأدبي',azharRoute(),'١١ درسًا · الفصل الدراسي الأول');
- add('practice','تدريبات العروض والقافية','المنهج الأزهري','الثاني الثانوي',azharButton('term-1','practice'),'٤٤ سؤالًا');
- add('scored','اختبار العروض والقافية','المنهج الأزهري','الثاني الثانوي',azharButton('term-1','scored'),'٤٤ سؤالًا');
  add('courses','المنهج السعودي','الرياضيات','ابتدائي ومتوسط وثانوي',gradeRoute({section:'saudi'}),'دروس وتدريبات واختبارات الفصل الأول','السعودية سعودي مناهج المملكة');
  add('courses',ebTitle,'المنهج المصري','المرحلة الثانوية',ebRoute(),'رياضيات الأولى والثانية الثانوية','بكالوريا بكالوريه البكالوريه المصريه');
  add('courses','رياضيات الثاني الثانوي · البكالوريا المصرية','المنهج المصري','الصف الثاني الثانوي',ebRoute({grade:11}),'الكتب والتدريبات والاختبارات','بكالوريا تانية ثاني ثانوي');
@@ -1931,4 +1928,4 @@ const schoolTermTrack=!requested||['grades','egypt','math','egypt-chapter-review
 const schoolQuiz=requested==='quiz'&&/^(?:sa|eg)/.test(Q.get('bank')||'');
 const azharTerm=requested==='azhar'||requested==='quiz'&&!!azharBank(Q.get('bank')||'');
 const closedTerm=(schoolTermTrack||schoolQuiz||azharTerm)&&Q.has('term')&&Number(Q.get('term'))===2&&activeSchoolTerm!==2;
-Promise.resolve().then(closedTerm?(azharTerm?azharClosed:closedSchoolTerm):Object.hasOwn(views,requested)?views[requested]:gradeLanding).then(applyCurriculumColors).catch(error=>{if(error===unknownQuiz){document.title='الصفحة غير موجودة';root.replaceChildren(E('h1',null,'الصفحة غير موجودة'));return;}root.append(el('p',{class:'salert',role:'alert'},'تعذّر تحميل هذا المورد. حاول مرة أخرى أو ارجع إلى المواد.'),A('العودة إلى المواد',main()));});
+Promise.resolve().then(azharTerm?()=>{throw unknownQuiz;}:closedTerm?(azharTerm?azharClosed:closedSchoolTerm):Object.hasOwn(views,requested)?views[requested]:gradeLanding).then(applyCurriculumColors).catch(error=>{if(error===unknownQuiz){document.title='الصفحة غير موجودة';root.replaceChildren(E('h1',null,'الصفحة غير موجودة'));return;}root.append(el('p',{class:'salert',role:'alert'},'تعذّر تحميل هذا المورد. حاول مرة أخرى أو ارجع إلى المواد.'),A('العودة إلى المواد',main()));});
