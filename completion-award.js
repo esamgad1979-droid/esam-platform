@@ -52,13 +52,13 @@
     try { window.print(); } catch (_) { clearPrint(); }
   }
   window.addEventListener('afterprint', clearPrint);
-  function render({award, score, total, at, english = false, western = false}) {
+  function render({award, score, total, at, english = false, western = false, historic = false}) {
     if (!award || !Number.isSafeInteger(award.count) || award.count < 1 || !Number.isFinite(score) || !Number.isFinite(total) || total <= 0 || score < 0 || score > total) return null;
     const lang = english ? 'en' : western ? 'ar-u-nu-latn' : 'ar-u-nu-arab', dir = english ? 'ltr' : 'rtl';
     const w = words[english ? 'en' : 'ar'], number = new Intl.NumberFormat(lang, {maximumFractionDigits: 2});
     const tier = score / total >= .85 ? 2 : score / total >= .5 ? 1 : 0;
     const line = w.lines[tier][(award.count - 1) % w.lines[tier].length];
-    const panel = node('section', 'as-award');
+    const panel = node('section', historic ? 'as-award as-award-historic' : 'as-award');
     panel.dir = dir;
     panel.lang = english ? 'en' : 'ar';
     panel.setAttribute('aria-label', w.show);
@@ -96,7 +96,8 @@
     print.type = 'button';
     print.addEventListener('click', () => printCertificate(cert));
     details.append(cert, print);
-    panel.append(spark, heading, stars, note, details);
+    if (historic) { details.open = true; panel.append(details); }
+    else panel.append(spark, heading, stars, note, details);
     return panel;
   }
   window.alShahdAward = Object.freeze({record, render});
