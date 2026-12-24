@@ -1253,6 +1253,7 @@ function sim1Math(value){
   return [el('span',{role:'math','aria-label':speak(x)},el('span',{'aria-hidden':'true'},nodes))];
  });
 }
+const unknownQuiz=Error('Quiz not found');
 async function getQuiz(k){
  const arud=azharBank(k);if(arud)return azharQuiz(arud);
  if(k==='qudurat-start-check'){
@@ -1417,7 +1418,7 @@ const session=mawSessions(k);
  }
  m=k.match(/^m([123])new-(practice|scored)$/);if(m){const d=await load('mawhiba-level-'+m[1]+'-'+m[2]);return{title:d.title,note:d.notice,practice:m[2]==='practice',auto:m[2]==='practice',models:d.sets.map(z=>({id:z.id,title:z.title,note:z.note,items:z.items.map(y=>({stem:y.prompt,options:y.choices,key:y.correctIndex,exp:y.explanation,points:1,figure:y.figure}))}))};}
  m=k.match(/^m([123])p([1-4])$/);if(m){const b=await load('mawhiba-practice-bank'),s=b.levels[m[1]-1].sets[m[2]-1];const title='موهبة · المستوى '+ar(m[1])+' · المجموعة '+ar(m[2]);return{title,practice:true,models:[{id:k,title,items:(s.questions??s.items).map(y=>({stem:y.prompt,options:y.choices??y.options,key:y.correctIndex??y.answerIndex,exp:y.explanation,points:1}))}],auto:true};}
- m=k.match(/^c([38])(practice|scored)$/);if(!m)throw Error('quiz');const practice=m[2]==='practice',d=await load(`central-math-grade${m[1]}-${practice?'practice':'self-check'}`);const title=practice?'تدريب على الاختبار المركزي':'اختبار مركزي تجريبي';
+ m=k.match(/^c([38])(practice|scored)$/);if(!m)throw unknownQuiz;const practice=m[2]==='practice',d=await load(`central-math-grade${m[1]}-${practice?'practice':'self-check'}`);const title=practice?'تدريب على الاختبار المركزي':'اختبار مركزي تجريبي';
  if(m[1]==='3'){const models=d[m[2]].map(f=>({id:f.id,title:f.title,items:f.items.map(y=>{const o=y.options??y.inputOptions?.map(z=>({id:z,text:z}));const k=practice?(y.correctOptionId??y.answer):y.check;const comparisonRTL=y.type==='symbol'&&y.diagram?.type==='comparison',glyph=t=>t==='<'?'>':t==='>'?'<':t;return{stem:y.prompt,options:o?.map(x=>comparisonRTL?glyph(x.text):x.text),key:o?o.findIndex(x=>x.id===k):k,points:y.points,exp:y.explanation,diagram:y.diagram,vertical:y.vertical,symbol:y.type==='symbol',comparisonRTL,comparisonFeedbackGlyph:comparisonRTL?glyph(k):undefined};})}));return{title,practice,models};}
  return{title,practice,models:d.forms.map(f=>({id:f.id,title:f.title,items:f.items.map(y=>({stem:y.stem,options:y.options,key:y.check,points:y.points,exp:y.explanation,display:y.display,size:y.size,figure:y.figure,label:y.label}))}))};}
 async function quiz(){const k=Q.get('bank')||'',numberedQudurat=qQuantOriginalBank(k)||k==='qud-mixed-original-scored'||k==='qud-mixed-original-practice';
@@ -1686,10 +1687,4 @@ const schoolTermTrack=!requested||['grades','egypt','math','egypt-chapter-review
 const schoolQuiz=requested==='quiz'&&/^(?:sa|eg)/.test(Q.get('bank')||'');
 const azharTerm=requested==='azhar'||requested==='quiz'&&!!azharBank(Q.get('bank')||'');
 const closedTerm=(schoolTermTrack||schoolQuiz||azharTerm)&&Q.has('term')&&Number(Q.get('term'))===2&&activeSchoolTerm!==2;
-const retiredQuduratArchive=requested==='quiz'&&Q.get('bank')==='qud-full';
-function closedQuduratArchive(){
- const current=tests('qud-mixed-original-scored');
- frame('أُوقفت النماذج القديمة','هذه النماذج لم تعد متاحة. يمكنك الانتقال إلى النماذج التدريبية الجديدة.',[['القدرات',qRoute()]]);
- root.append(E('div','schips',chip('انتقل إلى النماذج التدريبية الثلاثة',current)));
-}
-Promise.resolve().then(retiredQuduratArchive?closedQuduratArchive:closedTerm?(azharTerm?azharClosed:closedSchoolTerm):Object.hasOwn(views,requested)?views[requested]:gradeLanding).then(applyCurriculumColors).catch(()=>{root.append(el('p',{class:'salert',role:'alert'},'تعذّر تحميل هذا المورد. حاول مرة أخرى أو ارجع إلى المواد.'),A('العودة إلى المواد',main()));});
+Promise.resolve().then(closedTerm?(azharTerm?azharClosed:closedSchoolTerm):Object.hasOwn(views,requested)?views[requested]:gradeLanding).then(applyCurriculumColors).catch(error=>{if(error===unknownQuiz){document.title='الصفحة غير موجودة';root.replaceChildren(E('h1',null,'الصفحة غير موجودة'));return;}root.append(el('p',{class:'salert',role:'alert'},'تعذّر تحميل هذا المورد. حاول مرة أخرى أو ارجع إلى المواد.'),A('العودة إلى المواد',main()));});
