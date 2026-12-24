@@ -448,7 +448,7 @@ async function gradeLanding(){
   if(g===7){scored.push(pair('اختبارات تفاعلية من المراجعة العامة','١٠ نماذج بأرقام جديدة · تظهر الدرجة والتصحيح بعد التسليم.',tests('sa7-review-t1-scored')));practice.push(pair('تدريبات من المراجعة العامة','١٠ نماذج بأسئلة مختلفة · تحقق من إجابتك بعد كل محاولة.',tests('sa7-review-t1-practice')));}
   if(g===7){
    videos.push(videoLesson(...schoolVideo),videoLesson(...schoolVideoNext),videoLesson(...schoolVideoSeventh),videoLesson(...schoolVideoEighth));
-   if(st==='middle')videos.push(videoLesson('فيديو لدرس النسبة الدرس الأخير','sa-middle1-term1-04-08-supplement','٢:٤٠'));
+   if(st==='middle')videos.push(videoLesson('الكسور والنسب المئوية · تطبيقات إضافية','sa-middle1-term1-04-08-supplement','٢:٤٠'));
    library.push(pair('مراجعة عامة للكتاب','١٢ صفحة و١١٧ سؤالًا · نسخة الطالب.',hub({track:'review'})));
   }
   if(g===8){videos.push(card('مراجعة الصف الثاني المتوسط','قائمة الشرح المرتبة.',external('افتح قائمة يوتيوب',chapterUrl)));const vv=(await load('library-videos')).filter(x=>x.group==='grade8'||x.group==='start');videos.push(...vv.map(x=>card(x.title,x.desc,external('شاهد على يوتيوب',x.url))));library.push(card('مذكرة المراجعة الشاملة','نسخة الطالب.',external('افتح المذكرة','https://drive.google.com/file/d/1_28G5v_DbazITPmu097wLw_CxG1mDa2h/view?usp=sharing')));}
@@ -467,7 +467,7 @@ async function gradeLanding(){
  if(st==='secondary'&&t===1&&verifiedSaudiSecondaryT1.includes(g))row('المراجعة الشاملة',null,[pair('مراجعة الرياضيات بالحل','تدريبان واختباران لكل فصل، ونموذج إجابة مشروح وسبورة للحل.',hub({track:'secondary-review',grade:g}))]);
  if(st==='middle'&&g===8&&t===1)row('المراجعة الشاملة',null,[pair('مراجعة الرياضيات بالحل','تدريبات الفصول، واختبارات تفاعلية، وسبورة لكتابة خطوات الحل.',hub({track:'grade8-review'}))]);
  if(st==='secondary'&&g===12)row('كتاب الرياضيات',null,[card('الوصول إلى كتاب الرياضيات من خلال مدرستي','لا يتوفر هنا رابط مباشر للكتاب. تتطلب خدمة مقرراتي حسابًا فعالًا على منصة مدرستي.',external('افتح خدمة مقرراتي','https://moe.gov.sa/ar/services/unified-services-guide/courses'))]);
- else {const books=await saBookCards(g,t);if(books.length)row('كتاب الرياضيات',null,books);}
+ else {const books=await saBookCards(g,t);if(books.length){const heading=el('h2',{id:'school-math-books'},'كتاب الرياضيات');root.append(heading,E('div','sgrid',books));if(location.hash==='#school-math-books')heading.scrollIntoView();}}
  if(library.length)row('المذكرات وملفات الطالب',null,library);
  root.append(E('div','schips',A('اختيار صف آخر',gradeRoute({stage:st,term:t})),A('تغيير الفصل الدراسي',gradeRoute({stage:st})),A('كل المراحل والموارد الإضافية',gradeRoute())));
 }
@@ -1503,10 +1503,10 @@ const parts=[timedOut&&el('p',{role:'status',class:'snote'},tr('انتهت مد�
  draw(true);}
  const resumeModel=!d.practice&&d.models.find(m=>m.id===Q.get('resume')&&(!target||target===m));const saved=resumeModel&&loadDraft(resumeModel);if(saved){run(resumeModel,saved);return;}if(Q.has('resume'))resumeAddress(null);
  if(target){if(d.practice)run(target);else list(target);}else if(d.practice&&!qCompactMode(k)&&(d.auto||d.direct)&&d.models.length===1)run(d.models[0]);else list();}
-const searchTypes={courses:'كورسات',lessons:'دروس',practice:'تدريبات',scored:'اختبارات ونماذج',booklets:'كتب ومذكرات'};
+const searchTypes={courses:'مسارات ودورات',lessons:'دروس',practice:'تدريبات',scored:'اختبارات ونماذج',booklets:'كتب ومذكرات'};
 const searchPalettes={courses:'sky',lessons:'sky',practice:'mint',scored:'violet',booklets:'sun'};
 function studySearchItems(){
- const v=[],add=(type,title,section,level,href,detail='')=>v.push({type,title,section,level,href,detail});
+ const v=[],add=(type,title,section,level,href,detail='',aliases='')=>v.push({type,title,section,level,href,detail,aliases});
  for(const c of window.CATALOG??[])add('courses',c.title,c.subject,'كورس',c.href,c.note);
  for(const id of ['quant','verbal']){
   const kind=qFolderTitles[id==='quant'?qQuantFolder:qVerbalFolder],type='تأسيس';
@@ -1527,6 +1527,11 @@ function studySearchItems(){
  add('lessons','شرح العروض والقافية','المنهج الأزهري','الثاني الثانوي الأزهري · القسم الأدبي',azharRoute(),'١١ درسًا · الفصل الدراسي الأول');
  add('practice','تدريبات العروض والقافية','المنهج الأزهري','الثاني الثانوي',azharButton('term-1','practice'),'٤٤ سؤالًا');
  add('scored','اختبار العروض والقافية','المنهج الأزهري','الثاني الثانوي',azharButton('term-1','scored'),'٤٤ سؤالًا');
+ add('courses','المنهج السعودي','الرياضيات','ابتدائي ومتوسط وثانوي',gradeRoute({section:'saudi'}),'دروس وتدريبات واختبارات الفصل الأول','السعودية سعودي مناهج المملكة');
+ add('courses',ebTitle,'المنهج المصري','المرحلة الثانوية',ebRoute(),'رياضيات الأولى والثانية الثانوية','بكالوريا بكالوريه البكالوريه المصريه');
+ add('courses','رياضيات الثاني الثانوي · البكالوريا المصرية','المنهج المصري','الصف الثاني الثانوي',ebRoute({grade:11}),'الكتب والتدريبات والاختبارات','بكالوريا تانية ثاني ثانوي');
+ add('lessons','الكسور والنسب المئوية · تطبيقات إضافية','المنهج السعودي','الأول المتوسط',grade7Folder('lessons'),'الفصل الدراسي الأول','درس النسبة الكسور النسب فيديو أول متوسط');
+ add('booklets','كتاب الرياضيات للصف الأول المتوسط','المنهج السعودي','الأول المتوسط',gradeRoute({stage:'middle',term:1,grade:7})+'#school-math-books','الفصل الدراسي الأول · روابط الكتاب','مدرستي مقرراتي كتاب طالب كتب أول متوسط السعودية');
  add('lessons','شرح رياضيات الأول المتوسط','المنهج السعودي','الأول المتوسط',grade7Folder('lessons'),'الفصل الدراسي الأول');
  add('scored','اختبارات فصول الرياضيات','المنهج السعودي','الثالث المتوسط',gradeRoute({stage:'middle',grade:9,term:1,section:'interactive'}));
  add('scored','مراجعة الرياضيات بالحل','المنهج السعودي','الثاني المتوسط',hub({track:'grade8-review'}));
@@ -1541,20 +1546,22 @@ function studySearchItems(){
  }
  return v;
 }
-function studySearchNormalize(v){return String(v??'').toLowerCase().normalize('NFKC').replace(/[\u064b-\u065f\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/[ىي]/g,'ي').replace(/ة/g,'ه').replace(/[٠-٩]/g,x=>'٠١٢٣٤٥٦٧٨٩'.indexOf(x)).replace(/[^\p{L}\p{N}]+/gu,' ').trim();}
+function studySearchNormalize(v){return String(v??'').toLowerCase().normalize('NFKC').replace(/[\u064b-\u065f\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/[ىيئ]/g,'ي').replace(/ؤ/g,'و').replace(/ء/g,'').replace(/ة/g,'ه').replace(/[٠-٩]/g,x=>'٠١٢٣٤٥٦٧٨٩'.indexOf(x)).replace(/[^\p{L}\p{N}]+/gu,' ').trim();}
+const studySearchWords=v=>studySearchNormalize(v).split(' ').filter(Boolean).map(w=>w.startsWith('ال')&&w.length>4?w.slice(2):w);
 function studySearch(){
  document.title='بحث · منصة الشهد';frame('البحث في المنصة','ابحث في الدروس والتدريبات والاختبارات والمذكرات المتاحة في الفهرس.');
  const items=studySearchItems(),query=el('input',{id:'study-search',type:'search',placeholder:'مثال: المتوسط أو مذكرة ديسمبر',value:(Q.get('q')??'').slice(0,160),maxlength:'160',autocomplete:'off'}),types=el('select',{id:'study-search-kind'},el('option',{value:''},'كل الأنواع'),Object.entries(searchTypes).map(([id,t])=>el('option',{value:id},t))),status=el('p',{role:'status',class:'snote'}),hits=E('div','sgrid');
  const form=el('form',{class:'study-search-fields',onsubmit:e=>{e.preventDefault();draw();}},el('label',{for:'study-search'},'موضوع البحث'),query,el('label',{for:'study-search-kind'},'نوع المحتوى'),types,el('button',{type:'submit',class:'sbtn primary'},'ابحث'));
  root.append(form,status,hits);root.classList.add('study-search-page');
  function draw(){
-  const needle=studySearchNormalize(query.value), words=needle.split(' ').filter(Boolean),selected=types.value;
+  const needle=studySearchNormalize(query.value),words=studySearchWords(query.value),selected=types.value;
   const filtered=items.filter(x=>!selected||x.type===selected).map(x=>{
-   const title=studySearchNormalize(x.title),body=studySearchNormalize([x.section,x.level,x.detail].join(' '));
-   return [x,!needle?0:title.includes(needle)?10:words.every(w=>title.includes(w))?7:words.every(w=>`${title} ${body}`.includes(w))?3:-1];
+   const title=studySearchNormalize(x.title),body=studySearchWords([x.title,x.section,x.level,x.detail,x.aliases].join(' ')),name=studySearchWords(x.title),aliases=studySearchWords(x.aliases);
+   const contains=(list,w)=>list.some(t=>t===w||(w.length>=3&&t.includes(w)));
+   return [x,!needle?0:title===needle?20:title.includes(needle)?12:words.every(w=>contains(name,w))?9:words.every(w=>contains(aliases,w))?7:words.every(w=>contains(body,w))?3:-1];
   }).filter(([,score])=>score>=0).sort((a,b)=>b[1]-a[1]);
   hits.replaceChildren(...filtered.slice(0,36).map(([x])=>{
-   const y=card(x.title,[searchTypes[x.type],x.section,x.level,x.detail].filter(Boolean).join(' · '),el('a',{href:x.href,class:'sbtn','aria-label':'افتح '+x.title},({courses:'افتح الكورس',lessons:'افتح الدرس',practice:'افتح التدريب',scored:'افتح النموذج',booklets:'افتح المصدر'})[x.type]));
+   const y=card(x.title,[searchTypes[x.type],x.section,x.level,x.detail].filter(Boolean).join(' · '),el('a',{href:x.href,class:'sbtn','aria-label':'افتح '+x.title},({courses:'افتح المسار',lessons:'افتح الدرس',practice:'افتح التدريب',scored:'افتح النموذج',booklets:'افتح المصدر'})[x.type]));
    y.dataset.palette=searchPalettes[x.type];return y;
   }));
   status.textContent=filtered.length===0?'لم نجد نتيجة. جرّب كلمة أقصر أو اختر كل الأنواع.':filtered.length>36?'نعرض أول ٣٦ من '+ar(filtered.length)+' نتيجة. اكتب كلمة أدق أو اختر نوعًا.':ar(filtered.length)+' نتيجة.';
