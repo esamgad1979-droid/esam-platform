@@ -14,7 +14,7 @@ function proseNumberGap(node){
   t.data=t.data.replace(proseNumberMark,'$1\u202f');
   if(!proseNumberEnd.test(t.data))continue;
   const next=t.nextSibling;
-  if(next&&(next.nodeType===Node.TEXT_NODE||next.nodeType===Node.ELEMENT_NODE&&next.matches('bdi.sqnum,bdi.sq-eg-expression,.sq-qud-power'))&&proseNumberStart.test(next.textContent))t.appendData('\u202f');
+  if(next&&(next.nodeType===Node.TEXT_NODE||next.nodeType===Node.ELEMENT_NODE&&next.matches('bdi.sqnum,bdi.sq-eg-expression,bdi.stahmath,bdi.stahwide,.sq-qud-power'))&&proseNumberStart.test(next.textContent))t.appendData('\u202f');
  }
  return node;
 }
