@@ -1,0 +1,25 @@
+.as-award,.as-award-cert{color:#24283d;font-family:Cairo,system-ui,sans-serif;box-sizing:border-box;line-height:1.6}
+.as-award{max-inline-size:54rem;margin:1rem auto;padding:clamp(.8rem,4vw,1.3rem);background:linear-gradient(135deg,#fff8e0,#fff0f5 65%,#f2f0ff);border:1px solid #ca9e49;border-radius:1.1rem;text-align:start;overflow-wrap:anywhere;box-shadow:0 .35rem 1rem #46355912}
+.as-award-spark{display:flex;justify-content:center;align-items:center;gap:clamp(.5rem,4vw,1.4rem);font-size:clamp(1.25rem,5.8vw,1.8rem);color:#89510b;line-height:1.15;padding:.25rem 0 .45rem}
+.as-award-spark span{display:inline-block;animation:as-award-bounce .72s var(--spark-delay,0s) ease-out both}
+.as-award-spark span:nth-child(3){color:#9a2857}
+@keyframes as-award-bounce{0%{opacity:0;transform:translateY(.65rem) scale(.6)}55%{opacity:1;transform:translateY(-.18rem) scale(1.14)}100%{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.as-award-spark span{animation:none}}
+.as-award-praise{color:#34243a;font-size:clamp(1.07rem,4.1vw,1.3rem);font-weight:800;line-height:1.5;margin:.35rem 0 .52rem}
+.as-award-praise:focus-visible,.as-award summary:focus-visible,.as-award button:focus-visible{outline:2px solid #6b2671;outline-offset:4px}
+.as-award-stars,.as-award p.as-award-stars{font-size:.95rem;font-weight:800;margin:.28rem 0;color:#573270}
+.as-award-note,.as-award p.as-award-note{font-size:.8rem;margin:.24rem 0;color:#505366;font-weight:500}
+.as-award-details{margin:.65rem 0 0;border:1px solid #c49d57;border-radius:.65rem;background:#fffcf4;padding:0 .65rem}
+.as-award-details summary{font-size:.92rem;color:#502b20;font-weight:800;cursor:pointer;padding:.48rem 0;min-block-size:2.65rem;box-sizing:border-box}
+.as-award-cert{margin:.3rem 0 .6rem;border:2px solid #b48234;outline:1px solid #d4b37e;outline-offset:-6px;background:#fffdf7;padding:1rem;text-align:center;border-radius:.35rem;break-inside:avoid}
+.as-award-cert p{margin:.35rem 0;color:inherit;font-size:.9rem}
+.as-award-cert h3{margin:.25rem 0;font-size:1.2rem;color:#673d0f;line-height:1.4}
+.as-award-cert .as-award-brand,.as-award-cert .as-award-facts{font-weight:800}
+.as-award-print-button{border:1px solid #673d0f;border-radius:.5rem;background:#673d0f;color:#fff;font:inherit;font-size:.85rem;font-weight:800;cursor:pointer;min-block-size:2.75rem;padding:.25rem .7rem;margin:0 0 .6rem}
+.as-award-print{display:none}
+.legacy-award-slot{margin:0 0 1rem}
+@media print{
+ body.as-award-printing{display:block!important;margin:0!important;padding:0!important;background:#fff!important;color:#161616!important}
+ body.as-award-printing>:not(.as-award-print){display:none!important}
+ body.as-award-printing>.as-award-print{display:block!important;margin:1cm auto;width:95%;max-width:18cm;color:#161616;background:#fff;box-shadow:none}
+}
