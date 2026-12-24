@@ -270,7 +270,7 @@ body{color:#214d84}
  .practice-feedback p {margin:.25rem 0 0}
  .practice-complete {padding:1rem;background:#fff9ee;border-radius:.7rem;color:#23282f}
 </style>
-<link rel="stylesheet" href="completion-award.css?v=20261224-2"></head>
+<link rel="stylesheet" href="completion-award.css?v=20261224-3"></head>
 <body>
 <div class="app">
   <header class="htb"><div class="wm"><svg class="hex" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#D9A03C" stroke-width="1.9" stroke-linejoin="round"><polygon points="43.00,32.00 37.50,41.53 26.50,41.53 21.00,32.00 26.50,22.47 37.50,22.47"/><polygon points="59.50,41.53 54.00,51.05 43.00,51.05 37.50,41.53 43.00,32.00 54.00,32.00"/><polygon points="43.00,51.05 37.50,60.58 26.50,60.58 21.00,51.05 26.50,41.53 37.50,41.53"/><polygon points="26.50,41.53 21.00,51.05 10.00,51.05 4.50,41.53 10.00,32.00 21.00,32.00"/><polygon points="26.50,22.47 21.00,32.00 10.00,32.00 4.50,22.47 10.00,12.95 21.00,12.95"/><polygon points="43.00,12.95 37.50,22.47 26.50,22.47 21.00,12.95 26.50,3.42 37.50,3.42"/><polygon points="59.50,22.47 54.00,32.00 43.00,32.00 37.50,22.47 43.00,12.95 54.00,12.95"/></g><g fill="#E8AE4A"><path d="M32 21.6 45 27 32 32.4 19 27Z"/><path d="M25.6 29.2v4.9c0 2.3 12.8 2.3 12.8 0v-4.9l-6.4 2.8z"/></g><path d="M45 27v6.4" stroke="#E8AE4A" stroke-width="1.6" fill="none"/><circle cx="45" cy="34.6" r="1.6" fill="#E8AE4A"/></svg><span class="wmT"><span class="wtx">منصة الشهد</span><span class="wsub">Al-Shahd Educational Platform</span></span></div><div class="end"><button class="sp hbtn" type="button" data-panel="sugg" aria-label="اقتراحات"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3.5l1.9 4.9 4.9 1.9-4.9 1.9L12 17.1l-1.9-4.9L5.2 10.3l4.9-1.9z"/><path d="M18.5 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></button><button class="sp hbtn" type="button" data-panel="search" aria-label="بحث"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.4"/><path d="M20 20l-4.4-4.4"/></svg></button><a class="pf" href="signup.html" aria-label="سجّل بياناتك"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8.4" r="3.7"/><path d="M4.8 20c.7-3.7 3.7-5.7 7.2-5.7s6.5 2 7.2 5.7"/></svg></a></div></header>
@@ -353,7 +353,7 @@ body{color:#214d84}
 })();
 </script>
 
-<script src="assets/qbank.js?v=69"></script><script src="completion-award.js?v=20261224-2"></script>
+<script src="assets/qbank.js?v=69"></script><script src="completion-award.js?v=20261224-3"></script><script src="local-progress.js?v=20261224-1"></script>
 <script>
 /* the exam: the questions come from assets/qbank.js, so the exam and the
    progress page always agree. every number in an Arabic sentence sits in its
@@ -372,6 +372,18 @@ body{color:#214d84}
   if (!qh || !optsBox || !nextBtn || !skipBtn || !hint || !qeq || !QS.length) return;
   var ready = document.getElementById('exam-ready'), timer = document.getElementById('exam-clock'),
       steps = document.querySelectorAll('#quiz-section > .rv'), deadline = 0, timerId, done = false;
+  var progress = window.alShahdProgress, key = 'legacy:exam', attemptId, version, saved;
+  if(!practice&&progress){
+    version=progress.shape(QS.map(q=>[q.q,q.opts,q.a]));
+    saved=progress.draft(key);
+    if(!saved||saved.ver!==version||typeof saved.id!=='string'||!Number.isSafeInteger(saved.deadline)||saved.deadline<0||!Number.isInteger(saved.index)||saved.index<0||saved.index>=QS.length||!Array.isArray(saved.responses)||saved.responses.length>saved.index||!Array.isArray(saved.res)||saved.res.length!==saved.index||!saved.res.every(x=>x===0||x===1)||!saved.responses.every((x,j)=>x==null||Number.isInteger(x)&&x>=0&&x<QS[j].opts.length)||!Number.isInteger(saved.chosen)||saved.chosen< -1||saved.chosen>=QS[saved.index].opts.length)saved=null;
+  }
+  function persist(){
+    if(practice||!progress||!deadline||done)return;
+    if(progress.saveDraft(key,{id:attemptId,ver:version,deadline,index:i,chosen,res,responses})){
+      var u=new URL(location.href);u.searchParams.set('resume','1');if(u.href!==location.href)history.replaceState(history.state,'',u.href);
+    }
+  }
   if (practice) {
     modeLabel.textContent = 'تدريب اختياري بالتلميحات. لا تُحفظ نتيجة.';
     modeSwitch.href = 'exam.html';
@@ -452,7 +464,7 @@ body{color:#214d84}
       feedback.hidden = false;
       feedback.replaceChildren(title, note);
     }
-    setNext(true);
+    persist(); setNext(true);
   });
 
   function expire() {
@@ -490,9 +502,11 @@ body{color:#214d84}
     }
     /* the per-question outcome travels with the score, so the progress page can
        show the skills and the questions that need review */
-    var at = Date.now(), record = { score: score, total: QS.length, res: res, at: at };
+    var at = Date.now(), progressId = attemptId || 'legacy-'+at;
+    var outcome = progress ? progress.complete({id:progressId,title:'اختبار تحديد المستوى',at,score,total:QS.length,correct:score,questionCount:QS.length,western:true},key) : {award:window.alShahdAward?.record()};
+    var record = { score: score, total: QS.length, res: res, at: at, progressId, award:outcome.award };
     try { localStorage.setItem('esam_last_exam', JSON.stringify(record)); } catch (err) {}
-    try { sessionStorage.setItem('esam_last_exam', JSON.stringify(Object.assign({}, record, { responses: responses, award: window.alShahdAward?.record() }))); } catch (err) {}
+    try { sessionStorage.setItem('esam_last_exam', JSON.stringify(Object.assign({}, record, { responses: responses }))); } catch (err) {}
     window.location.href = 'result.html?attempt=' + at + '&s=' + res.join(',') +
       '&score=' + score + '&total=' + QS.length + (expired ? '&time=expired' : '');
   }
@@ -504,7 +518,7 @@ body{color:#214d84}
     if (chosen === QS[i].a) { score++; res.push(1); } else { res.push(0); }
     i++;
     if (i >= QS.length) { finish(); return; }
-    render();
+    render(); persist();
   });
 
   skipBtn.addEventListener('click', function (e) {
@@ -513,26 +527,32 @@ body{color:#214d84}
     res.push(0);
     i++;
     if (i >= QS.length) { finish(); return; }
-    render();
+    render(); persist();
   });
 
   if (practice) { render(); return; }
   var minutes = Math.max(5, 5 * Math.ceil(QS.length * 2 / 5));
   steps.forEach(function (x) { x.hidden = true; });
   var instructions = document.createElement('p'), start = document.createElement('button');
-  instructions.textContent = 'المدة: ' + minutes + ' دقيقة. يبدأ المؤقت عند الضغط على «ابدأ الاختبار». تُسلَّم الإجابات تلقائيًا عند انتهاء الوقت. إذا أعدت تحميل الصفحة، عليك بدء محاولة جديدة.';
-  start.textContent = 'ابدأ الاختبار'; start.type = 'button';
+  instructions.textContent = 'المدة: ' + minutes + ' دقيقة. يبدأ المؤقت عند الضغط على «ابدأ الاختبار». تُسلَّم الإجابات تلقائيًا عند انتهاء الوقت. يمكن استئناف المحاولة في هذا المتصفح، ولا يتوقف المؤقت عند الخروج.';
+  start.textContent = saved ? 'استئناف المحاولة' : 'ابدأ الاختبار'; start.type = 'button';
   ready.replaceChildren(instructions, start); ready.hidden = false;
-  start.addEventListener('click', function () {
+  function startExam() {
     if (deadline || done) return;
-    deadline = Date.now() + minutes * 60000;
+    attemptId=saved?.id||progress?.id();
+    if(saved){i=saved.index;res=saved.res;responses=saved.responses;score=res.reduce((a,b)=>a+b,0);}
+    deadline = saved?.deadline || Date.now() + minutes * 60000;
     ready.hidden = true; timer.hidden = false;
     steps.forEach(function (x) { x.hidden = false; });
-    render(); tick(); timerId = setInterval(tick, 250);
+    render();
+    if(saved&&saved.chosen>=0){chosen=saved.chosen;optsBox.children[chosen].classList.add('sel');setNext(true);}
+    tick(); if(done)return;persist();timerId = setInterval(tick, 250);
     document.addEventListener('visibilitychange', tick);
     window.addEventListener('pageshow', tick);
     qh.tabIndex = -1; qh.focus();
-  });
+  }
+  start.addEventListener('click',startExam);
+  if(saved&&new URLSearchParams(location.search).has('resume'))startExam();
 })();
 </script>
 <script src="assets/avatar.js?v=69" defer></script>
