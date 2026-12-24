@@ -163,6 +163,62 @@ function foundationRoster(section){
 }
 function foundationLinks(){return Object.entries(foundation).map(([id,[title]])=>pair(title,ar(foundationRoster(id).length)+' درسًا منشورًا.',qRoute(id)));}
 
+const qTileSets={
+ [qQuantFolder]:{label:'كمي',kind:'quant',explain:'شرح الكمي',desc:'الحساب والجبر والهندسة',latest:qQuantBlendScored},
+ [qVerbalFolder]:{label:'لفظي',kind:'verbal',explain:'شرح اللفظي',desc:'المفردات والعلاقات وفهم المقروء',latest:qVerbalBlendScored}
+};
+const qTileGroups=['explanation','latest','december','older'];
+const qSubRoute=(area,group)=>qRoute(`${area}-${group}`);
+function qSectionTile(kind,title,desc,url){
+ return el('a',{href:url,class:`q-section-tile q-section-tile-${kind}`},E('strong',null,title),E('span',null,desc),el('span',{class:'q-tile-arrow','aria-hidden':'true'}));
+}
+function qAreaTiles(area){
+ const info=qTileSets[area];
+ return E('div','q-section-tiles',[
+  [info.explain,'فيديوهات التأسيس وتدريباتها'],['الأحدث','أحدث النماذج التدريبية'],['تسريبات ديسمبر','نماذج ديسمبر ٢٠٢٦'],['الأقدم','النماذج والتدريبات السابقة']
+ ].map(([title,desc],i)=>qSectionTile(qTileGroups[i],title,desc,qSubRoute(area,qTileGroups[i]))));
+}
+function qAreaPanel(area){
+ const info=qTileSets[area], id=`q-area-${info.kind}`;
+ return el('section',{class:`q-area-panel q-area-${info.kind}`,'aria-labelledby':id},
+  E('div','q-area-head',el('h2',{id},A(info.label,qRoute(area),'q-area-link')),P(info.desc,'snote')),
+  qAreaTiles(area));
+}
+function qOldCards(area){
+ if(area===qQuantFolder)return [pair(sim1Title,'نموذج تدريبي · ٥٥ سؤالًا · تدريب واختبار تفاعلي.',sim1Route()),qCompactPracticeCard(),qNewPractice(),...qQuantTestsWithCompact(),qNewScored()];
+ return [pair('نماذج لفظية مختارة','٦ نماذج · تظهر الدرجة والشرح بعد التسليم.',qVerbalOlder()),pair('تدرّب على النماذج المختارة','٦ نماذج · تحقّق من الإجابة بعد كل محاولة.',qVerbalOlder(true)),qVerbalSkills()];
+}
+async function qAreaGroup(area,group,trail){
+ const info=qTileSets[area],here=[...trail,[qFolderTitles[area],qRoute(area)]];
+ const title=group==='explanation'?info.explain:({latest:'الأحدث',december:'تسريبات ديسمبر ٢٠٢٦',older:'الأقدم'})[group]+' · '+info.label;
+ document.title=title+' · منصة الشهد';
+ if(group==='explanation'){
+  frame(title,'شاهد الدرس ثم تدرّب على أسئلته في نفس الكورس.',here);
+  root.append(E('div','q-section-tiles q-single-tile',qSectionTile('explanation','التأسيس',ar(foundationRoster(info.kind).length)+' درسًا مع أسئلة التدريب والاختبار',qRoute(info.kind))));
+  if(info.kind==='quant'){
+   const clip=(await load('library-videos').catch(()=>[])).find(x=>x.group==='qudurat'&&x.part===0&&x.title==='خطواتي نحو قدراتي');
+   if(clip)row('شرح إضافي',null,[card(clip.title,clip.desc,external('شاهد على يوتيوب',clip.url))]);
+  }
+  return;
+ }
+ if(group==='latest'){
+  frame(title,'أحدث النماذج التدريبية في هذا القسم.',here);
+  row('النماذج',null,[pair('نموذج تدريبي رقم ١','٥٠ سؤالًا '+(info.kind==='quant'?'كميًا':'لفظيًا')+' · تظهر الدرجة والشرح بعد التسليم.',tests(info.latest))]);
+  return;
+ }
+ if(group==='december'){
+  frame(title,qDec26Note,here);
+  row('نموذج ديسمبر ٢٠٢٦','٣٠ سؤالًا. الأسئلة نفسها في الاختبار والتدريب.',[
+   pair('اختبار تفاعلي','تظهر الدرجة والحلول بعد التسليم.',qDec26Quiz(info.kind)),
+   pair('تدريب على النموذج','يظهر التصحيح والشرح بعد كل محاولة، من دون درجة.',qDec26Quiz(info.kind,true,`qud-dec26-${info.kind}-01`))
+  ]);
+  if(info.kind==='quant')row('نماذج ديسمبر الأصلية من منصة الشهد',null,[decemberCard(),pair(december20Title,'تدريب كمي واختبار بأسئلة أصلية على المهارات المتداولة.',december20Route())]);
+  return;
+ }
+ frame(title,'النماذج والتدريبات السابقة في هذا القسم.',here);
+ row('النماذج والتدريبات',null,qOldCards(area));
+}
+
 async function qLanding(){
  const section=Q.get('section'), trail=[['مكتبة التعلّم',gradeRoute()]];
  if(section==='booklets'){
@@ -211,21 +267,13 @@ async function qLanding(){
  }
 
  const qTrail=[...trail,['القدرات',qRoute()]];
- if(section===qQuantFolder){
+ if(Object.hasOwn(qTileSets,section)){
   document.title=qFolderTitles[section]+' · منصة الشهد';
-  frame(qFolderTitles[section],'تدرّب على أسئلة الكمي، أو حلّ نموذجًا كاملًا وشاهد درجتك بعد التسليم.',qTrail);
-  row('دروس التأسيس',null,[foundationLinks()[0]]);
-  row('الأحدث',null,[pair('نموذج تدريبي رقم ١','٥٠ سؤالًا كميًا · تظهر الدرجة والشرح بعد التسليم.',tests(qQuantBlendScored))]);
-  row('الأقدم',null,[pair(sim1Title,'نموذج تدريبي · ٥٥ سؤالًا · تدريب واختبار تفاعلي.',sim1Route()),decemberCard(),qCompactPracticeCard(),qNewPractice(),...qQuantTestsWithCompact(),qNewScored()]);
-  return;
+  frame(qFolderTitles[section],'اختر ما تريد فتحه.',qTrail);
+  root.append(E('div','q-area-deck q-area-single',qAreaPanel(section)));return;
  }
- if(section===qVerbalFolder){
-  document.title=qFolderTitles[section]+' · منصة الشهد';
-  frame(qFolderTitles[section],'تدرّب على مهارة بعينها أو حلّ نموذجًا لفظيًا متنوعًا.',qTrail);
-  row('الأحدث',null,[pair(qVerbalBlendTitle,'٥٠ سؤالًا لفظيًا · تظهر الدرجة والشرح بعد التسليم.',tests(qVerbalBlendScored))]);
-  row('الأقدم',null,[pair('نماذج لفظية مختارة','٦ نماذج · تظهر الدرجة والشرح بعد التسليم.',qVerbalOlder()),pair('تدرّب على النماذج المختارة','٦ نماذج · تحقّق من الإجابة بعد كل محاولة.',qVerbalOlder(true)),qVerbalSkills()]);
-  row('دروس التأسيس',null,[foundationLinks()[1]]);
-  return;
+ for(const area of Object.keys(qTileSets))for(const group of qTileGroups){
+  if(section===`${area}-${group}`)return qAreaGroup(area,group,qTrail);
  }
  if(section===qDec26Section){
   document.title=qDec26Title+' · منصة الشهد';frame(qDec26Title,qDec26Note,qTrail);
@@ -238,13 +286,9 @@ async function qLanding(){
  }
  if(!Object.hasOwn(qSections,section)){
   document.title='القدرات · منصة الشهد';
-  frame('القدرات','اختر القسم لتفتح تدريباته واختباراته.',trail);
-  row('ابدأ من هنا · مسار القدرات',null,qPathCards());
-  row('أقسام القدرات',null,[
-   card(qFolderTitles[qQuantFolder],'تدريبات واختبارات في الحساب والجبر والهندسة وبقية المهارات الكمية.',chip('افتح قدرات كمي',qRoute(qQuantFolder))),
-   card(qFolderTitles[qVerbalFolder],'نماذج لفظية وتدريبات على المهارات مع الشرح.',chip('افتح قدرات لفظي',qRoute(qVerbalFolder)))
-  ]);
-  root.lastElementChild.classList.add('sfolders');
+  frame('القدرات','اختر الكمي أو اللفظي، ثم افتح الشرح أو النماذج التي تحتاجها.',trail);
+  root.append(E('div','q-area-deck',qAreaPanel(qQuantFolder),qAreaPanel(qVerbalFolder)));
+  root.append(E('details','q-start-path',E('summary',null,'ابدأ من هنا · مسار القدرات'),E('div','sgrid',qPathCards())));
   row('نماذج مشتركة ومصادر إضافية',null,[pair(qDec26Title,qDec26Note,qDec26Route()),pair('نماذج كمي ولفظي معًا','نماذج تجمع النوعين في الاختبار نفسه.',qRoute(qMixed)),...['videos','booklets'].map(k=>pair(qSections[k],null,qRoute(k)))]);return;
  }
  frame(qSections[section],'القدرات العامة',qTrail);
