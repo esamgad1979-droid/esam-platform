@@ -111,7 +111,7 @@ export function createSecondaryReview({root,el,E,B,A,P,hub,frame,load,board}){
    E('div','r8-chapter-grid',data.map((c,i)=>el('article',{class:'r8-card r8-chapter'},
     el('span',{'aria-hidden':'true',class:'r8-icon'},['◇','∥','△','∠'][i]),E('div','r8-card-copy',P('الفصل '+(i+1),'r8-eyebrow'),E('h3',null,c.title),P('تدريبان · اختباران')),
     E('div','r8-chapter-actions',A('تدرّب',quiz(g,i+1,'practice'),'r8-card-go'),A('اختبر نفسك',quiz(g,i+1,'scored'),'r8-card-go r8-outline')))))));
-  root.append(P('الأسئلة تدريبية غير رسمية، مبنية على كتاب وزارة التعليم، طبعة 1448 هـ.','snote'));
+  root.append(P('الأسئلة تدريبية ومبنية على كتاب وزارة التعليم، طبعة 1448 هـ.','snote'));
  }
  async function bank(k){
   const m=bankPattern.exec(k);if(!m)throw Error('secondary review bank');
