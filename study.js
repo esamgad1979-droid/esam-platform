@@ -80,7 +80,7 @@ const qNewScored=()=>pair(qNewSectionsTitle+' · اختبار تفاعلي','ن�
 const qQuantOriginalCard=()=>pair('نماذج تدريبية · كمي','أسئلة أصلية · ٤٠ سؤالًا في قسمين. تظهر الدرجة وخيار التدريب على النموذج بعد التسليم.',tests('qud-quant-original-scored'));
 const qQuantTests=()=>['shahd-original'].map(k=>pair(banks[k],k==='shahd-original'?'من ٣٨ إلى ٤٠ سؤالًا حسب النموذج. تظهر الدرجة بعد التسليم.':null,tests(k)));
 const qQuantTestsWithCompact=()=>[qQuantOriginalCard(),...qQuantTests(),qCompactScoreCard()];
-const qMixedTests=()=>[pair('نماذج تدريبية','نماذج أصلية تجمع الكمي واللفظي. يظهر بعد التسليم خيار التدريب على النموذج نفسه.',tests('qud-mixed-original-scored')),pair(original2026Title,original2026Notice,original2026Route()),pair('اختبار مطابق للاختبار الكمي واللفظي','نماذج تدريبية · ٢٠ نموذجًا × ١٠٠ سؤال، ٥٠ كميًا و٥٠ لفظيًا.',tests('qud-full'))];
+const qMixedTests=()=>[pair('نماذج تدريبية','نماذج أصلية تجمع الكمي واللفظي. يظهر بعد التسليم خيار التدريب على النموذج نفسه.',tests('qud-mixed-original-scored')),pair(original2026Title,original2026Notice,original2026Route())];
 const qLegacyTests=()=>pair('اختبارات المنصة السابقة',null,'exam.html');
 const decemberRoute=()=>qRoute('december-quant');
 const original2026Route=()=>qRoute('original-2026');
@@ -141,7 +141,7 @@ function qPathCards(){
   card('٢. كورسات التأسيس','ابدأ من الدرس الأول في الكمي أو اللفظي، ثم حلّ تدريب الدرس.',E('div','schips',link('التأسيس الكمي',qRoute('quant')),link('التأسيس اللفظي',qRoute('verbal')))),
   card('٣. تدريب على الموضوعات','درّب المهارات التي تحتاج إلى مراجعة، من دون ضغط الوقت.',E('div','schips',link('الدروس والتدريبات الكمية حسب المهارة',qRoute('quant')),link('تدريبات المهارات اللفظية',tests('verbal-skills')))),
   card('٤. نماذج بوقت','٤ نماذج كمية من ٢٨ إلى ٣٢ سؤالًا. مؤقت تدريبي: ٣٠ دقيقة للنموذج، وليس موعدًا رسميًا.',link('افتح النماذج بوقت',tests('qudurat-timed-models'))),
-  card('٥. حلّ محاكاة كاملة','بعد التدريب بالوقت، انتقل إلى محاكاة كمي كاملة أو نموذج يجمع الكمي واللفظي.',E('div','schips',link('المحاكي الأول الكمي',sim1Route()),link('النماذج الكمية واللفظية',tests('qud-full'))))
+  card('٥. حلّ محاكاة كاملة','بعد التدريب بالوقت، انتقل إلى محاكاة كمي كاملة أو نموذج يجمع الكمي واللفظي.',E('div','schips',link('المحاكي الأول الكمي',sim1Route()),link('النماذج الكمية واللفظية',tests('qud-mixed-original-scored'))))
  ];
 }
 function foundationRoster(section){
