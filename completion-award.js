@@ -86,7 +86,12 @@
       const date = new Intl.DateTimeFormat(lang, {dateStyle: 'medium', calendar: 'gregory'}).format(at);
       facts.append(document.createTextNode(` · ${w.date}: ${date}`));
     }
-    cert.append(node('p', 'as-award-brand', w.brand), node('h3', '', w.title), node('p', '', w.body), facts, node('p', 'as-award-note', w.note));
+    const signature = node('p', 'as-award-signature', english ? 'Presented by' : 'مقدّمة من');
+    const giver = node('strong', '', 'الأستاذ عصام جاد');
+    giver.dir = 'rtl';
+    giver.lang = 'ar';
+    signature.append(giver);
+    cert.append(node('p', 'as-award-brand', w.brand), node('h3', '', w.title), node('p', '', w.body), facts, signature, node('p', 'as-award-note', w.note));
     const print = node('button', 'as-award-print-button', w.print);
     print.type = 'button';
     print.addEventListener('click', () => printCertificate(cert));
