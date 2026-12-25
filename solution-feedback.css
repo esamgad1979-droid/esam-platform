@@ -1,0 +1,55 @@
+/* Shared quiz feedback. Keep status (green/red) separate from the worked method (blue). */
+#study #sq-feedback,
+#practice-feedback {
+  font-size: clamp(1.125rem, 1rem + .65vw, 1.25rem);
+  line-height: 1.75;
+  padding: clamp(.75rem, 3vw, 1rem);
+  color: #20362c;
+  background: #f3f8f2;
+  border: 1px solid #abc7b4;
+  border-inline-start: .3rem solid #267457;
+  border-radius: .75rem;
+  min-inline-size: 0;
+}
+#study #sq-feedback[data-mark="bad"],
+#practice-feedback[data-mark="bad"] {
+  color: #652532;
+  background: #fff5f4;
+  border-color: #d9a6ac;
+  border-inline-start-color: #a03c50;
+}
+#study #sq-feedback:not([data-mark]) {
+  color: #153d57;
+  background: #f2f7fd;
+  border-color: #acc8de;
+  border-inline-start-color: #236984;
+}
+#study #sq-feedback > strong,
+#practice-feedback > strong { font-size: 1.05em; font-weight: 800; }
+#study #sq-feedback > p { margin-block: .35em 0; }
+#study #sq-feedback .solution-key,
+#exam-answer-review .review-key { color: #205441; font-weight: 750; }
+#exam-answer-review .review-key { font-size: 1.125rem; }
+#study #sq-feedback .solution-explanation,
+#practice-feedback .solution-explanation,
+#exam-answer-review .solution-explanation {
+  margin: .55em 0 .15em;
+  padding: .42em .60em .55em;
+  border-inline-start: .23rem solid #2a7993;
+  border-radius: .4rem;
+  background-color: #eaf5fb;
+  color: #173b54;
+  font-size: clamp(1.125rem, 1rem + .65vw, 1.25rem);
+  font-weight: 550;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+  min-inline-size: 0;
+}
+#study #sq-feedback .solution-explanation.sen-expl { text-align: left; }
+.solution-label {
+  display: block;
+  color: #15566d;
+  font-size: .90em;
+  font-weight: 800;
+  margin-block-end: .14em;
+}
