@@ -1,0 +1,4930 @@
+{
+  "title": "Chapter 3: Division · Test",
+  "source": {
+    "title": "Ministry of Education and Technical Education · Primary 3 Mathematics, Term 1 (2026/2027)",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/Math_EN_P3_T1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-chapter-p3-t1-c3-en-scored-1",
+      "title": "Test A",
+      "items": [
+        {
+          "id": "p3-c3-en-scored-1-01",
+          "bookUnit": 3,
+          "bookPage": 37,
+          "bookPrintedPage": 37,
+          "bookPdfPage": 37,
+          "bookExercise": "How to Solve, Example 1, select a sharing story for the given expression",
+          "lesson": "3-3",
+          "skill": "choose-sharing-story",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which story uses ",
+              [
+                "ltr",
+                [
+                  "32 ÷ 4"
+                ]
+              ],
+              " to find the size of each share?"
+            ],
+            [
+              [
+                "Put ",
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ],
+                " shells into packets, ",
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ],
+                " in each. Find the number of packets."
+              ],
+              [
+                "Find the total of ",
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ],
+                " and ",
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ],
+                "."
+              ],
+              [
+                "Take ",
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ],
+                " items away from ",
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ],
+                " items."
+              ],
+              [
+                "Share ",
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ],
+                " tiles equally among ",
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ],
+                " groups. Find the share."
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "32 ÷ 4 = 8"
+                ]
+              ],
+              ". This finds how many in one share."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-02",
+          "bookUnit": 3,
+          "bookPage": 41,
+          "bookPrintedPage": 41,
+          "bookPdfPage": 41,
+          "bookExercise": "Try Q1–2, multiplicative comparison of counts",
+          "lesson": "3-4",
+          "skill": "times-as-many",
+          "questionType": "mcq",
+          "q": [
+            [
+              "One shelf holds ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " books and another holds ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". How many times as many books does the first shelf hold?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Compare by dividing the larger count by the reference count: ",
+              [
+                "ltr",
+                [
+                  "12 ÷ 4 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-03",
+          "bookUnit": 3,
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 32,
+          "bookExercise": "Learn, inverse fact from the divisor’s times table",
+          "lesson": "3-1",
+          "skill": "missing-dividend",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Find the missing number: ",
+              [
+                "ltr",
+                [
+                  "□ ÷ 7 = 4"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "35"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The missing dividend is the product: ",
+              [
+                "ltr",
+                [
+                  "7 × 4 = 28"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-04",
+          "bookUnit": 3,
+          "bookPage": 35,
+          "bookPrintedPage": 35,
+          "bookPdfPage": 35,
+          "bookExercise": "Try Q2 and Q4; Exercise Q3, equal groups of a given size",
+          "lesson": "3-2",
+          "skill": "group-count",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Pack ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " shells in groups of ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". How many full groups can you make?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 5 = 15"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "15 ÷ 3 = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-05",
+          "bookUnit": 3,
+          "bookPage": 37,
+          "bookPrintedPage": 37,
+          "bookPdfPage": 37,
+          "bookExercise": "How to Solve, Example 2, select a grouping story for the given expression",
+          "lesson": "3-3",
+          "skill": "choose-measurement-story",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which story uses ",
+              [
+                "ltr",
+                [
+                  "14 ÷ 7"
+                ]
+              ],
+              " to find the number of groups?"
+            ],
+            [
+              [
+                "Share ",
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ],
+                " tiles equally among ",
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ],
+                " groups. Find the share."
+              ],
+              [
+                "Find the total of ",
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ],
+                " and ",
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ],
+                "."
+              ],
+              [
+                "Take ",
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ],
+                " items away from ",
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ],
+                " items."
+              ],
+              [
+                "Put ",
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ],
+                " shells into packets, ",
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ],
+                " in each. Find the number of packets."
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "14 ÷ 7 = 2"
+                ]
+              ],
+              ". This finds how many equal groups."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-06",
+          "bookUnit": 3,
+          "bookPage": 41,
+          "bookPrintedPage": 41,
+          "bookPdfPage": 41,
+          "bookExercise": "Try Q3, multiplicative comparison of lengths",
+          "lesson": "3-4",
+          "skill": "times-as-long",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A green string is ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " cm long and a white string is ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " cm long. How many times as long as the white string is the green one?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The number of times is the green length divided by the white length: ",
+              [
+                "ltr",
+                [
+                  "12 ÷ 2 = 6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-07",
+          "bookUnit": 3,
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 32,
+          "bookExercise": "Learn, dividend/divisor/quotient vocabulary",
+          "lesson": "3-1",
+          "skill": "identify-divisor",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which number is the divisor in ",
+              [
+                "ltr",
+                [
+                  "54 ÷ 9 = 6"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "54"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The divisor is the number after ",
+              [
+                "ltr",
+                [
+                  "÷"
+                ]
+              ],
+              ", so it is ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-08",
+          "bookUnit": 3,
+          "bookPage": 35,
+          "bookPrintedPage": 35,
+          "bookPdfPage": 35,
+          "bookExercise": "Try Q3 and Exercise Q4, equally long pieces",
+          "lesson": "3-2",
+          "skill": "segment-length",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A ",
+              [
+                "ltr",
+                [
+                  "16"
+                ]
+              ],
+              " cm paper strip is cut into ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " equally long pieces. How long is each piece, in cm?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 2 = 16"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "16 ÷ 8 = 2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-09",
+          "bookUnit": 3,
+          "bookPage": 38,
+          "bookPrintedPage": 38,
+          "bookPdfPage": 38,
+          "bookExercise": "Try, match stories to operations",
+          "lesson": "3-3",
+          "skill": "story-operation",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A class needs ",
+              [
+                "ltr",
+                [
+                  "21"
+                ]
+              ],
+              " tiles. Teams are given ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " each from that total. Which operation finds the number of teams?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "21 × 3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "21 + 3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "21 − 3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "21 ÷ 3"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 7 = 21"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "21 ÷ 3 = 7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-10",
+          "bookUnit": 3,
+          "bookPage": 40,
+          "bookPrintedPage": 40,
+          "bookPdfPage": 40,
+          "bookExercise": "Learn, identify the reference number as divisor",
+          "lesson": "3-4",
+          "skill": "reference-number",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Table A has ",
+              [
+                "ltr",
+                [
+                  "24"
+                ]
+              ],
+              " blocks. Table B has ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". To find how many times as many A has as B, which number is the divisor?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "21"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Table B is the reference. Its count, ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ", is the divisor in ",
+              [
+                "ltr",
+                [
+                  "24 ÷ 3 = 8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-11",
+          "bookUnit": 3,
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 32,
+          "bookExercise": "Learn, check division in the divisor’s times table",
+          "lesson": "3-1",
+          "skill": "inverse-fact",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which multiplication fact can check ",
+              [
+                "ltr",
+                [
+                  "8 ÷ 4"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2 × 8 = 4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4 × 2 = 8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8 × 4 = 2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4 × 8 = 2"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 2 = 8"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "8 ÷ 4 = 2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-12",
+          "bookUnit": 3,
+          "bookPage": 34,
+          "bookPrintedPage": 34,
+          "bookPdfPage": 34,
+          "bookExercise": "Examples, separating share per person from group size",
+          "lesson": "3-2",
+          "skill": "sharing-equation",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " tiles are shared equally among ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " teams. Which equation gives the number per team?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3 ÷ 18 = 6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18 + 3 = 6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18 ÷ 3 = 6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18 ÷ 6 = 3"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 6 = 18"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "18 ÷ 3 = 6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-13",
+          "bookUnit": 3,
+          "bookPage": 39,
+          "bookPrintedPage": 39,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise, complete a division story",
+          "lesson": "3-3",
+          "skill": "missing-story-phrase",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Complete a problem for ",
+              [
+                "ltr",
+                [
+                  "8 ÷ 2"
+                ]
+              ],
+              ": There are ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " shells."
+            ],
+            [
+              [
+                "add ",
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ],
+                " and ask how many there are now."
+              ],
+              [
+                "set aside ",
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ],
+                " and ask how many remain."
+              ],
+              [
+                "make ",
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ],
+                " piles of ",
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ],
+                " and ask for the total."
+              ],
+              [
+                "put ",
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ],
+                " in each packet and ask how many packets."
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "2 × 4 = 8"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "8 ÷ 2 = 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-14",
+          "bookUnit": 3,
+          "bookPage": 41,
+          "bookPrintedPage": 41,
+          "bookPdfPage": 41,
+          "bookExercise": "Example Q2 and Try, choose the division equation for a comparison",
+          "lesson": "3-4",
+          "skill": "time-compare-equation",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A walk took ",
+              [
+                "ltr",
+                [
+                  "42"
+                ]
+              ],
+              " minutes. Another took ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " minutes. Which equation compares the longer time to the shorter one in number of times?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "42 ÷ 7 = 6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "42 ÷ 6 = 7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7 ÷ 42 = 6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "42 + 7 = 6"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "7 × 6 = 42"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "42 ÷ 7 = 6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-15",
+          "bookUnit": 3,
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Try Q11–12 and Exercise Q11–12, zero divided by a nonzero number",
+          "lesson": "3-1",
+          "skill": "zero-dividend",
+          "questionType": "mcq",
+          "q": [
+            [
+              "What is the quotient when ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              " is divided by ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Zero is the quotient because ",
+              [
+                "ltr",
+                [
+                  "4 × 0 = 0"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-16",
+          "bookUnit": 3,
+          "bookPage": 35,
+          "bookPrintedPage": 35,
+          "bookPdfPage": 35,
+          "bookExercise": "Try Q2 and Q4, identify the number of groups",
+          "lesson": "3-2",
+          "skill": "groups-equation",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " shells are packed, ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " in each package. Which equation finds the number of packages?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3 ÷ 6 = 2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6 + 3 = 2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6 ÷ 3 = 2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6 ÷ 2 = 3"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 2 = 6"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "6 ÷ 3 = 2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-17",
+          "bookUnit": 3,
+          "bookPage": 37,
+          "bookPrintedPage": 37,
+          "bookPdfPage": 37,
+          "bookExercise": "How to Solve, Example 2, explain divisor in a grouping story",
+          "lesson": "3-3",
+          "skill": "what-divisor-means",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "24"
+                ]
+              ],
+              " items are sorted with ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " in each box. In ",
+              [
+                "ltr",
+                [
+                  "24 ÷ 8"
+                ]
+              ],
+              ", what does ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " mean?"
+            ],
+            [
+              [
+                "Number of boxes"
+              ],
+              [
+                "All the items"
+              ],
+              [
+                "Items left over"
+              ],
+              [
+                "Items in each box"
+              ]
+            ],
+            3,
+            [
+              "The divisor ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " is the number put in each box. The quotient ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " counts boxes."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-18",
+          "bookUnit": 3,
+          "bookPage": 41,
+          "bookPrintedPage": 41,
+          "bookPdfPage": 41,
+          "bookExercise": "How to Solve, validate a comparison with division",
+          "lesson": "3-4",
+          "skill": "correct-times-claim",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A pupil says ",
+              [
+                "ltr",
+                [
+                  "63"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " times as many as ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              ". What is the correct number of times?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "54"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "9 × 7 = 63"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "63 ÷ 9 = 7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-19",
+          "bookUnit": 3,
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 32,
+          "bookExercise": "Learn, multiplication and division facts",
+          "lesson": "3-1",
+          "skill": "find-divisor",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Find the number that makes ",
+              [
+                "ltr",
+                [
+                  "56 ÷ □ = 8"
+                ]
+              ],
+              " true."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "56"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The divisor multiplied by ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " must give ",
+              [
+                "ltr",
+                [
+                  "56"
+                ]
+              ],
+              ". That divisor is ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-20",
+          "bookUnit": 3,
+          "bookPage": 34,
+          "bookPrintedPage": 34,
+          "bookPdfPage": 34,
+          "bookExercise": "Examples, use multiplication to check equal sharing",
+          "lesson": "3-2",
+          "skill": "check-sharing",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Each of ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " pupils got ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " stickers, with none left. How many were shared?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "There were ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " equal shares, each of size ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "2 × 8 = 16"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-21",
+          "bookUnit": 3,
+          "bookPage": 37,
+          "bookPrintedPage": 37,
+          "bookPdfPage": 37,
+          "bookExercise": "How to Solve, Example 1, explain quotient in a sharing story",
+          "lesson": "3-3",
+          "skill": "what-answer-means",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              " tiles are shared equally among ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " children. What does ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " mean in ",
+              [
+                "ltr",
+                [
+                  "14 ÷ 2 = 7"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "The number of children"
+              ],
+              [
+                "The total shared"
+              ],
+              [
+                "The number left over"
+              ],
+              [
+                "The share of one child"
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "14 ÷ 2 = 7"
+                ]
+              ],
+              ". The quotient gives how many each child gets."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-22",
+          "bookUnit": 3,
+          "bookPage": 41,
+          "bookPrintedPage": 41,
+          "bookPdfPage": 41,
+          "bookExercise": "Exercise, reason about pairs with the same times-as-many relation",
+          "lesson": "3-4",
+          "skill": "which-pair",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In which pair is the first number exactly ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " times the second?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(35, 5)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(40, 5)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(30, 5)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(54, 6)"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 7 = 35"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "35 ÷ 5 = 7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-23",
+          "bookUnit": 3,
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Try and Exercise, recall and compare division facts",
+          "lesson": "3-1",
+          "skill": "count-equal-quotients",
+          "questionType": "mcq",
+          "q": [
+            [
+              "How many expressions have quotient ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "? ",
+              [
+                "ltr",
+                [
+                  "30 ÷ 5"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "36 ÷ 6"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "49 ÷ 7"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "25 ÷ 5"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The four quotients in order are ",
+              [
+                "ltr",
+                [
+                  "6, 6, 7, 5"
+                ]
+              ],
+              ". Exactly two are ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-24",
+          "bookUnit": 3,
+          "bookPage": 35,
+          "bookPrintedPage": 35,
+          "bookPdfPage": 35,
+          "bookExercise": "Try Q2, recipients when the share size is fixed",
+          "lesson": "3-2",
+          "skill": "recipient-count",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A coach has ",
+              [
+                "ltr",
+                [
+                  "72"
+                ]
+              ],
+              " tokens and gives ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " to each player. How many players receive tokens?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "64"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "72"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 9 = 72"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "72 ÷ 8 = 9"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-25",
+          "bookUnit": 3,
+          "bookPage": 37,
+          "bookPrintedPage": 37,
+          "bookPdfPage": 37,
+          "bookExercise": "How to Solve, Examples 1 and 2, same sentence and different meanings",
+          "lesson": "3-3",
+          "skill": "two-division-stories",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Story A shares ",
+              [
+                "ltr",
+                [
+                  "72"
+                ]
+              ],
+              " equally among ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " children. Story B puts ",
+              [
+                "ltr",
+                [
+                  "72"
+                ]
+              ],
+              " in bags of ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              ". What is true?"
+            ],
+            [
+              [
+                "Only story A uses division."
+              ],
+              [
+                "Only story B uses division."
+              ],
+              [
+                "Both quotients count children."
+              ],
+              [
+                "The same quotient counts different things."
+              ]
+            ],
+            3,
+            [
+              "Both use ",
+              [
+                "ltr",
+                [
+                  "72 ÷ 9 = 8"
+                ]
+              ],
+              ". In A, ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " is a share; in B, it is a number of bags."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-26",
+          "bookUnit": 3,
+          "bookPage": 40,
+          "bookPrintedPage": 40,
+          "bookPdfPage": 40,
+          "bookExercise": "Learn, distinguish multiplication-based comparison from difference",
+          "lesson": "3-4",
+          "skill": "difference-vs-times",
+          "questionType": "mcq",
+          "q": [
+            [
+              "There are ",
+              [
+                "ltr",
+                [
+                  "32"
+                ]
+              ],
+              " square tiles and ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " round tiles. How many times as many square tiles as round tiles are there? Give a number of times, not a difference."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Divide to find how many times: ",
+              [
+                "ltr",
+                [
+                  "32 ÷ 8 = 4"
+                ]
+              ],
+              ". Subtraction would instead give the difference, ",
+              [
+                "ltr",
+                [
+                  "24"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-27",
+          "bookUnit": 3,
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Try and Exercise, use multiplication to check a division",
+          "lesson": "3-1",
+          "skill": "correct-division",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A pupil wrote ",
+              [
+                "ltr",
+                [
+                  "20 ÷ 5 = 5"
+                ]
+              ],
+              ". What is the correct quotient?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 4 = 20"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "20 ÷ 5 = 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-28",
+          "bookUnit": 3,
+          "bookPage": 35,
+          "bookPrintedPage": 35,
+          "bookPdfPage": 35,
+          "bookExercise": "Exercise Q3, apply a second grouping to an evenly divided total",
+          "lesson": "3-2",
+          "skill": "remaining-groups",
+          "questionType": "mcq",
+          "q": [
+            [
+              "There are ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " items. Keep ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " aside and put ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " in each pile. How many piles can you make with the rest?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "First ",
+              [
+                "ltr",
+                [
+                  "15 − 3 = 12"
+                ]
+              ],
+              " items remain. Then ",
+              [
+                "ltr",
+                [
+                  "12 ÷ 3 = 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-29",
+          "bookUnit": 3,
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Try and Exercise, evaluate a division sentence",
+          "lesson": "3-1",
+          "skill": "quotient",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which quotient is greater, ",
+              [
+                "ltr",
+                [
+                  "28 ÷ 4"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "24 ÷ 6"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "28 ÷ 4 = 7"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "24 ÷ 6 = 4"
+                ]
+              ],
+              ". Since ",
+              [
+                "ltr",
+                [
+                  "7 > 4"
+                ]
+              ],
+              ", the greater quotient is ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-1-30",
+          "bookUnit": 3,
+          "bookPage": 35,
+          "bookPrintedPage": 35,
+          "bookPdfPage": 35,
+          "bookExercise": "Try Q1; Exercise Q1–2, equal sharing",
+          "lesson": "3-2",
+          "skill": "share-each",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Share ",
+              [
+                "ltr",
+                [
+                  "35"
+                ]
+              ],
+              " tiles equally among ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " children. How many does each get?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "35"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "7 × 5 = 35"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "35 ÷ 7 = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-chapter-p3-t1-c3-en-scored-2",
+      "title": "Test B",
+      "items": [
+        {
+          "id": "p3-c3-en-scored-2-01",
+          "bookUnit": 3,
+          "bookPage": 37,
+          "bookPrintedPage": 37,
+          "bookPdfPage": 37,
+          "bookExercise": "How to Solve, Example 2, select a grouping story for the given expression",
+          "lesson": "3-3",
+          "skill": "choose-measurement-story",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which story uses ",
+              [
+                "ltr",
+                [
+                  "36 ÷ 9"
+                ]
+              ],
+              " to find the number of groups?"
+            ],
+            [
+              [
+                "Put ",
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ],
+                " buttons into packets, ",
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ],
+                " in each. Find the number of packets."
+              ],
+              [
+                "Share ",
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ],
+                " counters equally among ",
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ],
+                " groups. Find the share."
+              ],
+              [
+                "Find the total of ",
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ],
+                " and ",
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ],
+                "."
+              ],
+              [
+                "Take ",
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ],
+                " items away from ",
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ],
+                " items."
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "36 ÷ 9 = 4"
+                ]
+              ],
+              ". This finds how many equal groups."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-02",
+          "bookUnit": 3,
+          "bookPage": 41,
+          "bookPrintedPage": 41,
+          "bookPdfPage": 41,
+          "bookExercise": "Try Q3, multiplicative comparison of lengths",
+          "lesson": "3-4",
+          "skill": "times-as-long",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A green string is ",
+              [
+                "ltr",
+                [
+                  "63"
+                ]
+              ],
+              " cm long and a white string is ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " cm long. How many times as long as the white string is the green one?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "56"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The number of times is the green length divided by the white length: ",
+              [
+                "ltr",
+                [
+                  "63 ÷ 7 = 9"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-03",
+          "bookUnit": 3,
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 32,
+          "bookExercise": "Learn, dividend/divisor/quotient vocabulary",
+          "lesson": "3-1",
+          "skill": "identify-divisor",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which number is the divisor in ",
+              [
+                "ltr",
+                [
+                  "12 ÷ 3 = 4"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The divisor is the number after ",
+              [
+                "ltr",
+                [
+                  "÷"
+                ]
+              ],
+              ", so it is ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-04",
+          "bookUnit": 3,
+          "bookPage": 35,
+          "bookPrintedPage": 35,
+          "bookPdfPage": 35,
+          "bookExercise": "Try Q3 and Exercise Q4, equally long pieces",
+          "lesson": "3-2",
+          "skill": "segment-length",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " cm paper strip is cut into ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " equally long pieces. How long is each piece, in cm?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 3 = 12"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "12 ÷ 4 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-05",
+          "bookUnit": 3,
+          "bookPage": 38,
+          "bookPrintedPage": 38,
+          "bookPdfPage": 38,
+          "bookExercise": "Try, match stories to operations",
+          "lesson": "3-3",
+          "skill": "story-operation",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A class needs ",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              " counters. Teams are given ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " each from that total. Which operation finds the number of teams?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "36 ÷ 4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "36 × 4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "36 + 4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "36 − 4"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 9 = 36"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "36 ÷ 4 = 9"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-06",
+          "bookUnit": 3,
+          "bookPage": 40,
+          "bookPrintedPage": 40,
+          "bookPdfPage": 40,
+          "bookExercise": "Learn, identify the reference number as divisor",
+          "lesson": "3-4",
+          "skill": "reference-number",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Table A has ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " blocks. Table B has ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ". To find how many times as many A has as B, which number is the divisor?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Table B is the reference. Its count, ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ", is the divisor in ",
+              [
+                "ltr",
+                [
+                  "30 ÷ 6 = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-07",
+          "bookUnit": 3,
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 32,
+          "bookExercise": "Learn, check division in the divisor’s times table",
+          "lesson": "3-1",
+          "skill": "inverse-fact",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which multiplication fact can check ",
+              [
+                "ltr",
+                [
+                  "32 ÷ 4"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4 × 32 = 8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8 × 32 = 4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4 × 8 = 32"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "32 × 4 = 8"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 8 = 32"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "32 ÷ 4 = 8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-08",
+          "bookUnit": 3,
+          "bookPage": 34,
+          "bookPrintedPage": 34,
+          "bookPdfPage": 34,
+          "bookExercise": "Examples, separating share per person from group size",
+          "lesson": "3-2",
+          "skill": "sharing-equation",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " counters are shared equally among ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " teams. Which equation gives the number per team?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12 ÷ 6 = 2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2 ÷ 12 = 6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12 + 2 = 6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12 ÷ 2 = 6"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "2 × 6 = 12"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "12 ÷ 2 = 6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-09",
+          "bookUnit": 3,
+          "bookPage": 39,
+          "bookPrintedPage": 39,
+          "bookPdfPage": 39,
+          "bookExercise": "Exercise, complete a division story",
+          "lesson": "3-3",
+          "skill": "missing-story-phrase",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Complete a problem for ",
+              [
+                "ltr",
+                [
+                  "10 ÷ 5"
+                ]
+              ],
+              ": There are ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " buttons."
+            ],
+            [
+              [
+                "put ",
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ],
+                " in each packet and ask how many packets."
+              ],
+              [
+                "add ",
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ],
+                " and ask how many there are now."
+              ],
+              [
+                "set aside ",
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ],
+                " and ask how many remain."
+              ],
+              [
+                "make ",
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ],
+                " piles of ",
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ],
+                " and ask for the total."
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 2 = 10"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "10 ÷ 5 = 2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-10",
+          "bookUnit": 3,
+          "bookPage": 41,
+          "bookPrintedPage": 41,
+          "bookPdfPage": 41,
+          "bookExercise": "Example Q2 and Try, choose the division equation for a comparison",
+          "lesson": "3-4",
+          "skill": "time-compare-equation",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A walk took ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              " minutes. Another took ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " minutes. Which equation compares the longer time to the shorter one in number of times?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "40 + 5 = 8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40 ÷ 5 = 8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40 ÷ 8 = 5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5 ÷ 40 = 8"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 8 = 40"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "40 ÷ 5 = 8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-11",
+          "bookUnit": 3,
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Try Q11–12 and Exercise Q11–12, zero divided by a nonzero number",
+          "lesson": "3-1",
+          "skill": "zero-dividend",
+          "questionType": "mcq",
+          "q": [
+            [
+              "What is the quotient when ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              " is divided by ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Zero is the quotient because ",
+              [
+                "ltr",
+                [
+                  "7 × 0 = 0"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-12",
+          "bookUnit": 3,
+          "bookPage": 35,
+          "bookPrintedPage": 35,
+          "bookPdfPage": 35,
+          "bookExercise": "Try Q2 and Q4, identify the number of groups",
+          "lesson": "3-2",
+          "skill": "groups-equation",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "24"
+                ]
+              ],
+              " buttons are packed, ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " in each package. Which equation finds the number of packages?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "24 ÷ 8 = 3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3 ÷ 24 = 8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24 + 3 = 8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24 ÷ 3 = 8"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 8 = 24"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "24 ÷ 3 = 8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-13",
+          "bookUnit": 3,
+          "bookPage": 37,
+          "bookPrintedPage": 37,
+          "bookPdfPage": 37,
+          "bookExercise": "How to Solve, Example 2, explain divisor in a grouping story",
+          "lesson": "3-3",
+          "skill": "what-divisor-means",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "42"
+                ]
+              ],
+              " items are sorted with ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " in each box. In ",
+              [
+                "ltr",
+                [
+                  "42 ÷ 6"
+                ]
+              ],
+              ", what does ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " mean?"
+            ],
+            [
+              [
+                "Items in each box"
+              ],
+              [
+                "Number of boxes"
+              ],
+              [
+                "All the items"
+              ],
+              [
+                "Items left over"
+              ]
+            ],
+            0,
+            [
+              "The divisor ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " is the number put in each box. The quotient ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " counts boxes."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-14",
+          "bookUnit": 3,
+          "bookPage": 41,
+          "bookPrintedPage": 41,
+          "bookPdfPage": 41,
+          "bookExercise": "How to Solve, validate a comparison with division",
+          "lesson": "3-4",
+          "skill": "correct-times-claim",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A pupil says ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " times as many as ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". What is the correct number of times?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 5 = 20"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "20 ÷ 4 = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-15",
+          "bookUnit": 3,
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 32,
+          "bookExercise": "Learn, multiplication and division facts",
+          "lesson": "3-1",
+          "skill": "find-divisor",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Find the number that makes ",
+              [
+                "ltr",
+                [
+                  "21 ÷ □ = 7"
+                ]
+              ],
+              " true."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The divisor multiplied by ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " must give ",
+              [
+                "ltr",
+                [
+                  "21"
+                ]
+              ],
+              ". That divisor is ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-16",
+          "bookUnit": 3,
+          "bookPage": 34,
+          "bookPrintedPage": 34,
+          "bookPdfPage": 34,
+          "bookExercise": "Examples, use multiplication to check equal sharing",
+          "lesson": "3-2",
+          "skill": "check-sharing",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Each of ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " pupils got ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " stickers, with none left. How many were shared?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "49"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "35"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "42"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "There were ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " equal shares, each of size ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "7 × 6 = 42"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-17",
+          "bookUnit": 3,
+          "bookPage": 37,
+          "bookPrintedPage": 37,
+          "bookPdfPage": 37,
+          "bookExercise": "How to Solve, Example 1, explain quotient in a sharing story",
+          "lesson": "3-3",
+          "skill": "what-answer-means",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " counters are shared equally among ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " children. What does ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " mean in ",
+              [
+                "ltr",
+                [
+                  "6 ÷ 2 = 3"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "The share of one child"
+              ],
+              [
+                "The number of children"
+              ],
+              [
+                "The total shared"
+              ],
+              [
+                "The number left over"
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "6 ÷ 2 = 3"
+                ]
+              ],
+              ". The quotient gives how many each child gets."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-18",
+          "bookUnit": 3,
+          "bookPage": 41,
+          "bookPrintedPage": 41,
+          "bookPdfPage": 41,
+          "bookExercise": "Exercise, reason about pairs with the same times-as-many relation",
+          "lesson": "3-4",
+          "skill": "which-pair",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In which pair is the first number exactly ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " times the second?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "(70, 7)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(48, 6)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(54, 6)"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "(42, 6)"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "6 × 8 = 48"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "48 ÷ 6 = 8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-19",
+          "bookUnit": 3,
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Try and Exercise, recall and compare division facts",
+          "lesson": "3-1",
+          "skill": "count-equal-quotients",
+          "questionType": "mcq",
+          "q": [
+            [
+              "How many expressions have quotient ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "? ",
+              [
+                "ltr",
+                [
+                  "42 ÷ 6"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "49 ÷ 7"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "64 ÷ 8"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "36 ÷ 6"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The four quotients in order are ",
+              [
+                "ltr",
+                [
+                  "7, 7, 8, 6"
+                ]
+              ],
+              ". Exactly two are ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-20",
+          "bookUnit": 3,
+          "bookPage": 35,
+          "bookPrintedPage": 35,
+          "bookPdfPage": 35,
+          "bookExercise": "Try Q2, recipients when the share size is fixed",
+          "lesson": "3-2",
+          "skill": "recipient-count",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A coach has ",
+              [
+                "ltr",
+                [
+                  "63"
+                ]
+              ],
+              " tokens and gives ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " to each player. How many players receive tokens?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "54"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "63"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "9 × 7 = 63"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "63 ÷ 9 = 7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-21",
+          "bookUnit": 3,
+          "bookPage": 37,
+          "bookPrintedPage": 37,
+          "bookPdfPage": 37,
+          "bookExercise": "How to Solve, Examples 1 and 2, same sentence and different meanings",
+          "lesson": "3-3",
+          "skill": "two-division-stories",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Story A shares ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " equally among ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " children. Story B puts ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " in bags of ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ". What is true?"
+            ],
+            [
+              [
+                "The same quotient counts different things."
+              ],
+              [
+                "Only story A uses division."
+              ],
+              [
+                "Only story B uses division."
+              ],
+              [
+                "Both quotients count children."
+              ]
+            ],
+            0,
+            [
+              "Both use ",
+              [
+                "ltr",
+                [
+                  "18 ÷ 6 = 3"
+                ]
+              ],
+              ". In A, ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " is a share; in B, it is a number of bags."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-22",
+          "bookUnit": 3,
+          "bookPage": 40,
+          "bookPrintedPage": 40,
+          "bookPdfPage": 40,
+          "bookExercise": "Learn, distinguish multiplication-based comparison from difference",
+          "lesson": "3-4",
+          "skill": "difference-vs-times",
+          "questionType": "mcq",
+          "q": [
+            [
+              "There are ",
+              [
+                "ltr",
+                [
+                  "54"
+                ]
+              ],
+              " square tiles and ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " round tiles. How many times as many square tiles as round tiles are there? Give a number of times, not a difference."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Divide to find how many times: ",
+              [
+                "ltr",
+                [
+                  "54 ÷ 6 = 9"
+                ]
+              ],
+              ". Subtraction would instead give the difference, ",
+              [
+                "ltr",
+                [
+                  "48"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-23",
+          "bookUnit": 3,
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Try and Exercise, use multiplication to check a division",
+          "lesson": "3-1",
+          "skill": "correct-division",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A pupil wrote ",
+              [
+                "ltr",
+                [
+                  "24 ÷ 8 = 4"
+                ]
+              ],
+              ". What is the correct quotient?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 3 = 24"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "24 ÷ 8 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-24",
+          "bookUnit": 3,
+          "bookPage": 35,
+          "bookPrintedPage": 35,
+          "bookPdfPage": 35,
+          "bookExercise": "Exercise Q3, apply a second grouping to an evenly divided total",
+          "lesson": "3-2",
+          "skill": "remaining-groups",
+          "questionType": "mcq",
+          "q": [
+            [
+              "There are ",
+              [
+                "ltr",
+                [
+                  "48"
+                ]
+              ],
+              " items. Keep ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " aside and put ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " in each pile. How many piles can you make with the rest?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "First ",
+              [
+                "ltr",
+                [
+                  "48 − 8 = 40"
+                ]
+              ],
+              " items remain. Then ",
+              [
+                "ltr",
+                [
+                  "40 ÷ 8 = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-25",
+          "bookUnit": 3,
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Try and Exercise, evaluate a division sentence",
+          "lesson": "3-1",
+          "skill": "quotient",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Find ",
+              [
+                "ltr",
+                [
+                  "16 ÷ 2"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "2 × 8 = 16"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "16 ÷ 2 = 8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-26",
+          "bookUnit": 3,
+          "bookPage": 35,
+          "bookPrintedPage": 35,
+          "bookPdfPage": 35,
+          "bookExercise": "Try Q1; Exercise Q1–2, equal sharing",
+          "lesson": "3-2",
+          "skill": "share-each",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Share ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              " counters equally among ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " children. How many does each get?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "2 × 7 = 14"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "14 ÷ 2 = 7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-27",
+          "bookUnit": 3,
+          "bookPage": 37,
+          "bookPrintedPage": 37,
+          "bookPdfPage": 37,
+          "bookExercise": "How to Solve, Example 1, select a sharing story for the given expression",
+          "lesson": "3-3",
+          "skill": "choose-sharing-story",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which story uses ",
+              [
+                "ltr",
+                [
+                  "32 ÷ 8"
+                ]
+              ],
+              " to find the size of each share?"
+            ],
+            [
+              [
+                "Find the total of ",
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ],
+                " and ",
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ],
+                "."
+              ],
+              [
+                "Take ",
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ],
+                " items away from ",
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ],
+                " items."
+              ],
+              [
+                "Share ",
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ],
+                " counters equally among ",
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ],
+                " groups. Find the share."
+              ],
+              [
+                "Put ",
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ],
+                " buttons into packets, ",
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ],
+                " in each. Find the number of packets."
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "32 ÷ 8 = 4"
+                ]
+              ],
+              ". This finds how many in one share."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-28",
+          "bookUnit": 3,
+          "bookPage": 41,
+          "bookPrintedPage": 41,
+          "bookPdfPage": 41,
+          "bookExercise": "Try Q1–2, multiplicative comparison of counts",
+          "lesson": "3-4",
+          "skill": "times-as-many",
+          "questionType": "mcq",
+          "q": [
+            [
+              "One shelf holds ",
+              [
+                "ltr",
+                [
+                  "27"
+                ]
+              ],
+              " books and another holds ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              ". How many times as many books does the first shelf hold?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Compare by dividing the larger count by the reference count: ",
+              [
+                "ltr",
+                [
+                  "27 ÷ 9 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-29",
+          "bookUnit": 3,
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 32,
+          "bookExercise": "Learn, inverse fact from the divisor’s times table",
+          "lesson": "3-1",
+          "skill": "missing-dividend",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Find the missing number: ",
+              [
+                "ltr",
+                [
+                  "□ ÷ 8 = 9"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "72"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "80"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The missing dividend is the product: ",
+              [
+                "ltr",
+                [
+                  "8 × 9 = 72"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c3-en-scored-2-30",
+          "bookUnit": 3,
+          "bookPage": 35,
+          "bookPrintedPage": 35,
+          "bookPdfPage": 35,
+          "bookExercise": "Try Q2 and Q4; Exercise Q3, equal groups of a given size",
+          "lesson": "3-2",
+          "skill": "group-count",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Pack ",
+              [
+                "ltr",
+                [
+                  "72"
+                ]
+              ],
+              " buttons in groups of ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              ". How many full groups can you make?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "72"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "63"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "9 × 8 = 72"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "72 ÷ 9 = 8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
