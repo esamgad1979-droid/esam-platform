@@ -256,8 +256,8 @@ async function qLanding(){
   const title='مذكرات القدرات', file='qudurat-booklet-december.pdf';
   document.title=title+' · منصة الشهد';
   frame(title,'مذكرات القدرات للقراءة والتحميل.',[...trail,['القدرات',qRoute()]]);
-  const key='qudurat-booklet-december-answers.pdf';
-  row('المذكرات',null,[card('مذكرة الشهد ٢ · قدرات كمي · ديسمبر ٢٠٢٦','٤٣ مجموعة تدريبية متنوعة · ٣٢٦ سؤالًا في ٤١ صفحة. نموذج الإجابة المشروح منفصل (١٨ صفحة).',E('div','schips',el('a',{href:file,target:'_blank',rel:'noopener',class:'sbtn primary'},'اقرأ مذكرة الأسئلة (PDF)'),el('a',{href:file,download:'',class:'sbtn'},'حمّل مذكرة الأسئلة'),el('a',{href:key,target:'_blank',rel:'noopener',class:'sbtn'},'اقرأ الإجابات المشروحة (PDF)'),el('a',{href:key,download:'',class:'sbtn'},'حمّل الإجابات المشروحة'),A('تدرّب على الأسئلة داخل المنصة',tests('december-quant-practice'))))]);
+  const key='qudurat-booklet-december-answers.pdf', laws='qudurat-laws-worked-examples.pdf';
+  row('المذكرات',null,[card('ملخص قوانين القدرات - بالأمثلة المحلولة','القسم الكمي · ٢٩ صفحة · إعداد الأستاذ عصام جاد.',E('div','schips',el('a',{href:laws,target:'_blank',rel:'noopener',class:'sbtn primary'},'افتح ملخص القوانين (PDF)'),el('a',{href:laws,download:'ملخص قوانين القدرات - بالأمثلة المحلولة.pdf',class:'sbtn'},'حمّل ملخص القوانين'))),card('مذكرة الشهد ٢ · قدرات كمي · ديسمبر ٢٠٢٦','٤٣ مجموعة تدريبية متنوعة · ٣٢٦ سؤالًا في ٤١ صفحة. نموذج الإجابة المشروح منفصل (١٨ صفحة).',E('div','schips',el('a',{href:file,target:'_blank',rel:'noopener',class:'sbtn primary'},'اقرأ مذكرة الأسئلة (PDF)'),el('a',{href:file,download:'',class:'sbtn'},'حمّل مذكرة الأسئلة'),el('a',{href:key,target:'_blank',rel:'noopener',class:'sbtn'},'اقرأ الإجابات المشروحة (PDF)'),el('a',{href:key,download:'',class:'sbtn'},'حمّل الإجابات المشروحة'),A('تدرّب على الأسئلة داخل المنصة',tests('december-quant-practice'))))]);
   root.append(P('إذا لم يعرض جهازك ملف PDF، استخدم زر التحميل أو افتح التدريب التفاعلي.','snote'));return;
  }
  if(section==='original-2026'){
@@ -1935,6 +1935,7 @@ function studySearchItems(){
  add('scored',sim1Title,'قدرات كمي','محاكاة كاملة',sim1Route(),'٥٥ سؤالًا · تدريب واختبار');
  add('scored',original2026Title,'قدرات كمي ولفظي','متنوع',original2026Route(),'نماذج تدريبية');
  add('scored','اختبارات ديسمبر','قدرات كمي','متنوع',decemberRoute(),'٤٣ نموذجًا · تدريب واختبار');
+ add('booklets','ملخص قوانين القدرات - بالأمثلة المحلولة','القدرات','القسم الكمي',qRoute('booklets'),'٢٩ صفحة · إعداد الأستاذ عصام جاد','ملخص القوانين مذكرة الأمثلة المحلولة');
  add('booklets','مذكرة الشهد ٢ · قدرات كمي · ديسمبر ٢٠٢٦','القدرات','مهارات متنوعة',qRoute('booklets'),'٣٢٦ سؤالًا · إجابات مشروحة منفصلة');
  add('courses','المنهج السعودي','الرياضيات','ابتدائي ومتوسط وثانوي',gradeRoute({section:'saudi'}),'دروس وتدريبات واختبارات الفصل الأول','السعودية سعودي مناهج المملكة');
  add('courses',ebTitle,'المنهج المصري','المرحلة الثانوية',ebRoute(),'رياضيات الأولى والثانية الثانوية','بكالوريا بكالوريه البكالوريه المصريه');
