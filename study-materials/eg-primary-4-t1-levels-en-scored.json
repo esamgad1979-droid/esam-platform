@@ -1,0 +1,4319 @@
+{
+  "title": "Primary 4 Mathematics · Models by Level",
+  "note": "Term 1, 2026/2027 · Textbook-based questions, not official exams.",
+  "release": "eg-primary-4-levels-t1-v1",
+  "source": {
+    "title": "Primary 4 Mathematics · Student Book, Term 1 (2026/2027)",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Math_EN_P4_T1.pdf",
+    "sha256": "6f5dfdf07cedab8fc7cf7af1fdfd7afc248f5d848f9b702355f648b535c412dd"
+  },
+  "language": "en",
+  "numerals": "western",
+  "mode": "scored",
+  "models": [
+    {
+      "id": "eg-primary-4-t1-levels-en-scored-l1-m1",
+      "title": "Level 1 · Form 1",
+      "note": "Direct application · 8 questions",
+      "level": 1,
+      "items": [
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m1-q01",
+          "skill": "subtract-across-zeros",
+          "bookUnit": 2,
+          "bookLesson": "2.3",
+          "bookPage": 29,
+          "bookPrintedPage": 29,
+          "bookPdfPage": 37,
+          "bookExercise": "Subtraction with Regrouping · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Subtract ",
+              [
+                "ltr",
+                [
+                  "18,786"
+                ]
+              ],
+              " from ",
+              [
+                "ltr",
+                [
+                  "50,004"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "31228"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "41218"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "32218"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "31218"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Subtract ",
+              [
+                "ltr",
+                [
+                  "18,000"
+                ]
+              ],
+              " first to get ",
+              [
+                "ltr",
+                [
+                  "32,004"
+                ]
+              ],
+              ", then take away ",
+              [
+                "ltr",
+                [
+                  "786"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "32,004 − 786 = 31,218"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m1-q02",
+          "skill": "capacity-l-to-ml",
+          "bookUnit": 3,
+          "bookLesson": "3.3",
+          "bookPage": 45,
+          "bookPrintedPage": 45,
+          "bookPdfPage": 53,
+          "bookExercise": "Units of Capacity · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A container holds ",
+              [
+                "ltr",
+                [
+                  "9 L"
+                ]
+              ],
+              ". How many milliliters does it hold?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "900"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90000"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Each liter is ",
+              [
+                "ltr",
+                [
+                  "1,000 mL"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "9 × 1,000 = 9,000"
+                ]
+              ],
+              ". It holds ",
+              [
+                "ltr",
+                [
+                  "9,000 mL"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m1-q03",
+          "skill": "unknown-length-from-area",
+          "bookUnit": 4,
+          "bookLesson": "4.3",
+          "bookPage": 64,
+          "bookPrintedPage": 64,
+          "bookPdfPage": 72,
+          "bookExercise": "Unknown Dimensions · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A rectangle has area ",
+              [
+                "ltr",
+                [
+                  "56 cm²"
+                ]
+              ],
+              " and width ",
+              [
+                "ltr",
+                [
+                  "7 cm"
+                ]
+              ],
+              ". What is its length in centimeters?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "49"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Area is length times width. Divide the area by the width: ",
+              [
+                "ltr",
+                [
+                  "56 ÷ 7 = 8"
+                ]
+              ],
+              ". The length is ",
+              [
+                "ltr",
+                [
+                  "8 cm"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m1-q04",
+          "skill": "commute-product-missing-factor",
+          "bookUnit": 5,
+          "bookLesson": "5.4",
+          "bookPage": 77,
+          "bookPrintedPage": 77,
+          "bookPdfPage": 85,
+          "bookExercise": "Commutative Property of Multiplication · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Use the commutative property to complete ",
+              [
+                "ltr",
+                [
+                  "8 × 12 = 12 × □"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "96"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Reversing the factors keeps the product the same: ",
+              [
+                "ltr",
+                [
+                  "8 × 12 = 12 × 8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m1-q05",
+          "skill": "gcf-from-listed-factors",
+          "bookUnit": 6,
+          "bookLesson": "6.3",
+          "bookPage": 91,
+          "bookPrintedPage": 91,
+          "bookPdfPage": 99,
+          "bookExercise": "Greatest Common Factor · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "The factors of ",
+              [
+                "ltr",
+                [
+                  "16"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "1, 2, 4, 8, 16"
+                ]
+              ],
+              ". The factors of ",
+              [
+                "ltr",
+                [
+                  "28"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "1, 2, 4, 7, 14, 28"
+                ]
+              ],
+              ". Which listed factor is the greatest one that appears in both lists?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The common entries are ",
+              [
+                "ltr",
+                [
+                  "1, 2, 4"
+                ]
+              ],
+              ". The greatest is ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". The number ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " is bigger but occurs only in the first list."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m1-q06",
+          "skill": "partial-products-with-zero-tens",
+          "bookUnit": 7,
+          "bookLesson": "7.3",
+          "bookPage": 104,
+          "bookPrintedPage": 104,
+          "bookPdfPage": 112,
+          "bookExercise": "The Partial Products Algorithm · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Use partial products to find ",
+              [
+                "ltr",
+                [
+                  "205 × 5"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1005"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "125"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1025"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1250"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Multiply the hundreds and ones separately: ",
+              [
+                "ltr",
+                [
+                  "200 × 5 = 1,000"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "5 × 5 = 25"
+                ]
+              ],
+              ". There are no tens. Add ",
+              [
+                "ltr",
+                [
+                  "1,000 + 25 = 1,025"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m1-q07",
+          "skill": "order-add-subtract-left",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 124,
+          "bookPrintedPage": 124,
+          "bookPdfPage": 132,
+          "bookExercise": "Order of Operations · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Find ",
+              [
+                "ltr",
+                [
+                  "73 − 18 + 9"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "55"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "46"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "64"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Addition and subtraction have the same priority, so work from the left: ",
+              [
+                "ltr",
+                [
+                  "73 − 18 = 55"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "55 + 9 = 64"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m1-q08",
+          "skill": "expanded-into-standard",
+          "bookUnit": 1,
+          "bookLesson": "1.3",
+          "bookPage": 7,
+          "bookPrintedPage": 7,
+          "bookPdfPage": 15,
+          "bookExercise": "Many Forms to Write Numbers · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Write ",
+              [
+                "ltr",
+                [
+                  "6,000,000 + 20,000 + 5,000 + 70 + 4"
+                ]
+              ],
+              " in standard form."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6205074"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6250740"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6025704"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6025074"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Read the parts by place value and put zeros in empty places: ",
+              [
+                "ltr",
+                [
+                  "6,025,074"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-4-t1-levels-en-scored-l1-m2",
+      "title": "Level 1 · Form 2",
+      "note": "Direct application · 8 questions",
+      "level": 1,
+      "items": [
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m2-q01",
+          "skill": "time-hour-to-min",
+          "bookUnit": 3,
+          "bookLesson": "3.4",
+          "bookPage": 48,
+          "bookPrintedPage": 48,
+          "bookPdfPage": 56,
+          "bookExercise": "Units of Measuring Time · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "How many minutes are there in ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " hours?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "300"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "180"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "120"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Each hour is ",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              " minutes, so ",
+              [
+                "ltr",
+                [
+                  "3 × 60 = 180"
+                ]
+              ],
+              " minutes."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m2-q02",
+          "skill": "complex-area-given-parts",
+          "bookUnit": 4,
+          "bookLesson": "4.4",
+          "bookPage": 66,
+          "bookPrintedPage": 66,
+          "bookPdfPage": 74,
+          "bookExercise": "Complex Shapes · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A shape is divided into two nonoverlapping rectangles with areas ",
+              [
+                "ltr",
+                [
+                  "24 cm²"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "18 cm²"
+                ]
+              ],
+              ". What is the total area in square centimeters?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "42"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Both parts belong to the shape and do not overlap. Add their areas: ",
+              [
+                "ltr",
+                [
+                  "24 + 18 = 42"
+                ]
+              ],
+              " square centimeters."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m2-q03",
+          "skill": "identity-factor-unknown",
+          "bookUnit": 5,
+          "bookLesson": "5.5",
+          "bookPage": 79,
+          "bookPrintedPage": 79,
+          "bookPdfPage": 87,
+          "bookExercise": "Identity Property and the Zero Property · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Find the missing factor in ",
+              [
+                "ltr",
+                [
+                  "158 × □ = 158"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "158"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Multiplying any number by ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " leaves it unchanged, so the missing factor is ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m2-q04",
+          "skill": "next-multiple-in-sequence",
+          "bookUnit": 6,
+          "bookLesson": "6.4",
+          "bookPage": 93,
+          "bookPrintedPage": 93,
+          "bookPdfPage": 101,
+          "bookExercise": "Identifying Multiples of Whole Numbers · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Continue the positive multiples of ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "7, 14, 21, 28, □"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "42"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "35"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "34"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Add ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " to ",
+              [
+                "ltr",
+                [
+                  "28"
+                ]
+              ],
+              " to get the next multiple, ",
+              [
+                "ltr",
+                [
+                  "35"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m2-q05",
+          "skill": "standard-product-carry",
+          "bookUnit": 7,
+          "bookLesson": "7.4",
+          "bookPage": 107,
+          "bookPrintedPage": 107,
+          "bookPdfPage": 115,
+          "bookExercise": "Multiply by a One-Digit Number · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Find the exact product ",
+              [
+                "ltr",
+                [
+                  "109 × 7"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "706"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "730"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "703"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "763"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "9 × 7 = 63"
+                ]
+              ],
+              ": write ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " ones and regroup ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " tens. The hundreds contribute ",
+              [
+                "ltr",
+                [
+                  "700"
+                ]
+              ],
+              ". The result is ",
+              [
+                "ltr",
+                [
+                  "700 + 60 + 3 = 763"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m2-q06",
+          "skill": "story-equal-groups-then-add",
+          "bookUnit": 8,
+          "bookLesson": "8.2",
+          "bookPage": 126,
+          "bookPrintedPage": 126,
+          "bookPdfPage": 134,
+          "bookExercise": "The Order of Operations and Story Problems · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A pupil has ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " envelopes with ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " stickers in each and ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " loose stickers. How many stickers are there in all?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "65"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "29"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The envelopes contain ",
+              [
+                "ltr",
+                [
+                  "5 × 4 = 20"
+                ]
+              ],
+              " stickers. Including the loose ones, ",
+              [
+                "ltr",
+                [
+                  "20 + 9 = 29"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m2-q07",
+          "skill": "composed-thousands-and-ones",
+          "bookUnit": 1,
+          "bookLesson": "1.4",
+          "bookPage": 9,
+          "bookPrintedPage": 9,
+          "bookPdfPage": 17,
+          "bookExercise": "Composing and Decomposing · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "What number is made of ",
+              [
+                "ltr",
+                [
+                  "13"
+                ]
+              ],
+              " thousands and ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " ones?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "130008"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13800"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13080"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13008"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The thousands make ",
+              [
+                "ltr",
+                [
+                  "13,000"
+                ]
+              ],
+              ". Add the ones: ",
+              [
+                "ltr",
+                [
+                  "13,000 + 8 = 13,008"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l1-m2-q08",
+          "skill": "bar-known-part",
+          "bookUnit": 2,
+          "bookLesson": "2.4",
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 40,
+          "bookExercise": "Bar Models, Variables, and Story Problems · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A bar represents ",
+              [
+                "ltr",
+                [
+                  "1,238"
+                ]
+              ],
+              " books. One part is ",
+              [
+                "ltr",
+                [
+                  "455"
+                ]
+              ],
+              " books. How many books are in the other part?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "783"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1693"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "693"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "803"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Subtract the known part from the whole: ",
+              [
+                "ltr",
+                [
+                  "1,238 − 455 = 783"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-4-t1-levels-en-scored-l2-m1",
+      "title": "Level 2 · Form 1",
+      "note": "Linked steps and representations · 8 questions",
+      "level": 2,
+      "items": [
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m1-q01",
+          "skill": "group-volume-in-liters",
+          "bookUnit": 3,
+          "bookLesson": "3.7",
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 64,
+          "bookExercise": "Applications of Measurement 2 · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A cook pours ",
+              [
+                "ltr",
+                [
+                  "500 mL"
+                ]
+              ],
+              " into each of ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " bottles. How many liters does the cook pour altogether?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The total is ",
+              [
+                "ltr",
+                [
+                  "6 × 500 = 3,000"
+                ]
+              ],
+              " milliliters. Since ",
+              [
+                "ltr",
+                [
+                  "1 L = 1,000 mL"
+                ]
+              ],
+              ", the total is ",
+              [
+                "ltr",
+                [
+                  "3 L"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m1-q02",
+          "skill": "fence-minus-gate",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 59,
+          "bookPrintedPage": 59,
+          "bookPdfPage": 67,
+          "bookExercise": "Finding Perimeter · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A rectangular yard is ",
+              [
+                "ltr",
+                [
+                  "12 m"
+                ]
+              ],
+              " long and ",
+              [
+                "ltr",
+                [
+                  "7 m"
+                ]
+              ],
+              " wide. A ",
+              [
+                "ltr",
+                [
+                  "4 m"
+                ]
+              ],
+              " gate fills part of one side without any fence there. How many meters of fence cover the rest of the boundary?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "42"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "38"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "34"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The perimeter is ",
+              [
+                "ltr",
+                [
+                  "2 × (12 + 7) = 38"
+                ]
+              ],
+              " meters. Leave the gate uncovered: ",
+              [
+                "ltr",
+                [
+                  "38 − 4 = 34"
+                ]
+              ],
+              " meters."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m1-q03",
+          "skill": "decompose-multiple-hundred",
+          "bookUnit": 5,
+          "bookLesson": "5.7",
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 91,
+          "bookExercise": "Applying Patterns in Multiplication · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Use ",
+              [
+                "ltr",
+                [
+                  "8 × 3"
+                ]
+              ],
+              " to find ",
+              [
+                "ltr",
+                [
+                  "8 × 3,000"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3200"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2400"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "240000"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Decompose ",
+              [
+                "ltr",
+                [
+                  "3,000"
+                ]
+              ],
+              " as ",
+              [
+                "ltr",
+                [
+                  "3 × 1,000"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "(8 × 3) × 1,000 = 24 × 1,000 = 24,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m1-q04",
+          "skill": "factor-pair-for-equal-crates",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 94,
+          "bookExercise": "Identifying Factors of Whole Numbers · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A grower places ",
+              [
+                "ltr",
+                [
+                  "81"
+                ]
+              ],
+              " oranges into equal crates with ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " oranges per crate. How many crates are needed?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The missing factor in ",
+              [
+                "ltr",
+                [
+                  "9 × □ = 81"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              ", since ",
+              [
+                "ltr",
+                [
+                  "9 × 9 = 81"
+                ]
+              ],
+              ". So nine crates are needed."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m1-q05",
+          "skill": "division-area-second-width",
+          "bookUnit": 7,
+          "bookLesson": "7.8",
+          "bookPage": 116,
+          "bookPrintedPage": 116,
+          "bookPdfPage": 124,
+          "bookExercise": "The Area Model and Division · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A division area model for ",
+              [
+                "ltr",
+                [
+                  "288 ÷ 8"
+                ]
+              ],
+              " splits the area into ",
+              [
+                "ltr",
+                [
+                  "160"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "128"
+                ]
+              ],
+              " square units. Both rectangles have height ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              ". If one width is ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              ", what is the other width?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The ",
+              [
+                "ltr",
+                [
+                  "160"
+                ]
+              ],
+              " part has width ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              ". The other part has width ",
+              [
+                "ltr",
+                [
+                  "128 ÷ 8 = 16"
+                ]
+              ],
+              ". Together the widths add to ",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m1-q06",
+          "skill": "compare-values-after-brackets",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 124,
+          "bookPrintedPage": 124,
+          "bookPdfPage": 132,
+          "bookExercise": "Order of Operations · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "How much greater is ",
+              [
+                "ltr",
+                [
+                  "(14 + 4) × 3"
+                ]
+              ],
+              " than ",
+              [
+                "ltr",
+                [
+                  "14 + 4 × 3"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "54"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The brackets make the first expression ",
+              [
+                "ltr",
+                [
+                  "18 × 3 = 54"
+                ]
+              ],
+              ". The second is ",
+              [
+                "ltr",
+                [
+                  "14 + 12 = 26"
+                ]
+              ],
+              ". The difference is ",
+              [
+                "ltr",
+                [
+                  "54 − 26 = 28"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m1-q07",
+          "skill": "order-median-record",
+          "bookUnit": 1,
+          "bookLesson": "1.7",
+          "bookPage": 17,
+          "bookPrintedPage": 17,
+          "bookPdfPage": 25,
+          "bookExercise": "Descending and Ascending Numbers · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Three records show ",
+              [
+                "ltr",
+                [
+                  "195,342"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "193,542"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "193,452"
+                ]
+              ],
+              ". In descending order, which number comes second?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "193452"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "195342"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "190000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "193542"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "From greatest to least: ",
+              [
+                "ltr",
+                [
+                  "195,342 > 193,542 > 193,452"
+                ]
+              ],
+              ". The middle number is ",
+              [
+                "ltr",
+                [
+                  "193,542"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m1-q08",
+          "skill": "two-tier-bar-total",
+          "bookUnit": 2,
+          "bookLesson": "2.4",
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 40,
+          "bookExercise": "Bar Models, Variables, and Story Problems · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Class A collected ",
+              [
+                "ltr",
+                [
+                  "1,520"
+                ]
+              ],
+              " cans. Class B collected ",
+              [
+                "ltr",
+                [
+                  "500"
+                ]
+              ],
+              " more than Class A. What was the combined total?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2020"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4040"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3540"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3040"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The second bar is ",
+              [
+                "ltr",
+                [
+                  "1,520 + 500 = 2,020"
+                ]
+              ],
+              ". Combine the bars: ",
+              [
+                "ltr",
+                [
+                  "1,520 + 2,020 = 3,540"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-4-t1-levels-en-scored-l2-m2",
+      "title": "Level 2 · Form 2",
+      "note": "Linked steps and representations · 8 questions",
+      "level": 2,
+      "items": [
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m2-q01",
+          "skill": "area-difference-same-width",
+          "bookUnit": 4,
+          "bookLesson": "4.2",
+          "bookPage": 62,
+          "bookPrintedPage": 62,
+          "bookPdfPage": 70,
+          "bookExercise": "Finding Area · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Two rectangles are both ",
+              [
+                "ltr",
+                [
+                  "7 cm"
+                ]
+              ],
+              " wide. Their lengths are ",
+              [
+                "ltr",
+                [
+                  "11 cm"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "7 cm"
+                ]
+              ],
+              ". What is the difference between their areas, in square centimeters?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "77"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The longer rectangle has ",
+              [
+                "ltr",
+                [
+                  "11 − 7 = 4"
+                ]
+              ],
+              " extra rows, each covering ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " square centimeters. The difference is ",
+              [
+                "ltr",
+                [
+                  "4 × 7 = 28"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m2-q02",
+          "skill": "translate-relation-and-add",
+          "bookUnit": 5,
+          "bookLesson": "5.2",
+          "bookPage": 73,
+          "bookPrintedPage": 73,
+          "bookPdfPage": 81,
+          "bookExercise": "Creating Multiplicative Comparison Equations · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Mona has eight times as many marbles as Nada. Nada has ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " marbles. Which total would you get by counting both collections?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "42"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "54"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "56"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Mona has ",
+              [
+                "ltr",
+                [
+                  "8 × 6 = 48"
+                ]
+              ],
+              ". Add Nada's ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " to get ",
+              [
+                "ltr",
+                [
+                  "48 + 6 = 54"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m2-q03",
+          "skill": "sum-two-primes-under-ten",
+          "bookUnit": 6,
+          "bookLesson": "6.2",
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 96,
+          "bookExercise": "Prime and Composite Numbers · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Only prime numbers are admitted from the list ",
+              [
+                "ltr",
+                [
+                  "4, 5, 6, 7"
+                ]
+              ],
+              ". What is their sum?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " have factors other than one and themselves. ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " are prime, and ",
+              [
+                "ltr",
+                [
+                  "5 + 7 = 12"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m2-q04",
+          "skill": "partial-quotients-as-combined-steps",
+          "bookUnit": 7,
+          "bookLesson": "7.9",
+          "bookPage": 117,
+          "bookPrintedPage": 117,
+          "bookPdfPage": 125,
+          "bookExercise": "The Partial Quotients Algorithm · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "To solve ",
+              [
+                "ltr",
+                [
+                  "492 ÷ 6"
+                ]
+              ],
+              " a pupil first subtracts ",
+              [
+                "ltr",
+                [
+                  "480"
+                ]
+              ],
+              ", which is ",
+              [
+                "ltr",
+                [
+                  "6 × 80"
+                ]
+              ],
+              ". What is the whole quotient?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "62"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "82"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "80"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "84"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "There are ",
+              [
+                "ltr",
+                [
+                  "492 − 480 = 12"
+                ]
+              ],
+              " left. That makes ",
+              [
+                "ltr",
+                [
+                  "12 ÷ 6 = 2"
+                ]
+              ],
+              " further groups. Add the partial quotients: ",
+              [
+                "ltr",
+                [
+                  "80 + 2 = 82"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m2-q05",
+          "skill": "small-sale-room-residual",
+          "bookUnit": 8,
+          "bookLesson": "8.2",
+          "bookPage": 126,
+          "bookPrintedPage": 126,
+          "bookPdfPage": 134,
+          "bookExercise": "The Order of Operations and Story Problems · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A class made ",
+              [
+                "ltr",
+                [
+                  "57"
+                ]
+              ],
+              " paper flowers. It sold ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " bunches of ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " flowers each. How many flowers were not sold?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Find the number sold by multiplying: ",
+              [
+                "ltr",
+                [
+                  "6 × 8 = 48"
+                ]
+              ],
+              ". Subtract: ",
+              [
+                "ltr",
+                [
+                  "57 − 48 = 9"
+                ]
+              ],
+              " flowers remain."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m2-q06",
+          "skill": "difference-after-estimation",
+          "bookUnit": 1,
+          "bookLesson": "1.8",
+          "bookPage": 20,
+          "bookPrintedPage": 20,
+          "bookPdfPage": 28,
+          "bookExercise": "Rounding Rules · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Two towns counted ",
+              [
+                "ltr",
+                [
+                  "27,644"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "14,770"
+                ]
+              ],
+              " visitors. Round each count to the nearest ten thousand, then find the difference of the rounded counts."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "10000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30000"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The counts round to ",
+              [
+                "ltr",
+                [
+                  "30,000"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "10,000"
+                ]
+              ],
+              ". So the estimated difference is ",
+              [
+                "ltr",
+                [
+                  "30,000 − 10,000 = 20,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m2-q07",
+          "skill": "check-wrong-subtraction",
+          "bookUnit": 2,
+          "bookLesson": "2.3",
+          "bookPage": 29,
+          "bookPrintedPage": 29,
+          "bookPdfPage": 37,
+          "bookExercise": "Subtraction with Regrouping · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A pupil wrote ",
+              [
+                "ltr",
+                [
+                  "12,300 − 3,718 = 8,682"
+                ]
+              ],
+              ". What difference actually adds back to ",
+              [
+                "ltr",
+                [
+                  "12,300"
+                ]
+              ],
+              " when you add ",
+              [
+                "ltr",
+                [
+                  "3,718"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8582"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8482"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8682"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9582"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The proposed answer gives ",
+              [
+                "ltr",
+                [
+                  "8,682 + 3,718 = 12,400"
+                ]
+              ],
+              ", which is ",
+              [
+                "ltr",
+                [
+                  "100"
+                ]
+              ],
+              " too much. The correct difference is ",
+              [
+                "ltr",
+                [
+                  "8,582"
+                ]
+              ],
+              ", because ",
+              [
+                "ltr",
+                [
+                  "8,582 + 3,718 = 12,300"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l2-m2-q08",
+          "skill": "convert-and-compare-mixed-length",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 40,
+          "bookPrintedPage": 40,
+          "bookPdfPage": 48,
+          "bookExercise": "Measuring Length · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "One cord measures ",
+              [
+                "ltr",
+                [
+                  "2 m 45 cm"
+                ]
+              ],
+              ". Another measures ",
+              [
+                "ltr",
+                [
+                  "180 cm"
+                ]
+              ],
+              ". How many centimeters longer is the first cord?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "65"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "80"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "55"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "245"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The first cord is ",
+              [
+                "ltr",
+                [
+                  "200 + 45 = 245"
+                ]
+              ],
+              " centimeters. The difference is ",
+              [
+                "ltr",
+                [
+                  "245 − 180 = 65"
+                ]
+              ],
+              " centimeters."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-4-t1-levels-en-scored-l3-m1",
+      "title": "Level 3 · Form 1",
+      "note": "Extended reasoning · 8 questions",
+      "level": 3,
+      "items": [
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m1-q01",
+          "skill": "find-dimensions-by-testing-factor-pairs",
+          "bookUnit": 4,
+          "bookLesson": "4.3",
+          "bookPage": 64,
+          "bookPrintedPage": 64,
+          "bookPdfPage": 72,
+          "bookExercise": "Unknown Dimensions · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A rectangle has area ",
+              [
+                "ltr",
+                [
+                  "18 cm²"
+                ]
+              ],
+              ". Its whole-centimeter length is ",
+              [
+                "ltr",
+                [
+                  "3 cm"
+                ]
+              ],
+              " more than its width. What is its perimeter in centimeters?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The factor pairs of ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " are ",
+              [
+                "ltr",
+                [
+                  "1 × 18"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "2 × 9"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "3 × 6"
+                ]
+              ],
+              ". Only ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " differ by ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ", so the perimeter is ",
+              [
+                "ltr",
+                [
+                  "2 × (3 + 6) = 18"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m1-q02",
+          "skill": "zero-and-identity-two-equations",
+          "bookUnit": 5,
+          "bookLesson": "5.5",
+          "bookPage": 79,
+          "bookPrintedPage": 79,
+          "bookPdfPage": 87,
+          "bookExercise": "Identity Property and the Zero Property · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "The same number goes in both boxes: ",
+              [
+                "ltr",
+                [
+                  "□ × 0 = 0"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "□ × 1 = 27"
+                ]
+              ],
+              ". What number satisfies both equations?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "27"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The first equation works for every number, so it does not determine the box. Multiplying by ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " leaves a number unchanged. The second equation requires ",
+              [
+                "ltr",
+                [
+                  "27"
+                ]
+              ],
+              ", which also satisfies the first."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m1-q03",
+          "skill": "number-multiple-is-common-factor",
+          "bookUnit": 6,
+          "bookLesson": "6.6",
+          "bookPage": 97,
+          "bookPrintedPage": 97,
+          "bookPdfPage": 105,
+          "bookExercise": "Relationships between Factors and Multiples · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A number is a multiple of ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and a factor of both ",
+              [
+                "ltr",
+                [
+                  "45"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              ". What is that number if it is greater than ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The common factors are ",
+              [
+                "ltr",
+                [
+                  "1, 3, 5, 15"
+                ]
+              ],
+              ". Only ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " is greater than ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " and a multiple of ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m1-q04",
+          "skill": "recover-dividend-from-two-conditions",
+          "bookUnit": 7,
+          "bookLesson": "7.11",
+          "bookPage": 121,
+          "bookPrintedPage": 121,
+          "bookPdfPage": 129,
+          "bookExercise": "Division and Multiplication · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A whole number divided by ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " gives quotient ",
+              [
+                "ltr",
+                [
+                  "19"
+                ]
+              ],
+              " with a remainder of ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ". What is the whole number?"
+            ],
+            [],
+            "139",
+            [
+              "The complete groups contain ",
+              [
+                "ltr",
+                [
+                  "7 × 19 = 133"
+                ]
+              ],
+              ". Add the remainder: ",
+              [
+                "ltr",
+                [
+                  "133 + 6 = 139"
+                ]
+              ],
+              ". The remainder is smaller than the divisor, so the quotient stays ",
+              [
+                "ltr",
+                [
+                  "19"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m1-q05",
+          "skill": "bracket-equation-recover-part",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 124,
+          "bookPrintedPage": 124,
+          "bookPdfPage": 132,
+          "bookExercise": "Order of Operations · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "What number belongs in the box so ",
+              [
+                "ltr",
+                [
+                  "(27 − □) ÷ 6 = 4"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The brackets must give ",
+              [
+                "ltr",
+                [
+                  "6 × 4 = 24"
+                ]
+              ],
+              ". The value to subtract from ",
+              [
+                "ltr",
+                [
+                  "27"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "27 − 24 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m1-q06",
+          "skill": "order-build-between",
+          "bookUnit": 1,
+          "bookLesson": "1.7",
+          "bookPage": 17,
+          "bookPrintedPage": 17,
+          "bookPdfPage": 25,
+          "bookExercise": "Descending and Ascending Numbers · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Using ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " exactly once, make the largest three-digit number greater than ",
+              [
+                "ltr",
+                [
+                  "400"
+                ]
+              ],
+              " and less than ",
+              [
+                "ltr",
+                [
+                  "840"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "824"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "842"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "428"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "482"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Start with ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " for the greatest possible number. The next digit cannot be ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ", because ",
+              [
+                "ltr",
+                [
+                  "842 > 840"
+                ]
+              ],
+              ". Use ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " in the tens place and ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " in the ones place: ",
+              [
+                "ltr",
+                [
+                  "824"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m1-q07",
+          "skill": "restore-sum-compensation",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 24,
+          "bookPrintedPage": 24,
+          "bookPdfPage": 32,
+          "bookExercise": "Properties of Addition · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "To add ",
+              [
+                "ltr",
+                [
+                  "7,350 + 4,650"
+                ]
+              ],
+              ", a pupil transfers ",
+              [
+                "ltr",
+                [
+                  "1,750"
+                ]
+              ],
+              " from the second addend to the first. After transferring, how much must be moved back to make the first addend exactly ",
+              [
+                "ltr",
+                [
+                  "8,750"
+                ]
+              ],
+              " without changing the total?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1400"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "350"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3150"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1750"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The new first addend is ",
+              [
+                "ltr",
+                [
+                  "7,350 + 1,750 = 9,100"
+                ]
+              ],
+              ". Move ",
+              [
+                "ltr",
+                [
+                  "9,100 − 8,750 = 350"
+                ]
+              ],
+              " back. Moving the same amount between addends preserves the sum."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m1-q08",
+          "skill": "reconstruct-cut-lengths",
+          "bookUnit": 3,
+          "bookLesson": "3.6",
+          "bookPage": 53,
+          "bookPrintedPage": 53,
+          "bookPdfPage": 61,
+          "bookExercise": "Applications of Measurement 1 · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A ribbon originally ",
+              [
+                "ltr",
+                [
+                  "5 m"
+                ]
+              ],
+              " long is cut into three pieces. The uncut remainder is ",
+              [
+                "ltr",
+                [
+                  "230 cm"
+                ]
+              ],
+              ", and one cut piece is ",
+              [
+                "ltr",
+                [
+                  "30 cm"
+                ]
+              ],
+              " longer than the other cut piece. How long is the shorter cut piece, in centimeters?"
+            ],
+            [],
+            "120",
+            [
+              "The two cuts together are ",
+              [
+                "ltr",
+                [
+                  "500 − 230 = 270"
+                ]
+              ],
+              " centimeters. Remove the extra ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " from the longer piece to get ",
+              [
+                "ltr",
+                [
+                  "240"
+                ]
+              ],
+              " centimeters in two equal lengths. The shorter cut is ",
+              [
+                "ltr",
+                [
+                  "240 ÷ 2 = 120"
+                ]
+              ],
+              " centimeters."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-4-t1-levels-en-scored-l3-m2",
+      "title": "Level 3 · Form 2",
+      "note": "Extended reasoning · 8 questions",
+      "level": 3,
+      "items": [
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m2-q01",
+          "skill": "product-scale-with-offsetting-factors",
+          "bookUnit": 5,
+          "bookLesson": "5.7",
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 91,
+          "bookExercise": "Applying Patterns in Multiplication · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Two positive whole numbers are multiplied. The first factor changes from ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " to ",
+              [
+                "ltr",
+                [
+                  "400"
+                ]
+              ],
+              "; the other is divided by ten and remains a whole number. By what factor does the product increase?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1000"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Replacing ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " by ",
+              [
+                "ltr",
+                [
+                  "400"
+                ]
+              ],
+              " multiplies the product by ",
+              [
+                "ltr",
+                [
+                  "100"
+                ]
+              ],
+              ". Dividing the other factor by ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " divides the product by ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              ". Together the changes multiply the product by ",
+              [
+                "ltr",
+                [
+                  "100 ÷ 10 = 10"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m2-q02",
+          "skill": "nonmatching-multiples-count",
+          "bookUnit": 6,
+          "bookLesson": "6.4",
+          "bookPage": 93,
+          "bookPrintedPage": 93,
+          "bookPdfPage": 101,
+          "bookExercise": "Identifying Multiples of Whole Numbers · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Count the positive multiples of ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " less than or equal to ",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              " that are not multiples of ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "There are ten multiples of ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ": from ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " through ",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              ". Every second one is a multiple of ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " and therefore of ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". The other five, ",
+              [
+                "ltr",
+                [
+                  "6, 18, 30, 42, 54"
+                ]
+              ],
+              ", meet the rule."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m2-q03",
+          "skill": "distributive-reverse-overcount",
+          "bookUnit": 7,
+          "bookLesson": "7.2",
+          "bookPage": 102,
+          "bookPrintedPage": 102,
+          "bookPdfPage": 110,
+          "bookExercise": "The Distributive Property · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A correct model gives ",
+              [
+                "ltr",
+                [
+                  "648"
+                ]
+              ],
+              " for six times a three-digit number written as ",
+              [
+                "ltr",
+                [
+                  "100 + □"
+                ]
+              ],
+              ". Both partial products must be counted. What goes in the box?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The first partial product is ",
+              [
+                "ltr",
+                [
+                  "6 × 100 = 600"
+                ]
+              ],
+              ". The other partial product must be ",
+              [
+                "ltr",
+                [
+                  "648 − 600 = 48"
+                ]
+              ],
+              ". Since ",
+              [
+                "ltr",
+                [
+                  "48 ÷ 6 = 8"
+                ]
+              ],
+              ", the missing part is ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m2-q04",
+          "skill": "story-constraints-minimum-per-pack",
+          "bookUnit": 8,
+          "bookLesson": "8.2",
+          "bookPage": 126,
+          "bookPrintedPage": 126,
+          "bookPdfPage": 134,
+          "bookExercise": "The Order of Operations and Story Problems · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A stall uses ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " equally filled boxes and ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " loose oranges. After selling ",
+              [
+                "ltr",
+                [
+                  "13"
+                ]
+              ],
+              " oranges, at least ",
+              [
+                "ltr",
+                [
+                  "31"
+                ]
+              ],
+              " must remain. What is the fewest oranges each box could originally contain?"
+            ],
+            [],
+            "7",
+            [
+              "The stall needs at least ",
+              [
+                "ltr",
+                [
+                  "31 + 13 = 44"
+                ]
+              ],
+              " oranges at the start. Of those, ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " are loose, so the boxes must contain at least ",
+              [
+                "ltr",
+                [
+                  "44 − 9 = 35"
+                ]
+              ],
+              ". Five equal boxes require at least ",
+              [
+                "ltr",
+                [
+                  "35 ÷ 5 = 7"
+                ]
+              ],
+              " each."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m2-q05",
+          "skill": "rounding-joint-smallest",
+          "bookUnit": 1,
+          "bookLesson": "1.8",
+          "bookPage": 20,
+          "bookPrintedPage": 20,
+          "bookPdfPage": 28,
+          "bookExercise": "Rounding Rules · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A whole number is greater than ",
+              [
+                "ltr",
+                [
+                  "6,900"
+                ]
+              ],
+              ", is a multiple of ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              ", and rounds to ",
+              [
+                "ltr",
+                [
+                  "6,900"
+                ]
+              ],
+              " to the nearest hundred. What is the smallest it could be?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6950"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6901"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6850"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6910"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The next multiple of ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " after ",
+              [
+                "ltr",
+                [
+                  "6,900"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "6,910"
+                ]
+              ],
+              ". It is closer to ",
+              [
+                "ltr",
+                [
+                  "6,900"
+                ]
+              ],
+              " than to ",
+              [
+                "ltr",
+                [
+                  "7,000"
+                ]
+              ],
+              ", so it meets all three rules."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m2-q06",
+          "skill": "carry-hidden-addend-digit",
+          "bookUnit": 2,
+          "bookLesson": "2.2",
+          "bookPage": 27,
+          "bookPrintedPage": 27,
+          "bookPdfPage": 35,
+          "bookExercise": "Addition with Regrouping · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A box hides one digit in the equation ",
+              [
+                "ltr",
+                [
+                  "58,□40 + 3,975 = 62,615"
+                ]
+              ],
+              ". What is the digit?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Work backward rather than guessing: ",
+              [
+                "ltr",
+                [
+                  "62,615 − 3,975 = 58,640"
+                ]
+              ],
+              ". The hundreds digit is ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m2-q07",
+          "skill": "mass-which-budget",
+          "bookUnit": 3,
+          "bookLesson": "3.2",
+          "bookPage": 43,
+          "bookPrintedPage": 43,
+          "bookPdfPage": 51,
+          "bookExercise": "Measuring Mass · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "Two parcels weigh ",
+              [
+                "ltr",
+                [
+                  "1,825 g"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "1,950 g"
+                ]
+              ],
+              ". A carrier allows ",
+              [
+                "ltr",
+                [
+                  "4 kg"
+                ]
+              ],
+              " in total. What is the greatest mass in grams that can be added without going over the limit?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "325"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "250"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "225"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "175"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The two parcels weigh ",
+              [
+                "ltr",
+                [
+                  "1,825 + 1,950 = 3,775"
+                ]
+              ],
+              " grams. The limit is ",
+              [
+                "ltr",
+                [
+                  "4,000"
+                ]
+              ],
+              " grams, leaving ",
+              [
+                "ltr",
+                [
+                  "4,000 − 3,775 = 225"
+                ]
+              ],
+              " grams."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-en-scored-l3-m2-q08",
+          "skill": "reverse-perimeter-transfer",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 59,
+          "bookPrintedPage": 59,
+          "bookPdfPage": 67,
+          "bookExercise": "Finding Perimeter · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "A rectangle measures ",
+              [
+                "ltr",
+                [
+                  "10 cm"
+                ]
+              ],
+              " by ",
+              [
+                "ltr",
+                [
+                  "5 cm"
+                ]
+              ],
+              ". The width stays the same as its length is shortened. How many centimeters must be removed from the length for a new perimeter of ",
+              [
+                "ltr",
+                [
+                  "24 cm"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The original perimeter is ",
+              [
+                "ltr",
+                [
+                  "30 cm"
+                ]
+              ],
+              ". The total decrease is ",
+              [
+                "ltr",
+                [
+                  "6 cm"
+                ]
+              ],
+              ". Since the two equal long sides each shorten by the same amount, one side shortens by ",
+              [
+                "ltr",
+                [
+                  "6 ÷ 2 = 3"
+                ]
+              ],
+              " centimeters."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

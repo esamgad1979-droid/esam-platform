@@ -1,0 +1,4276 @@
+{
+  "title": "رياضيات الصف الرابع الابتدائي · نماذج حسب المستوى",
+  "note": "الفصل الدراسي الأول 2026/2027 · أسئلة مبنية على كتاب الوزارة، وليست امتحانات رسمية.",
+  "release": "eg-primary-4-levels-t1-v1",
+  "source": {
+    "title": "كتاب الرياضيات للصف الرابع الابتدائي · الفصل الدراسي الأول 2026/2027",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Math_Ar_prim4_t1.pdf",
+    "sha256": "504388e8259623c9dbdef83b885d37b3fa735442fe1b039a53c58580f77174e9"
+  },
+  "language": "ar",
+  "numerals": "western",
+  "mode": "practice",
+  "models": [
+    {
+      "id": "eg-primary-4-t1-levels-ar-practice-l1-m1",
+      "title": "المستوى الأول · نموذج 1",
+      "note": "تطبيق مباشر · 8 أسئلة",
+      "level": 1,
+      "items": [
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m1-q01",
+          "skill": "place-hundred-thousands-digit",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 3,
+          "bookPrintedPage": 3,
+          "bookPdfPage": 11,
+          "bookExercise": "Big Numbers · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "ما قيمة الرقم ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " في العدد ",
+              [
+                "ltr",
+                [
+                  "48,730,621"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7000000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "70000000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "700000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "70000"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "الرقم ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " في منزلة مئات الألوف، وقيمته ",
+              [
+                "ltr",
+                [
+                  "700,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m1-q02",
+          "skill": "commutative-swap-offset",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 24,
+          "bookPrintedPage": 24,
+          "bookPdfPage": 32,
+          "bookExercise": "Properties of Addition · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "أوجد العدد الناقص: ",
+              [
+                "ltr",
+                [
+                  "7,300 + 2,480 = 2,480 + □"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2480"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9780"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4820"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7300"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "تبديل ترتيب العددين لا يغيّر المجموع، إذن العدد الناقص ",
+              [
+                "ltr",
+                [
+                  "7,300"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m1-q03",
+          "skill": "length-m-to-cm",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 40,
+          "bookPrintedPage": 40,
+          "bookPdfPage": 48,
+          "bookExercise": "Measuring Length · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "حوّل ",
+              [
+                "ltr",
+                [
+                  "7 m"
+                ]
+              ],
+              " إلى سنتيمترات."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "70"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "107"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "700"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7000"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "في كل متر ",
+              [
+                "ltr",
+                [
+                  "100 cm"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "7 × 100 = 700"
+                ]
+              ],
+              ". الطول ",
+              [
+                "ltr",
+                [
+                  "700 cm"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m1-q04",
+          "skill": "rectangle-perimeter-direct",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 59,
+          "bookPrintedPage": 59,
+          "bookPdfPage": 67,
+          "bookExercise": "Finding Perimeter · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "أوجد محيط مستطيل طوله ",
+              [
+                "ltr",
+                [
+                  "11 cm"
+                ]
+              ],
+              " وعرضه ",
+              [
+                "ltr",
+                [
+                  "6 cm"
+                ]
+              ],
+              " بالسنتيمتر."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "66"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "22"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "34"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نجمع أطوال الأضلاع الأربعة: ",
+              [
+                "ltr",
+                [
+                  "11 + 6 + 11 + 6 = 34"
+                ]
+              ],
+              ". المحيط ",
+              [
+                "ltr",
+                [
+                  "34 cm"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m1-q05",
+          "skill": "how-many-times-with-image-free-counts",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 71,
+          "bookPrintedPage": 71,
+          "bookPdfPage": 79,
+          "bookExercise": "Multiplicative Comparison · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "مع فريق ",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              " قطعة لعب، ومع فريق آخر ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " قطع. كم ضعفًا يمثّل عدد قطع الفريق الأول من عدد قطع الفريق الثاني؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "27"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "عدد مجموعات ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " في ",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              " هو ",
+              [
+                "ltr",
+                [
+                  "36 ÷ 9 = 4"
+                ]
+              ],
+              ". مع الفريق الأول أربعة أمثال عدد قطع الفريق الثاني."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m1-q06",
+          "skill": "factor-pair-complete",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 94,
+          "bookExercise": "Identifying Factors of Whole Numbers · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "في أحد أزواج عوامل ",
+              [
+                "ltr",
+                [
+                  "42"
+                ]
+              ],
+              " العدد ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " وعدد آخر. أوجد العدد الآخر."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نقسم ",
+              [
+                "ltr",
+                [
+                  "42"
+                ]
+              ],
+              " على ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "42 ÷ 6 = 7"
+                ]
+              ],
+              "، و",
+              [
+                "ltr",
+                [
+                  "6 × 7 = 42"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m1-q07",
+          "skill": "area-model-single-product-cell",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 100,
+          "bookPrintedPage": 100,
+          "bookPdfPage": 108,
+          "bookExercise": "The Area Model Strategy · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "يقسم نموذج مساحة لـ ",
+              [
+                "ltr",
+                [
+                  "34 × 4"
+                ]
+              ],
+              " العدد ",
+              [
+                "ltr",
+                [
+                  "34"
+                ]
+              ],
+              " إلى ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". ما مساحة الجزء الذي يمثّل ",
+              [
+                "ltr",
+                [
+                  "30 × 4"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "140"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "120"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "34"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "هذا الجزء يمثّل ضرب ثلاث عشرات في ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "، أي ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " عشرة. مساحته ",
+              [
+                "ltr",
+                [
+                  "120"
+                ]
+              ],
+              " وحدة مربعة."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m1-q08",
+          "skill": "order-product-before-sum",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 124,
+          "bookPrintedPage": 124,
+          "bookPdfPage": 132,
+          "bookExercise": "Order of Operations · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "استخدم ترتيب العمليات لإيجاد ",
+              [
+                "ltr",
+                [
+                  "7 + 4 × 6"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "66"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "31"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "38"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نبدأ بالضرب: ",
+              [
+                "ltr",
+                [
+                  "4 × 6 = 24"
+                ]
+              ],
+              ". ثم نجمع ",
+              [
+                "ltr",
+                [
+                  "7 + 24 = 31"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-4-t1-levels-ar-practice-l1-m2",
+      "title": "المستوى الأول · نموذج 2",
+      "note": "تطبيق مباشر · 8 أسئلة",
+      "level": 1,
+      "items": [
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m2-q01",
+          "skill": "sum-regroup-across",
+          "bookUnit": 2,
+          "bookLesson": "2.2",
+          "bookPage": 27,
+          "bookPrintedPage": 27,
+          "bookPdfPage": 35,
+          "bookExercise": "Addition with Regrouping · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "أوجد ناتج الجمع ",
+              [
+                "ltr",
+                [
+                  "38,629 + 33,987"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "72616"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "72606"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "62616"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "71616"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نجمع ",
+              [
+                "ltr",
+                [
+                  "38,629 + 34,000 = 72,629"
+                ]
+              ],
+              "، ثم نطرح الزيادة ",
+              [
+                "ltr",
+                [
+                  "13"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "72,629 − 13 = 72,616"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m2-q02",
+          "skill": "mass-kg-to-g",
+          "bookUnit": 3,
+          "bookLesson": "3.2",
+          "bookPage": 43,
+          "bookPrintedPage": 43,
+          "bookPdfPage": 51,
+          "bookExercise": "Measuring Mass · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "كتلة صندوق ",
+              [
+                "ltr",
+                [
+                  "6 kg"
+                ]
+              ],
+              ". ما كتلته بالجرام؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "600"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "في كل كيلوجرام ",
+              [
+                "ltr",
+                [
+                  "1,000 g"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "6 × 1,000 = 6,000"
+                ]
+              ],
+              ". الكتلة ",
+              [
+                "ltr",
+                [
+                  "6,000 g"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m2-q03",
+          "skill": "area-unit-squares",
+          "bookUnit": 4,
+          "bookLesson": "4.2",
+          "bookPage": 62,
+          "bookPrintedPage": 62,
+          "bookPdfPage": 70,
+          "bookExercise": "Finding Area · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "يغطي مستطيل ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " صفوف، في كل صف ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " مربعات وحدة. ما مساحته بالوحدات المربعة؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "49"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "63"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "عدد مربعات الوحدة ",
+              [
+                "ltr",
+                [
+                  "9 × 7 = 63"
+                ]
+              ],
+              ". المساحة ",
+              [
+                "ltr",
+                [
+                  "63"
+                ]
+              ],
+              " وحدة مربعة."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m2-q04",
+          "skill": "write-comparison-equation-result",
+          "bookUnit": 5,
+          "bookLesson": "5.2",
+          "bookPage": 73,
+          "bookPrintedPage": 73,
+          "bookPdfPage": 81,
+          "bookExercise": "Creating Multiplicative Comparison Equations · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "على رف طويل عدد سلال يساوي ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " أمثال عدد السلال على رف صغير عليه ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " سلال. المعادلة هي ",
+              [
+                "ltr",
+                [
+                  "7 × 6 = b"
+                ]
+              ],
+              ". أوجد ",
+              [
+                "ltr",
+                [
+                  "b"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "49"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "42"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نضرب العدد الأصغر في عدد المرات: ",
+              [
+                "ltr",
+                [
+                  "7 × 6 = 42"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m2-q05",
+          "skill": "prime-among-nearby",
+          "bookUnit": 6,
+          "bookLesson": "6.2",
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 96,
+          "bookExercise": "Prime and Composite Numbers · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "أي الأعداد الآتية أولي: ",
+              [
+                "ltr",
+                [
+                  "21"
+                ]
+              ],
+              " أم ",
+              [
+                "ltr",
+                [
+                  "22"
+                ]
+              ],
+              " أم ",
+              [
+                "ltr",
+                [
+                  "23"
+                ]
+              ],
+              " أم ",
+              [
+                "ltr",
+                [
+                  "24"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "23"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "22"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "21 = 3 × 7"
+                ]
+              ],
+              "، و",
+              [
+                "ltr",
+                [
+                  "22 = 2 × 11"
+                ]
+              ],
+              "، و",
+              [
+                "ltr",
+                [
+                  "24 = 4 × 6"
+                ]
+              ],
+              ". عاملا ",
+              [
+                "ltr",
+                [
+                  "23"
+                ]
+              ],
+              " الوحيدان هما ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "23"
+                ]
+              ],
+              "، لذلك هو أولي."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m2-q06",
+          "skill": "distribute-one-missing-product",
+          "bookUnit": 7,
+          "bookLesson": "7.2",
+          "bookPage": 102,
+          "bookPrintedPage": 102,
+          "bookPdfPage": 110,
+          "bookExercise": "The Distributive Property · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "لحساب ",
+              [
+                "ltr",
+                [
+                  "33 × 7"
+                ]
+              ],
+              " نفكّ ",
+              [
+                "ltr",
+                [
+                  "33"
+                ]
+              ],
+              " إلى ",
+              [
+                "ltr",
+                [
+                  "30 + 3"
+                ]
+              ],
+              ". حاصل ضرب ",
+              [
+                "ltr",
+                [
+                  "30 × 7"
+                ]
+              ],
+              " هو ",
+              [
+                "ltr",
+                [
+                  "210"
+                ]
+              ],
+              ". أوجد حاصل ضرب ",
+              [
+                "ltr",
+                [
+                  "3 × 7"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "231"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "جزء الآحاد هو ",
+              [
+                "ltr",
+                [
+                  "3 × 7 = 21"
+                ]
+              ],
+              ". إذا أضفناه إلى ",
+              [
+                "ltr",
+                [
+                  "210"
+                ]
+              ],
+              " حصلنا على الناتج الكلي ",
+              [
+                "ltr",
+                [
+                  "231"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m2-q07",
+          "skill": "order-division-before-subtract",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 124,
+          "bookPrintedPage": 124,
+          "bookPdfPage": 132,
+          "bookExercise": "Order of Operations · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "احسب قيمة ",
+              [
+                "ltr",
+                [
+                  "65 − 84 ÷ 7"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "58"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "41"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "49"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "53"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نقسم قبل الطرح: ",
+              [
+                "ltr",
+                [
+                  "84 ÷ 7 = 12"
+                ]
+              ],
+              ". ثم ",
+              [
+                "ltr",
+                [
+                  "65 − 12 = 53"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l1-m2-q08",
+          "skill": "place-ten-times",
+          "bookUnit": 1,
+          "bookLesson": "1.2",
+          "bookPage": 5,
+          "bookPrintedPage": 5,
+          "bookPdfPage": 13,
+          "bookExercise": "Changing Place Values · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "تغيّرت قيمة الرقم ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " من ",
+              [
+                "ltr",
+                [
+                  "40,000"
+                ]
+              ],
+              " إلى ",
+              [
+                "ltr",
+                [
+                  "400,000"
+                ]
+              ],
+              ". كم ضعفًا صارت قيمته؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "عند الانتقال منزلة واحدة إلى اليسار تصبح القيمة عشرة أمثالها: ",
+              [
+                "ltr",
+                [
+                  "400,000 ÷ 40,000 = 10"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-4-t1-levels-ar-practice-l2-m1",
+      "title": "المستوى الثاني · نموذج 1",
+      "note": "ربط خطوات أو تمثيلات · 8 أسئلة",
+      "level": 2,
+      "items": [
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m1-q01",
+          "skill": "multi-day-balance",
+          "bookUnit": 2,
+          "bookLesson": "2.5",
+          "bookPage": 35,
+          "bookPrintedPage": 35,
+          "bookPdfPage": 43,
+          "bookExercise": "Solving Multistep Story Problems with Addition and Subtraction · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "كان في المكتبة ",
+              [
+                "ltr",
+                [
+                  "1,460"
+                ]
+              ],
+              " كتابًا. استلمت ",
+              [
+                "ltr",
+                [
+                  "815"
+                ]
+              ],
+              " كتابًا وأهدت ",
+              [
+                "ltr",
+                [
+                  "125"
+                ]
+              ],
+              " كتابًا. كم كتابًا فيها الآن؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2025"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2150"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2400"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2275"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "بعد الاستلام يصبح العدد ",
+              [
+                "ltr",
+                [
+                  "1,460 + 815 = 2,275"
+                ]
+              ],
+              ". وبعد الإهداء يتبقى ",
+              [
+                "ltr",
+                [
+                  "2,275 − 125 = 2,150"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m1-q02",
+          "skill": "elapsed-across-hour",
+          "bookUnit": 3,
+          "bookLesson": "3.5",
+          "bookPage": 50,
+          "bookPrintedPage": 50,
+          "bookPdfPage": 58,
+          "bookExercise": "Elapsed Time · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "بدأ لقاء النادي الساعة ",
+              [
+                "ltr",
+                [
+                  "9:35"
+                ]
+              ],
+              " وانتهى الساعة ",
+              [
+                "ltr",
+                [
+                  "10:20"
+                ]
+              ],
+              " من الصباح نفسه. كم دقيقة استغرق؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "55"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "85"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "35"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "من ",
+              [
+                "ltr",
+                [
+                  "9:35"
+                ]
+              ],
+              " إلى ",
+              [
+                "ltr",
+                [
+                  "10:00"
+                ]
+              ],
+              " تمرّ ",
+              [
+                "ltr",
+                [
+                  "25"
+                ]
+              ],
+              " دقيقة. نضيف ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              " دقيقة، فيصبح الزمن ",
+              [
+                "ltr",
+                [
+                  "45"
+                ]
+              ],
+              " دقيقة."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m1-q03",
+          "skill": "width-then-area",
+          "bookUnit": 4,
+          "bookLesson": "4.3",
+          "bookPage": 64,
+          "bookPrintedPage": 64,
+          "bookPdfPage": 72,
+          "bookExercise": "Unknown Dimensions · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "محيط مستطيل ",
+              [
+                "ltr",
+                [
+                  "30 cm"
+                ]
+              ],
+              " وطوله ",
+              [
+                "ltr",
+                [
+                  "8 cm"
+                ]
+              ],
+              ". ما مساحته بالسنتيمتر المربع؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "56"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "120"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نصف المحيط ",
+              [
+                "ltr",
+                [
+                  "15 cm"
+                ]
+              ],
+              " يساوي الطول زائد العرض. العرض ",
+              [
+                "ltr",
+                [
+                  "15 − 8 = 7"
+                ]
+              ],
+              " سنتيمترات، والمساحة ",
+              [
+                "ltr",
+                [
+                  "8 × 7 = 56"
+                ]
+              ],
+              " سنتيمترًا مربعًا."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m1-q04",
+          "skill": "solve-base-then-pair-total",
+          "bookUnit": 5,
+          "bookLesson": "5.3",
+          "bookPage": 75,
+          "bookPrintedPage": 75,
+          "bookPdfPage": 83,
+          "bookExercise": "Solving Multiplicative Comparison Equations · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "طول شريط أحمر ",
+              [
+                "ltr",
+                [
+                  "36 cm"
+                ]
+              ],
+              "، وهو أربعة أمثال طول شريط أزرق. ما مجموع طولَي الشريطين بالسنتيمتر؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "144"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "72"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "طول الشريط الأزرق ",
+              [
+                "ltr",
+                [
+                  "36 ÷ 4 = 9"
+                ]
+              ],
+              " سنتيمترات. معًا يكون طولهما ",
+              [
+                "ltr",
+                [
+                  "36 + 9 = 45"
+                ]
+              ],
+              " سنتيمترًا."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m1-q05",
+          "skill": "common-multiple-above-threshold",
+          "bookUnit": 6,
+          "bookLesson": "6.5",
+          "bookPage": 95,
+          "bookPrintedPage": 95,
+          "bookPdfPage": 103,
+          "bookExercise": "Common Multiples · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "أوجد أصغر عدد صحيح أكبر من ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              " يكون من مضاعفات كلٍّ من ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "27"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "أول مضاعفين للعدد ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " بعد ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              " هما ",
+              [
+                "ltr",
+                [
+                  "27"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              ". أول عدد يقبل القسمة على ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " منهما هو ",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m1-q06",
+          "skill": "tens-multiple-place-correction",
+          "bookUnit": 7,
+          "bookLesson": "7.5",
+          "bookPage": 109,
+          "bookPrintedPage": 109,
+          "bookPdfPage": 117,
+          "bookExercise": "Multiply a Two-Digit Number by a Multiple of 10 · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "قال تلميذ إن ",
+              [
+                "ltr",
+                [
+                  "42 × 30 = 126"
+                ]
+              ],
+              " لأن ",
+              [
+                "ltr",
+                [
+                  "42 × 3 = 126"
+                ]
+              ],
+              ". ما الناتج الصحيح؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "126"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1260"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1230"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12600"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "العدد ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " ثلاثة عشرات. إذن الناتج ",
+              [
+                "ltr",
+                [
+                  "126"
+                ]
+              ],
+              " عشرة، أي ",
+              [
+                "ltr",
+                [
+                  "126 × 10 = 1,260"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m1-q07",
+          "skill": "order-both-sides-of-minus",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 124,
+          "bookPrintedPage": 124,
+          "bookPdfPage": 132,
+          "bookExercise": "Order of Operations · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "احسب قيمة ",
+              [
+                "ltr",
+                [
+                  "6 × 5 − 50 ÷ 5"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "25"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب الضرب والقسمة قبل الطرح: ",
+              [
+                "ltr",
+                [
+                  "6 × 5 = 30"
+                ]
+              ],
+              "، و",
+              [
+                "ltr",
+                [
+                  "50 ÷ 5 = 10"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "30 − 10 = 20"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m1-q08",
+          "skill": "compare-first-difference",
+          "bookUnit": 1,
+          "bookLesson": "1.5",
+          "bookPage": 12,
+          "bookPrintedPage": 12,
+          "bookPdfPage": 20,
+          "bookExercise": "Comparing Big Numbers · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "قارن ",
+              [
+                "ltr",
+                [
+                  "6,820,194"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "6,748,999"
+                ]
+              ],
+              " بدءًا من اليسار. ما القيمة المكانية لأول منزلة يختلف فيها الرقمان؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1000000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "100000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1000"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "كلاهما يبدأ بـ ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " في منزلة الملايين. الرقمان التاليان ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " يختلفان في منزلة مئات الألوف، وقيمتها المكانية ",
+              [
+                "ltr",
+                [
+                  "100,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-4-t1-levels-ar-practice-l2-m2",
+      "title": "المستوى الثاني · نموذج 2",
+      "note": "ربط خطوات أو تمثيلات · 8 أسئلة",
+      "level": 2,
+      "items": [
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m2-q01",
+          "skill": "subtract-mixed-mass",
+          "bookUnit": 3,
+          "bookLesson": "3.6",
+          "bookPage": 53,
+          "bookPrintedPage": 53,
+          "bookPdfPage": 61,
+          "bookExercise": "Applications of Measurement 1 · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "كان في كيس ",
+              [
+                "ltr",
+                [
+                  "3 kg"
+                ]
+              ],
+              " من الأرز. استُخدم منه ",
+              [
+                "ltr",
+                [
+                  "1,250 g"
+                ]
+              ],
+              ". كم جرامًا تبقّى؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1750"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2250"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1850"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1250"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحوّل ",
+              [
+                "ltr",
+                [
+                  "3 kg"
+                ]
+              ],
+              " إلى ",
+              [
+                "ltr",
+                [
+                  "3,000 g"
+                ]
+              ],
+              " ثم نطرح: ",
+              [
+                "ltr",
+                [
+                  "3,000 − 1,250 = 1,750"
+                ]
+              ],
+              ". المتبقي ",
+              [
+                "ltr",
+                [
+                  "1,750 g"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m2-q02",
+          "skill": "cutout-area",
+          "bookUnit": 4,
+          "bookLesson": "4.4",
+          "bookPage": 66,
+          "bookPrintedPage": 66,
+          "bookPdfPage": 74,
+          "bookExercise": "Complex Shapes · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "قُطع مستطيل أبعاده ",
+              [
+                "ltr",
+                [
+                  "4 cm"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "2 cm"
+                ]
+              ],
+              " من إحدى زوايا مستطيل أبعاده ",
+              [
+                "ltr",
+                [
+                  "12 cm"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "8 cm"
+                ]
+              ],
+              ". ما المساحة المتبقية بالسنتيمتر المربع؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "88"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "80"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "96"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "المساحة الكبيرة ",
+              [
+                "ltr",
+                [
+                  "12 × 8 = 96"
+                ]
+              ],
+              ". مساحة الجزء المقطوع ",
+              [
+                "ltr",
+                [
+                  "4 × 2 = 8"
+                ]
+              ],
+              ". المساحة الباقية ",
+              [
+                "ltr",
+                [
+                  "96 − 8 = 88"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m2-q03",
+          "skill": "choose-grouping-for-product",
+          "bookUnit": 5,
+          "bookLesson": "5.6",
+          "bookPage": 81,
+          "bookPrintedPage": 81,
+          "bookPdfPage": 89,
+          "bookExercise": "Associative Property of Multiplication · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "أوجد ",
+              [
+                "ltr",
+                [
+                  "4 × (9 × 10)"
+                ]
+              ],
+              " بتجميع العوامل نفسها بطريقة أخرى."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "400"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "360"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نغيّر التجميع إلى ",
+              [
+                "ltr",
+                [
+                  "(4 × 9) × 10"
+                ]
+              ],
+              ". الناتج ",
+              [
+                "ltr",
+                [
+                  "36 × 10 = 360"
+                ]
+              ],
+              "؛ تغيّر التجميع فقط."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m2-q04",
+          "skill": "factor-and-multiple",
+          "bookUnit": 6,
+          "bookLesson": "6.6",
+          "bookPage": 97,
+          "bookPrintedPage": 97,
+          "bookPdfPage": 105,
+          "bookExercise": "Relationships between Factors and Multiples · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "أوجد عاملًا للعدد ",
+              [
+                "ltr",
+                [
+                  "24"
+                ]
+              ],
+              " وهو أيضًا من مضاعفات ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "، على ألا يكون ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " أو ",
+              [
+                "ltr",
+                [
+                  "24"
+                ]
+              ],
+              " نفسيهما."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نفحص مضاعفَي ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " بين العددين: ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              ". العدد ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " فقط عامل للعدد ",
+              [
+                "ltr",
+                [
+                  "24"
+                ]
+              ],
+              "؛ لأن ",
+              [
+                "ltr",
+                [
+                  "12 × 2 = 24"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m2-q05",
+          "skill": "scale-related-quotient",
+          "bookUnit": 7,
+          "bookLesson": "7.7",
+          "bookPage": 113,
+          "bookPrintedPage": 113,
+          "bookPdfPage": 121,
+          "bookExercise": "Patterns in Division · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "إذا كان ",
+              [
+                "ltr",
+                [
+                  "16 ÷ 8 = 2"
+                ]
+              ],
+              "، فما قيمة ",
+              [
+                "ltr",
+                [
+                  "1,600 ÷ 8"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "200"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "المقسوم فقط أصبح ",
+              [
+                "ltr",
+                [
+                  "100"
+                ]
+              ],
+              " ضعف قيمته. إذن خارج القسمة يصبح ",
+              [
+                "ltr",
+                [
+                  "100"
+                ]
+              ],
+              " ضعف قيمته أيضًا: ",
+              [
+                "ltr",
+                [
+                  "2 × 100 = 200"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m2-q06",
+          "skill": "story-total-shared-after-discard",
+          "bookUnit": 8,
+          "bookLesson": "8.2",
+          "bookPage": 126,
+          "bookPrintedPage": 126,
+          "bookPdfPage": 134,
+          "bookExercise": "The Order of Operations and Story Problems · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "مع معلّم ",
+              [
+                "ltr",
+                [
+                  "71"
+                ]
+              ],
+              " بطاقة مصوّرة. احتفظ بـ ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " بطاقات ووزّع الباقي بالتساوي على ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " مجموعات. كم بطاقة تحصل عليها كل مجموعة؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نطرح البطاقات المُستبقاة أولًا: ",
+              [
+                "ltr",
+                [
+                  "71 − 8 = 63"
+                ]
+              ],
+              ". العبارة هي ",
+              [
+                "ltr",
+                [
+                  "(71 − 8) ÷ 7"
+                ]
+              ],
+              "، والناتج ",
+              [
+                "ltr",
+                [
+                  "63 ÷ 7 = 9"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m2-q07",
+          "skill": "compare-expression-gap",
+          "bookUnit": 1,
+          "bookLesson": "1.6",
+          "bookPage": 14,
+          "bookPrintedPage": 14,
+          "bookPdfPage": 22,
+          "bookExercise": "Comparing Numbers in Multiple Forms · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "بلغ عدد الركّاب في مدينة ",
+              [
+                "ltr",
+                [
+                  "4,000,000 + 100,000 + 50,000 + 8,000"
+                ]
+              ],
+              "، وفي مدينة أخرى ",
+              [
+                "ltr",
+                [
+                  "4,159,000"
+                ]
+              ],
+              ". كم يزيد العدد في المدينة الثانية؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10000"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "العدد الأول ",
+              [
+                "ltr",
+                [
+                  "4,158,000"
+                ]
+              ],
+              ". الفرق هو ",
+              [
+                "ltr",
+                [
+                  "4,159,000 − 4,158,000 = 1,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l2-m2-q08",
+          "skill": "associate-to-make-thousand",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 24,
+          "bookPrintedPage": 24,
+          "bookPdfPage": 32,
+          "bookExercise": "Properties of Addition · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "أوجد ",
+              [
+                "ltr",
+                [
+                  "1,380 + 1,015 + 620"
+                ]
+              ],
+              ". اكتب المجموع النهائي."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2395"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3015"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3005"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3045"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نجمع ",
+              [
+                "ltr",
+                [
+                  "1,380 + 620 = 2,000"
+                ]
+              ],
+              " أولًا، ثم نضيف العدد الآخر: ",
+              [
+                "ltr",
+                [
+                  "2,000 + 1,015 = 3,015"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-4-t1-levels-ar-practice-l3-m1",
+      "title": "المستوى الثالث · نموذج 1",
+      "note": "استدلال وتحدٍّ · 8 أسئلة",
+      "level": 3,
+      "items": [
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m1-q01",
+          "skill": "backtrack-schedule-break",
+          "bookUnit": 3,
+          "bookLesson": "3.5",
+          "bookPage": 50,
+          "bookPrintedPage": 50,
+          "bookPdfPage": 58,
+          "bookExercise": "Elapsed Time · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "بدأ نشاط القراءة الساعة ",
+              [
+                "ltr",
+                [
+                  "8:55"
+                ]
+              ],
+              " وانتهى الساعة ",
+              [
+                "ltr",
+                [
+                  "10:05"
+                ]
+              ],
+              " من الصباح نفسه. تخللته استراحة مدتها ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " دقيقة. كم دقيقة قضاها التلاميذ في القراءة؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "85"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "70"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "55"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "استغرق النشاط كله ",
+              [
+                "ltr",
+                [
+                  "70"
+                ]
+              ],
+              " دقيقة: ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " دقائق حتى ",
+              [
+                "ltr",
+                [
+                  "9:00"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              " دقيقة حتى ",
+              [
+                "ltr",
+                [
+                  "10:00"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " دقائق. نطرح الاستراحة: ",
+              [
+                "ltr",
+                [
+                  "70 − 15 = 55"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m1-q02",
+          "skill": "joined-perimeter-shared-edge",
+          "bookUnit": 4,
+          "bookLesson": "4.4",
+          "bookPage": 66,
+          "bookPrintedPage": 66,
+          "bookPdfPage": 74,
+          "bookExercise": "Complex Shapes · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "أبعاد المستطيل الأول ",
+              [
+                "ltr",
+                [
+                  "11 cm × 5 cm"
+                ]
+              ],
+              "، وأبعاد الثاني ",
+              [
+                "ltr",
+                [
+                  "5 cm × 3 cm"
+                ]
+              ],
+              ". يشتركان في ضلع كامل طوله ",
+              [
+                "ltr",
+                [
+                  "5 cm"
+                ]
+              ],
+              " دون تداخل. ما المحيط الخارجي للشكل الناتج بالسنتيمتر؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "54"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "43"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "38"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "محيط الأول ",
+              [
+                "ltr",
+                [
+                  "32 cm"
+                ]
+              ],
+              ". محيط الثاني ",
+              [
+                "ltr",
+                [
+                  "16 cm"
+                ]
+              ],
+              ". الضلع المشترك داخل الشكل، وقد حسبناه مرتين. نطرح ",
+              [
+                "ltr",
+                [
+                  "5 + 5 = 10"
+                ]
+              ],
+              "، فيكون المحيط ",
+              [
+                "ltr",
+                [
+                  "32 + 16 − 10 = 38"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m1-q03",
+          "skill": "comparison-difference-given",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 71,
+          "bookPrintedPage": 71,
+          "bookPdfPage": 79,
+          "bookExercise": "Multiplicative Comparison · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "في سلة كبيرة ستة أمثال ما في سلة صغيرة من الكرات. يزيد عدد كرات السلة الكبيرة على الصغيرة بـ ",
+              [
+                "ltr",
+                [
+                  "35"
+                ]
+              ],
+              " كرة. كم كرة في السلة الصغيرة؟"
+            ],
+            [],
+            "7",
+            [
+              "الفرق يساوي خمس مجموعات، كل منها مثل السلة الصغيرة. إذن ",
+              [
+                "ltr",
+                [
+                  "35 ÷ 5 = 7"
+                ]
+              ],
+              ". نتحقّق: في الكبيرة ",
+              [
+                "ltr",
+                [
+                  "6 × 7 = 42"
+                ]
+              ],
+              "، و",
+              [
+                "ltr",
+                [
+                  "42 − 7 = 35"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m1-q04",
+          "skill": "gcf-identical-boxes-two-types",
+          "bookUnit": 6,
+          "bookLesson": "6.3",
+          "bookPage": 91,
+          "bookPrintedPage": 91,
+          "bookPdfPage": 99,
+          "bookExercise": "Greatest Common Factor · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "يريد معلّم تجهيز أكبر عدد ممكن من أكياس الجوائز المتماثلة باستخدام كل الأقلام الرصاص وعددها ",
+              [
+                "ltr",
+                [
+                  "48"
+                ]
+              ],
+              " وكل المماحي وعددها ",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              ". يحتوي كل كيس على العدد نفسه من الأقلام والعدد نفسه من المماحي مثل بقية الأكياس. كم كيسًا يمكنه تجهيزُه؟"
+            ],
+            [],
+            "12",
+            [
+              "عدد الأكياس عامل مشترك لـ ",
+              [
+                "ltr",
+                [
+                  "48"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              ". العوامل المشتركة ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              ". أكبرها ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              ". في كل كيس عندئذ ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " أقلام و",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " مماحٍ."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m1-q05",
+          "skill": "remainder-context-capacity",
+          "bookUnit": 7,
+          "bookLesson": "7.6",
+          "bookPage": 111,
+          "bookPrintedPage": 111,
+          "bookPdfPage": 119,
+          "bookExercise": "Exploring Remainders · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "سينقل نادٍ ",
+              [
+                "ltr",
+                [
+                  "53"
+                ]
+              ],
+              " طفلًا. تسع كل حافلة صغيرة ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " أطفال على الأكثر. يجب أن يسافر الجميع في الوقت نفسه. ما أقل عدد من الحافلات؟"
+            ],
+            [],
+            "8",
+            [
+              "تنقل سبع حافلات ",
+              [
+                "ltr",
+                [
+                  "7 × 7 = 49"
+                ]
+              ],
+              " طفلًا. يتبقّى ",
+              [
+                "ltr",
+                [
+                  "53 − 49 = 4"
+                ]
+              ],
+              " أطفال، فنحتاج إلى حافلة إضافية. تكفي ثماني حافلات."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m1-q06",
+          "skill": "find-hidden-factor-respecting-order",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 124,
+          "bookPrintedPage": 124,
+          "bookPdfPage": 132,
+          "bookExercise": "Order of Operations · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "أوجد العدد الصحيح الذي يجعل ",
+              [
+                "ltr",
+                [
+                  "62 − 8 × □ = 6"
+                ]
+              ],
+              " صحيحة."
+            ],
+            [],
+            "7",
+            [
+              "يجب أن يكون حاصل الضرب ",
+              [
+                "ltr",
+                [
+                  "62 − 6 = 56"
+                ]
+              ],
+              "؛ لأن الضرب يسبق الطرح. العامل الناقص ",
+              [
+                "ltr",
+                [
+                  "56 ÷ 8 = 7"
+                ]
+              ],
+              ". نتحقّق: ",
+              [
+                "ltr",
+                [
+                  "62 − 8 × 7 = 6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m1-q07",
+          "skill": "move-digit-infer-original",
+          "bookUnit": 1,
+          "bookLesson": "1.2",
+          "bookPage": 5,
+          "bookPrintedPage": 5,
+          "bookPdfPage": 13,
+          "bookExercise": "Changing Place Values · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "انتقل رقم منزلتين إلى اليسار دون أن يتغيّر الرقم نفسه. أصبحت قيمته ",
+              [
+                "ltr",
+                [
+                  "4,000,000"
+                ]
+              ],
+              ". ما قيمته قبل الانتقال؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "400"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "400000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4000"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "كل انتقال إلى اليسار يضرب القيمة في ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              ". وانتقالان يضربانها في ",
+              [
+                "ltr",
+                [
+                  "100"
+                ]
+              ],
+              ". نرجع بالقسمة: ",
+              [
+                "ltr",
+                [
+                  "4,000,000 ÷ 100 = 40,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m1-q08",
+          "skill": "reverse-two-inventory-changes",
+          "bookUnit": 2,
+          "bookLesson": "2.5",
+          "bookPage": 35,
+          "bookPrintedPage": 35,
+          "bookPdfPage": 43,
+          "bookExercise": "Solving Multistep Story Problems with Addition and Subtraction · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "انتهى اليوم وفي المتجر ",
+              [
+                "ltr",
+                [
+                  "3,120"
+                ]
+              ],
+              " دفترًا، بعد أن استلم ",
+              [
+                "ltr",
+                [
+                  "1,000"
+                ]
+              ],
+              " دفتر ثم باع ",
+              [
+                "ltr",
+                [
+                  "540"
+                ]
+              ],
+              " دفترًا. كم دفترًا كان معه قبل العمليتين؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2580"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2660"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3660"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1580"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نعكس البيع فنحصل على ",
+              [
+                "ltr",
+                [
+                  "3,120 + 540 = 3,660"
+                ]
+              ],
+              ". ثم نعكس الاستلام: ",
+              [
+                "ltr",
+                [
+                  "3,660 − 1,000 = 2,660"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-4-t1-levels-ar-practice-l3-m2",
+      "title": "المستوى الثالث · نموذج 2",
+      "note": "استدلال وتحدٍّ · 8 أسئلة",
+      "level": 3,
+      "items": [
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m2-q01",
+          "skill": "max-area-same-perimeter",
+          "bookUnit": 4,
+          "bookLesson": "4.2",
+          "bookPage": 62,
+          "bookPrintedPage": 62,
+          "bookPdfPage": 70,
+          "bookExercise": "Finding Area · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "لعدد من المستطيلات (ومنها المربعات) ذات الأضلاع بالسنتيمترات الكاملة محيط واحد يساوي ",
+              [
+                "ltr",
+                [
+                  "28 cm"
+                ]
+              ],
+              ". ما أكبر مساحة ممكنة بالسنتيمتر المربع؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "49"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "56"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "يجب أن يكون مجموع الطول والعرض ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              ". أقرب طولين هما ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "، والمساحة ",
+              [
+                "ltr",
+                [
+                  "49"
+                ]
+              ],
+              ". الزوج التالي ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " يعطي ",
+              [
+                "ltr",
+                [
+                  "48"
+                ]
+              ],
+              "، ويقل حاصل الضرب مع كل زيادة في الفرق بين الطولين."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m2-q02",
+          "skill": "repair-exact-times-after-removal",
+          "bookUnit": 5,
+          "bookLesson": "5.3",
+          "bookPage": 75,
+          "bookPrintedPage": 75,
+          "bookPdfPage": 83,
+          "bookExercise": "Solving Multiplicative Comparison Equations · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "في مشتل ",
+              [
+                "ltr",
+                [
+                  "54"
+                ]
+              ],
+              " أصيصًا صغيرًا و",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " أصيصًا كبيرًا. كم أصيصًا صغيرًا يجب استبعاده ليصبح عدد الأصص الصغيرة أربعة أمثال عدد الأصص الكبيرة بالضبط؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "العدد المطلوب ",
+              [
+                "ltr",
+                [
+                  "4 × 12 = 48"
+                ]
+              ],
+              ". نستبعد ",
+              [
+                "ltr",
+                [
+                  "54 − 48 = 6"
+                ]
+              ],
+              " أصص صغيرة ليصبح العدد الباقي كما نريد."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m2-q03",
+          "skill": "find-repeated-meeting-second",
+          "bookUnit": 6,
+          "bookLesson": "6.5",
+          "bookPage": 95,
+          "bookPrintedPage": 95,
+          "bookPdfPage": 103,
+          "bookExercise": "Common Multiples · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "يومض ضوءان معًا الآن. ثم يومض الأول كل ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " ثوانٍ والثاني كل ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " ثانية. بعد كم ثانية سيومضان معًا للمرة الثانية بعد الآن؟"
+            ],
+            [],
+            "72",
+            [
+              "أصغر مضاعف مشترك موجب لـ ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " هو ",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              ". ثم يلتقي الوميضان بعد فترة مماثلة: ",
+              [
+                "ltr",
+                [
+                  "36 + 36 = 72"
+                ]
+              ],
+              " ثانية."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m2-q04",
+          "skill": "division-zero-quotient-place",
+          "bookUnit": 7,
+          "bookLesson": "7.10",
+          "bookPage": 119,
+          "bookPrintedPage": 119,
+          "bookPdfPage": 127,
+          "bookExercise": "The Standard Division Algorithm · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "أوجد تلميذ الناتج ",
+              [
+                "ltr",
+                [
+                  "29"
+                ]
+              ],
+              " للقسمة ",
+              [
+                "ltr",
+                [
+                  "1,463 ÷ 7"
+                ]
+              ],
+              ". ما خارج القسمة الصحيح عند مراعاة كل منزلة؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "209"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "200"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "29"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "290"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "7 × 200 = 1,400"
+                ]
+              ],
+              "، فيتبقّى ",
+              [
+                "ltr",
+                [
+                  "63"
+                ]
+              ],
+              ". لا عشرات في خارج القسمة، و",
+              [
+                "ltr",
+                [
+                  "63 ÷ 7 = 9"
+                ]
+              ],
+              " آحاد. الخارج ",
+              [
+                "ltr",
+                [
+                  "209"
+                ]
+              ],
+              " وليس ",
+              [
+                "ltr",
+                [
+                  "29"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m2-q05",
+          "skill": "reverse-multistep-container",
+          "bookUnit": 8,
+          "bookLesson": "8.2",
+          "bookPage": 126,
+          "bookPrintedPage": 126,
+          "bookPdfPage": 134,
+          "bookExercise": "The Order of Operations and Story Problems · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "بدأت بائعة ومعها ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " سلال متساوية المحتوى من التين و",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " حبات تين منفردة. باعت ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              " حبة وبقيت معها ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " حبة. كم حبة كانت في كل سلة في البداية؟"
+            ],
+            [],
+            "8",
+            [
+              "نعيد حساب الحبات المبيعة لنعرف الإجمالي الأول: ",
+              [
+                "ltr",
+                [
+                  "17 + 12 = 29"
+                ]
+              ],
+              ". نستبعد الحبات المنفردة: ",
+              [
+                "ltr",
+                [
+                  "29 − 5 = 24"
+                ]
+              ],
+              ". نقسم الباقي بالتساوي: ",
+              [
+                "ltr",
+                [
+                  "24 ÷ 3 = 8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m2-q06",
+          "skill": "largest-digit-under-bound",
+          "bookUnit": 1,
+          "bookLesson": "1.5",
+          "bookPage": 12,
+          "bookPrintedPage": 12,
+          "bookPdfPage": 20,
+          "bookExercise": "Comparing Big Numbers · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "أوجد أكبر رقم يمكن أن يحلّ محل المربع في ",
+              [
+                "ltr",
+                [
+                  "3,6□2,810 < 3,659,000"
+                ]
+              ],
+              "."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "تصلح الأرقام حتى ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              ". عند ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " يكون العدد ",
+              [
+                "ltr",
+                [
+                  "3,652,810"
+                ]
+              ],
+              " وهو أصغر. وعند ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " يصبح ",
+              [
+                "ltr",
+                [
+                  "3,662,810"
+                ]
+              ],
+              " وهو أكبر من الحد."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m2-q07",
+          "skill": "two-bar-total-and-gap",
+          "bookUnit": 2,
+          "bookLesson": "2.4",
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 40,
+          "bookExercise": "Bar Models, Variables, and Story Problems · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "على رفّين معًا ",
+              [
+                "ltr",
+                [
+                  "1,200"
+                ]
+              ],
+              " كتاب. وعلى الرف الأطول ",
+              [
+                "ltr",
+                [
+                  "260"
+                ]
+              ],
+              " كتابًا أكثر من الرف الأقصر. كم كتابًا على الرف الأقصر؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "600"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "470"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "940"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "730"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نطرح الزيادة ",
+              [
+                "ltr",
+                [
+                  "260"
+                ]
+              ],
+              " فيتبقى ",
+              [
+                "ltr",
+                [
+                  "940"
+                ]
+              ],
+              " كتابًا يمثلها شريطان متساويان. يمثل كل شريط ",
+              [
+                "ltr",
+                [
+                  "940 ÷ 2 = 470"
+                ]
+              ],
+              " كتابًا."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-4-t1-levels-ar-practice-l3-m2-q08",
+          "skill": "smallest-capacity-per-group",
+          "bookUnit": 3,
+          "bookLesson": "3.7",
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 64,
+          "bookExercise": "Applications of Measurement 2 · Ministry lesson body learning target and activity",
+          "q": [
+            [
+              "يجب أن توفّر أربع جرار متساوية السعة، مع ",
+              [
+                "ltr",
+                [
+                  "100 mL"
+                ]
+              ],
+              " موجودة في إبريق، ما لا يقل عن ",
+              [
+                "ltr",
+                [
+                  "2,400 mL"
+                ]
+              ],
+              ". سعة كل جرة من مضاعفات ",
+              [
+                "ltr",
+                [
+                  "25 mL"
+                ]
+              ],
+              ". ما أصغر سعة لكل جرة بالمليلتر؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "550"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "625"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "575"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "600"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "يجب أن توفّر الجرار ",
+              [
+                "ltr",
+                [
+                  "2,400 − 100 = 2,300"
+                ]
+              ],
+              " مليلتر. بالقسمة على أربعة نجد ",
+              [
+                "ltr",
+                [
+                  "2,300 ÷ 4 = 575"
+                ]
+              ],
+              ". هذا من مضاعفات ",
+              [
+                "ltr",
+                [
+                  "25"
+                ]
+              ],
+              "، والمضاعف الأصغر منه لا يكفي."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
