@@ -81,7 +81,7 @@ const qQuantBlendBank=k=>k===qQuantBlendScored||k===qQuantBlendPractice;
 const qDec26Title='تسريبات ديسمبر 2026',qDec26Note='أسئلة مختارة من أحدث إضافات كتابَي اللفظي والكمي',qDec26Section='december-2026-editions';
 const qDec26Bank=k=>/^qud-dec26-(verbal|quant)-(scored|practice)$/.exec(k);
 const qDec26Route=()=>qRoute(qDec26Section);
-const qDec26Quiz=(kind,practice=false,model)=>hub({track:'quiz',bank:`qud-dec26-${kind}-${practice?'practice':'scored'}`,...(practice?{model}:{})});
+const qDec26Quiz=(kind,practice=false,model)=>hub({track:'quiz',bank:`qud-dec26-${kind}-${practice?'practice':'scored'}`,...(model?{model}:{})});
 const qVerbalBank=k=>qVerbalBlendBank(k)||k==='verbal'||k==='verbal-skills';
 const qVerbalBlendTitle='نموذج تدريبي رقم ١';
 const qVerbalOldIds=new Set(['qudurat-verbal-recent-01','qudurat-verbal-03','qudurat-verbal-04','qudurat-verbal-06','qudurat-verbal-08','qudurat-verbal-09']);
@@ -213,6 +213,11 @@ async function qAreaGroup(area,group,trail){
   row('نموذج ديسمبر ٢٠٢٦','٣٠ سؤالًا. الأسئلة نفسها في الاختبار والتدريب.',[
    pair('اختبار تفاعلي','تظهر الدرجة والحلول بعد التسليم.',qDec26Quiz(info.kind)),
    pair('تدريب على النموذج','يظهر التصحيح والشرح بعد كل محاولة، من دون درجة.',qDec26Quiz(info.kind,true,`qud-dec26-${info.kind}-01`))
+  ]);
+  const supplement=`qud-dec26-${info.kind}-02`;
+  row('ملحق ديسمبر ٢٠٢٦','٣٠ سؤالًا جديدًا، مبنية على مهارات الإضافات مع أسئلة أصلية.',[
+   pair('اختبار الملحق','تظهر الدرجة والحلول بعد التسليم.',qDec26Quiz(info.kind,false,supplement)),
+   pair('تدريب على الملحق','يظهر التصحيح والشرح بعد كل محاولة، من دون درجة.',qDec26Quiz(info.kind,true,supplement))
   ]);
   if(info.kind==='quant')row('نماذج ديسمبر الأصلية من منصة الشهد',null,[decemberCard(),pair(december20Title,'تدريب كمي واختبار بأسئلة أصلية على المهارات المتداولة.',december20Route())]);
   return;
@@ -1640,10 +1645,11 @@ const session=mawSessions(k);
   return {title:model.title,note:practice?'تدريب على هذا النموذج · يظهر التصحيح بعد اختيار الإجابة.':model.note,practice,instant:practice,models:[model]};
  }
  if(qDec26Bank(k)){
-  const [,kind,mode]=qDec26Bank(k),practice=mode==='practice',v=await load('qud-december-2026-editions','dec26-editions-v2'),id=`qud-dec26-${kind}-01`;
-  const raw=v.models.find(m=>m.id===id);if(!raw||(practice&&Q.get('model')!==id))throw unknownQuiz;
+  const [,kind,mode]=qDec26Bank(k),practice=mode==='practice',v=await load('qud-december-2026-editions','dec26-editions-v3-supplement'),id1=`qud-dec26-${kind}-01`,id2=`qud-dec26-${kind}-02`,requested=Q.get('model'),id=practice?requested:requested===id2?id2:id1;
+  if(id!==id1&&id!==id2)throw unknownQuiz;
+  const raw=v.models.find(m=>m.id===id);if(!raw)throw unknownQuiz;
   const model=classic(raw);
-  return {title:v.title,note:practice?'تدريب على هذا النموذج · يظهر التصحيح بعد اختيار الإجابة.':v.note,practice,instant:practice,numerals:v.numerals,models:[{...model,items:model.items.map((q,i)=>({...q,section:raw.items[i].domain,passage:raw.items[i].passage}))}]};
+  return {title:id===id2?raw.title:v.title,note:practice?'تدريب على هذا النموذج · يظهر التصحيح بعد اختيار الإجابة.':id===id2?raw.note:v.note,practice,instant:practice,numerals:v.numerals,models:[{...model,items:model.items.map((q,i)=>({...q,section:raw.items[i].domain,passage:raw.items[i].passage}))}]};
  }
  if(qQuantBlendBank(k)){const v=await load('qud-quant-blend','quant-blend-02-dec25'),practice=k===qQuantBlendPractice,id=Q.get('model');if(practice&&!id)throw unknownQuiz;const models=id?v.models.filter(m=>m.id===id):v.models;if(!models.length)throw unknownQuiz;return {title:v.title,note:practice?'تدريب على هذا النموذج · يظهر التصحيح بعد اختيار الإجابة.':v.note,practice,instant:practice,numerals:v.numerals,blocks:3,blockSize:20,domainNames:['القسم الأول','القسم الثاني','القسم الثالث'],models:models.map(z=>{const base=classic(z);return {...base,items:base.items.map((q,i)=>({...q,section:z.items[i].domain}))};})};}
  if(qVerbalBlendBank(k)){const v=await load('qud-verbal-blend','verbal-blend-02-dec25'),practice=k===qVerbalBlendPractice,id=Q.get('model');if(practice&&!id)throw unknownQuiz;const models=id?v.models.filter(m=>m.id===id):v.models;if(!models.length)throw unknownQuiz;return {title:v.title,note:practice?'تدريب على هذا النموذج · يظهر التصحيح بعد اختيار الإجابة.':v.note,practice,instant:practice,numerals:v.numerals,blocks:3,blockSize:20,domainNames:['القسم الأول','القسم الثاني','القسم الثالث'],models:models.map(z=>{const base=classic(z);return {...base,items:base.items.map((q,i)=>({...q,section:z.items[i].domain,passage:z.items[i].passage}))};})};}
