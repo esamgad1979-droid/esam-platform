@@ -735,9 +735,9 @@ async function egyptBooksLanding(){
   if(books.length)row('كتب الطالب',null,books.map(b=>card(b.userLabel,label,external('افتح الكتاب الرسمي',b.sourceUrl))));
  }catch{root.append(P('تعذّر تحميل روابط الكتب. حاول مرة أخرى.','snote'));}
 }
-const egChapterBank=k=>/^eg-chapter-p3-t1-c([12])-(ar|en)-(practice|scored)$/.exec(k);
+const egChapterBank=k=>/^eg-chapter-p3-t1-c([123])-(ar|en)-(practice|scored)$/.exec(k);
 const egChapterHome=(lang,chapter=1)=>hub({track:'egypt-chapter-review',grade:3,term:1,chapter,lang});
-const egChapterTitle=(en,chapter)=>String(chapter)==='2'?(en?'Chapter 2: Time and Duration':'الفصل 2: الوقت والمدة الزمنية'):(en?'Chapter 1: Rules of Multiplication':'الفصل 1: قواعد الضرب');
+const egChapterTitle=(en,chapter)=>String(chapter)==='3'?(en?'Chapter 3: Division':'الفصل 3: القسمة'):String(chapter)==='2'?(en?'Chapter 2: Time and Duration':'الفصل 2: الوقت والمدة الزمنية'):(en?'Chapter 1: Rules of Multiplication':'الفصل 1: قواعد الضرب');
 function egChapterEnglish(on){
  if(!on)return;
  document.documentElement.lang='en';document.documentElement.dir='ltr';
@@ -746,7 +746,7 @@ function egChapterEnglish(on){
 }
 function egChapterBread(en){if(en){const a=root.querySelector('.sbread a');if(a)a.textContent='Home';}}
 function egChapterLanding(){
- const lang=Q.get('lang'),chapter=Q.get('chapter');if(!['ar','en'].includes(lang)||Q.get('grade')!=='3'||Q.get('term')!=='1'||!['1','2'].includes(chapter))return egyptLanding();
+ const lang=Q.get('lang'),chapter=Q.get('chapter');if(!['ar','en'].includes(lang)||Q.get('grade')!=='3'||Q.get('term')!=='1'||!['1','2','3'].includes(chapter))return egyptLanding();
  const en=lang==='en',tr=(ar,english)=>en?english:ar;egChapterEnglish(en);
  const old=egTermOne(en?'languages':'arabic','primary',3);
  frame(egChapterTitle(en,chapter),tr('الصف الثالث الابتدائي · الفصل الدراسي الأول','Primary 3 · Term 1'),[[tr('العودة إلى الصف الثالث الابتدائي','Back to Primary 3'),old]]);egChapterBread(en);
@@ -778,7 +778,7 @@ async function egyptLanguagesLanding(){
     pair('التدريبات',(type==='primary'&&g===4?'10 نماذج · من 25 إلى 30 سؤالًا حسب النموذج · تحقّق من إجابتك بعد المحاولة.':'10 نماذج · 30 سؤالًا لكل نموذج · تحقّق من إجابتك بعد المحاولة.'),tests(`eg-${type}-${g}-lang-en-math-t1-practice`))]]],
    interactive:[['اختبارات الفصل',[
     pair('الاختبارات التفاعلية',(type==='primary'&&(g===3||g===4)?(g===3?'10 نماذج · 29 أو 30 سؤالًا حسب النموذج · تظهر الدرجة بعد التسليم.':'10 نماذج · من 24 إلى 30 سؤالًا حسب النموذج · تظهر الدرجة بعد التسليم.'):'10 نماذج · 30 سؤالًا لكل نموذج · تظهر الدرجة بعد التسليم.'),tests(`eg-${type}-${g}-lang-en-math-t1-scored`))]]]
-  },st==='primary'&&g<=2);if(st==='primary'&&g===3)row('Chapter review',null,[egChapterEntry('en'),egChapterEntry('en',2)]);return;
+  },st==='primary'&&g<=2);if(st==='primary'&&g===3)row('Chapter review',null,[egChapterEntry('en'),egChapterEntry('en',2),egChapterEntry('en',3)]);return;
  }
  egSectionView('languages',st);
 }
@@ -920,7 +920,7 @@ async function egyptLanding(){
   practice.push(pair('تدريبات مذكرة مهارات الفصل الأول','56 سؤالًا في 7 وحدات · تحقّق من إجابتك أثناء الحل.',tests('egp6t1-notes-review-practice')));
   scored.push(pair('اختبارا مذكرة مهارات الفصل الأول','نموذجان · 40 سؤالًا في كل نموذج · الدرجة والشرح بعد التسليم.',tests('egp6t1-notes-review-scored')));
  }
- if(st==='primary'&&g===3&&term===1&&!Q.get('view'))row('مراجعة الفصل',null,[egChapterEntry('ar'),egChapterEntry('ar',2)]);
+ if(st==='primary'&&g===3&&term===1&&!Q.get('view'))row('مراجعة الفصل',null,[egChapterEntry('ar'),egChapterEntry('ar',2),egChapterEntry('ar',3)]);
  if(st==='middle'&&g===2&&term===1){practice.push(pair('تدريبات من مهارات المراجعة','نموذجان جديدان · 14 سؤالًا لكل نموذج · تحقّق من إجابتك أثناء التدريب.',tests('egm2t1-review-activities-practice')));scored.push(pair('اختبارات تفاعلية من مهارات المراجعة','نموذجان جديدان · 14 سؤالًا لكل نموذج · الدرجة والشرح بعد التسليم.',tests('egm2t1-review-activities-scored')));}
  const originalPrep2=st==='middle'&&g===2&&term===1;
  if(originalPrep2){practice.push(pair('تدريبات مراجعة الرياضيات','40 سؤالًا في 4 موضوعات · تحقّق من إجابتك أثناء الحل.',tests('egm2t1-original-review-practice')));scored.push(pair('اختبارا مراجعة الرياضيات','النموذجان أ وب · 40 سؤالًا في كل نموذج · الدرجة والشرح بعد التسليم.',tests('egm2t1-original-review-scored')));}
