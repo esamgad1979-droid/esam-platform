@@ -345,3 +345,7 @@
 .study-page .sq-eg-prep3-levels #sq-feedback .sltr { display:inline-block; max-inline-size:100%; overflow-wrap:anywhere; direction:ltr; unicode-bidi:isolate; }
 .study-page .sq-eg-prep3-levels:not(.senglish) :is(.sqtitle,#sq-feedback) .sltr { margin-inline:.12em; }
 .study-page .sq-eg-prep3-levels .eg-prep2-prose-math { display:inline-block; max-inline-size:100%; white-space:nowrap; }
+
+/* Primary 4 leveled models only: keep individual feedback equations together when they fit. */
+.study-page .sq-eg-primary4-levels #sq-feedback .sltr { display:inline-block; max-inline-size:100%; overflow-wrap:anywhere; direction:ltr; unicode-bidi:isolate; vertical-align:baseline; }
+.study-page .sq-eg-primary4-levels:not(.senglish) :is(.sqtitle,#sq-feedback) .sltr { margin-inline:.12em; }
