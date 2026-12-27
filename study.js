@@ -71,6 +71,7 @@ const qCompactScoreCard=()=>pair('نماذج كمي مركزة','٤ اختبار
 const qCompactPracticeCard=()=>pair('تدريب كمي إضافي','١٥ سؤالًا. يظهر الشرح بعد المحاولة.',tests(qCompactPractice));
 const qPracticeLink=(k,label=banks[k])=>pair(label,'تحقّق من إجابتك واقرأ الشرح بعد كل محاولة.',hub({track:'quiz',bank:k,practice:1}));
 const qVerbalSkills=()=>pair('تدريبات لفظية حسب المهارة','٥ تدريبات · ٦٠ سؤالًا أصليًا مع شرح لكل إجابة.',tests('verbal-skills'));
+const qWeekExpBank=k=>k==='qud-week-exp-practice'||k==='qud-week-exp-scored';
 const qTajmee3CBank=k=>k==='qud-tajmee3-c-scored'||k==='qud-tajmee3-c-practice';
 const qTajmee3BBank=k=>k==='qud-tajmee3-b-scored'||k==='qud-tajmee3-b-practice';
 const qTajmee3Bank=k=>k==='qud-tajmee3-scored'||k==='qud-tajmee3-practice';
@@ -95,7 +96,7 @@ const qTwinBanks=new Map([
  [qQuantBlendScored,qQuantBlendPractice],[qVerbalBlendScored,qVerbalBlendPractice],
  ['qud-quant-original-scored','qud-quant-original-practice'],['qud-mixed-original-scored','qud-mixed-original-practice'],
  ['qud-dec26-quant-scored','qud-dec26-quant-practice'],['qud-dec26-verbal-scored','qud-dec26-verbal-practice'],
- ['qud-new-sections-scored','qud-new-sections-practice'],['qud-tajmee3-scored','qud-tajmee3-practice'],['qud-tajmee3-b-scored','qud-tajmee3-b-practice'],['qud-tajmee3-c-scored','qud-tajmee3-c-practice'],['qudurat-sim1-scored','qudurat-sim1-practice'],
+ ['qud-new-sections-scored','qud-new-sections-practice'],['qud-tajmee3-scored','qud-tajmee3-practice'],['qud-tajmee3-b-scored','qud-tajmee3-b-practice'],['qud-tajmee3-c-scored','qud-tajmee3-c-practice'],['qud-week-exp-scored','qud-week-exp-practice'],['qudurat-sim1-scored','qudurat-sim1-practice'],
  ['december-quant-scored','december-quant-practice'],['akher-tasreebat-2026-scored','akher-tasreebat-2026-practice']
 ]);
 const qSameBankPractice=new Set([qCompactScored,'shahd-original','verbal','qudurat-dec20-scored']);
@@ -113,7 +114,7 @@ const qModelPracticeHref=(k,id)=>{
  return null;
 };
 const qInstantMode=k=>qInstantBanks.has(k)||(qSameBankPractice.has(k)&&Q.get('practice')==='1');
-const qReviewedPresentation=k=>qDec26Bank(k)||qQuantBlendBank(k)||qVerbalBlendBank(k)||qQuantOriginalBank(k)||qPathBank(k)||sim1Bank(k)||qCompactMode(k)||qNewSectionsBank(k)||qTajmee3Bank(k)||qTajmee3BBank(k)||qTajmee3CBank(k)||decemberBank(k)||december20Bank(k)||original2026Bank(k)||['qud-mixed-original-scored','qud-mixed-original-practice','verbal','verbal-skills'].includes(k)||qVideoActivity.test(k);
+const qReviewedPresentation=k=>qDec26Bank(k)||qQuantBlendBank(k)||qVerbalBlendBank(k)||qQuantOriginalBank(k)||qPathBank(k)||sim1Bank(k)||qCompactMode(k)||qNewSectionsBank(k)||qTajmee3Bank(k)||qTajmee3BBank(k)||qTajmee3CBank(k)||qWeekExpBank(k)||decemberBank(k)||december20Bank(k)||original2026Bank(k)||['qud-mixed-original-scored','qud-mixed-original-practice','verbal','verbal-skills'].includes(k)||qVideoActivity.test(k);
 const qNewPractice=()=>pair(qNewSectionsTitle+' · تدريب','تحقّق من إجابتك واقرأ الشرح بعد كل محاولة.',tests('qud-new-sections-practice'));
 const qNewScored=()=>pair(qNewSectionsTitle+' · اختبار تفاعلي','نموذجان. يظهر عدد الأسئلة في كل نموذج، وتظهر الدرجة والشرح بعد التسليم.',tests('qud-new-sections-scored'));
 const qQuantOriginalCard=()=>pair('نماذج تدريبية · كمي','أسئلة أصلية · ٤٠ سؤالًا في قسمين. تظهر الدرجة وخيار التدريب على النموذج بعد التسليم.',tests('qud-quant-original-scored'));
@@ -233,6 +234,7 @@ async function qAreaGroup(area,group,trail){
   const adj=info.kind==='quant'?'كميًا':'لفظيًا';
   const scored=(number)=>hub({track:'quiz',bank:info.latest,model:`qud-${info.kind}-blend-${String(number).padStart(2,"0")}`});
   row('النماذج',null,[pair('نموذج تدريبي رقم ١','٥٠ سؤالًا '+adj+' · تظهر الدرجة والشرح بعد التسليم.',scored(1)),pair('نموذج تدريبي رقم ٢','٥٠ سؤالًا '+adj+' · تظهر الدرجة والشرح بعد التسليم.',scored(2)),pair('نموذج تدريبي رقم ٣','٥٠ سؤالًا '+adj+' · تظهر الدرجة والشرح بعد التسليم.',scored(3)),pair('نموذج تدريبي رقم ٤','٥٠ سؤالًا '+adj+' · تظهر الدرجة والشرح بعد التسليم.',scored(4)),pair('نموذج تدريبي رقم ٥','٥٠ سؤالًا '+adj+' · تظهر الدرجة والشرح بعد التسليم.',scored(5)),pair('نموذج تدريبي رقم ٦','٥٠ سؤالًا '+adj+' · تظهر الدرجة والشرح بعد التسليم.',scored(6)),pair('نموذج تدريبي رقم ٧','٥٠ سؤالًا '+adj+' · تظهر الدرجة والشرح بعد التسليم.',scored(7)),pair('نموذج تدريبي رقم ٨','٥٠ سؤالًا '+adj+' · تظهر الدرجة والشرح بعد التسليم.',scored(8)),pair('نموذج تدريبي رقم ٩','٥٠ سؤالًا '+adj+' · تظهر الدرجة والشرح بعد التسليم.',scored(9)),pair('نموذج تدريبي رقم ١٠','٥٠ سؤالًا '+adj+' · تظهر الدرجة والشرح بعد التسليم.',scored(10)),...(info.kind==='quant'?[pair('نموذج تدريبي رقم ١١','٥٠ سؤالًا '+adj+' · تظهر الدرجة والشرح بعد التسليم.',scored(11))]:[])]);
+  if(info.kind==='quant')row('توقعات الأسبوع',null,[pair('توقعات الأسبوع · تدريب','تحقّق من إجابتك واقرأ الشرح بعد كل محاولة، دون درجة.',tests('qud-week-exp-practice')),pair('توقعات الأسبوع · اختبار تفاعلي','٨ نماذج · ١٥١ سؤالًا. تظهر الدرجة والشرح بعد التسليم.',tests('qud-week-exp-scored'))]);
   return;
  }
  if(group==='december'){
@@ -1812,6 +1814,7 @@ async function getQuiz(k){
   return {title:v.title,note:v.note,practice,auto:practice,models:v.models.map(classic)};
  }
 
+ if(qWeekExpBank(k)){const v=await load('qud-week-exp-dec27','reviewed-1');return {title:v.title,note:v.note,practice:k.endsWith('-practice'),instant:k.endsWith('-practice'),models:v.models.map(classic)};}
  if(qTajmee3CBank(k)){const v=await load('qud-tajmee3-c','reviewed-1');return {title:v.title,note:v.note,practice:k.endsWith('-practice'),instant:k.endsWith('-practice'),models:v.models.map(classic)};}
  if(qTajmee3BBank(k)){const v=await load('qud-tajmee3-b','reviewed-1');return {title:v.title,note:v.note,practice:k.endsWith('-practice'),instant:k.endsWith('-practice'),models:v.models.map(classic)};}
  if(qTajmee3Bank(k)){const v=await load('qud-tajmee3','reviewed-1');return {title:v.title,note:v.note,practice:k.endsWith('-practice'),instant:k.endsWith('-practice'),models:v.models.map(classic)};}
