@@ -1861,7 +1861,7 @@ async function getQuiz(k){
   return {title:v.title,note:original2026Notice,numerals:v.numerals,practice:k.endsWith('-practice'),models:v.models.map(z=>{const mapped=classic(z);return {...mapped,items:mapped.items.map((x,i)=>{const y=z.items[i];return y.passage?{...x,stem:y.readingPrompt,passage:y.passage}:x;})};})};
  }
  if(december20Bank(k)){
-  const v=await load(k,k.endsWith('-scored')?'dec20-source-repairs-1':'');
+  const v=await load(k,k.endsWith('-scored')?'dec20-source-repairs-2':'');
   return {title:v.title,note:december20Notice+' '+v.note,numerals:v.numerals,practice:k.endsWith('-practice'),models:v.models.map(classic)};
  }
  if(decemberBank(k)){
@@ -1922,7 +1922,7 @@ const session=mawSessions(k);
   return {title:model.title,note:practice?'تدريب على هذا النموذج · يظهر التصحيح بعد اختيار الإجابة.':model.note,practice,instant:practice,models:[model]};
  }
  if(qDec26Bank(k)){
-  const [,kind,mode]=qDec26Bank(k),practice=mode==='practice',v=await load('qud-december-2026-editions','dec26-editions-v4-audit-repairs'),id1=`qud-dec26-${kind}-01`,id2=`qud-dec26-${kind}-02`,requested=Q.get('model'),id=practice?requested:requested===id2?id2:id1;
+  const [,kind,mode]=qDec26Bank(k),practice=mode==='practice',v=await load('qud-december-2026-editions','dec26-editions-v5-audit-followup'),id1=`qud-dec26-${kind}-01`,id2=`qud-dec26-${kind}-02`,requested=Q.get('model'),id=practice?requested:requested===id2?id2:id1;
   if(id!==id1&&id!==id2)throw unknownQuiz;
   const raw=v.models.find(m=>m.id===id);if(!raw)throw unknownQuiz;
   const model=classic(raw);
