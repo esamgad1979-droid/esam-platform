@@ -488,7 +488,7 @@ const grade7Lessons={
  '04':[['01','النسبة'],['02','المعدل'],['03','القياس: التحويل بين الوحدات الإنجليزية']]
 };
 const grade7LessonBank=(key)=>{const m=/^sa7t1-l(\d{2})-(\d{2})-(practice|scored)$/.exec(key);return m&&Object.hasOwn(grade7Lessons,m[1])&&grade7Lessons[m[1]].some(([n])=>n===m[2])?m:null;};
-const grade7Chapters={'01':{title:'الجبر: الأعداد الصحيحة والدوال',versions:[1,2]},'02':{title:'الأعداد الصحيحة',versions:[1,2]},'03':{title:'الجبر: المعادلات الخطية والدوال',versions:[1,2]},'04':{title:'النسبة والتناسب',versions:[1,2]}};
+const grade7Chapters={'01':{title:'الجبر: الأعداد الصحيحة والدوال',versions:[1,2]},'02':{title:'الأعداد الصحيحة والدوال',versions:[1,2]},'03':{title:'الجبر: المعادلات الخطية والدوال',versions:[1,2]},'04':{title:'النسبة والتناسب',versions:[1,2]}};
 const grade7ChapterBank=(key)=>{const m=/^sa7t1-c(\d{2})-v([12])-(practice|scored)$/.exec(key);return Boolean(m&&Object.hasOwn(grade7Chapters,m[1])&&grade7Chapters[m[1]].versions.includes(Number(m[2])));};
 function grade7ChapterBankGroups(mode){
  const practice=mode==='practice';
