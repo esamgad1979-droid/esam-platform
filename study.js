@@ -251,6 +251,7 @@ async function qAreaGroup(area,group,trail){
   if(info.kind==='quant')row('تجميعات الأحد ٢٧ ديسمبر','١٦٥ سؤالًا كميًا من تجميعات الأحد، مكتوبة بأسلوبنا ومفتاحها متحقَّق.',[pair('اختبار التجميعات','تظهر الدرجة والحلول بعد التسليم.',qDec26Quiz('quant',false,'qud-dec26-quant-03')),pair('تدريب على التجميعات','يظهر التصحيح والشرح بعد كل محاولة، من دون درجة.',qDec26Quiz('quant',true,'qud-dec26-quant-03'))]);
   if(info.kind==='quant')row('إضافات ديسمبر','٣١ سؤالًا كميًا من إضافات ديسمبر، مكتوبة بأسلوبنا ومفتاحها متحقَّق.',[pair('اختبار إضافات ديسمبر','تظهر الدرجة والحلول بعد التسليم.',qDec26Quiz('quant',false,'qud-dec26-idafat-01')),pair('تدريب على إضافات ديسمبر','يظهر التصحيح والشرح بعد كل محاولة، من دون درجة.',qDec26Quiz('quant',true,'qud-dec26-idafat-01'))]);
   if(info.kind==='quant')row('إضافات ديسمبر ٢','٣٠ سؤالًا كميًا من إضافات ديسمبر، مكتوبة بأسلوبنا ومفتاحها متحقَّق.',[pair('اختبار إضافات ديسمبر ٢','تظهر الدرجة والحلول بعد التسليم.',qDec26Quiz('quant',false,'qud-dec26-idafat-02')),pair('تدريب على إضافات ديسمبر ٢','يظهر التصحيح والشرح بعد كل محاولة، من دون درجة.',qDec26Quiz('quant',true,'qud-dec26-idafat-02'))]);
+  if(info.kind==='quant')row('إضافات ديسمبر ٣','٢٩ سؤالًا كميًا من إضافات ديسمبر، مكتوبة بأسلوبنا ومفتاحها متحقَّق.',[pair('اختبار إضافات ديسمبر ٣','تظهر الدرجة والحلول بعد التسليم.',qDec26Quiz('quant',false,'qud-dec26-idafat-03')),pair('تدريب على إضافات ديسمبر ٣','يظهر التصحيح والشرح بعد كل محاولة، من دون درجة.',qDec26Quiz('quant',true,'qud-dec26-idafat-03'))]);
   if(info.kind==='quant')row('نماذج ديسمبر الأصلية من منصة الشهد',null,[decemberCard(),pair(december20Title,'التدريب أسئلة أصلية على المهارات، والاختبار أسئلة مختارة من المراجع.',december20Route())]);
   return;
  }
@@ -318,7 +319,7 @@ async function qLanding(){
  }
  if(section===qDec26Section){
   document.title=qDec26Title+' · منصة الشهد';frame(qDec26Title,qDec26Note,qTrail);
-  row('النماذج',null,[pair('نموذج لفظي','٣٠ سؤالًا · تظهر الدرجة والشرح بعد التسليم.',qDec26Quiz('verbal')),pair('نموذج كمي','٣٠ سؤالًا · تظهر الدرجة والشرح بعد التسليم.',qDec26Quiz('quant')),pair('تجميعات الأحد ٢٧ ديسمبر','١٦٥ سؤالًا · تظهر الدرجة والشرح بعد التسليم.',qDec26Quiz('quant',false,'qud-dec26-quant-03')),pair('تدريب على تجميعات الأحد','تحقّق من إجابتك واقرأ الشرح بعد كل محاولة، دون درجة.',qDec26Quiz('quant',true,'qud-dec26-quant-03')),pair('إضافات ديسمبر','٣١ سؤالًا · تظهر الدرجة والشرح بعد التسليم.',qDec26Quiz('quant',false,'qud-dec26-idafat-01')),pair('تدريب على إضافات ديسمبر','تحقّق من إجابتك واقرأ الشرح بعد كل محاولة، دون درجة.',qDec26Quiz('quant',true,'qud-dec26-idafat-01')),pair('إضافات ديسمبر ٢','٣٠ سؤالًا · تظهر الدرجة والشرح بعد التسليم.',qDec26Quiz('quant',false,'qud-dec26-idafat-02')),pair('تدريب على إضافات ديسمبر ٢','تحقّق من إجابتك واقرأ الشرح بعد كل محاولة، دون درجة.',qDec26Quiz('quant',true,'qud-dec26-idafat-02'))]);return;
+  row('النماذج',null,[pair('نموذج لفظي','٣٠ سؤالًا · تظهر الدرجة والشرح بعد التسليم.',qDec26Quiz('verbal')),pair('نموذج كمي','٣٠ سؤالًا · تظهر الدرجة والشرح بعد التسليم.',qDec26Quiz('quant')),pair('تجميعات الأحد ٢٧ ديسمبر','١٦٥ سؤالًا · تظهر الدرجة والشرح بعد التسليم.',qDec26Quiz('quant',false,'qud-dec26-quant-03')),pair('تدريب على تجميعات الأحد','تحقّق من إجابتك واقرأ الشرح بعد كل محاولة، دون درجة.',qDec26Quiz('quant',true,'qud-dec26-quant-03')),pair('إضافات ديسمبر','٣١ سؤالًا · تظهر الدرجة والشرح بعد التسليم.',qDec26Quiz('quant',false,'qud-dec26-idafat-01')),pair('تدريب على إضافات ديسمبر','تحقّق من إجابتك واقرأ الشرح بعد كل محاولة، دون درجة.',qDec26Quiz('quant',true,'qud-dec26-idafat-01')),pair('إضافات ديسمبر ٢','٣٠ سؤالًا · تظهر الدرجة والشرح بعد التسليم.',qDec26Quiz('quant',false,'qud-dec26-idafat-02')),pair('تدريب على إضافات ديسمبر ٢','تحقّق من إجابتك واقرأ الشرح بعد كل محاولة، دون درجة.',qDec26Quiz('quant',true,'qud-dec26-idafat-02')),pair('إضافات ديسمبر ٣','٢٩ سؤالًا · تظهر الدرجة والشرح بعد التسليم.',qDec26Quiz('quant',false,'qud-dec26-idafat-03')),pair('تدريب على إضافات ديسمبر ٣','تحقّق من إجابتك واقرأ الشرح بعد كل محاولة، دون درجة.',qDec26Quiz('quant',true,'qud-dec26-idafat-03'))]);return;
  }
  if(section===qMixed){
   document.title='نماذج كمي ولفظي معًا · منصة الشهد';
@@ -1945,7 +1946,7 @@ const session=mawSessions(k);
   return {title:model.title,note:practice?'تدريب على هذا النموذج · يظهر التصحيح بعد اختيار الإجابة.':model.note,practice,instant:practice,models:[model]};
  }
  if(qDec26Bank(k)){
-  const [,kind,mode]=qDec26Bank(k),practice=mode==='practice',v=await load('qud-december-2026-editions','dec26-editions-v14-dec27-idafat02'),id1=`qud-dec26-${kind}-01`,id2=`qud-dec26-${kind}-02`,requested=Q.get('model'),id=practice?requested:(requested&&v.models.some(m=>m.id===requested)?requested:id1);
+  const [,kind,mode]=qDec26Bank(k),practice=mode==='practice',v=await load('qud-december-2026-editions','dec26-editions-v15-dec27-idafat03'),id1=`qud-dec26-${kind}-01`,id2=`qud-dec26-${kind}-02`,requested=Q.get('model'),id=practice?requested:(requested&&v.models.some(m=>m.id===requested)?requested:id1);
   if(!v.models.some(m=>m.id===id))throw unknownQuiz;
   const raw=v.models.find(m=>m.id===id);if(!raw)throw unknownQuiz;
   const model=classic(raw);
