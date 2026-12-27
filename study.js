@@ -243,7 +243,7 @@ async function qAreaGroup(area,group,trail){
    pair('اختبار الملحق','تظهر الدرجة والحلول بعد التسليم.',qDec26Quiz(info.kind,false,supplement)),
    pair('تدريب على الملحق','يظهر التصحيح والشرح بعد كل محاولة، من دون درجة.',qDec26Quiz(info.kind,true,supplement))
   ]);
-  if(info.kind==='quant')row('نماذج ديسمبر الأصلية من منصة الشهد',null,[decemberCard(),pair(december20Title,'تدريب كمي واختبار بأسئلة أصلية على المهارات المتداولة.',december20Route())]);
+  if(info.kind==='quant')row('نماذج ديسمبر الأصلية من منصة الشهد',null,[decemberCard(),pair(december20Title,'التدريب أسئلة أصلية على المهارات، والاختبار أسئلة مختارة من المراجع.',december20Route())]);
   return;
  }
  frame(title,'النماذج والتدريبات السابقة في هذا القسم.',here);
@@ -278,7 +278,7 @@ async function qLanding(){
  if(section==='december-quant'){
   frame(decemberTitle,'٤٣ نموذجًا و٣٢٦ سؤالًا أصليًا في القدرات الكمية. الأسئلة نفسها في التدريب والاختبار للتدرّب ثم التأكد من مستواك.',[...trail,['القدرات',qRoute()],[qFolderTitles[qQuantFolder],qRoute(qQuantFolder)]]);
   row('اختر طريقة الحل',null,[pair('تدريب','يظهر التصحيح والشرح بعد اختيار الإجابة.',tests('december-quant-practice')),pair('اختبار','تظهر الدرجة وشرح الحل بعد تسليم النموذج.',tests('december-quant-scored'))]);
-  row('تدريبات ديسمبر الإضافية',null,[pair(december20Title,'تدريب كمي واختبار بأسئلة أصلية على المهارات المتداولة.',december20Route())]);
+  row('تدريبات ديسمبر الإضافية',null,[pair(december20Title,'التدريب أسئلة أصلية على المهارات، والاختبار أسئلة مختارة من المراجع.',december20Route())]);
   root.append(P('نماذج تدريبية من إعداد منصة الشهد، وليست أسئلة اختبار رسمية.','snote'));return;
  }
  if(Object.hasOwn(foundation,section)){
