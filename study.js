@@ -127,7 +127,7 @@ const decemberTitle='اختبارات ديسمبر';
 const december20Title='تدريب القدرات الكمي · ٢٠ ديسمبر';
 const december20Route=()=>qRoute('december-quant-20-12');
 const december20Bank=k=>/^qudurat-dec20-(practice|scored)$/.test(k);
-const december20Notice='نماذج كمي أصلية على المهارات المتداولة. ليست أسئلة اختبار رسمي ولا نسخة من الأسئلة المتداولة.';
+const december20Notice='التدريب أسئلة أصلية على المهارات، والاختبار أسئلة مختارة من المراجع. لا يمثل أيٌّ منهما اختبارًا رسميًا.';
 const decemberBank=k=>/^december-quant-(practice|scored)$/.test(k);
 const decemberCard=()=>pair(decemberTitle,'٤٣ نموذجًا كميًا أصليًا · تدريب واختبار.',decemberRoute());
 const foundation={quant:['كورس التأسيس الكمي','الدرس ١: الأعداد ذات الإشارة وترتيب العمليات','qudurat-quant-01','٣:١٧'],verbal:['كورس التأسيس اللفظي','الدرس ١: معنى الكلمة من السياق','qudurat-verbal-01','٢:٣٢']};
@@ -1315,6 +1315,8 @@ function qudPercentSplit(value,render=x=>x){
  return nodes.flat(Infinity);
 }
 function qudReadable(value,words=true){
+ const variableFraction=typeof value==='string'&&value.match(/^([\u0621-\u064a]) على ([٠-٩0-9]+)$/u);
+ if(variableFraction){const f=document.createElementNS('http://www.w3.org/1998/Math/MathML','math');const part=(name,text)=>{const e=document.createElementNS(f.namespaceURI,name);if(text)e.textContent=text;return e;};const bar=part('mfrac');bar.append(part('mi',variableFraction[1]),part('mn',variableFraction[2]));f.append(bar);f.setAttribute('class','sqp-frac');f.setAttribute('dir','rtl');return [f];}
  if(Array.isArray(value))return value.flatMap(t=>{
   if(typeof t==='string')return qudReadable(t,words);
   const [tag,children]=t;
@@ -1859,11 +1861,11 @@ async function getQuiz(k){
   return {title:v.title,note:original2026Notice,numerals:v.numerals,practice:k.endsWith('-practice'),models:v.models.map(z=>{const mapped=classic(z);return {...mapped,items:mapped.items.map((x,i)=>{const y=z.items[i];return y.passage?{...x,stem:y.readingPrompt,passage:y.passage}:x;})};})};
  }
  if(december20Bank(k)){
-  const v=await load(k);
+  const v=await load(k,k.endsWith('-scored')?'dec20-source-repairs-1':'');
   return {title:v.title,note:december20Notice+' '+v.note,numerals:v.numerals,practice:k.endsWith('-practice'),models:v.models.map(classic)};
  }
  if(decemberBank(k)){
-  const v=await load(k==='december-quant-scored'?'december-quant-scored-v1':k);
+  const v=await load(k==='december-quant-scored'?'december-quant-scored-v1':k,'dec-quant-audit-repairs-1');
   return {title:v.title,note:v.note,numerals:v.numerals,practice:k.endsWith('-practice'),models:v.models.map(classic)};
  }
  const prep=egPrepLevelsBank(k);
@@ -1920,14 +1922,14 @@ const session=mawSessions(k);
   return {title:model.title,note:practice?'تدريب على هذا النموذج · يظهر التصحيح بعد اختيار الإجابة.':model.note,practice,instant:practice,models:[model]};
  }
  if(qDec26Bank(k)){
-  const [,kind,mode]=qDec26Bank(k),practice=mode==='practice',v=await load('qud-december-2026-editions','dec26-editions-v3-supplement'),id1=`qud-dec26-${kind}-01`,id2=`qud-dec26-${kind}-02`,requested=Q.get('model'),id=practice?requested:requested===id2?id2:id1;
+  const [,kind,mode]=qDec26Bank(k),practice=mode==='practice',v=await load('qud-december-2026-editions','dec26-editions-v4-audit-repairs'),id1=`qud-dec26-${kind}-01`,id2=`qud-dec26-${kind}-02`,requested=Q.get('model'),id=practice?requested:requested===id2?id2:id1;
   if(id!==id1&&id!==id2)throw unknownQuiz;
   const raw=v.models.find(m=>m.id===id);if(!raw)throw unknownQuiz;
   const model=classic(raw);
   return {title:id===id2?raw.title:v.title,note:practice?'تدريب على هذا النموذج · يظهر التصحيح بعد اختيار الإجابة.':id===id2?raw.note:v.note,practice,instant:practice,numerals:v.numerals,models:[{...model,items:model.items.map((q,i)=>({...q,section:raw.items[i].domain,passage:raw.items[i].passage}))}]};
  }
  if(qQuantBlendBank(k)){const v=await load('qud-quant-blend','quant-blend-09-dec26'),practice=k===qQuantBlendPractice,id=Q.get('model');if(practice&&!id)throw unknownQuiz;const models=id?v.models.filter(m=>m.id===id):v.models;if(!models.length)throw unknownQuiz;return {title:v.title,note:practice?'تدريب على هذا النموذج · يظهر التصحيح بعد اختيار الإجابة.':v.note,practice,instant:practice,numerals:v.numerals,blocks:3,blockSize:20,domainNames:['القسم الأول','القسم الثاني','القسم الثالث'],models:models.map(z=>{const base=classic(z);return {...base,items:base.items.map((q,i)=>({...q,section:z.items[i].domain}))};})};}
- if(qVerbalBlendBank(k)){const v=await load('qud-verbal-blend','verbal-blend-10-dec26'),practice=k===qVerbalBlendPractice,id=Q.get('model');if(practice&&!id)throw unknownQuiz;const models=id?v.models.filter(m=>m.id===id):v.models;if(!models.length)throw unknownQuiz;return {title:v.title,note:practice?'تدريب على هذا النموذج · يظهر التصحيح بعد اختيار الإجابة.':v.note,practice,instant:practice,numerals:v.numerals,blocks:3,blockSize:20,domainNames:['القسم الأول','القسم الثاني','القسم الثالث'],models:models.map(z=>{const base=classic(z);return {...base,items:base.items.map((q,i)=>({...q,section:z.items[i].domain,passage:z.items[i].passage}))};})};}
+ if(qVerbalBlendBank(k)){const v=await load('qud-verbal-blend','verbal-blend-10-dec27-audit-repairs'),practice=k===qVerbalBlendPractice,id=Q.get('model');if(practice&&!id)throw unknownQuiz;const models=id?v.models.filter(m=>m.id===id):v.models;if(!models.length)throw unknownQuiz;return {title:v.title,note:practice?'تدريب على هذا النموذج · يظهر التصحيح بعد اختيار الإجابة.':v.note,practice,instant:practice,numerals:v.numerals,blocks:3,blockSize:20,domainNames:['القسم الأول','القسم الثاني','القسم الثالث'],models:models.map(z=>{const base=classic(z);return {...base,items:base.items.map((q,i)=>({...q,section:z.items[i].domain,passage:z.items[i].passage}))};})};}
  if(k==='qud-mixed-original-scored'||k==='qud-mixed-original-practice'){const v=await load('qud-mixed-original','mixed-original-03-dec24');const practice=k.endsWith('-practice'),id=practice?Q.get('model'):null,models=id?v.models.filter(m=>m.id===id):v.models;if(!models.length)throw Error('model');return {title:v.title,note:practice?'تدريب على هذا النموذج · يظهر التصحيح بعد اختيار الإجابة.':v.note,practice,instant:practice,numerals:v.numerals,blocks:5,blockSize:20,domainNames:['القسم الأول','القسم الثاني','القسم الثالث','القسم الرابع','القسم الخامس'],models:models.map(z=>{const base=classic(z);return {...base,items:base.items.map((q,i)=>({...q,section:z.items[i].band+' · '+z.items[i].domain,passage:z.items[i].passage}))};})};}
  if(qQuantOriginalBank(k)){const v=await load('qud-quant-original','quant-original-numbered-dec24');const practice=k.endsWith('-practice'),id=practice?Q.get('model'):null,models=id?v.models.filter(m=>m.id===id):v.models;if(!models.length)throw Error('model');return {title:v.title,note:practice?'تدريب على هذا النموذج · يظهر التصحيح بعد اختيار الإجابة.':v.note,practice,instant:practice,numerals:v.numerals,duration:90,blocks:2,blockSize:20,domainNames:['القسم الأول','القسم الثاني'],models:models.map(z=>{const base=classic(z);return {...base,items:base.items.map((q,i)=>({...q,section:z.items[i].band+' · '+z.items[i].domain}))};})};}
  if(files[k]){const v=await load(files[k]);const curated=k==='verbal'&&Q.get('collection')==='older',models=curated?v.models.filter(z=>qVerbalOldIds.has(z.id)):v.models;return {title:curated?'نماذج لفظية مختارة':banks[k],note:curated?'ستة نماذج للتدريب مع شرح الإجابات.':k==='verbal'?'أحد عشر نموذجًا للتدريب مع شرح الإجابات: نموذج مختصر من ٣٠ سؤالًا، وعشرة نماذج من ٤٧ إلى ٥٠ سؤالًا.':v.note,models:models.map(z=>{const model=classic(k==='verbal'&&z.id==='qudurat-verbal-recent-01'?{...z,title:'نموذج لفظي مختصر'}:z);return k==='verbal'?{...model,items:model.items.map((q,i)=>{const parts=z.items[i].skill==='استيعاب المقروء'&&typeof q.stem==='string'?q.stem.split(/\n\s*\n/u):[];return parts.length===2?{...q,stem:parts[1],passage:{title:'القطعة المقروءة',paragraphs:[parts[0]]}}:q;})}:model;})};}
