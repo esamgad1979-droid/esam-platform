@@ -1,0 +1,4147 @@
+{
+  "title": "Chapter 5: Length · Test",
+  "source": {
+    "title": "Ministry of Education and Technical Education · Primary 3 Mathematics, Term 1 (2026/2027)",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/Math_EN_P3_T1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-chapter-p3-t1-c5-en-scored-1",
+      "title": "Test A",
+      "items": [
+        {
+          "id": "p3-c5-en-scored-1-01",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Try (2)3, whole kilometres in 1,080 m",
+          "lesson": "5-1",
+          "skill": "m-to-km-count",
+          "questionType": "mcq",
+          "q": [
+            [
+              "How many whole kilometres are in ",
+              [
+                "ltr",
+                [
+                  "6,718 m"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "718"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "67"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "6,718 = 6,000 + 718"
+                ]
+              ],
+              ", so there are ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " whole kilometres."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-02",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Exercise (2), compare a metre length with km and m",
+          "lesson": "5-1",
+          "skill": "compare-km-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which is longer, ",
+              [
+                "ltr",
+                [
+                  "1,067 m"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "1 km 317 m"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,317"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,067"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,417"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "967"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "1 km 317 m = 1,317 m"
+                ]
+              ],
+              ", and the other length is ",
+              [
+                "ltr",
+                [
+                  "1,067 m"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "1,317 m"
+                ]
+              ],
+              " is longer."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-03",
+          "bookUnit": 5,
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 54,
+          "bookExercise": "How to Solve (1)1, the 15th mark to the right of 3 m",
+          "lesson": "5-1",
+          "skill": "tape-right-of-mark",
+          "questionType": "mcq",
+          "q": [
+            [
+              "On a measuring tape the arrow is at the 12th mark to the right of ",
+              [
+                "ltr",
+                [
+                  "2 m"
+                ]
+              ],
+              ". What length does it show, in cm?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "222"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "212"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "200"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "320"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "2 m = 200 cm"
+                ]
+              ],
+              ", then add 12 cm: ",
+              [
+                "ltr",
+                [
+                  "200 + 12 = 212"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-04",
+          "bookUnit": 5,
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 54,
+          "bookExercise": "How to Solve (1)2, the 87th mark to the left of 12 m",
+          "lesson": "5-1",
+          "skill": "tape-left-of-mark",
+          "questionType": "mcq",
+          "q": [
+            [
+              "On a measuring tape the arrow is at the 41th mark to the left of ",
+              [
+                "ltr",
+                [
+                  "4 m"
+                ]
+              ],
+              ". What length does it show, in cm?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "349"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "376"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "359"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "459"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "One metre back from ",
+              [
+                "ltr",
+                [
+                  "4 m"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "3 m"
+                ]
+              ],
+              ", which is 300 cm. Then add 59: ",
+              [
+                "ltr",
+                [
+                  "300 + 59 = 359"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-05",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Exercise (2)3, add a km-and-m length to metres",
+          "lesson": "5-1",
+          "skill": "add-km-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Add ",
+              [
+                "ltr",
+                [
+                  "1 km 831 m"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "682 m"
+                ]
+              ],
+              ". Give the total in metres."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8,651"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,613"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,413"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,513"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "1 km 831 m = 1,831 m"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "1,831 + 682 = 2,513"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-06",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Exercise (2), subtract metres from a km-and-m length",
+          "lesson": "5-1",
+          "skill": "subtract-km-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Subtract ",
+              [
+                "ltr",
+                [
+                  "154 m"
+                ]
+              ],
+              " from ",
+              [
+                "ltr",
+                [
+                  "3 km 314 m"
+                ]
+              ],
+              ". Give the answer in metres."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3,160"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,468"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,260"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,060"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "3 km 314 m = 3,314 m"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "3,314 − 154 = 3,160"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-07",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Exercise (2), add two km-and-m lengths",
+          "lesson": "5-1",
+          "skill": "add-two-km-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Add ",
+              [
+                "ltr",
+                [
+                  "2 km 843 m"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "4 km 562 m"
+                ]
+              ],
+              ". Give the total in metres."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6,405"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7,405"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12,463"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,005"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "2,843 + 4,562 = 7,405"
+                ]
+              ],
+              " m."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-08",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Exercise (2), order lengths given in different units",
+          "lesson": "5-1",
+          "skill": "order-lengths",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which of these lengths is the shortest: ",
+              [
+                "ltr",
+                [
+                  "1,186 m"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "1,699 m"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "728 m"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,699"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "828"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "728"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,186"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "The shortest is ",
+              [
+                "ltr",
+                [
+                  "728 m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-09",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Learn, how many metres complete 1 km",
+          "lesson": "5-1",
+          "skill": "metres-to-one-km",
+          "questionType": "mcq",
+          "q": [
+            [
+              "You have walked ",
+              [
+                "ltr",
+                [
+                  "796 m"
+                ]
+              ],
+              " of one kilometre. How many metres are left?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "796"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,796"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "104"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "204"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "1,000 − 796 = 204"
+                ]
+              ],
+              " m."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-10",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Exercise (2), how many equal pieces make 1 km",
+          "lesson": "5-1",
+          "skill": "pieces-in-km",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A rope ",
+              [
+                "ltr",
+                [
+                  "1 km"
+                ]
+              ],
+              " long is cut into equal pieces of ",
+              [
+                "ltr",
+                [
+                  "250 m"
+                ]
+              ],
+              ". How many pieces are there?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "25"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "1,000 ÷ 250 = 4"
+                ]
+              ],
+              " pieces."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-11",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Try (1)1, read the tape and give the length in cm",
+          "lesson": "5-1",
+          "skill": "tape-to-cm",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A tape shows ",
+              [
+                "ltr",
+                [
+                  "2 m 21 cm"
+                ]
+              ],
+              ". What is this length in cm?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "231"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "221"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "410"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "41"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "2 m = 200 cm"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "200 + 21 = 221"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-12",
+          "bookUnit": 5,
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Warm Up (1)3, thickness of a notebook",
+          "lesson": "5-2",
+          "skill": "unit-coin",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The thickness of a notebook is ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "m"
+              ],
+              [
+                "km"
+              ],
+              [
+                "mm"
+              ],
+              [
+                "cm"
+              ]
+            ],
+            2,
+            [
+              "A notebook is a few millimetres thick, so the unit is ",
+              [
+                "ltr",
+                [
+                  "mm"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-13",
+          "bookUnit": 5,
+          "bookPage": 57,
+          "bookPrintedPage": 57,
+          "bookPdfPage": 57,
+          "bookExercise": "Try (1)3, length of a pen",
+          "lesson": "5-2",
+          "skill": "unit-pen",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The length of a pen is ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "mm"
+              ],
+              [
+                "m"
+              ],
+              [
+                "km"
+              ],
+              [
+                "cm"
+              ]
+            ],
+            3,
+            [
+              "A pen is about 13 centimetres long, so the unit is ",
+              [
+                "ltr",
+                [
+                  "cm"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-14",
+          "bookUnit": 5,
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Warm Up (1)2, width of the classroom",
+          "lesson": "5-2",
+          "skill": "unit-room",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The width of a classroom is ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "m"
+              ],
+              [
+                "mm"
+              ],
+              [
+                "cm"
+              ],
+              [
+                "km"
+              ]
+            ],
+            0,
+            [
+              "A classroom is about 8 metres wide, so the unit is ",
+              [
+                "ltr",
+                [
+                  "m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-15",
+          "bookUnit": 5,
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Warm Up (1)1, shortest distance walked in 30 minutes",
+          "lesson": "5-2",
+          "skill": "unit-hour",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The shortest distance you can walk in half an hour is ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "m"
+              ],
+              [
+                "km"
+              ],
+              [
+                "mm"
+              ],
+              [
+                "cm"
+              ]
+            ],
+            1,
+            [
+              "In half an hour you walk about 2 kilometres, so the unit is ",
+              [
+                "ltr",
+                [
+                  "km"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-16",
+          "bookUnit": 5,
+          "bookPage": 58,
+          "bookPrintedPage": 58,
+          "bookPdfPage": 58,
+          "bookExercise": "Exercise (1)1, length of the hallway",
+          "lesson": "5-2",
+          "skill": "unit-hall",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The length of the hallway is ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "cm"
+              ],
+              [
+                "km"
+              ],
+              [
+                "m"
+              ],
+              [
+                "mm"
+              ]
+            ],
+            2,
+            [
+              "A hallway is about 15 metres long, so the unit is ",
+              [
+                "ltr",
+                [
+                  "m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-17",
+          "bookUnit": 5,
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Point!, distance along a path against shortest distance",
+          "lesson": "5-2",
+          "skill": "longer-than-shortest",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The distance along the roads is ",
+              [
+                "ltr",
+                [
+                  "1,677 m"
+                ]
+              ],
+              " and the shortest distance is ",
+              [
+                "ltr",
+                [
+                  "1,124 m"
+                ]
+              ],
+              ". Which is longer?"
+            ],
+            [
+              [
+                "The shortest distance"
+              ],
+              [
+                "They are the same"
+              ],
+              [
+                "It cannot be known"
+              ],
+              [
+                "The path along the roads"
+              ]
+            ],
+            3,
+            [
+              "The path along the roads is longer than the shortest distance."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-18",
+          "bookUnit": 5,
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Warm Up (2)1, total distance along two roads",
+          "lesson": "5-2",
+          "skill": "map-total-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A route goes ",
+              [
+                "ltr",
+                [
+                  "520 m"
+                ]
+              ],
+              " then ",
+              [
+                "ltr",
+                [
+                  "332 m"
+                ]
+              ],
+              ". What is the total distance along the route, in m?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "852"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "188"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "952"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "752"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "520 + 332 = 852"
+                ]
+              ],
+              " m."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-19",
+          "bookUnit": 5,
+          "bookPage": 57,
+          "bookPrintedPage": 57,
+          "bookPdfPage": 57,
+          "bookExercise": "How to Solve (2)1, give the total in km and m",
+          "lesson": "5-2",
+          "skill": "map-total-km-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A route goes ",
+              [
+                "ltr",
+                [
+                  "453 m"
+                ]
+              ],
+              " then ",
+              [
+                "ltr",
+                [
+                  "606 m"
+                ]
+              ],
+              ". The total is □ km and □ m. How many metres are written after the kilometres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "76"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "59"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "159"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "453 + 606 = 1,059"
+                ]
+              ],
+              " m, which is ",
+              [
+                "ltr",
+                [
+                  "1 km 59 m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-20",
+          "bookUnit": 5,
+          "bookPage": 57,
+          "bookPrintedPage": 57,
+          "bookPdfPage": 57,
+          "bookExercise": "How to Solve (2)2, path minus shortest distance",
+          "lesson": "5-2",
+          "skill": "map-difference",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The path along the roads is ",
+              [
+                "ltr",
+                [
+                  "768 m"
+                ]
+              ],
+              " then ",
+              [
+                "ltr",
+                [
+                  "623 m"
+                ]
+              ],
+              ". The shortest distance is ",
+              [
+                "ltr",
+                [
+                  "672 m"
+                ]
+              ],
+              ". How much longer is the path than the shortest distance, in m?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,391"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,063"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "719"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "672"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "768 + 623 = 1,391"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "1,391 − 672 = 719"
+                ]
+              ],
+              " m."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-21",
+          "bookUnit": 5,
+          "bookPage": 59,
+          "bookPrintedPage": 59,
+          "bookPdfPage": 59,
+          "bookExercise": "Exercise (2), identify the shortest distance",
+          "lesson": "5-2",
+          "skill": "map-straight",
+          "questionType": "mcq",
+          "q": [
+            [
+              "On a map the straight line from the house to the school is ",
+              [
+                "ltr",
+                [
+                  "636 m"
+                ]
+              ],
+              ", and the road route is ",
+              [
+                "ltr",
+                [
+                  "856 m"
+                ]
+              ],
+              " then ",
+              [
+                "ltr",
+                [
+                  "604 m"
+                ]
+              ],
+              ". Which number is the shortest distance?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "856"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "604"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,460"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "636"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The shortest distance is the straight line: ",
+              [
+                "ltr",
+                [
+                  "636 m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-22",
+          "bookUnit": 5,
+          "bookPage": 57,
+          "bookPrintedPage": 57,
+          "bookPdfPage": 57,
+          "bookExercise": "Try (2)1, total distance of a two-part route",
+          "lesson": "5-2",
+          "skill": "story-journey",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Dina walks ",
+              [
+                "ltr",
+                [
+                  "460 m"
+                ]
+              ],
+              " to the corner, then ",
+              [
+                "ltr",
+                [
+                  "329 m"
+                ]
+              ],
+              " to school. How far does she walk in all, in m?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "789"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "131"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "889"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "689"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "460 + 329 = 789"
+                ]
+              ],
+              " m."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-23",
+          "bookUnit": 5,
+          "bookPage": 59,
+          "bookPrintedPage": 59,
+          "bookPdfPage": 59,
+          "bookExercise": "Exercise (2)2, how much farther the route is",
+          "lesson": "5-2",
+          "skill": "story-farther",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Omar walks ",
+              [
+                "ltr",
+                [
+                  "345 m"
+                ]
+              ],
+              " then ",
+              [
+                "ltr",
+                [
+                  "677 m"
+                ]
+              ],
+              ", but the straight way is ",
+              [
+                "ltr",
+                [
+                  "629 m"
+                ]
+              ],
+              ". How much farther does he walk than the straight way, in m?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,651"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "393"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "629"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,022"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "345 + 677 = 1,022"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "1,022 − 629 = 393"
+                ]
+              ],
+              " m."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-24",
+          "bookUnit": 5,
+          "bookPage": 58,
+          "bookPrintedPage": 58,
+          "bookPdfPage": 58,
+          "bookExercise": "Exercise (1)2, width of the desk",
+          "lesson": "5-2",
+          "skill": "unit-desk",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The width of the desk is ",
+              [
+                "ltr",
+                [
+                  "70"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "m"
+              ],
+              [
+                "km"
+              ],
+              [
+                "cm"
+              ],
+              [
+                "mm"
+              ]
+            ],
+            2,
+            [
+              "A desk is about 60 centimetres wide, so the unit is ",
+              [
+                "ltr",
+                [
+                  "cm"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-25",
+          "bookUnit": 5,
+          "bookPage": 58,
+          "bookPrintedPage": 58,
+          "bookPdfPage": 58,
+          "bookExercise": "Exercise (1)7, thickness of a picture book",
+          "lesson": "5-2",
+          "skill": "unit-book",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The thickness of a picture book is ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "cm"
+              ],
+              [
+                "m"
+              ],
+              [
+                "km"
+              ],
+              [
+                "mm"
+              ]
+            ],
+            3,
+            [
+              "A picture book is about 9 millimetres thick, so the unit is ",
+              [
+                "ltr",
+                [
+                  "mm"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-26",
+          "bookUnit": 5,
+          "bookPage": 58,
+          "bookPrintedPage": 58,
+          "bookPdfPage": 58,
+          "bookExercise": "Exercise (1)10, length of the pool",
+          "lesson": "5-2",
+          "skill": "unit-pool",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The length of the swimming pool is ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "m"
+              ],
+              [
+                "mm"
+              ],
+              [
+                "cm"
+              ],
+              [
+                "km"
+              ]
+            ],
+            0,
+            [
+              "A pool is about 25 metres long, so the unit is ",
+              [
+                "ltr",
+                [
+                  "m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-27",
+          "bookUnit": 5,
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 54,
+          "bookExercise": "Learn, 1 km = 1,000 m",
+          "lesson": "5-1",
+          "skill": "km-to-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "3 km"
+                ]
+              ],
+              " = □ m. What is the missing number?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3,017"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "300"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30,000"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "1 km = 1,000 m"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "3 km = 3,000 m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-28",
+          "bookUnit": 5,
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 54,
+          "bookExercise": "How to Solve (2)1, 1 km 50 m in metres",
+          "lesson": "5-1",
+          "skill": "km-m-to-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "4 km 260 m"
+                ]
+              ],
+              " = □ m. What is the missing number?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4,360"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4,160"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4,260"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "660"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "4 km = 4,000 m"
+                ]
+              ],
+              ", then add ",
+              [
+                "ltr",
+                [
+                  "260"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "4,000 + 260 = 4,260"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-29",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Exercise (2)5, 1 km 80 m in metres",
+          "lesson": "5-1",
+          "skill": "km-m-small-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "1 km 83 m"
+                ]
+              ],
+              " = □ m. What is the missing number?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,830"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "183"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "983"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,083"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Keep the metres as they are and convert only the kilometres: ",
+              [
+                "ltr",
+                [
+                  "1,000 + 83 = 1,083"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-1-30",
+          "bookUnit": 5,
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 54,
+          "bookExercise": "How to Solve (2)2, split 1,230 m into km and m",
+          "lesson": "5-1",
+          "skill": "m-to-km-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "8,830 m"
+                ]
+              ],
+              " is □ km and □ m. How many metres are written after the kilometres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "830"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7,830"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "930"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "8,830 = 8,000 + 830"
+                ]
+              ],
+              ", so it is ",
+              [
+                "ltr",
+                [
+                  "8 km 830 m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-chapter-p3-t1-c5-en-scored-2",
+      "title": "Test B",
+      "items": [
+        {
+          "id": "p3-c5-en-scored-2-01",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Exercise (2), add two km-and-m lengths",
+          "lesson": "5-1",
+          "skill": "add-two-km-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Add ",
+              [
+                "ltr",
+                [
+                  "3 km 744 m"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "2 km 721 m"
+                ]
+              ],
+              ". Give the total in metres."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6,465"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12,954"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,965"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5,465"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "3,744 + 2,721 = 6,465"
+                ]
+              ],
+              " m."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-02",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Exercise (2), subtract metres from a km-and-m length",
+          "lesson": "5-1",
+          "skill": "subtract-km-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Subtract ",
+              [
+                "ltr",
+                [
+                  "435 m"
+                ]
+              ],
+              " from ",
+              [
+                "ltr",
+                [
+                  "3 km 771 m"
+                ]
+              ],
+              ". Give the answer in metres."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3,236"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,336"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4,206"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,436"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "3 km 771 m = 3,771 m"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "3,771 − 435 = 3,336"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-03",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Exercise (2)3, add a km-and-m length to metres",
+          "lesson": "5-1",
+          "skill": "add-km-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Add ",
+              [
+                "ltr",
+                [
+                  "4 km 596 m"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "899 m"
+                ]
+              ],
+              ". Give the total in metres."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,895"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5,395"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5,495"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13,586"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "4 km 596 m = 4,596 m"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "4,596 + 899 = 5,495"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-04",
+          "bookUnit": 5,
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 54,
+          "bookExercise": "How to Solve (1)2, the 87th mark to the left of 12 m",
+          "lesson": "5-1",
+          "skill": "tape-left-of-mark",
+          "questionType": "mcq",
+          "q": [
+            [
+              "On a measuring tape the arrow is at the 68th mark to the left of ",
+              [
+                "ltr",
+                [
+                  "5 m"
+                ]
+              ],
+              ". What length does it show, in cm?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "532"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "422"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "449"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "432"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "One metre back from ",
+              [
+                "ltr",
+                [
+                  "5 m"
+                ]
+              ],
+              " is ",
+              [
+                "ltr",
+                [
+                  "4 m"
+                ]
+              ],
+              ", which is 400 cm. Then add 32: ",
+              [
+                "ltr",
+                [
+                  "400 + 32 = 432"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-05",
+          "bookUnit": 5,
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 54,
+          "bookExercise": "How to Solve (1)1, the 15th mark to the right of 3 m",
+          "lesson": "5-1",
+          "skill": "tape-right-of-mark",
+          "questionType": "mcq",
+          "q": [
+            [
+              "On a measuring tape the arrow is at the 53th mark to the right of ",
+              [
+                "ltr",
+                [
+                  "9 m"
+                ]
+              ],
+              ". What length does it show, in cm?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "953"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "900"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,430"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "963"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "9 m = 900 cm"
+                ]
+              ],
+              ", then add 53 cm: ",
+              [
+                "ltr",
+                [
+                  "900 + 53 = 953"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-06",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Exercise (2), compare a metre length with km and m",
+          "lesson": "5-1",
+          "skill": "compare-km-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which is longer, ",
+              [
+                "ltr",
+                [
+                  "2,995 m"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "2 km 645 m"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2,545"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,995"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,645"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,095"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "2 km 645 m = 2,645 m"
+                ]
+              ],
+              ", and the other length is ",
+              [
+                "ltr",
+                [
+                  "2,995 m"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "2,995 m"
+                ]
+              ],
+              " is longer."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-07",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Try (2)3, whole kilometres in 1,080 m",
+          "lesson": "5-1",
+          "skill": "m-to-km-count",
+          "questionType": "mcq",
+          "q": [
+            [
+              "How many whole kilometres are in ",
+              [
+                "ltr",
+                [
+                  "6,041 m"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "41"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "6,041 = 6,000 + 41"
+                ]
+              ],
+              ", so there are ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " whole kilometres."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-08",
+          "bookUnit": 5,
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 54,
+          "bookExercise": "How to Solve (2)2, split 1,230 m into km and m",
+          "lesson": "5-1",
+          "skill": "m-to-km-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "5,700 m"
+                ]
+              ],
+              " is □ km and □ m. How many metres are written after the kilometres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4,700"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "800"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "700"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "5,700 = 5,000 + 700"
+                ]
+              ],
+              ", so it is ",
+              [
+                "ltr",
+                [
+                  "5 km 700 m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-09",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Exercise (2)5, 1 km 80 m in metres",
+          "lesson": "5-1",
+          "skill": "km-m-small-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "5 km 63 m"
+                ]
+              ],
+              " = □ m. What is the missing number?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5,063"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5,630"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "563"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4,963"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Keep the metres as they are and convert only the kilometres: ",
+              [
+                "ltr",
+                [
+                  "5,000 + 63 = 5,063"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-10",
+          "bookUnit": 5,
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 54,
+          "bookExercise": "How to Solve (2)1, 1 km 50 m in metres",
+          "lesson": "5-1",
+          "skill": "km-m-to-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "6 km 510 m"
+                ]
+              ],
+              " = □ m. What is the missing number?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6,410"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6,510"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,110"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6,610"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "6 km = 6,000 m"
+                ]
+              ],
+              ", then add ",
+              [
+                "ltr",
+                [
+                  "510"
+                ]
+              ],
+              ": ",
+              [
+                "ltr",
+                [
+                  "6,000 + 510 = 6,510"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-11",
+          "bookUnit": 5,
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 54,
+          "bookExercise": "Learn, 1 km = 1,000 m",
+          "lesson": "5-1",
+          "skill": "km-to-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "7 km"
+                ]
+              ],
+              " = □ m. What is the missing number?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "70,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7,017"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "700"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "1 km = 1,000 m"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "7 km = 7,000 m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-12",
+          "bookUnit": 5,
+          "bookPage": 58,
+          "bookPrintedPage": 58,
+          "bookPdfPage": 58,
+          "bookExercise": "Exercise (1)10, length of the pool",
+          "lesson": "5-2",
+          "skill": "unit-pool",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The length of the swimming pool is ",
+              [
+                "ltr",
+                [
+                  "50"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "mm"
+              ],
+              [
+                "cm"
+              ],
+              [
+                "km"
+              ],
+              [
+                "m"
+              ]
+            ],
+            3,
+            [
+              "A pool is about 25 metres long, so the unit is ",
+              [
+                "ltr",
+                [
+                  "m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-13",
+          "bookUnit": 5,
+          "bookPage": 58,
+          "bookPrintedPage": 58,
+          "bookPdfPage": 58,
+          "bookExercise": "Exercise (1)7, thickness of a picture book",
+          "lesson": "5-2",
+          "skill": "unit-book",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The thickness of a picture book is ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "mm"
+              ],
+              [
+                "cm"
+              ],
+              [
+                "m"
+              ],
+              [
+                "km"
+              ]
+            ],
+            0,
+            [
+              "A picture book is about 9 millimetres thick, so the unit is ",
+              [
+                "ltr",
+                [
+                  "mm"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-14",
+          "bookUnit": 5,
+          "bookPage": 58,
+          "bookPrintedPage": 58,
+          "bookPdfPage": 58,
+          "bookExercise": "Exercise (1)2, width of the desk",
+          "lesson": "5-2",
+          "skill": "unit-desk",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The width of the desk is ",
+              [
+                "ltr",
+                [
+                  "75"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "km"
+              ],
+              [
+                "cm"
+              ],
+              [
+                "mm"
+              ],
+              [
+                "m"
+              ]
+            ],
+            1,
+            [
+              "A desk is about 60 centimetres wide, so the unit is ",
+              [
+                "ltr",
+                [
+                  "cm"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-15",
+          "bookUnit": 5,
+          "bookPage": 59,
+          "bookPrintedPage": 59,
+          "bookPdfPage": 59,
+          "bookExercise": "Exercise (2)2, how much farther the route is",
+          "lesson": "5-2",
+          "skill": "story-farther",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Omar walks ",
+              [
+                "ltr",
+                [
+                  "752 m"
+                ]
+              ],
+              " then ",
+              [
+                "ltr",
+                [
+                  "516 m"
+                ]
+              ],
+              ", but the straight way is ",
+              [
+                "ltr",
+                [
+                  "732 m"
+                ]
+              ],
+              ". How much farther does he walk than the straight way, in m?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,268"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "536"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "732"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "752 + 516 = 1,268"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "1,268 − 732 = 536"
+                ]
+              ],
+              " m."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-16",
+          "bookUnit": 5,
+          "bookPage": 57,
+          "bookPrintedPage": 57,
+          "bookPdfPage": 57,
+          "bookExercise": "Try (2)1, total distance of a two-part route",
+          "lesson": "5-2",
+          "skill": "story-journey",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Dina walks ",
+              [
+                "ltr",
+                [
+                  "330 m"
+                ]
+              ],
+              " to the corner, then ",
+              [
+                "ltr",
+                [
+                  "430 m"
+                ]
+              ],
+              " to school. How far does she walk in all, in m?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "860"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "660"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "760"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "330 + 430 = 760"
+                ]
+              ],
+              " m."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-17",
+          "bookUnit": 5,
+          "bookPage": 59,
+          "bookPrintedPage": 59,
+          "bookPdfPage": 59,
+          "bookExercise": "Exercise (2), identify the shortest distance",
+          "lesson": "5-2",
+          "skill": "map-straight",
+          "questionType": "mcq",
+          "q": [
+            [
+              "On a map the straight line from the house to the school is ",
+              [
+                "ltr",
+                [
+                  "931 m"
+                ]
+              ],
+              ", and the road route is ",
+              [
+                "ltr",
+                [
+                  "726 m"
+                ]
+              ],
+              " then ",
+              [
+                "ltr",
+                [
+                  "380 m"
+                ]
+              ],
+              ". Which number is the shortest distance?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "931"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "726"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "380"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,106"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The shortest distance is the straight line: ",
+              [
+                "ltr",
+                [
+                  "931 m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-18",
+          "bookUnit": 5,
+          "bookPage": 57,
+          "bookPrintedPage": 57,
+          "bookPdfPage": 57,
+          "bookExercise": "How to Solve (2)2, path minus shortest distance",
+          "lesson": "5-2",
+          "skill": "map-difference",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The path along the roads is ",
+              [
+                "ltr",
+                [
+                  "472 m"
+                ]
+              ],
+              " then ",
+              [
+                "ltr",
+                [
+                  "750 m"
+                ]
+              ],
+              ". The shortest distance is ",
+              [
+                "ltr",
+                [
+                  "979 m"
+                ]
+              ],
+              ". How much longer is the path than the shortest distance, in m?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2,201"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "243"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "979"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,222"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "472 + 750 = 1,222"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "1,222 − 979 = 243"
+                ]
+              ],
+              " m."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-19",
+          "bookUnit": 5,
+          "bookPage": 57,
+          "bookPrintedPage": 57,
+          "bookPdfPage": 57,
+          "bookExercise": "How to Solve (2)1, give the total in km and m",
+          "lesson": "5-2",
+          "skill": "map-total-km-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A route goes ",
+              [
+                "ltr",
+                [
+                  "785 m"
+                ]
+              ],
+              " then ",
+              [
+                "ltr",
+                [
+                  "760 m"
+                ]
+              ],
+              ". The total is □ km and □ m. How many metres are written after the kilometres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "645"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "562"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "545"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "785 + 760 = 1,545"
+                ]
+              ],
+              " m, which is ",
+              [
+                "ltr",
+                [
+                  "1 km 545 m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-20",
+          "bookUnit": 5,
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Warm Up (2)1, total distance along two roads",
+          "lesson": "5-2",
+          "skill": "map-total-m",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A route goes ",
+              [
+                "ltr",
+                [
+                  "237 m"
+                ]
+              ],
+              " then ",
+              [
+                "ltr",
+                [
+                  "455 m"
+                ]
+              ],
+              ". What is the total distance along the route, in m?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "218"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "792"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "592"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "692"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "237 + 455 = 692"
+                ]
+              ],
+              " m."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-21",
+          "bookUnit": 5,
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Point!, distance along a path against shortest distance",
+          "lesson": "5-2",
+          "skill": "longer-than-shortest",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The distance along the roads is ",
+              [
+                "ltr",
+                [
+                  "1,785 m"
+                ]
+              ],
+              " and the shortest distance is ",
+              [
+                "ltr",
+                [
+                  "1,137 m"
+                ]
+              ],
+              ". Which is longer?"
+            ],
+            [
+              [
+                "The path along the roads"
+              ],
+              [
+                "The shortest distance"
+              ],
+              [
+                "They are the same"
+              ],
+              [
+                "It cannot be known"
+              ]
+            ],
+            0,
+            [
+              "The path along the roads is longer than the shortest distance."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-22",
+          "bookUnit": 5,
+          "bookPage": 58,
+          "bookPrintedPage": 58,
+          "bookPdfPage": 58,
+          "bookExercise": "Exercise (1)1, length of the hallway",
+          "lesson": "5-2",
+          "skill": "unit-hall",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The length of the hallway is ",
+              [
+                "ltr",
+                [
+                  "20"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "km"
+              ],
+              [
+                "m"
+              ],
+              [
+                "mm"
+              ],
+              [
+                "cm"
+              ]
+            ],
+            1,
+            [
+              "A hallway is about 15 metres long, so the unit is ",
+              [
+                "ltr",
+                [
+                  "m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-23",
+          "bookUnit": 5,
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Warm Up (1)1, shortest distance walked in 30 minutes",
+          "lesson": "5-2",
+          "skill": "unit-hour",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The shortest distance you can walk in half an hour is ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "cm"
+              ],
+              [
+                "m"
+              ],
+              [
+                "km"
+              ],
+              [
+                "mm"
+              ]
+            ],
+            2,
+            [
+              "In half an hour you walk about 2 kilometres, so the unit is ",
+              [
+                "ltr",
+                [
+                  "km"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-24",
+          "bookUnit": 5,
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Warm Up (1)2, width of the classroom",
+          "lesson": "5-2",
+          "skill": "unit-room",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The width of a classroom is ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "mm"
+              ],
+              [
+                "cm"
+              ],
+              [
+                "km"
+              ],
+              [
+                "m"
+              ]
+            ],
+            3,
+            [
+              "A classroom is about 8 metres wide, so the unit is ",
+              [
+                "ltr",
+                [
+                  "m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-25",
+          "bookUnit": 5,
+          "bookPage": 57,
+          "bookPrintedPage": 57,
+          "bookPdfPage": 57,
+          "bookExercise": "Try (1)3, length of a pen",
+          "lesson": "5-2",
+          "skill": "unit-pen",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The length of a pen is ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "cm"
+              ],
+              [
+                "mm"
+              ],
+              [
+                "m"
+              ],
+              [
+                "km"
+              ]
+            ],
+            0,
+            [
+              "A pen is about 13 centimetres long, so the unit is ",
+              [
+                "ltr",
+                [
+                  "cm"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-26",
+          "bookUnit": 5,
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Warm Up (1)3, thickness of a notebook",
+          "lesson": "5-2",
+          "skill": "unit-coin",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The thickness of a notebook is ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " of which unit?"
+            ],
+            [
+              [
+                "km"
+              ],
+              [
+                "mm"
+              ],
+              [
+                "cm"
+              ],
+              [
+                "m"
+              ]
+            ],
+            1,
+            [
+              "A notebook is a few millimetres thick, so the unit is ",
+              [
+                "ltr",
+                [
+                  "mm"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-27",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Try (1)1, read the tape and give the length in cm",
+          "lesson": "5-1",
+          "skill": "tape-to-cm",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A tape shows ",
+              [
+                "ltr",
+                [
+                  "1 m 50 cm"
+                ]
+              ],
+              ". What is this length in cm?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "160"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "150"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "600"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "1 m = 100 cm"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "100 + 50 = 150"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-28",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Exercise (2), how many equal pieces make 1 km",
+          "lesson": "5-1",
+          "skill": "pieces-in-km",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A rope ",
+              [
+                "ltr",
+                [
+                  "1 km"
+                ]
+              ],
+              " long is cut into equal pieces of ",
+              [
+                "ltr",
+                [
+                  "500 m"
+                ]
+              ],
+              ". How many pieces are there?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "50"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "1,000 ÷ 500 = 2"
+                ]
+              ],
+              " pieces."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-29",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Learn, how many metres complete 1 km",
+          "lesson": "5-1",
+          "skill": "metres-to-one-km",
+          "questionType": "mcq",
+          "q": [
+            [
+              "You have walked ",
+              [
+                "ltr",
+                [
+                  "810 m"
+                ]
+              ],
+              " of one kilometre. How many metres are left?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "190"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "810"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,810"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "1,000 − 810 = 190"
+                ]
+              ],
+              " m."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c5-en-scored-2-30",
+          "bookUnit": 5,
+          "bookPage": 55,
+          "bookPrintedPage": 55,
+          "bookPdfPage": 55,
+          "bookExercise": "Exercise (2), order lengths given in different units",
+          "lesson": "5-1",
+          "skill": "order-lengths",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which of these lengths is the shortest: ",
+              [
+                "ltr",
+                [
+                  "1,274 m"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "2,659 m"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "347 m"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "447"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "347"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,274"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,659"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "The shortest is ",
+              [
+                "ltr",
+                [
+                  "347 m"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
