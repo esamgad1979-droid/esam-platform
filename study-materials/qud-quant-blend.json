@@ -22543,6 +22543,2472 @@
           "block": 3
         }
       ]
+    },
+    {
+      "id": "qud-quant-blend-10",
+      "title": "نموذج تدريبي رقم ١٠",
+      "note": "٥٠ سؤالًا كميًا في ثلاثة أقسام.",
+      "items": [
+        {
+          "id": "qud-quant-blend-10-q01",
+          "band": "الكمي",
+          "domain": "النسب المئوية",
+          "q": [
+            "اشترى تاجر سلعة بـ٩٠ ريالًا وحدد سعر بيعها بربح ٥٠٪. أعطى مشتريًا دفع نقدًا خصمًا قدره ٣٠٪ من سعر البيع المحدد. فما نسبة الربح على التكلفة في البيع نقدًا؟",
+            [
+              "٢٠٪",
+              "١٥٪",
+              "١٠٪",
+              "٥٪"
+            ],
+            3,
+            "السعر قبل الخصم ١٣٥ ريالًا. وبعد الخصم صار ٩٤٫٥ ريالًا. الربح ٤٫٥ ريال من تكلفة ٩٠ ريالًا، أي ٥٪."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q02",
+          "band": "الكمي",
+          "domain": "النسب والتناسب",
+          "q": [
+            "وزع تاجر مبلغًا على شخصين بنسبة ٦ إلى ٥، والفرق بين نصيبيهما ٢٠٠ ريال. كم ريالًا وزّع؟",
+            [
+              "٢٠٠٠",
+              "٢١٠٠",
+              "٢٢٠٠",
+              "٢٣٠٠"
+            ],
+            2,
+            "الفرق حصة واحدة من ١١ حصة ويساوي ٢٠٠ ريال. إذن المبلغ الكلي ٢٢٠٠ ريال."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q03",
+          "band": "الكمي",
+          "domain": "قراءة الرسوم البيانية",
+          "q": [
+            "وفقًا للرسم، ما نسبة زيادة ميزانية المعهد من عام ١٤٢٨ هـ إلى عام ١٤٢٩ هـ؟",
+            [
+              "٧٥٪",
+              "٥٠٪",
+              "٣٣٪",
+              "٢٠٪"
+            ],
+            1,
+            "ارتفعت الميزانية من ٠٫٤ إلى ٠٫٦ مليون ريال. مقدار الزيادة ٠٫٢ مليون وهو نصف القيمة الأصلية، أي ٥٠٪."
+          ],
+          "block": 1,
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 365 249",
+              "aria-label": "ميزانية المعهد بالمليون: ١٤٢٨: ٠٫٤؛ ١٤٢٩: ٠٫٦؛ ١٤٣٠: ٠٫٥؛ ١٤٣١: ٠٫٦؛ ١٤٣٢: ٠٫٧؛ ١٤٣٣: ٠٫٦؛ ١٤٣٤: ٠٫٩."
+            },
+            [
+              [
+                "path",
+                {
+                  "d": "M39 191 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "195",
+                  "fill": "#16314a",
+                  "font-size": "12",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٠"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 176 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "180",
+                  "fill": "#16314a",
+                  "font-size": "12",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٠٫١"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 161 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "165",
+                  "fill": "#16314a",
+                  "font-size": "12",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٠٫٢"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 146 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "150",
+                  "fill": "#16314a",
+                  "font-size": "12",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٠٫٣"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 131 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "135",
+                  "fill": "#16314a",
+                  "font-size": "12",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٠٫٤"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 116 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "120",
+                  "fill": "#16314a",
+                  "font-size": "12",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٠٫٥"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 101 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "105",
+                  "fill": "#16314a",
+                  "font-size": "12",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٠٫٦"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 86 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "90",
+                  "fill": "#16314a",
+                  "font-size": "12",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٠٫٧"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 71 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "75",
+                  "fill": "#16314a",
+                  "font-size": "12",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٠٫٨"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 56 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "60",
+                  "fill": "#16314a",
+                  "font-size": "12",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٠٫٩"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 41 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "21",
+                  "y": "45",
+                  "fill": "#16314a",
+                  "font-size": "12",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "١"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 41 V191 H351",
+                  "fill": "none",
+                  "stroke": "#16314a",
+                  "stroke-width": "2",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "95",
+                  "y": "24",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "بملايين الريالات"
+              ],
+              [
+                "text",
+                {
+                  "x": "192",
+                  "y": "238",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "السنة الهجرية"
+              ],
+              [
+                "path",
+                {
+                  "d": "M60 41 V191",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "60",
+                  "y": "213",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "١٤٢٨"
+              ],
+              [
+                "path",
+                {
+                  "d": "M105 41 V191",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "105",
+                  "y": "213",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "١٤٢٩"
+              ],
+              [
+                "path",
+                {
+                  "d": "M150 41 V191",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "150",
+                  "y": "213",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "١٤٣٠"
+              ],
+              [
+                "path",
+                {
+                  "d": "M195 41 V191",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "195",
+                  "y": "213",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "١٤٣١"
+              ],
+              [
+                "path",
+                {
+                  "d": "M240 41 V191",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "240",
+                  "y": "213",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "١٤٣٢"
+              ],
+              [
+                "path",
+                {
+                  "d": "M285 41 V191",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "285",
+                  "y": "213",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "١٤٣٣"
+              ],
+              [
+                "path",
+                {
+                  "d": "M330 41 V191",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "330",
+                  "y": "213",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "١٤٣٤"
+              ],
+              [
+                "path",
+                {
+                  "d": "M60 131 L105 101 L150 116 L195 101 L240 86 L285 101 L330 56",
+                  "fill": "none",
+                  "stroke": "#31568c",
+                  "stroke-width": "2.5",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "circle",
+                {
+                  "cx": "60",
+                  "cy": "131",
+                  "r": "3",
+                  "fill": "#31568c",
+                  "stroke": "#16314a",
+                  "stroke-width": "2"
+                },
+                [],
+                null
+              ],
+              [
+                "circle",
+                {
+                  "cx": "105",
+                  "cy": "101",
+                  "r": "3",
+                  "fill": "#31568c",
+                  "stroke": "#16314a",
+                  "stroke-width": "2"
+                },
+                [],
+                null
+              ],
+              [
+                "circle",
+                {
+                  "cx": "150",
+                  "cy": "116",
+                  "r": "3",
+                  "fill": "#31568c",
+                  "stroke": "#16314a",
+                  "stroke-width": "2"
+                },
+                [],
+                null
+              ],
+              [
+                "circle",
+                {
+                  "cx": "195",
+                  "cy": "101",
+                  "r": "3",
+                  "fill": "#31568c",
+                  "stroke": "#16314a",
+                  "stroke-width": "2"
+                },
+                [],
+                null
+              ],
+              [
+                "circle",
+                {
+                  "cx": "240",
+                  "cy": "86",
+                  "r": "3",
+                  "fill": "#31568c",
+                  "stroke": "#16314a",
+                  "stroke-width": "2"
+                },
+                [],
+                null
+              ],
+              [
+                "circle",
+                {
+                  "cx": "285",
+                  "cy": "101",
+                  "r": "3",
+                  "fill": "#31568c",
+                  "stroke": "#16314a",
+                  "stroke-width": "2"
+                },
+                [],
+                null
+              ],
+              [
+                "circle",
+                {
+                  "cx": "330",
+                  "cy": "56",
+                  "r": "3",
+                  "fill": "#31568c",
+                  "stroke": "#16314a",
+                  "stroke-width": "2"
+                },
+                [],
+                null
+              ]
+            ],
+            null
+          ]
+        },
+        {
+          "id": "qud-quant-blend-10-q04",
+          "band": "الكمي",
+          "domain": "النسب المئوية",
+          "q": [
+            "إذا كان ٠٫٧٪ من عدد يساوي ٢١، فما هذا العدد؟",
+            [
+              "٣٠٠",
+              "٣٠٠٠",
+              "٣٠٠٠٠",
+              "٣"
+            ],
+            1,
+            "بقسمة ٢١ على ٠٫٧ نحصل على ٣٠، وهو مقدار ١٪. إذن العدد الكامل ٣٠ × ١٠٠ = ٣٠٠٠."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q05",
+          "band": "الكمي",
+          "domain": "الهندسة",
+          "q": [
+            "النقطة ⟦(٢، أ)⟧ في الربع الرابع، وأ إحداثيها الرأسي. والنقطة ⟦(ب، ٢)⟧ في الربع الثاني، وب إحداثيها الأفقي. في أي ربع تقع النقطة التي إحداثيها الأفقي أ وإحداثيها الرأسي ب؟",
+            [
+              "الأول",
+              "الثاني",
+              "الثالث",
+              "الرابع"
+            ],
+            2,
+            "الإحداثي الرأسي أ سالب لأن النقطة الأولى في الرابع. الإحداثي الأفقي ب سالب لأن النقطة الثانية في الثاني. النقطة الجديدة إحداثياها سالبان، فهي في الثالث."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q06",
+          "band": "الكمي",
+          "domain": "السرعة والزمن",
+          "q": [
+            "انطلقت سيارتان من النقطة نفسها في اتجاهين متعاكسين، بسرعتين ثابتتين مقدارهما س وص كيلومترًا في الساعة. ما المسافة بينهما بالكيلومترات بعد ساعة؟",
+            [
+              "⟦س × ص⟧",
+              "⟦frac(ص;س)⟧",
+              "⟦س − ص⟧",
+              "⟦س + ص⟧"
+            ],
+            3,
+            "تقطع الأولى س كيلومترًا والثانية ص كيلومترًا خلال ساعة. ولأنهما تسيران في اتجاهين متعاكسين تُجمع المسافتان."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q07",
+          "band": "الكمي",
+          "domain": "نظرية الأعداد",
+          "q": [
+            "كتب شخص الأعداد الصحيحة من ٥ إلى ٢٠٠ على الكمبيوتر. كم ضغطة احتاج لكتابة الأرقام فقط؟",
+            [
+              "٤٨٠",
+              "٤٨٨",
+              "٤٩٠",
+              "٤٩٢"
+            ],
+            1,
+            "نحسب ٥ أرقام للأعداد من ٥ إلى ٩، و١٨٠ رقمًا من ١٠ إلى ٩٩، و٣٠٣ أرقام من ١٠٠ إلى ٢٠٠. المجموع ٤٨٨."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q08",
+          "band": "الكمي",
+          "domain": "نظرية الأعداد",
+          "q": [
+            "إذا كان س عددًا فرديًا، فأي مما يأتي يجب أن يكون زوجيًا؟",
+            [
+              "⟦٢س + ١⟧",
+              "⟦س + ٦⟧",
+              "⟦٣س⟧",
+              "⟦٤س + ٦⟧"
+            ],
+            3,
+            "أربعة أمثال أي عدد صحيح عدد زوجي، وجمع ٦ معه يبقيه زوجيًا. البدائل الأخرى تصبح فردية إذا كان س فرديًا."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q09",
+          "band": "الكمي",
+          "domain": "الربح والخسارة",
+          "q": [
+            "اشترى بقال ١٨٠ برتقالة بـ١٥٠ ريالًا، منها ٢٠ تالفة. باع كل ثماني برتقالات سليمة بـ٨٫٥ ريالات. كم ريالًا ربح؟",
+            [
+              "١٠",
+              "١٥",
+              "٢٠",
+              "٢٥"
+            ],
+            2,
+            "تبقّى للبيع ١٦٠ برتقالة، أي ٢٠ مجموعة. حصيلة البيع ٢٠ × ٨٫٥ = ١٧٠ ريالًا. بطرح ١٥٠ يكون الربح ٢٠ ريالًا."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q10",
+          "band": "الكمي",
+          "domain": "قراءة الرسوم البيانية",
+          "q": [
+            "ما متوسط الإيرادات للأعوام الأربعة في الرسم، بملايين الريالات؟",
+            [
+              "٤٦",
+              "٤٠",
+              "١٢٫٥",
+              "١١٫٥"
+            ],
+            3,
+            "نجمع إيرادات الأعوام الأربعة: ٨ + ١٢ + ١٠ + ١٦ = ٤٦ مليونًا. بقسمة ٤٦ على ٤ يكون المتوسط ١١٫٥ مليون ريال."
+          ],
+          "block": 1,
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 365 249",
+              "aria-label": "الإيرادات بملايين الريالات: ٢٠٠٩: ٨؛ ٢٠١٠: ١٢؛ ٢٠١١: ١٠؛ ٢٠١٢: ١٦."
+            },
+            [
+              [
+                "text",
+                {
+                  "x": "85",
+                  "y": "21",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "بملايين الريالات"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 193 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "22",
+                  "y": "197",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٠"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 175 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "22",
+                  "y": "179",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٢"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 157 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "22",
+                  "y": "161",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٤"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 139 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "22",
+                  "y": "143",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٦"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 121 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "22",
+                  "y": "125",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٨"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 103 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "22",
+                  "y": "107",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "١٠"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 85 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "22",
+                  "y": "89",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "١٢"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 67 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "22",
+                  "y": "71",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "١٤"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 49 H351",
+                  "fill": "none",
+                  "stroke": "#bdc9d6",
+                  "stroke-width": "1",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "22",
+                  "y": "53",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "١٦"
+              ],
+              [
+                "rect",
+                {
+                  "x": "60",
+                  "y": "121",
+                  "width": "32",
+                  "height": "72",
+                  "fill": "#31568c",
+                  "stroke": "#16314a",
+                  "stroke-width": "2"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "76",
+                  "y": "214",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٢٠٠٩"
+              ],
+              [
+                "rect",
+                {
+                  "x": "136",
+                  "y": "85",
+                  "width": "32",
+                  "height": "108",
+                  "fill": "#31568c",
+                  "stroke": "#16314a",
+                  "stroke-width": "2"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "152",
+                  "y": "214",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٢٠١٠"
+              ],
+              [
+                "rect",
+                {
+                  "x": "212",
+                  "y": "103",
+                  "width": "32",
+                  "height": "90",
+                  "fill": "#31568c",
+                  "stroke": "#16314a",
+                  "stroke-width": "2"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "228",
+                  "y": "214",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٢٠١١"
+              ],
+              [
+                "rect",
+                {
+                  "x": "288",
+                  "y": "49",
+                  "width": "32",
+                  "height": "144",
+                  "fill": "#31568c",
+                  "stroke": "#16314a",
+                  "stroke-width": "2"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "304",
+                  "y": "214",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٢٠١٢"
+              ],
+              [
+                "path",
+                {
+                  "d": "M39 49 V193 H351",
+                  "fill": "none",
+                  "stroke": "#16314a",
+                  "stroke-width": "2",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "195",
+                  "y": "238",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "الأعوام"
+              ]
+            ],
+            null
+          ]
+        },
+        {
+          "id": "qud-quant-blend-10-q11",
+          "band": "الكمي",
+          "domain": "الهندسة",
+          "q": [
+            "أسطوانة مساحة قاعدتها ١٥ مترًا مربعًا وارتفاعها ١٥ مترًا. كم مترًا مكعبًا من الماء يلزم لملء ثلثها؟",
+            [
+              "٦٠",
+              "٧٥",
+              "١٢٠",
+              "١٥٠"
+            ],
+            1,
+            "حجم الأسطوانة ١٥ × ١٥ = ٢٢٥ مترًا مكعبًا. ثلثه ٧٥ مترًا مكعبًا."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q12",
+          "band": "الكمي",
+          "domain": "الكسور",
+          "q": [
+            "خزان مملوء إلى ١/٣ سعته. إذا أضفنا ١٠ لترات أصبح مملوءًا إلى نصف سعته. ما سعته باللترات؟",
+            [
+              "٣٠",
+              "٤٥",
+              "٥٠",
+              "٦٠"
+            ],
+            3,
+            "الفرق بين النصف والثلث يساوي السدس. إذا كان سدس السعة ١٠ لترات، فالسعة الكاملة ٦٠ لترًا."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q13",
+          "band": "الكمي",
+          "domain": "نظرية الأعداد",
+          "q": [
+            "يتقاسم يوسف وإبراهيم ٢٠٠٠ سهم. نصيب إبراهيم عدد موجب يقبل القسمة على ٩ و١١ و١٣ دون باقٍ. ما نصيب يوسف؟",
+            [
+              "١٢٨٧",
+              "٧١٣",
+              "١٥٢١",
+              "١٤٥٧"
+            ],
+            1,
+            "الأعداد ٩ و١١ و١٣ لا تشترك في عوامل أولية، فأصغر مضاعف مشترك ١٢٨٧. وهو مضاعفها الموجب الوحيد الذي لا يتجاوز ٢٠٠٠. نصيب يوسف ٢٠٠٠ − ١٢٨٧ = ٧١٣."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q14",
+          "band": "الكمي",
+          "domain": "الإحصاء",
+          "q": [
+            "أكمل طالب نصف ساعات تخصصه بمعدل ٤٫٧٢ من ٥. ما المعدل المطلوب في النصف الثاني ليصبح معدله التراكمي ٤٫٨؟",
+            [
+              "٤٫٨٢",
+              "٤٫٨٤",
+              "٤٫٨٦",
+              "٤٫٨٨"
+            ],
+            3,
+            "وزن النصفين متساوٍ، ولذلك نعوّض الانخفاض ٠٫٠٨ عن ٤٫٨ في النصف الأول بارتفاع مماثل في الثاني. المطلوب ٤٫٨٨."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q15",
+          "band": "الكمي",
+          "domain": "الإحصاء",
+          "q": [
+            "كان متوسط درجات الفصل ٨٥ دون احتساب طالب غائب. وبعد اختبار الطالب وحصوله على ٣٠، أصبح المتوسط ٨٠. كم طالبًا في الفصل كاملًا؟",
+            [
+              "٩",
+              "١٠",
+              "١١",
+              "١٢"
+            ],
+            2,
+            "تنقص درجة الغائب ٥٠ درجة عن المتوسط الجديد. وكل واحد من الحاضرين يسهم في تعويضها بمتوسط ٥ درجات. عدد الحاضرين ١٠، فيكون الفصل كاملًا ١١ طالبًا."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q16",
+          "band": "الكمي",
+          "domain": "العد والاحتمال",
+          "q": [
+            "يقدم محل عصائر نوعين: المانجو والبرتقال. بكم طريقة يمكن لهند اختيار أربعة أكواب، إذا جاز تكرار النوع ولم يُعتد بترتيب الأكواب؟",
+            [
+              "٢",
+              "٥",
+              "٨",
+              "١٠"
+            ],
+            1,
+            "عدد أكواب المانجو يمكن أن يكون ٠ أو ١ أو ٢ أو ٣ أو ٤، ويحدد وحده عدد أكواب البرتقال. إذن خمس طرق."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q17",
+          "band": "الكمي",
+          "domain": "نظرية الأعداد",
+          "q": [
+            "عددان من رقمين، رقم آحاد كل منهما هو رقم عشرات الآخر، والفرق بينهما ١٨. أي مما يأتي يمكن أن يكون أحدهما؟",
+            [
+              "٧٤",
+              "٦٤",
+              "٨٥",
+              "٩٤"
+            ],
+            1,
+            "نعكس ٦٤ لنحصل على ٤٦، والفرق بينهما ١٨. عكس الخيارات الأخرى يعطي فروقًا قدرها ٢٧ أو ٤٥."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q18",
+          "band": "الكمي",
+          "domain": "الكسور",
+          "q": [
+            "إذا كانت ⟦م = frac(٣١;٥٠)⟧، و⟦ن = frac(٥٩;١٠٠)⟧، و⟦ل = frac(٣٩٩;٥٠٠)⟧، فما ترتيبها تصاعديًا؟",
+            [
+              "ن، ل، م",
+              "ن، م، ل",
+              "م، ن، ل",
+              "م، ل، ن"
+            ],
+            1,
+            "عند توحيد المقامات إلى ٥٠٠، يصبح البسط ٣١٠ لم، و٢٩٥ لن، و٣٩٩ للام؛ إذن ن ثم م ثم ل."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q19",
+          "band": "الكمي",
+          "domain": "الهندسة",
+          "q": [
+            "تحرك شخص ٦٠ مترًا شرقًا، ثم ١٢٠ مترًا جنوبًا، ثم ٣٠ مترًا شرقًا. ما المسافة المستقيمة بالأمتار بين نقطة البداية ونقطة النهاية؟",
+            [
+              "١٠٠",
+              "١٢٠",
+              "١٥٠",
+              "١٨٠"
+            ],
+            2,
+            "الإزاحتان المتعامدتان ٩٠ مترًا شرقًا و١٢٠ مترًا جنوبًا. وهما ساقا مثلث قائم بنسبة ٣ إلى ٤، فيكون الوتر ١٥٠ مترًا."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q20",
+          "band": "الكمي",
+          "domain": "الهندسة",
+          "q": [
+            "زاويتان متكاملتان. قياس الأولى ستة أمثال س، وقياس الثانية أربعة أمثال س ناقص ٢٠ درجة. ما قيمة س؟",
+            [
+              "٢٠",
+              "١٨",
+              "١٦",
+              "١٤"
+            ],
+            0,
+            "مجموع الزاويتين ١٨٠ درجة، أي ١٠س − ٢٠ = ١٨٠. بإضافة ٢٠ والقسمة على ١٠ نجد س = ٢٠."
+          ],
+          "block": 1
+        },
+        {
+          "id": "qud-quant-blend-10-q21",
+          "band": "الكمي",
+          "domain": "الكسور",
+          "q": [
+            "قطع خالد نصف المسافة بين النقطتين أ وج في دقيقة، ثم قطع ثلثي المسافة المتبقية في دقيقتين. إذا بقي له ٤٠ مترًا، فكم مترًا تبلغ المسافة الأصلية؟",
+            [
+              "٢٤٠",
+              "١٦٠",
+              "٢٠٠",
+              "٨٠"
+            ],
+            0,
+            "بعد المرحلة الأولى يبقى نصف المسافة. وبعد المرحلة الثانية يبقى ثلث النصف، أي سدس المسافة. المسافة كلها ٤٠ × ٦ = ٢٤٠ مترًا."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q22",
+          "band": "الكمي",
+          "domain": "الهندسة",
+          "q": [
+            "أرض مستطيلة طولها ١٥٠ م وعرضها ١٠٠ م. يغطي كيلوجرام واحد من بذور القمح مساحة ١٥ م²، وسعره ٥ ريالات. كم ريالًا تكلف تغطية الأرض بالبذور؟",
+            [
+              "٢٥٠٠",
+              "٥٠٠٠",
+              "٧٥٠٠",
+              "١٠٠٠٠"
+            ],
+            1,
+            "مساحة الأرض ١٥٠٠٠ م²، فتحتاج إلى ١٠٠٠ كجم من البذور. بتكلفة ٥ ريالات للكيلوجرام يكون الإجمالي ٥٠٠٠ ريال."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q23",
+          "band": "الكمي",
+          "domain": "النسب والتناسب",
+          "q": [
+            "هناك ٩٢ ورقة نقدية من فئات ١٠٠ و٢٠٠ و٥٠٠ ريال. أعداد الأوراق من الفئات الثلاث متناسبة مع ١١ و٣ و٩ على التوالي. كم تبلغ قيمة أوراق فئة ٥٠٠ ريال؟",
+            [
+              "٢٧٠٠٠",
+              "١٨٠٠٠",
+              "١٢٠٠٠",
+              "٩٠٠٠"
+            ],
+            1,
+            "مجموع وحدات النسبة ٢٣، وعدد الأوراق في الوحدة ٤. أوراق فئة ٥٠٠ عددها ٩ × ٤ = ٣٦، وقيمتها ١٨٠٠٠ ريال."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q24",
+          "band": "الكمي",
+          "domain": "الجبر",
+          "q": [
+            "للطاولة رجل واحدة، وللكرسي ثلاث أرجل. يحيط بكل طاولة أربعة كراسٍ فقط. إذا كان عدد أرجل الطاولات والكراسي معًا ٦٥، فكم كرسيًا هناك؟",
+            [
+              "٢٠",
+              "١٨",
+              "١٦",
+              "١٢"
+            ],
+            0,
+            "تضم كل مجموعة طاولة وأربعة كراسٍ، وفيها ١ + ٤ × ٣ = ١٣ رجلًا. توجد خمس مجموعات، أي ٢٠ كرسيًا."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q25",
+          "band": "الكمي",
+          "domain": "الهندسة",
+          "q": [
+            "تقع ثلاث أشجار عند رؤوس المثلث. أي زوايا المثلث أكبر؟",
+            [
+              "١",
+              "٢",
+              "٣",
+              "جميع الزوايا متطابقة"
+            ],
+            1,
+            "أكبر زاوية في المثلث تقابل أطول ضلع. أطول ضلع هو الذي طوله ٥٤ مترًا، وهو يقابل الزاوية ٢."
+          ],
+          "block": 2,
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 310 205",
+              "aria-label": "مثلث رؤوسه ١ في الأعلى، و٢ أسفل اليمين، و٣ أسفل اليسار. الضلع بين ١ و٢ طوله ٣٥ مترًا، وبين ٢ و٣ طوله ٥٣ مترًا، وبين ١ و٣ طوله ٥٤ مترًا."
+            },
+            [
+              [
+                "path",
+                {
+                  "d": "M179 29 L249 171 L56 171 Z",
+                  "fill": "none",
+                  "stroke": "#16314a",
+                  "stroke-width": "2",
+                  "stroke-linejoin": "round"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "182",
+                  "y": "23",
+                  "fill": "#16314a",
+                  "font-size": "17",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "١"
+              ],
+              [
+                "text",
+                {
+                  "x": "262",
+                  "y": "184",
+                  "fill": "#16314a",
+                  "font-size": "17",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٢"
+              ],
+              [
+                "text",
+                {
+                  "x": "42",
+                  "y": "184",
+                  "fill": "#16314a",
+                  "font-size": "17",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٣"
+              ],
+              [
+                "text",
+                {
+                  "x": "237",
+                  "y": "97",
+                  "fill": "#16314a",
+                  "font-size": "16",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٣٥ م"
+              ],
+              [
+                "text",
+                {
+                  "x": "151",
+                  "y": "193",
+                  "fill": "#16314a",
+                  "font-size": "16",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٥٣ م"
+              ],
+              [
+                "text",
+                {
+                  "x": "87",
+                  "y": "97",
+                  "fill": "#16314a",
+                  "font-size": "16",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٥٤ م"
+              ]
+            ],
+            null
+          ]
+        },
+        {
+          "id": "qud-quant-blend-10-q26",
+          "band": "الكمي",
+          "domain": "الجبر",
+          "q": [
+            "مقابل ست ساعات من التدريب يأخذ شخص ٦٠٠ ريال وهاتفًا. ومقابل أربع ساعات يأخذ ١٠٠ ريال وهاتفًا من النوع نفسه. إذا كان الأجر بالساعة ثابتًا، فما سعر الهاتف بالريال؟",
+            [
+              "٥٠٠",
+              "٨٠٠",
+              "٩٠٠",
+              "١٠٠٠"
+            ],
+            2,
+            "الفرق بين التعويضين ٥٠٠ ريال مقابل ساعتين، فأجر الساعة ٢٥٠ ريالًا. أربع ساعات تساوي ١٠٠٠ ريال، منها ١٠٠ نقدًا و٩٠٠ قيمة الهاتف."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q27",
+          "band": "الكمي",
+          "domain": "الإحصاء",
+          "q": [
+            "في شركة ١٠ موظفين راتب كل منهم ٢٠٠٠ ريال، وثلاثة راتب كل منهم ٤٠٠٠ ريال، ومدير راتبه ١٠٠٠٠ ريال. كم متوسط رواتب الأربعة عشر؟",
+            [
+              "٢٠٠٠",
+              "٢٥٠٠",
+              "٣٠٠٠",
+              "٣٥٠٠"
+            ],
+            2,
+            "إجمالي الرواتب ٢٠٠٠٠ + ١٢٠٠٠ + ١٠٠٠٠ = ٤٢٠٠٠ ريال. المتوسط ٤٢٠٠٠ ÷ ١٤ = ٣٠٠٠ ريال."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q28",
+          "band": "الكمي",
+          "domain": "الإحصاء",
+          "q": [
+            "سبعة أعداد فردية متتالية متوسطها ١٧. أوجد متوسط أول ثلاثة أعداد عند ترتيبها تصاعديًا.",
+            [
+              "١٣",
+              "١٥",
+              "١٧",
+              "١٩"
+            ],
+            0,
+            "العدد الأوسط ١٧. الأعداد الثلاثة قبله هي ١١ و١٣ و١٥، ومتوسطها ١٣."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q29",
+          "band": "الكمي",
+          "domain": "الهندسة",
+          "q": [
+            "قياس الزاوية س ص ع هو ٦٠°. الشعاع ص م ينصفها، والشعاع ص ن ينصف الزاوية م ص ع. ما قياس الزاوية س ص ن؟",
+            [
+              "٤٥°",
+              "٥٠°",
+              "٥٥°",
+              "٦٠°"
+            ],
+            0,
+            "قياس س ص م هو ٣٠°. وقياس م ص ن نصف ٣٠°، أي ١٥°. بجمعهما يكون القياس ٤٥°."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q30",
+          "band": "الكمي",
+          "domain": "النسب المئوية",
+          "q": [
+            "تبرع ثلاثة أشخاص لبناء مسجد. دفع محمود ٤٥٪ من التكلفة، ودفع فهد ٢٥٪، ودفع الثالث ٣٦٠٠٠٠ ريال لتغطية الباقي. ما التكلفة الكلية؟",
+            [
+              "١٠٨٠٠٠٠",
+              "١٠٠٠٠٠٠",
+              "١١٠٠٠٠٠",
+              "١٢٠٠٠٠٠"
+            ],
+            3,
+            "يمثّل المبلغ الأخير ٣٠٪ من التكلفة. إذا كان ١٠٪ يساوي ١٢٠٠٠٠ ريال، فالتكلفة كلها ١٢٠٠٠٠٠ ريال."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q31",
+          "band": "الكمي",
+          "domain": "الجبر",
+          "q": [
+            "مجموع أوزان اللحم والأرز والبصل ٢١ كجم. وزن اللحم ضعف وزن البصل، ووزن الأرز ضعف وزن اللحم. ما وزن البصل بالكيلوجرامات؟",
+            [
+              "٢",
+              "٣",
+              "٤",
+              "٥"
+            ],
+            1,
+            "إذا كان وزن البصل وحدة، فاللحم وحدتان والأرز أربع. سبع وحدات تساوي ٢١، ووزن البصل ٣ كجم."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q32",
+          "band": "الكمي",
+          "domain": "قراءة الجداول",
+          "q": [
+            "وفقًا للجدول، أي دولة لديها أعلى قيمة للقروض الاستهلاكية؟",
+            [
+              "السعودية",
+              "قطر",
+              "الإمارات",
+              "البحرين"
+            ],
+            0,
+            "في عمود القروض الاستهلاكية، ٣٧٦ هي أكبر قيمة، وهي في صف السعودية."
+          ],
+          "block": 2,
+          "figure": [
+            "svg",
+            {
+              "viewBox": "0 0 336 152",
+              "aria-label": "الدول ثم القروض الاستهلاكية والعقارية على الترتيب: السعودية ٣٧٦ و٨٦، الإمارات ٢٥٠ و١٨٥، قطر ٢٧٢ و٢٥٦، البحرين ٢٤٢ و١٧٥."
+            },
+            [
+              [
+                "rect",
+                {
+                  "x": "222.0",
+                  "y": "5",
+                  "width": "108.0",
+                  "height": "28",
+                  "fill": "#ddecfa",
+                  "stroke": "#16314a",
+                  "stroke-width": "0.8"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "276.0",
+                  "y": "24",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "الدولة"
+              ],
+              [
+                "rect",
+                {
+                  "x": "114.0",
+                  "y": "5",
+                  "width": "108.0",
+                  "height": "28",
+                  "fill": "#ddecfa",
+                  "stroke": "#16314a",
+                  "stroke-width": "0.8"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "168.0",
+                  "y": "24",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "قروض استهلاكية"
+              ],
+              [
+                "rect",
+                {
+                  "x": "6.0",
+                  "y": "5",
+                  "width": "108.0",
+                  "height": "28",
+                  "fill": "#ddecfa",
+                  "stroke": "#16314a",
+                  "stroke-width": "0.8"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "60.0",
+                  "y": "24",
+                  "fill": "#16314a",
+                  "font-size": "13",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "قروض عقارية"
+              ],
+              [
+                "rect",
+                {
+                  "x": "222.0",
+                  "y": "33",
+                  "width": "108.0",
+                  "height": "28",
+                  "fill": "#ffffff",
+                  "stroke": "#16314a",
+                  "stroke-width": "0.8"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "276.0",
+                  "y": "52",
+                  "fill": "#16314a",
+                  "font-size": "15",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "السعودية"
+              ],
+              [
+                "rect",
+                {
+                  "x": "114.0",
+                  "y": "33",
+                  "width": "108.0",
+                  "height": "28",
+                  "fill": "#ffffff",
+                  "stroke": "#16314a",
+                  "stroke-width": "0.8"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "168.0",
+                  "y": "52",
+                  "fill": "#16314a",
+                  "font-size": "15",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٣٧٦"
+              ],
+              [
+                "rect",
+                {
+                  "x": "6.0",
+                  "y": "33",
+                  "width": "108.0",
+                  "height": "28",
+                  "fill": "#ffffff",
+                  "stroke": "#16314a",
+                  "stroke-width": "0.8"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "60.0",
+                  "y": "52",
+                  "fill": "#16314a",
+                  "font-size": "15",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٨٦"
+              ],
+              [
+                "rect",
+                {
+                  "x": "222.0",
+                  "y": "61",
+                  "width": "108.0",
+                  "height": "28",
+                  "fill": "#ffffff",
+                  "stroke": "#16314a",
+                  "stroke-width": "0.8"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "276.0",
+                  "y": "80",
+                  "fill": "#16314a",
+                  "font-size": "15",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "الإمارات"
+              ],
+              [
+                "rect",
+                {
+                  "x": "114.0",
+                  "y": "61",
+                  "width": "108.0",
+                  "height": "28",
+                  "fill": "#ffffff",
+                  "stroke": "#16314a",
+                  "stroke-width": "0.8"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "168.0",
+                  "y": "80",
+                  "fill": "#16314a",
+                  "font-size": "15",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٢٥٠"
+              ],
+              [
+                "rect",
+                {
+                  "x": "6.0",
+                  "y": "61",
+                  "width": "108.0",
+                  "height": "28",
+                  "fill": "#ffffff",
+                  "stroke": "#16314a",
+                  "stroke-width": "0.8"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "60.0",
+                  "y": "80",
+                  "fill": "#16314a",
+                  "font-size": "15",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "١٨٥"
+              ],
+              [
+                "rect",
+                {
+                  "x": "222.0",
+                  "y": "89",
+                  "width": "108.0",
+                  "height": "28",
+                  "fill": "#ffffff",
+                  "stroke": "#16314a",
+                  "stroke-width": "0.8"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "276.0",
+                  "y": "108",
+                  "fill": "#16314a",
+                  "font-size": "15",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "قطر"
+              ],
+              [
+                "rect",
+                {
+                  "x": "114.0",
+                  "y": "89",
+                  "width": "108.0",
+                  "height": "28",
+                  "fill": "#ffffff",
+                  "stroke": "#16314a",
+                  "stroke-width": "0.8"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "168.0",
+                  "y": "108",
+                  "fill": "#16314a",
+                  "font-size": "15",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٢٧٢"
+              ],
+              [
+                "rect",
+                {
+                  "x": "6.0",
+                  "y": "89",
+                  "width": "108.0",
+                  "height": "28",
+                  "fill": "#ffffff",
+                  "stroke": "#16314a",
+                  "stroke-width": "0.8"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "60.0",
+                  "y": "108",
+                  "fill": "#16314a",
+                  "font-size": "15",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٢٥٦"
+              ],
+              [
+                "rect",
+                {
+                  "x": "222.0",
+                  "y": "117",
+                  "width": "108.0",
+                  "height": "28",
+                  "fill": "#ffffff",
+                  "stroke": "#16314a",
+                  "stroke-width": "0.8"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "276.0",
+                  "y": "136",
+                  "fill": "#16314a",
+                  "font-size": "15",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "البحرين"
+              ],
+              [
+                "rect",
+                {
+                  "x": "114.0",
+                  "y": "117",
+                  "width": "108.0",
+                  "height": "28",
+                  "fill": "#ffffff",
+                  "stroke": "#16314a",
+                  "stroke-width": "0.8"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "168.0",
+                  "y": "136",
+                  "fill": "#16314a",
+                  "font-size": "15",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "٢٤٢"
+              ],
+              [
+                "rect",
+                {
+                  "x": "6.0",
+                  "y": "117",
+                  "width": "108.0",
+                  "height": "28",
+                  "fill": "#ffffff",
+                  "stroke": "#16314a",
+                  "stroke-width": "0.8"
+                },
+                [],
+                null
+              ],
+              [
+                "text",
+                {
+                  "x": "60.0",
+                  "y": "136",
+                  "fill": "#16314a",
+                  "font-size": "15",
+                  "font-weight": "650",
+                  "text-anchor": "middle",
+                  "direction": "rtl",
+                  "unicode-bidi": "isolate"
+                },
+                [],
+                "١٧٥"
+              ]
+            ],
+            null
+          ]
+        },
+        {
+          "id": "qud-quant-blend-10-q33",
+          "band": "الكمي",
+          "domain": "العد والاحتمال",
+          "q": [
+            "كم عددًا فرديًا مكوّنًا من رقمين يكون فيه رقم العشرات أكبر من ٣؟",
+            [
+              "٢٥",
+              "٢٨",
+              "٣٠",
+              "٣٥"
+            ],
+            2,
+            "للعشرات ستة اختيارات من ٤ إلى ٩، وللآحاد خمسة اختيارات فردية. عدد الأعداد ٦ × ٥ = ٣٠."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q34",
+          "band": "الكمي",
+          "domain": "النسب والتناسب",
+          "q": [
+            "إذا زادت س بنسبة ٢٠٪ ونقصت ص بنسبة ٢٠٪ فتساوت القيمتان الناتجتان، فما نسبة س الأصلية إلى ص الأصلية؟",
+            [
+              "١ إلى ٢",
+              "١ إلى ٣",
+              "٢ إلى ٣",
+              "١ إلى ٤"
+            ],
+            2,
+            "لدينا ١٢٠٪ من س تساوي ٨٠٪ من ص، فتساوي س إلى ص نسبة ٨٠ إلى ١٢٠، أي ٢ إلى ٣."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q35",
+          "band": "الكمي",
+          "domain": "النسب والتناسب",
+          "q": [
+            "مقياس خريطة هو ١ إلى ٥٠٠٠٠٠٠. إذا كان البعد على الخريطة ١٦ سم، فما البعد الحقيقي بالكيلومترات؟",
+            [
+              "٨٠٠",
+              "٨٨٠",
+              "٩٠٠",
+              "٩٦٠"
+            ],
+            0,
+            "كل سنتيمتر على الخريطة يقابل ٥٠٠٠٠٠٠ سم، أي ٥٠ كم. تقابل ١٦ سم مسافة ١٦ × ٥٠ = ٨٠٠ كم."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q36",
+          "band": "الكمي",
+          "domain": "العد والاحتمال",
+          "q": [
+            "في مدرسة ثلاثة صفوف. يُختار للفريق طالب واحد من الثلاثة الأوائل في كل صف. بكم طريقة يمكن تكوين الفريق؟",
+            [
+              "٩",
+              "٢٧",
+              "٥٤",
+              "٨١"
+            ],
+            1,
+            "لكل صف ثلاثة اختيارات مستقلة، فنضرب ٣ × ٣ × ٣ فنحصل على ٢٧ طريقة."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q37",
+          "band": "الكمي",
+          "domain": "الإحصاء",
+          "q": [
+            "في الشركة أ ٣٠٪ من الموظفين غير سعوديين، وفي الشركة ب ٤٠٪. عدد موظفي ب نصف عدد موظفي أ. ما نسبة غير السعوديين في الشركتين معًا؟",
+            [
+              "٣٠٪",
+              "٢٥٪",
+              "⟦٣٣ frac(١;٣)٪⟧",
+              "⟦٦٦ frac(١;٦)٪⟧"
+            ],
+            2,
+            "إذا رمزنا لعدد موظفي ب بمئة، ففي أ مئتان. غير السعوديين ٤٠ في ب و٦٠ في أ، أي ١٠٠ من ٣٠٠؛ النسبة ثلث الإجمالي."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q38",
+          "band": "الكمي",
+          "domain": "الأعمار",
+          "q": [
+            "لسلمى أختان. إحداهما أكبر منها بثماني سنوات، والأخرى أصغر منها بسنتين. حاصل ضرب عمري الأختين ٥٦. كم عمر سلمى؟",
+            [
+              "٦",
+              "٨",
+              "١٠",
+              "١٢"
+            ],
+            0,
+            "إذا كان عمر سلمى ٦ سنوات فعمر الأختين ١٤ و٤، وحاصلهما ٥٦. الأعمار الأخرى في الخيارات ترفع العمرين معًا، فترفع حاصل ضربهما."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q39",
+          "band": "الكمي",
+          "domain": "المجموعات",
+          "q": [
+            "في نادٍ ٥٠ مشتركًا؛ ٣٠ يمارسون كرة القدم، و٢٦ يمارسون السباحة، و٦ لا يمارسون أيًا منهما. كم يمارسون النشاطين معًا؟",
+            [
+              "٠",
+              "٦",
+              "١٢",
+              "٤"
+            ],
+            2,
+            "يمارس نشاطًا واحدًا على الأقل ٤٤ مشتركًا. مجموع عددي النشاطين هو ٥٦، وفيه عُدّ المشتركون فيهما مرتين. المشترك هو ٥٦ − ٤٤ = ١٢."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q40",
+          "band": "الكمي",
+          "domain": "النسب والتناسب",
+          "q": [
+            "ثلاثة عمال ينجزون جدارًا طوله ١٢٠ مترًا في ساعتين. كم ساعة يحتاج أربعة عمال لإنجاز جدار طوله ١٦٠ مترًا، مع ثبات معدل العمل لكل عامل؟",
+            [
+              "١",
+              "٢",
+              "٣",
+              "٤"
+            ],
+            1,
+            "ينجز العامل ١٢٠ ÷ ٣ ÷ ٢ = ٢٠ مترًا في الساعة. ينجز الأربعة ٨٠ مترًا في الساعة، فيحتاجون إلى ساعتين."
+          ],
+          "block": 2
+        },
+        {
+          "id": "qud-quant-blend-10-q41",
+          "band": "الكمي",
+          "domain": "الأعمار",
+          "q": [
+            "وُلد فهد بعد خالد بأربع سنوات. إذا كان عمر فهد الآن سبعة أثمان عمر خالد، فكم عمر فهد؟",
+            [
+              "٣٢",
+              "٢٨",
+              "٢٤",
+              "٢٣"
+            ],
+            1,
+            "الفرق أربعة أعوام وهو ثمن عمر خالد. إذن عمر خالد ٣٢ عامًا، وعمر فهد ٢٨ عامًا."
+          ],
+          "block": 3
+        },
+        {
+          "id": "qud-quant-blend-10-q42",
+          "band": "الكمي",
+          "domain": "السرعة والزمن",
+          "q": [
+            "يقطع قطار كيلومترًا في دقيقة و٢٠ ثانية. كم كيلومترًا يقطع في ساعة إذا استمر بالمعدل نفسه؟",
+            [
+              "٤٠",
+              "٤٥",
+              "٥٠",
+              "٦٠"
+            ],
+            1,
+            "يستغرق الكيلومتر ٨٠ ثانية. في الساعة ٣٦٠٠ ثانية، فنقسم ٣٦٠٠ على ٨٠ فنحصل على ٤٥."
+          ],
+          "block": 3
+        },
+        {
+          "id": "qud-quant-blend-10-q43",
+          "band": "الكمي",
+          "domain": "الإحصاء",
+          "q": [
+            "القيم الآتية مرتبة تصاعديًا: ١١، س، ص، ع، ٧٣. متوسطها الحسابي يساوي نصف مداها. ما المتوسط؟",
+            [
+              "٢٩",
+              "٣٠",
+              "٣١",
+              "٦٢"
+            ],
+            2,
+            "طرح أصغر قيمة من أكبر قيمة يعطي المدى ٧٣ − ١١ = ٦٢. نصفه ٣١."
+          ],
+          "block": 3
+        },
+        {
+          "id": "qud-quant-blend-10-q44",
+          "band": "الكمي",
+          "domain": "الهندسة",
+          "q": [
+            "مثلث قائم الزاوية ومتطابق الضلعين، طول وتره ١٠ سم. ما مساحته بالسنتيمتر المربع؟",
+            [
+              "١٠٠",
+              "٥٠",
+              "٢٥",
+              "١٠"
+            ],
+            2,
+            "ضعف مربع الساق يساوي مربع الوتر، أي ١٠٠. مساحة المثلث نصف مربع الساق، أي ٢٥ سم²."
+          ],
+          "block": 3
+        },
+        {
+          "id": "qud-quant-blend-10-q45",
+          "band": "الكمي",
+          "domain": "الجبر",
+          "q": [
+            "لدى محمد وخالد ٨٥٠ كتابًا معًا. لدى خالد ١٥٠ كتابًا أكثر من محمد. كم كتابًا لدى محمد؟",
+            [
+              "٢٠٠",
+              "٣٠٠",
+              "٣٧٥",
+              "٣٥٠"
+            ],
+            3,
+            "بعد استبعاد الكتب الزائدة عند خالد، يتبقى ٧٠٠ كتاب يتساويان فيها؛ نصيب محمد ٣٥٠."
+          ],
+          "block": 3
+        },
+        {
+          "id": "qud-quant-blend-10-q46",
+          "band": "الكمي",
+          "domain": "الهندسة",
+          "q": [
+            "قاعدة مثلث تساوي مثلي ارتفاعه، ومساحته ١٦ سم². فما طول قاعدته بالسنتيمتر؟",
+            [
+              "٢",
+              "٤",
+              "٦",
+              "٨"
+            ],
+            3,
+            "نصف القاعدة يساوي الارتفاع، فتساوي المساحة مربع الارتفاع. الارتفاع ٤ سم، والقاعدة ضعف ذلك: ٨ سم."
+          ],
+          "block": 3
+        },
+        {
+          "id": "qud-quant-blend-10-q47",
+          "band": "الكمي",
+          "domain": "الهندسة",
+          "q": [
+            "كم قياس الزاوية الصغرى بين عقربي الساعة عند السابعة والنصف؟",
+            [
+              "٣٠°",
+              "٣٥°",
+              "٤٥°",
+              "٥٠°"
+            ],
+            2,
+            "عقرب الدقائق عند الرقم ٦، وعقرب الساعات في منتصف المسافة بين ٧ و٨. الفارق مسافة ونصف بين رقمين متتاليين، وقياس الزاوية بين كل رقمين متتاليين ٣٠°، فالزاوية ٤٥°."
+          ],
+          "block": 3
+        },
+        {
+          "id": "qud-quant-blend-10-q48",
+          "band": "الكمي",
+          "domain": "المتتابعات",
+          "q": [
+            "كانت سرعة الرياح قبل التاسعة صباحًا ٤٫٥ عقدة، ثم زادت ٢٫٥ عقدة عند التاسعة. إذا تكررت الزيادة نفسها كل ثلاث ساعات، فما سرعتها مباشرة بعد زيادة الثالثة عصرًا؟",
+            [
+              "٩٫٥",
+              "١٢",
+              "١٣",
+              "١٤"
+            ],
+            1,
+            "تحدث الزيادة ثلاث مرات: التاسعة والظهر والثالثة. نجمع ٣ × ٢٫٥ مع ٤٫٥ فنحصل على ١٢ عقدة."
+          ],
+          "block": 3
+        },
+        {
+          "id": "qud-quant-blend-10-q49",
+          "band": "الكمي",
+          "domain": "النسب والتناسب",
+          "q": [
+            "أنهى شخص طباعة خمسة أسباع كتاب في ١٥ يومًا. في كم يوم ينهي الباقي إذا استمر على المعدل نفسه؟",
+            [
+              "٦",
+              "٧",
+              "٨",
+              "١٠"
+            ],
+            0,
+            "استغرق طبع السبع الواحد ١٥ ÷ ٥ = ٣ أيام. يتبقى سبعان، فيطبعهما في ستة أيام."
+          ],
+          "block": 3
+        },
+        {
+          "id": "qud-quant-blend-10-q50",
+          "band": "الكمي",
+          "domain": "الهندسة",
+          "q": [
+            "قطعت عجلتان المسافة نفسها دون انزلاق. الأولى نصف قطرها س ودارت ٣٠ دورة، والثانية نصف قطرها ص ودارت ١٥ دورة. أي العلاقات صحيحة؟",
+            [
+              "⟦س = ص⟧",
+              "⟦٢س = ص⟧",
+              "⟦٢ص = س⟧",
+              "⟦٤س = ص⟧"
+            ],
+            1,
+            "المسافة تساوي المحيط في عدد الدورات. بما أن العجلة الأولى دارت ضعف عدد دورات الثانية، فنصف قطر الثانية ضعف نصف قطر الأولى."
+          ],
+          "block": 3
+        }
+      ]
     }
   ]
 }
