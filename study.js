@@ -1863,7 +1863,7 @@ async function getQuiz(k){
   return {title:egPrimaryApplicationsTitle+' · '+(practice?'تدريبات':'اختبارات'),note:'الصف السادس الابتدائي · الفصل الدراسي الأول 2026/2027. أسئلة تدريبية جديدة مبنية على دروس كتاب الوزارة، وليست امتحانات محافظات. رقم صفحة الكتاب مكتوب مع كل سؤال.',numerals:'western',language:'ar',practice,sourceBook:b.source,models:b.models.map(raw=>{const m=classic(raw);return {...m,items:m.items.map((q,i)=>({...q,section:'كتاب الوزارة · ص '+raw.items[i].page}))};})};
  }
  if(ministry2027Bank(k)){const v=await load('central-ministry-2027','models-1-10-ar1');return {title:v.title,note:v.note,numerals:v.numerals,language:v.language,practice:true,instant:true,models:v.models.map(classic)};}
- if(simCentral2027(k)){const v=await load('sim-central-2027','forms-1-3');const toModel=f=>({id:f.id,title:f.title,note:f.note,items:f.items.map(it=>({id:it.id,section:it.domain,q:[it.stem,it.options,it.check,it.explanation]}))});return {title:v.title,note:v.note,numerals:v.numerals,language:v.language,practice:true,instant:true,models:v.forms.map(f=>classic(toModel(f)))};}
+ if(simCentral2027(k)){const v=await load('sim-central-2027','forms-1-5');const toModel=f=>({id:f.id,title:f.title,note:f.note,items:f.items.map(it=>({id:it.id,section:it.domain,q:[it.stem,it.options,it.check,it.explanation]}))});return {title:v.title,note:v.note,numerals:v.numerals,language:v.language,practice:true,instant:true,models:v.forms.map(f=>classic(toModel(f)))};}
  const gov=egGovBank(k);
  if(gov){
   const response=await fetch(`${mu}eg-governorate-interactive-${gov[1]}.json?v=jan-2026-term1-models`);if(!response.ok)throw Error('material');
