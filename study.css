@@ -158,3 +158,19 @@
  .q-section-tiles {grid-template-columns:repeat(2,minmax(0,9rem));justify-content:center;gap:.5rem}
  .q-single-tile {grid-template-columns:minmax(8rem,11rem);justify-content:start}
 }
+
+/* ---- festive/bigger type pass (28 Dec 2026, second step bigger) ---- */
+h1,h2{font-weight:900!important;letter-spacing:-.4px}
+h2{font-size:clamp(24px,5.6vw,38px)!important;line-height:1.25!important;position:relative;padding-bottom:12px}
+h2::after{content:"";position:absolute;bottom:0;inset-inline-end:0;width:72px;height:6px;border-radius:999px;background:linear-gradient(90deg,#FFCC20,#E0A21F)}
+.scell h3{font-size:clamp(19px,4.4vw,22px)!important;font-weight:900!important;line-height:1.35!important}
+.scell p{font-size:clamp(15px,3.7vw,18px)!important;line-height:1.75!important}
+.snote{font-size:clamp(15px,3.6vw,17px)!important}
+.scell{border-radius:20px!important;box-shadow:0 6px 20px rgba(19,38,73,.07)!important}
+.sbtn{font-size:clamp(15px,3.8vw,17px)!important;font-weight:900!important;border-radius:14px!important;padding:11px 20px!important}
+/* quiz question view */
+.sqtitle{font-size:clamp(19px,4.6vw,24px)!important;line-height:1.55!important;font-weight:800!important}
+.sqbox p,.sqbox li{font-size:clamp(16px,4vw,19px)!important;line-height:1.8!important}
+.sqbox .passage,.sqbox [class*=passage]{font-size:clamp(16px,4vw,19px)!important;line-height:1.85!important}
+.sqnav button{font-size:clamp(15px,3.8vw,17px)!important;font-weight:800!important}
+.sqbox label,.sqbox .opt{font-size:clamp(16px,4vw,19px)!important;line-height:1.7!important}
