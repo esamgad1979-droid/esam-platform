@@ -433,8 +433,19 @@ async function mawLanding(){
 function subjects(){frame('المواد','اختر المادة أولًا، ثم المرحلة والصف والفصل الدراسي الأول.');row('المواد الدراسية',null,[pair('الرياضيات','المجلدات والمراجعات والاختبارات المتاحة.',hub({track:'math'}))]);root.append(P('لم تُنقل مواد دراسية أخرى من الملفات المتاحة. لا نعرض مجلدات غير مكتملة على أنها جاهزة.','snote'));}
 async function mathLanding(){const country=Q.get('country')==='eg'?'eg':'sa',st=Q.get('stage'),g=Number(Q.get('grade')),T=Q.get('term')==='1';const math=hub({track:'math'}),path=[['المواد',main()],['الرياضيات',math]];
  const names=country==='eg'?{1:'أول إعدادي مصري',2:'ثاني إعدادي مصري',3:'ثالث إعدادي مصري'}:gradeLabels; const avail=country==='eg'?(st==='middle'?[1,2,3]:[]):stages[st]?.[1]||[];const route=(next)=>hub({track:'math',country,...next});
- frame(T&&avail.includes(g)?names[g]+' · '+term:'الرياضيات','اختر المرحلة التعليمية، ثم الصف، ثم الفصل الدراسي الأول.',path);
+ frame(T&&avail.includes(g)?names[g]+' · '+term:'الرياضيات','اختر الفصل الدراسي، ثم المرحلة، ثم الصف.',path);
  root.append(E('div','schips',A('المنهج السعودي',hub({track:'math',country:'sa'}),country==='sa'?'sbtn primary':'sbtn'),A('المنهج المصري',hub({track:'math',country:'eg'}),country==='eg'?'sbtn primary':'sbtn')));
+ if(country==='eg'&&!st&&!g){
+  const egT=Q.get('term');
+  root.append(E('h2',null,'الفصل الدراسي'),E('div','schips',[1,2].map(t=>A(terms[t],route({term:t}),String(t)===egT?'sbtn primary':'sbtn'))));
+  if(egT==='2'){root.append(E('p','snote','قريباً · المحتوى قيد الإعداد. المتاح الآن هو الفصل الدراسي الأول.'));return;}
+  if(egT==='1'){
+   root.append(E('h2',null,'المرحلة التعليمية'),E('div','schips',[['primary','المرحلة الابتدائية'],['middle','المرحلة المتوسطة (الإعدادية)'],['secondary','المرحلة الثانوية']].map(([id,n])=>A(n,egPart('arabic',{stage:id,term:1}),'sbtn'))));
+   root.append(E('h2',null,'القسم'),E('div','schips',A('القسم العربي',egPart('arabic',{term:1}),'sbtn'),A('قسم اللغات',egPart('languages',{term:1}),'sbtn'),A('البكالوريا المصرية',ebRoute(),'sbtn')));
+   return;
+  }
+  return;
+ }
  root.append(E('h2',null,'المرحلة التعليمية'),E('div','schips',(country==='eg'?['middle']:Object.keys(stages)).map(id=>A(country==='eg'?'المرحلة الإعدادية':stages[id][0],route({stage:id}),id===st?'sbtn primary':'sbtn'))));
  if(avail.length)root.append(E('h2',null,'الصف'),E('div','schips',avail.map(v=>A(names[v],route({stage:st,grade:v}),v===g?'sbtn primary':'sbtn'))));
  if(!avail.includes(g))return;
