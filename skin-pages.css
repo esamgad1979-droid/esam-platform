@@ -846,3 +846,6 @@ button, .btn, .hbtn {
   .study-page .htb .wtx { font-size:14px!important; }
   .study-page .htb .wsub { display:none!important; }
 }
+/* quiz: current question tile must be readable on the blue fill */
+.study-page .sqnav button[aria-current="step"], .study-page .sqnav button[aria-current="step"]:hover { background:#2258eb!important; border-color:#2258eb!important; color:#fff!important; }
+.study-page .sqnav button[aria-current="step"] *, .study-page .sqnav button[aria-current="step"] b, .study-page .sqnav button[aria-current="step"] span { color:#fff!important; }
