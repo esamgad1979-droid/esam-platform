@@ -1,0 +1,407 @@
+/* الحالات التي لم تكن موجودة في العرض التجريبي: بيانات الحساب، الحفظ، استكمال الدرس. */
+.visually-hidden,
+.skip:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip:focus {
+  position: fixed;
+  top: 4px;
+  right: 12px;
+  z-index: 99;
+  padding: 12px;
+  background: white;
+  border-radius: 12px;
+}
+body:has(.dialog[open]) {
+  overflow: hidden;
+}
+#screen {
+  width: 100%;
+  min-width: 0;
+}
+.exercise-view #screen {
+  display: flex;
+  flex-direction: column;
+}
+.exercise-view .question-page {
+  flex: 1;
+}
+.dialog {
+  max-width: 94vw;
+  overscroll-behavior: contain;
+}
+.dialog-inner > .actions {
+  display: flex;
+}
+.auth-dialog {
+  width: min(470px, 94vw);
+}
+.auth-dialog .dialog-inner {
+  padding: 23px 32px 25px;
+}
+.auth-dialog .dialog-inner > img {
+  width: 45px;
+  margin-bottom: 7px;
+}
+.auth-dialog h2 {
+  margin: 0 auto 4px;
+}
+.auth-dialog .account-form {
+  margin: 17px 0 6px;
+  gap: 11px;
+}
+.account-form > label {
+  display: block;
+}
+.account-form .field {
+  min-height: 44px;
+  margin-top: 4px;
+  gap: 10px;
+  padding-inline: 12px;
+  background: #fcfdff;
+}
+.account-form .field input {
+  padding: 8px 0;
+  font-weight: 400;
+  text-align: start;
+}
+.account-form .field input:placeholder-shown {
+  text-align: right;
+}
+.account-form input::placeholder {
+  font-size: 14px;
+  font-weight: 400;
+}
+.account-form button.show-password {
+  width: 32px;
+  height: 32px;
+  margin-inline-end: -4px;
+}
+.account-form .select-path {
+  margin-top: 5px;
+}
+.account-form select {
+  padding-block: 9px;
+}
+.account-form .free-class {
+  gap: 11px;
+  padding: 10px 15px;
+}
+.account-form .free-class img {
+  width: 55px;
+  height: 47px;
+}
+.account-form .free-class b {
+  font-weight: 550;
+  font-size: 14px;
+}
+.account-form .form-error {
+  font-size: 14px;
+  color: #ae2136;
+  text-align: start;
+  background: #fff4f5;
+  padding: 9px 12px;
+  border-radius: 8px;
+}
+.account-form .local-info {
+  color: var(--copy);
+  font-weight: 480;
+}
+.auth-dialog .switch-view {
+  margin-top: 13px;
+  font-size: 14px;
+}
+.player-poster::before,
+.player-poster::after {
+  pointer-events: none;
+}
+.completion-toggle {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 18px;
+  color: var(--blue);
+  font-weight: 520;
+  font-size: 15px;
+  min-height: 36px;
+}
+.completion-toggle[aria-pressed='true'],
+.completed-text {
+  color: #00704c;
+}
+.completion-toggle:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.save.selected svg,
+.saved-filter.on svg,
+.mobile-save.on svg {
+  fill: currentColor;
+}
+.card-foot .completed-text {
+  font-size: 13px;
+}
+.about-actions button,
+.completion-toggle,
+.discard,
+.player-poster {
+  cursor: pointer;
+}
+.study-copy .switch-view {
+  font-size: 14px;
+}
+.attempts small {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 3px;
+}
+.attempts strong {
+  white-space: nowrap;
+}
+.progress-pane .section-tag {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.progress-pane .continue {
+  color: var(--blue);
+}
+.progress-pane .continue:hover {
+  background: #dbf3ff;
+}
+.progress-pane .empty-state img {
+  height: auto;
+}
+.result-summary > div:nth-child(2) {
+  flex: 1;
+}
+.result-summary > div:nth-child(2) > p {
+  overflow-wrap: anywhere;
+}
+.result-list summary > svg:first-child {
+  min-width: 20px;
+}
+.answer-grid button[disabled] {
+  cursor: default;
+}
+.discard {
+  color: #af2e47;
+  font-size: 14px;
+  margin: 18px auto 0;
+  display: block;
+}
+.discard:hover {
+  text-decoration: underline;
+}
+.question-controls .btn {
+  transition: background 0.15s;
+}
+.question-controls .btn:not(:disabled):hover {
+  transform: none;
+}
+.loading-screen {
+  min-height: 60vh;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+.toast {
+  position: fixed;
+  z-index: 40;
+  bottom: max(24px, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: min(460px, 90%);
+  overflow-wrap: anywhere;
+  padding: 13px 23px;
+  background: #fff;
+  color: var(--ink);
+  font-weight: 500;
+  font-size: 15px;
+  border-radius: 14px;
+  border: 1px solid #dce6f7;
+  box-shadow: 0 8px 32px #12255024;
+  pointer-events: none;
+  animation: fade 0.15s;
+}
+@media (max-width: 750px) {
+  .auth-dialog .dialog-inner {
+    padding: 19px 21px 22px;
+  }
+  .auth-dialog .dialog-inner > img {
+    width: 39px;
+  }
+  .dialog .auth-note {
+    font-size: 13px;
+  }
+  .account-form .free-class {
+    padding: 8px 10px;
+  }
+  .account-form .free-class b {
+    font-size: 13px;
+  }
+  .completion-toggle {
+    font-size: 14px;
+    margin-top: 12px;
+  }
+  .toast {
+    bottom: calc(76px + env(safe-area-inset-bottom));
+    font-size: 14px;
+  }
+  .attempts strong {
+    font-size: 13px;
+  }
+  .progress-pane .continue h2 {
+    text-wrap: balance;
+  }
+  .result-summary > div:nth-child(2) {
+    flex-basis: 55%;
+  }
+  .question-page {
+    padding-bottom: 32px;
+  }
+  .account-form .select-path select {
+    font-size: 14px;
+  }
+}
+@media (max-width: 405px) {
+  .exit-dialog .actions .btn {
+    white-space: normal;
+    padding: 6px 11px;
+  }
+  .contact-form input,
+  .contact-form textarea,
+  .field input {
+    font-size: 16px;
+  }
+}
+/* رقم الهاتف مع اختيار الدولة في نموذج الحساب */
+.phone-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 5px;
+}
+.country-picker {
+  position: relative;
+  flex: none;
+}
+.country-button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  border: 1px solid #d3dfef;
+  border-radius: 12px;
+  background: #fcfdff;
+  min-height: 44px;
+  padding: 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.country-button:hover {
+  border-color: #b9c9ff;
+}
+.country-button:focus-visible {
+  outline: none;
+  border-color: #7893ff;
+  box-shadow: 0 0 0 3px #2154ed13;
+}
+.country-button img {
+  width: 30px;
+  height: 22px;
+  object-fit: cover;
+  border-radius: 5px;
+  box-shadow: 0 0 0 1px #0f2a5c14;
+}
+.country-button svg {
+  color: var(--muted);
+}
+.country-current {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.country-list {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 40;
+  min-width: 196px;
+  max-height: 248px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 16px 44px #112a5826;
+  padding: 6px;
+}
+.country-list button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 9px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.country-list button:hover {
+  background: var(--pale);
+}
+.country-list button[aria-selected='true'] {
+  background: #edf3ff;
+  color: var(--blue);
+  font-weight: 600;
+}
+.country-list img {
+  width: 30px;
+  height: 22px;
+  object-fit: cover;
+  border-radius: 5px;
+  box-shadow: 0 0 0 1px #0f2a5c14;
+}
+.country-list .country-code {
+  margin-inline-start: auto;
+  color: var(--muted);
+  font-size: 13px;
+}
+.country-list button[aria-selected='true'] .country-code {
+  color: var(--blue);
+}
+.phone-field {
+  flex: 1;
+  margin-top: 0;
+}
+.phone-field input {
+  direction: ltr;
+  text-align: left;
+}
+.phone-field input:placeholder-shown {
+  text-align: left;
+}
+.account-form .email-field {
+  margin-top: 5px;
+}
+.email-toggle {
+  background: none;
+  border: 0;
+  padding: 0;
+  margin-top: 8px;
+  align-self: flex-start;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 550;
+  cursor: pointer;
+}
+.email-toggle:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

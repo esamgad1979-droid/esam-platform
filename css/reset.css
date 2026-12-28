@@ -1,0 +1,77 @@
+/* إعدادات عامة خفيفة بدلًا من الاعتماد على إطار عمل. */
+*,
+*::before,
+*::after,
+*::backdrop {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: 0 solid;
+}
+html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  tab-size: 4;
+}
+body {
+  min-height: 100vh;
+}
+[hidden],
+template {
+  display: none !important;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  background-color: transparent;
+  border-radius: 0;
+}
+button {
+  appearance: button;
+}
+input,
+textarea,
+select {
+  min-width: 0;
+}
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+li {
+  list-style: inherit;
+}
+ol,
+ul {
+  list-style: none;
+}
+img,
+svg,
+video {
+  display: block;
+  vertical-align: middle;
+}
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+strong,
+b {
+  font-weight: bolder;
+}
+summary {
+  display: list-item;
+}
+textarea {
+  resize: vertical;
+}
+main:focus {
+  outline: none;
+}
+html {
+  scroll-padding-bottom: 86px;
+}
