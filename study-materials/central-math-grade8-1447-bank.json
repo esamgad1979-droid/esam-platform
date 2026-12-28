@@ -1,0 +1,3173 @@
+{
+ "meta": {
+  "title": "اختبارات مركزية ١٤٤٧ — بنك أسئلة الرياضيات · الصف الثاني المتوسط · الفصل الدراسي الأول",
+  "author": "الأستاذ عصام جاد",
+  "author_title": "معلم رياضيات ومدرب قدرات وموهبة",
+  "curriculum": "المنهج السعودي",
+  "stage": "المرحلة المتوسطة",
+  "grade": "الصف الثاني المتوسط",
+  "term": "الفصل الدراسي الأول",
+  "source": "ملف الأستاذ عصام جاد: نماذج اختبارات مركزية ونهائية سابقة (الباحة ١٤٤٧، جازان ١٤٤٥، نماذج نهائية ١٤٤٧، ١٤٤٦–١٤٤٧)",
+  "numerals": "arabic-indic",
+  "display_notes": [
+   "كل النصوص تعرض من اليمين إلى اليسار (RTL).",
+   "علامات المقارنة < > ≤ ≥ تُخزَّن برمزها الرياضي وتُعرض في السياق العربي فتنقلب مرآتها طبيعياً: الطرف الأوسع نحو القيمة الأكبر، والحد الأول في الجملة هو الأيمن. لا تُعزل في bdi/ltr ولا تُعكس يدوياً.",
+   "الأرقام عربية-هندية، والكسور مكدسة لا بخط مائل، والجذور بخط فوق المجذور، والأسس مرفوعة.",
+   "السالب يُكتب على هيئة رقم ثم إشارة داخل اتجاه لاتيني (٥−) كما في ملفات المنصة."
+  ],
+  "count": 116,
+  "units": [
+   {
+    "id": 1,
+    "name": "الأعداد النسبية"
+   },
+   {
+    "id": 2,
+    "name": "الأعداد الحقيقية والأسس"
+   },
+   {
+    "id": 3,
+    "name": "التناسب والنسبة المئوية"
+   },
+   {
+    "id": 4,
+    "name": "الهندسة والقياس"
+   }
+  ],
+  "models": {
+   "1": {
+    "name": "النموذج الأول",
+    "marks": 40,
+    "counts": {
+     "mcq": 16,
+     "truefalse": 6,
+     "fill": 6,
+     "short": 3
+    }
+   },
+   "2": {
+    "name": "النموذج الثاني",
+    "marks": 40,
+    "counts": {
+     "mcq": 16,
+     "truefalse": 6,
+     "fill": 6,
+     "short": 3
+    }
+   },
+   "3": {
+    "name": "النموذج الثالث",
+    "marks": 40,
+    "counts": {
+     "mcq": 16,
+     "truefalse": 6,
+     "fill": 6,
+     "short": 3
+    }
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "F04",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "أوجد الناتج: <span class=\"fr\"><i>١</i><b>٢</b></span> − <span class=\"fr\"><i>١</i><b>٢</b></span> = ………",
+   "stem_text": "أوجد الناتج: ١/٢ − ١/٢ = ………",
+   "explanation_html": "طرح عدد من نفسه يساوي صفراً.",
+   "explanation_text": "طرح عدد من نفسه يساوي صفراً.",
+   "models": [
+    3
+   ],
+   "type": "fill",
+   "answer_text": "٠",
+   "marks": 1
+  },
+  {
+   "id": "F05",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "أوجد الناتج: <span class=\"fr\"><i>٥</i><b>٣</b></span> × <span class=\"fr\"><i>١</i><b>٢</b></span> = ………",
+   "stem_text": "أوجد الناتج: ٥/٣ × ١/٢ = ………",
+   "explanation_html": "بسط × بسط ومقام × مقام: <span class=\"fr\"><i>٥</i><b>٦</b></span>",
+   "explanation_text": "بسط × بسط ومقام × مقام: ٥/٦",
+   "models": [
+    1
+   ],
+   "type": "fill",
+   "answer_text": "٥/٦",
+   "marks": 1
+  },
+  {
+   "id": "F06",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "أوجد الناتج: <span class=\"fr\"><i>٢</i><b>٨</b></span> + <span class=\"fr\"><i>١</i><b>٨</b></span> = ………",
+   "stem_text": "أوجد الناتج: ٢/٨ + ١/٨ = ………",
+   "explanation_html": "المقامات متساوية، فنجمع البسطين: ٣/٨.",
+   "explanation_text": "المقامات متساوية، فنجمع البسطين: ٣/٨.",
+   "models": [
+    2
+   ],
+   "type": "fill",
+   "answer_text": "٣/٨",
+   "marks": 1
+  },
+  {
+   "id": "F14",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "ضع الإشارة المناسبة لتصبح الجملة صحيحة: <span class=\"fr\"><i>١</i><b>٢</b></span> … <span class=\"fr\"><i>٥</i><b>١٢</b></span>",
+   "stem_text": "ضع الإشارة المناسبة لتصبح الجملة صحيحة: ١/٢ … ٥/١٢",
+   "explanation_html": "<span class=\"fr\"><i>١</i><b>٢</b></span> = <span class=\"fr\"><i>٦</i><b>١٢</b></span>، وهي أكبر من <span class=\"fr\"><i>٥</i><b>١٢</b></span>",
+   "explanation_text": "١/٢ = ٦/١٢، وهي أكبر من ٥/١٢",
+   "models": [
+    2
+   ],
+   "type": "fill",
+   "answer_text": ">",
+   "marks": 1
+  },
+  {
+   "id": "F15",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "ضع الإشارة المناسبة لتصبح الجملة صحيحة: <span class=\"fr\"><i>٣</i><b>٤</b></span> … <span class=\"fr\"><i>٩</i><b>٨</b></span>",
+   "stem_text": "ضع الإشارة المناسبة لتصبح الجملة صحيحة: ٣/٤ … ٩/٨",
+   "explanation_html": "<span class=\"fr\"><i>٣</i><b>٤</b></span> = <span class=\"fr\"><i>٦</i><b>٨</b></span>، وهي أصغر من <span class=\"fr\"><i>٩</i><b>٨</b></span>",
+   "explanation_text": "٣/٤ = ٦/٨، وهي أصغر من ٩/٨",
+   "models": [
+    3
+   ],
+   "type": "fill",
+   "answer_text": "<",
+   "marks": 1
+  },
+  {
+   "id": "F23",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "قيمة العبارة جـ − د إذا كان جـ = <span class=\"fr\"><i>٤</i><b>٥</b></span> ، د = <span class=\"fr\"><i>٢</i><b>٣</b></span> في أبسط صورة تساوي ………",
+   "stem_text": "قيمة العبارة جـ − د إذا كان جـ = ٤/٥ ، د = ٢/٣ في أبسط صورة تساوي ………",
+   "explanation_html": "نوحّد المقامين: <span class=\"fr\"><i>١٢</i><b>١٥</b></span> − <span class=\"fr\"><i>١٠</i><b>١٥</b></span> = <span class=\"fr\"><i>٢</i><b>١٥</b></span>",
+   "explanation_text": "نوحّد المقامين: ١٢/١٥ − ١٠/١٥ = ٢/١٥",
+   "models": [],
+   "type": "fill",
+   "answer_text": "٢/١٥",
+   "marks": 1
+  },
+  {
+   "id": "M01",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "يكتب الكسر الاعتيادي <span class=\"fr\"><i>٤</i><b>٥</b></span> على صورة كسر عشري كما يلي:",
+   "stem_text": "يكتب الكسر الاعتيادي ٤/٥ على صورة كسر عشري كما يلي:",
+   "explanation_html": "٤ ÷ ٥ = ٠٫٨",
+   "explanation_text": "٤ ÷ ٥ = ٠٫٨",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٠٫٨",
+     "text": "٠٫٨"
+    },
+    {
+     "label": "ب",
+     "html": "٠٫٧",
+     "text": "٠٫٧"
+    },
+    {
+     "label": "ج",
+     "html": "٠٫٦",
+     "text": "٠٫٦"
+    },
+    {
+     "label": "د",
+     "html": "٠٫٥",
+     "text": "٠٫٥"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) ٠٫٨",
+   "marks": 1
+  },
+  {
+   "id": "M02",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "عند ترتيب مجموعة الأعداد ٢٠ ، −١٨ ، −١٨٫٥ ، ٢٠٫٢ من الأصغر إلى الأكبر فإن العدد الأصغر هو:",
+   "stem_text": "عند ترتيب مجموعة الأعداد ٢٠ ، −١٨ ، −١٨٫٥ ، ٢٠٫٢ من الأصغر إلى الأكبر فإن العدد الأصغر هو:",
+   "explanation_html": "الأعداد السالبة أصغر من الموجبة، و−١٨٫٥ أصغر من −١٨ لأنها أبعد عن الصفر.",
+   "explanation_text": "الأعداد السالبة أصغر من الموجبة، و−١٨٫٥ أصغر من −١٨ لأنها أبعد عن الصفر.",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "−١٨",
+     "text": "−١٨"
+    },
+    {
+     "label": "ب",
+     "html": "٢٠٫٢",
+     "text": "٢٠٫٢"
+    },
+    {
+     "label": "ج",
+     "html": "−١٨٫٥",
+     "text": "−١٨٫٥"
+    },
+    {
+     "label": "د",
+     "html": "٢٠",
+     "text": "٢٠"
+    }
+   ],
+   "answer_index": 2,
+   "answer_text": "ج) −١٨٫٥",
+   "marks": 1
+  },
+  {
+   "id": "M03",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "ناتج قسمة <span class=\"fr\"><i>٤</i><b>٥</b></span> ÷ ٨ في أبسط صورة يساوي:",
+   "stem_text": "ناتج قسمة ٤/٥ ÷ ٨ في أبسط صورة يساوي:",
+   "explanation_html": "<span class=\"fr\"><i>٤</i><b>٥</b></span> ÷ ٨ = <span class=\"fr\"><i>٤</i><b>٥</b></span> × <span class=\"fr\"><i>١</i><b>٨</b></span> = <span class=\"fr\"><i>٤</i><b>٤٠</b></span> = <span class=\"fr\"><i>١</i><b>١٠</b></span>",
+   "explanation_text": "٤/٥ ÷ ٨ = ٤/٥ × ١/٨ = ٤/٤٠ = ١/١٠",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "<span class=\"fr\"><i>١</i><b>١٠</b></span>",
+     "text": "١/١٠"
+    },
+    {
+     "label": "ب",
+     "html": "<span class=\"fr\"><i>١</i><b>٩</b></span>",
+     "text": "١/٩"
+    },
+    {
+     "label": "ج",
+     "html": "<span class=\"fr\"><i>١</i><b>٨</b></span>",
+     "text": "١/٨"
+    },
+    {
+     "label": "د",
+     "html": "<span class=\"fr\"><i>١</i><b>٧</b></span>",
+     "text": "١/٧"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) ١/١٠",
+   "marks": 1
+  },
+  {
+   "id": "M12",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "يكتب الكسر <span class=\"fr\"><i>٣</i><b>٤</b></span> على صورة كسر عشري كما يلي:",
+   "stem_text": "يكتب الكسر ٣/٤ على صورة كسر عشري كما يلي:",
+   "explanation_html": "٣ ÷ ٤ = ٠٫٧٥.",
+   "explanation_text": "٣ ÷ ٤ = ٠٫٧٥.",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٠٫٧٥",
+     "text": "٠٫٧٥"
+    },
+    {
+     "label": "ب",
+     "html": "٠٫٥",
+     "text": "٠٫٥"
+    },
+    {
+     "label": "ج",
+     "html": "٠٫٨",
+     "text": "٠٫٨"
+    },
+    {
+     "label": "د",
+     "html": "٠٫٦",
+     "text": "٠٫٦"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) ٠٫٧٥",
+   "marks": 1
+  },
+  {
+   "id": "M13",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "ناتج الضرب <span class=\"fr\"><i>٣</i><b>٨</b></span> × <span class=\"fr\"><i>٤</i><b>٥</b></span> في أبسط صورة يساوي:",
+   "stem_text": "ناتج الضرب ٣/٨ × ٤/٥ في أبسط صورة يساوي:",
+   "explanation_html": "<span class=\"fr\"><i>٣</i><b>٨</b></span> × <span class=\"fr\"><i>٤</i><b>٥</b></span> = <span class=\"fr\"><i>١٢</i><b>٤٠</b></span> = <span class=\"fr\"><i>٣</i><b>١٠</b></span>",
+   "explanation_text": "٣/٨ × ٤/٥ = ١٢/٤٠ = ٣/١٠",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "<span class=\"fr\"><i>١</i><b>٥</b></span>",
+     "text": "١/٥"
+    },
+    {
+     "label": "ب",
+     "html": "<span class=\"fr\"><i>٣</i><b>١٠</b></span>",
+     "text": "٣/١٠"
+    },
+    {
+     "label": "ج",
+     "html": "<span class=\"fr\"><i>٧</i><b>١٠</b></span>",
+     "text": "٧/١٠"
+    },
+    {
+     "label": "د",
+     "html": "<span class=\"fr\"><i>٣</i><b>٨</b></span>",
+     "text": "٣/٨"
+    }
+   ],
+   "answer_index": 1,
+   "answer_text": "ب) ٣/١٠",
+   "marks": 1
+  },
+  {
+   "id": "M14",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "قسمة العددين النسبيين <span class=\"fr\"><i>٢</i><b>٣</b></span> ÷ <span class=\"fr\"><i>٣</i><b>٤</b></span> في أبسط صورة يساوي:",
+   "stem_text": "قسمة العددين النسبيين ٢/٣ ÷ ٣/٤ في أبسط صورة يساوي:",
+   "explanation_html": "<span class=\"fr\"><i>٢</i><b>٣</b></span> × <span class=\"fr\"><i>٤</i><b>٣</b></span> = <span class=\"fr\"><i>٨</i><b>٩</b></span>",
+   "explanation_text": "٢/٣ × ٤/٣ = ٨/٩",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "<span class=\"fr\"><i>٩</i><b>٨</b></span>",
+     "text": "٩/٨"
+    },
+    {
+     "label": "ب",
+     "html": "<span class=\"fr\"><i>٣</i><b>٨</b></span>",
+     "text": "٣/٨"
+    },
+    {
+     "label": "ج",
+     "html": "<span class=\"fr\"><i>٨</i><b>٩</b></span>",
+     "text": "٨/٩"
+    },
+    {
+     "label": "د",
+     "html": "<span class=\"fr\"><i>٤</i><b>٩</b></span>",
+     "text": "٤/٩"
+    }
+   ],
+   "answer_index": 2,
+   "answer_text": "ج) ٨/٩",
+   "marks": 1
+  },
+  {
+   "id": "M15",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "جمع العددين في أبسط صورة: −<span class=\"fr\"><i>٣</i><b>٤</b></span> + <span class=\"fr\"><i>١</i><b>٤</b></span> =",
+   "stem_text": "جمع العددين في أبسط صورة: −٣/٤ + ١/٤ =",
+   "explanation_html": "−<span class=\"fr\"><i>٣</i><b>٤</b></span> + <span class=\"fr\"><i>١</i><b>٤</b></span> = −<span class=\"fr\"><i>٢</i><b>٤</b></span> = −<span class=\"fr\"><i>١</i><b>٢</b></span>",
+   "explanation_text": "−٣/٤ + ١/٤ = −٢/٤ = −١/٢",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "−<span class=\"fr\"><i>١</i><b>٤</b></span>",
+     "text": "−١/٤"
+    },
+    {
+     "label": "ب",
+     "html": "−<span class=\"fr\"><i>١</i><b>٨</b></span>",
+     "text": "−١/٨"
+    },
+    {
+     "label": "ج",
+     "html": "−١",
+     "text": "−١"
+    },
+    {
+     "label": "د",
+     "html": "−<span class=\"fr\"><i>١</i><b>٢</b></span>",
+     "text": "−١/٢"
+    }
+   ],
+   "answer_index": 3,
+   "answer_text": "د) −١/٢",
+   "marks": 1
+  },
+  {
+   "id": "M16",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "النظير الضربي للعدد −<span class=\"fr\"><i>٣</i><b>٤</b></span> هو:",
+   "stem_text": "النظير الضربي للعدد −٣/٤ هو:",
+   "explanation_html": "النظير الضربي هو المقلوب بالإشارة نفسها: −<span class=\"fr\"><i>٤</i><b>٣</b></span>",
+   "explanation_text": "النظير الضربي هو المقلوب بالإشارة نفسها: −٤/٣",
+   "models": [],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "−<span class=\"fr\"><i>٤</i><b>٣</b></span>",
+     "text": "−٤/٣"
+    },
+    {
+     "label": "ب",
+     "html": "<span class=\"fr\"><i>٤</i><b>٣</b></span>",
+     "text": "٤/٣"
+    },
+    {
+     "label": "ج",
+     "html": "−<span class=\"fr\"><i>٣</i><b>٤</b></span>",
+     "text": "−٣/٤"
+    },
+    {
+     "label": "د",
+     "html": "<span class=\"fr\"><i>٣</i><b>٤</b></span>",
+     "text": "٣/٤"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) −٤/٣",
+   "marks": 1
+  },
+  {
+   "id": "M30",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "الإشارة المناسبة لتكون الجملة صحيحة: <span class=\"fr\"><i>١</i><b>٣</b></span> … <span class=\"fr\"><i>١</i><b>٤</b></span>",
+   "stem_text": "الإشارة المناسبة لتكون الجملة صحيحة: ١/٣ … ١/٤",
+   "explanation_html": "الكسران ببسط واحد، والأصغر مقاماً أكبر قيمة: ١/٣ > ١/٤.",
+   "explanation_text": "الكسران ببسط واحد، والأصغر مقاماً أكبر قيمة: ١/٣ > ١/٤.",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "&lt;",
+     "text": "<"
+    },
+    {
+     "label": "ب",
+     "html": "&gt;",
+     "text": ">"
+    },
+    {
+     "label": "ج",
+     "html": "=",
+     "text": "="
+    },
+    {
+     "label": "د",
+     "html": "≤",
+     "text": "≤"
+    }
+   ],
+   "answer_index": 1,
+   "answer_text": "ب) >",
+   "marks": 1
+  },
+  {
+   "id": "M31",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "ناتج الجمع في أبسط صورة: <span class=\"fr\"><i>١</i><b>٤</b></span> + <span class=\"fr\"><i>١</i><b>٤</b></span> =",
+   "stem_text": "ناتج الجمع في أبسط صورة: ١/٤ + ١/٤ =",
+   "explanation_html": "<span class=\"fr\"><i>١</i><b>٤</b></span> + <span class=\"fr\"><i>١</i><b>٤</b></span> = <span class=\"fr\"><i>٢</i><b>٤</b></span> = <span class=\"fr\"><i>١</i><b>٢</b></span>",
+   "explanation_text": "١/٤ + ١/٤ = ٢/٤ = ١/٢",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "<span class=\"fr\"><i>١</i><b>٢</b></span>",
+     "text": "١/٢"
+    },
+    {
+     "label": "ب",
+     "html": "<span class=\"fr\"><i>٢</i><b>٨</b></span>",
+     "text": "٢/٨"
+    },
+    {
+     "label": "ج",
+     "html": "<span class=\"fr\"><i>١</i><b>٥</b></span>",
+     "text": "١/٥"
+    },
+    {
+     "label": "د",
+     "html": "<span class=\"fr\"><i>٢</i><b>٧</b></span>",
+     "text": "٢/٧"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) ١/٢",
+   "marks": 1
+  },
+  {
+   "id": "M43",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "ناتج طرح العددين النسبيين <span class=\"fr\"><i>٥</i><b>٦</b></span> − <span class=\"fr\"><i>٢</i><b>٣</b></span> يساوي:",
+   "stem_text": "ناتج طرح العددين النسبيين ٥/٦ − ٢/٣ يساوي:",
+   "explanation_html": "<span class=\"fr\"><i>٢</i><b>٣</b></span> = <span class=\"fr\"><i>٤</i><b>٦</b></span>، و<span class=\"fr\"><i>٥</i><b>٦</b></span> − <span class=\"fr\"><i>٤</i><b>٦</b></span> = <span class=\"fr\"><i>١</i><b>٦</b></span>",
+   "explanation_text": "٢/٣ = ٤/٦، و٥/٦ − ٤/٦ = ١/٦",
+   "models": [],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "<span class=\"fr\"><i>١</i><b>٥</b></span>",
+     "text": "١/٥"
+    },
+    {
+     "label": "ب",
+     "html": "<span class=\"fr\"><i>١</i><b>٦</b></span>",
+     "text": "١/٦"
+    },
+    {
+     "label": "ج",
+     "html": "<span class=\"fr\"><i>٦</i><b>٥</b></span>",
+     "text": "٦/٥"
+    },
+    {
+     "label": "د",
+     "html": "<span class=\"fr\"><i>١</i><b>٣</b></span>",
+     "text": "١/٣"
+    }
+   ],
+   "answer_index": 1,
+   "answer_text": "ب) ١/٦",
+   "marks": 1
+  },
+  {
+   "id": "M47",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "يكتب الكسر الاعتيادي <span class=\"fr\"><i>٣</i><b>٥</b></span> على صورة كسر عشري بالشكل:",
+   "stem_text": "يكتب الكسر الاعتيادي ٣/٥ على صورة كسر عشري بالشكل:",
+   "explanation_html": "٣ ÷ ٥ = ٠٫٦.",
+   "explanation_text": "٣ ÷ ٥ = ٠٫٦.",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٠٫٦",
+     "text": "٠٫٦"
+    },
+    {
+     "label": "ب",
+     "html": "٠٫٥",
+     "text": "٠٫٥"
+    },
+    {
+     "label": "ج",
+     "html": "٠٫٤",
+     "text": "٠٫٤"
+    },
+    {
+     "label": "د",
+     "html": "٠٫٣",
+     "text": "٠٫٣"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) ٠٫٦",
+   "marks": 1
+  },
+  {
+   "id": "M48",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "العدد الذي يمكن كتابته على صورة كسر يسمى:",
+   "stem_text": "العدد الذي يمكن كتابته على صورة كسر يسمى:",
+   "explanation_html": "العدد النسبي هو ما يمكن كتابته على صورة كسر بسطه ومقامه عددان صحيحان والمقام لا يساوي صفراً.",
+   "explanation_text": "العدد النسبي هو ما يمكن كتابته على صورة كسر بسطه ومقامه عددان صحيحان والمقام لا يساوي صفراً.",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "عدداً نسبياً",
+     "text": "عدداً نسبياً"
+    },
+    {
+     "label": "ب",
+     "html": "عدداً كلياً",
+     "text": "عدداً كلياً"
+    },
+    {
+     "label": "ج",
+     "html": "عدداً طبيعياً",
+     "text": "عدداً طبيعياً"
+    },
+    {
+     "label": "د",
+     "html": "عدداً صحيحاً",
+     "text": "عدداً صحيحاً"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) عدداً نسبياً",
+   "marks": 1
+  },
+  {
+   "id": "M49",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "ناتج الضرب <span class=\"fr\"><i>١</i><b>٤</b></span> × <span class=\"fr\"><i>٤</i><b>٥</b></span> في أبسط صورة هو:",
+   "stem_text": "ناتج الضرب ١/٤ × ٤/٥ في أبسط صورة هو:",
+   "explanation_html": "<span class=\"fr\"><i>١</i><b>٤</b></span> × <span class=\"fr\"><i>٤</i><b>٥</b></span> = <span class=\"fr\"><i>٤</i><b>٢٠</b></span> = <span class=\"fr\"><i>١</i><b>٥</b></span>",
+   "explanation_text": "١/٤ × ٤/٥ = ٤/٢٠ = ١/٥",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "<span class=\"fr\"><i>٥</i><b>٦</b></span>",
+     "text": "٥/٦"
+    },
+    {
+     "label": "ب",
+     "html": "<span class=\"fr\"><i>١</i><b>٥</b></span>",
+     "text": "١/٥"
+    },
+    {
+     "label": "ج",
+     "html": "<span class=\"fr\"><i>١</i><b>٧</b></span>",
+     "text": "١/٧"
+    },
+    {
+     "label": "د",
+     "html": "<span class=\"fr\"><i>١</i><b>٨</b></span>",
+     "text": "١/٨"
+    }
+   ],
+   "answer_index": 1,
+   "answer_text": "ب) ١/٥",
+   "marks": 1
+  },
+  {
+   "id": "M50",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "النظير الضربي للعدد <span class=\"fr\"><i>٥</i><b>٩</b></span> هو:",
+   "stem_text": "النظير الضربي للعدد ٥/٩ هو:",
+   "explanation_html": "النظير الضربي هو المقلوب: <span class=\"fr\"><i>٩</i><b>٥</b></span>",
+   "explanation_text": "النظير الضربي هو المقلوب: ٩/٥",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "<span class=\"fr\"><i>٥</i><b>٩</b></span>",
+     "text": "٥/٩"
+    },
+    {
+     "label": "ب",
+     "html": "<span class=\"fr\"><i>٩</i><b>٥</b></span>",
+     "text": "٩/٥"
+    },
+    {
+     "label": "ج",
+     "html": "<span class=\"fr\"><i>٤</i><b>٩</b></span>",
+     "text": "٤/٩"
+    },
+    {
+     "label": "د",
+     "html": "<span class=\"fr\"><i>٩</i><b>٤</b></span>",
+     "text": "٩/٤"
+    }
+   ],
+   "answer_index": 1,
+   "answer_text": "ب) ٩/٥",
+   "marks": 1
+  },
+  {
+   "id": "T15",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "يسمى العدد الذي يمكن كتابته على صورة كسر عدداً نسبياً.",
+   "stem_text": "يسمى العدد الذي يمكن كتابته على صورة كسر عدداً نسبياً.",
+   "explanation_html": "صح: هذا تعريف العدد النسبي.",
+   "explanation_text": "صح: هذا تعريف العدد النسبي.",
+   "models": [],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "T17",
+   "unit": 1,
+   "unit_name": "الأعداد النسبية",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "<span class=\"fr\"><i>٢</i><b>٣</b></span> × <span class=\"fr\"><i>٣</i><b>٢</b></span> = ١",
+   "stem_text": "٢/٣ × ٣/٢ = ١",
+   "explanation_html": "صح: العددان نظيران ضربيان فحاصل ضربهما ١.",
+   "explanation_text": "صح: العددان نظيران ضربيان فحاصل ضربهما ١.",
+   "models": [
+    3
+   ],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "F01",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "ضع الإشارة المناسبة في الفراغ لتصبح الجملة صحيحة: <span class=\"sq\">√<span class=\"ov\">١٥</span></span> … ٤",
+   "stem_text": "ضع الإشارة المناسبة في الفراغ لتصبح الجملة صحيحة: √(١٥) … ٤",
+   "explanation_html": "٤ = √١٦، و١٦ أكبر من ١٥، إذن √١٥ أصغر من ٤.",
+   "explanation_text": "٤ = √١٦، و١٦ أكبر من ١٥، إذن √١٥ أصغر من ٤.",
+   "models": [
+    1
+   ],
+   "type": "fill",
+   "answer_text": "<",
+   "marks": 1
+  },
+  {
+   "id": "F03",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "أوجد القيمة: (<span class=\"sq\">√<span class=\"ov\">٣٦</span></span>)<sup>٢</sup> = ………",
+   "stem_text": "أوجد القيمة: (√(٣٦))^٢ = ………",
+   "explanation_html": "√٣٦ = ٦، و٦<sup>٢</sup> = ٣٦.",
+   "explanation_text": "√٣٦ = ٦، و٦^٢ = ٣٦.",
+   "models": [
+    2
+   ],
+   "type": "fill",
+   "answer_text": "٣٦",
+   "marks": 1
+  },
+  {
+   "id": "F18",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "اكتب باستعمال الأسس: ٥ × ٥ × ٢ × د × د × د = ………",
+   "stem_text": "اكتب باستعمال الأسس: ٥ × ٥ × ٢ × د × د × د = ………",
+   "explanation_html": "٥ مكرر مرتين و د مكرر ثلاث مرات، فيصبح ٥<sup>٢</sup> × ٢ × د<sup>٣</sup>.",
+   "explanation_text": "٥ مكرر مرتين و د مكرر ثلاث مرات، فيصبح ٥^٢ × ٢ × د^٣.",
+   "models": [],
+   "type": "fill",
+   "answer_text": "٥^٢ × ٢ × د^٣",
+   "marks": 1
+  },
+  {
+   "id": "M04",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "يكتب العدد ٠٫٠٠٠٦٥٢ بالصيغة العلمية على النحو التالي:",
+   "stem_text": "يكتب العدد ٠٫٠٠٠٦٥٢ بالصيغة العلمية على النحو التالي:",
+   "explanation_html": "نحرك الفاصلة أربع خانات إلى اليمين فيصبح الأس −٤: ٦٫٥٢ × ١٠<sup>−٤</sup>.",
+   "explanation_text": "نحرك الفاصلة أربع خانات إلى اليمين فيصبح الأس −٤: ٦٫٥٢ × ١٠^−٤.",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٦٫٥٢ × ١٠<sup>٤</sup>",
+     "text": "٦٫٥٢ × ١٠^٤"
+    },
+    {
+     "label": "ب",
+     "html": "٦٫٥٢ × ١٠<sup>٣</sup>",
+     "text": "٦٫٥٢ × ١٠^٣"
+    },
+    {
+     "label": "ج",
+     "html": "٦٫٥٢ × ١٠<sup>−٤</sup>",
+     "text": "٦٫٥٢ × ١٠^−٤"
+    },
+    {
+     "label": "د",
+     "html": "٦٫٥٢ × ١٠<sup>−٣</sup>",
+     "text": "٦٫٥٢ × ١٠^−٣"
+    }
+   ],
+   "answer_index": 2,
+   "answer_text": "ج) ٦٫٥٢ × ١٠^−٤",
+   "marks": 1
+  },
+  {
+   "id": "M05",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "تقدير <span class=\"sq\">√<span class=\"ov\">٤٤</span></span> إلى أقرب عدد كلي يساوي:",
+   "stem_text": "تقدير √(٤٤) إلى أقرب عدد كلي يساوي:",
+   "explanation_html": "٦<sup>٢</sup> = ٣٦ و٧<sup>٢</sup> = ٤٩، والعدد ٤٤ أقرب إلى ٤٩، فالتقدير ٧.",
+   "explanation_text": "٦^٢ = ٣٦ و٧^٢ = ٤٩، والعدد ٤٤ أقرب إلى ٤٩، فالتقدير ٧.",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "١٠",
+     "text": "١٠"
+    },
+    {
+     "label": "ب",
+     "html": "٩",
+     "text": "٩"
+    },
+    {
+     "label": "ج",
+     "html": "٨",
+     "text": "٨"
+    },
+    {
+     "label": "د",
+     "html": "٧",
+     "text": "٧"
+    }
+   ],
+   "answer_index": 3,
+   "answer_text": "د) ٧",
+   "marks": 1
+  },
+  {
+   "id": "M06",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "العدد غير النسبي من الأعداد التالية هو:",
+   "stem_text": "العدد غير النسبي من الأعداد التالية هو:",
+   "explanation_html": "√٩ = ٣ عدد نسبي، و√٣ لا يمكن كتابته على صورة كسر فهو غير نسبي.",
+   "explanation_text": "√٩ = ٣ عدد نسبي، و√٣ لا يمكن كتابته على صورة كسر فهو غير نسبي.",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "−٦",
+     "text": "−٦"
+    },
+    {
+     "label": "ب",
+     "html": "<span class=\"sq\">√<span class=\"ov\">٩</span></span>",
+     "text": "√(٩)"
+    },
+    {
+     "label": "ج",
+     "html": "٣",
+     "text": "٣"
+    },
+    {
+     "label": "د",
+     "html": "<span class=\"sq\">√<span class=\"ov\">٣</span></span>",
+     "text": "√(٣)"
+    }
+   ],
+   "answer_index": 3,
+   "answer_text": "د) √(٣)",
+   "marks": 1
+  },
+  {
+   "id": "M17",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "الصيغة العلمية للعدد ٢٧٧٠٠٠ تساوي:",
+   "stem_text": "الصيغة العلمية للعدد ٢٧٧٠٠٠ تساوي:",
+   "explanation_html": "٢٧٧٠٠٠ = ٢٫٧٧ × ١٠<sup>٥</sup>، لأن الفاصلة تحركت خمس خانات.",
+   "explanation_text": "٢٧٧٠٠٠ = ٢٫٧٧ × ١٠^٥، لأن الفاصلة تحركت خمس خانات.",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٢٫٧٧ × ١٠<sup>٦</sup>",
+     "text": "٢٫٧٧ × ١٠^٦"
+    },
+    {
+     "label": "ب",
+     "html": "٢٫٧٧ × ١٠<sup>٤</sup>",
+     "text": "٢٫٧٧ × ١٠^٤"
+    },
+    {
+     "label": "ج",
+     "html": "٢٫٧٧ × ١٠<sup>٥</sup>",
+     "text": "٢٫٧٧ × ١٠^٥"
+    },
+    {
+     "label": "د",
+     "html": "٢٧٧ × ١٠<sup>٣</sup>",
+     "text": "٢٧٧ × ١٠^٣"
+    }
+   ],
+   "answer_index": 2,
+   "answer_text": "ج) ٢٫٧٧ × ١٠^٥",
+   "marks": 1
+  },
+  {
+   "id": "M18",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "الصيغة القياسية للعدد ٧٫٣٢ × ١٠<sup>٤</sup> تساوي:",
+   "stem_text": "الصيغة القياسية للعدد ٧٫٣٢ × ١٠^٤ تساوي:",
+   "explanation_html": "نحرك الفاصلة أربع خانات إلى اليمين: ٧٣٢٠٠.",
+   "explanation_text": "نحرك الفاصلة أربع خانات إلى اليمين: ٧٣٢٠٠.",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٧٣٢٠",
+     "text": "٧٣٢٠"
+    },
+    {
+     "label": "ب",
+     "html": "٧٣٢٠٠٠",
+     "text": "٧٣٢٠٠٠"
+    },
+    {
+     "label": "ج",
+     "html": "٧٣٢",
+     "text": "٧٣٢"
+    },
+    {
+     "label": "د",
+     "html": "٧٣٢٠٠",
+     "text": "٧٣٢٠٠"
+    }
+   ],
+   "answer_index": 3,
+   "answer_text": "د) ٧٣٢٠٠",
+   "marks": 1
+  },
+  {
+   "id": "M19",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "يصنف العدد <span class=\"sq\">√<span class=\"ov\">٧</span></span> إلى عدد:",
+   "stem_text": "يصنف العدد √(٧) إلى عدد:",
+   "explanation_html": "√٧ لا يساوي عدداً صحيحاً ولا كسراً، فهو غير نسبي.",
+   "explanation_text": "√٧ لا يساوي عدداً صحيحاً ولا كسراً، فهو غير نسبي.",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "غير نسبي",
+     "text": "غير نسبي"
+    },
+    {
+     "label": "ب",
+     "html": "صحيح ونسبي",
+     "text": "صحيح ونسبي"
+    },
+    {
+     "label": "ج",
+     "html": "كلي ونسبي",
+     "text": "كلي ونسبي"
+    },
+    {
+     "label": "د",
+     "html": "نسبي",
+     "text": "نسبي"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) غير نسبي",
+   "marks": 1
+  },
+  {
+   "id": "M20",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "قيمة (<span class=\"fr\"><i>٢</i><b>٣</b></span>)<sup>٣</sup> تساوي:",
+   "stem_text": "قيمة (٢/٣)^٣ تساوي:",
+   "explanation_html": "<span class=\"fr\"><i>٢</i><b>٣</b></span> × <span class=\"fr\"><i>٢</i><b>٣</b></span> × <span class=\"fr\"><i>٢</i><b>٣</b></span> = <span class=\"fr\"><i>٨</i><b>٢٧</b></span>",
+   "explanation_text": "٢/٣ × ٢/٣ × ٢/٣ = ٨/٢٧",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "<span class=\"fr\"><i>٦</i><b>٩</b></span>",
+     "text": "٦/٩"
+    },
+    {
+     "label": "ب",
+     "html": "<span class=\"fr\"><i>٤</i><b>٢٧</b></span>",
+     "text": "٤/٢٧"
+    },
+    {
+     "label": "ج",
+     "html": "<span class=\"fr\"><i>٨</i><b>٩</b></span>",
+     "text": "٨/٩"
+    },
+    {
+     "label": "د",
+     "html": "<span class=\"fr\"><i>٨</i><b>٢٧</b></span>",
+     "text": "٨/٢٧"
+    }
+   ],
+   "answer_index": 3,
+   "answer_text": "د) ٨/٢٧",
+   "marks": 1
+  },
+  {
+   "id": "M21",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "ناتج العبارة ٦<sup>−٣</sup> يساوي:",
+   "stem_text": "ناتج العبارة ٦^−٣ يساوي:",
+   "explanation_html": "٦<sup>−٣</sup> = <span class=\"fr\"><i>١</i><b>٦</b></span><sup>٣</sup> = <span class=\"fr\"><i>١</i><b>٢١٦</b></span>",
+   "explanation_text": "٦^−٣ = ١/٦^٣ = ١/٢١٦",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "<span class=\"fr\"><i>١</i><b>٢١٦</b></span>",
+     "text": "١/٢١٦"
+    },
+    {
+     "label": "ب",
+     "html": "<span class=\"fr\"><i>١</i><b>٣٤٣</b></span>",
+     "text": "١/٣٤٣"
+    },
+    {
+     "label": "ج",
+     "html": "<span class=\"fr\"><i>١</i><b>١٢٥</b></span>",
+     "text": "١/١٢٥"
+    },
+    {
+     "label": "د",
+     "html": "<span class=\"fr\"><i>١</i><b>٦٤</b></span>",
+     "text": "١/٦٤"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) ١/٢١٦",
+   "marks": 1
+  },
+  {
+   "id": "M22",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "يصنف العدد ٠٫٢٥٢٥٢٥… إلى عدد:",
+   "stem_text": "يصنف العدد ٠٫٢٥٢٥٢٥… إلى عدد:",
+   "explanation_html": "العدد العشري الدوري يمكن كتابته على صورة كسر، فهو نسبي.",
+   "explanation_text": "العدد العشري الدوري يمكن كتابته على صورة كسر، فهو نسبي.",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "كلي وصحيح ونسبي",
+     "text": "كلي وصحيح ونسبي"
+    },
+    {
+     "label": "ب",
+     "html": "نسبي",
+     "text": "نسبي"
+    },
+    {
+     "label": "ج",
+     "html": "غير نسبي",
+     "text": "غير نسبي"
+    },
+    {
+     "label": "د",
+     "html": "صحيح ونسبي",
+     "text": "صحيح ونسبي"
+    }
+   ],
+   "answer_index": 1,
+   "answer_text": "ب) نسبي",
+   "marks": 1
+  },
+  {
+   "id": "M24",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "قيمة <span class=\"sq\">√<span class=\"ov\"><span class=\"fr\"><i>١٦</i><b>٤٩</b></span></span></span> تساوي:",
+   "stem_text": "قيمة √(١٦/٤٩) تساوي:",
+   "explanation_html": "√١٦ = ٤ و√٤٩ = ٧، فالناتج <span class=\"fr\"><i>٤</i><b>٧</b></span>",
+   "explanation_text": "√١٦ = ٤ و√٤٩ = ٧، فالناتج ٤/٧",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "<span class=\"fr\"><i>٥</i><b>٧</b></span>",
+     "text": "٥/٧"
+    },
+    {
+     "label": "ب",
+     "html": "<span class=\"fr\"><i>٣</i><b>٥</b></span>",
+     "text": "٣/٥"
+    },
+    {
+     "label": "ج",
+     "html": "<span class=\"fr\"><i>٤</i><b>٧</b></span>",
+     "text": "٤/٧"
+    },
+    {
+     "label": "د",
+     "html": "<span class=\"fr\"><i>٤</i><b>٦</b></span>",
+     "text": "٤/٦"
+    }
+   ],
+   "answer_index": 2,
+   "answer_text": "ج) ٤/٧",
+   "marks": 1
+  },
+  {
+   "id": "M25",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "حل المعادلة <span class=\"sq\">√<span class=\"ov\">س</span></span> = ٥ هو:",
+   "stem_text": "حل المعادلة √(س) = ٥ هو:",
+   "explanation_html": "بتربيع الطرفين: س = ٥<sup>٢</sup> = ٢٥.",
+   "explanation_text": "بتربيع الطرفين: س = ٥^٢ = ٢٥.",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "س = ٣٦",
+     "text": "س = ٣٦"
+    },
+    {
+     "label": "ب",
+     "html": "س = ١٦",
+     "text": "س = ١٦"
+    },
+    {
+     "label": "ج",
+     "html": "س = ٤٩",
+     "text": "س = ٤٩"
+    },
+    {
+     "label": "د",
+     "html": "س = ٢٥",
+     "text": "س = ٢٥"
+    }
+   ],
+   "answer_index": 3,
+   "answer_text": "د) س = ٢٥",
+   "marks": 1
+  },
+  {
+   "id": "M26",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "تقدير <span class=\"sq\">√<span class=\"ov\">٥٠</span></span> إلى أقرب عدد كلي يساوي:",
+   "stem_text": "تقدير √(٥٠) إلى أقرب عدد كلي يساوي:",
+   "explanation_html": "٧<sup>٢</sup> = ٤٩ و٨<sup>٢</sup> = ٦٤، والعدد ٥٠ أقرب إلى ٤٩.",
+   "explanation_text": "٧^٢ = ٤٩ و٨^٢ = ٦٤، والعدد ٥٠ أقرب إلى ٤٩.",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٧",
+     "text": "٧"
+    },
+    {
+     "label": "ب",
+     "html": "٩",
+     "text": "٩"
+    },
+    {
+     "label": "ج",
+     "html": "٦",
+     "text": "٦"
+    },
+    {
+     "label": "د",
+     "html": "٨",
+     "text": "٨"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) ٧",
+   "marks": 1
+  },
+  {
+   "id": "M27",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "حل المعادلة س<sup>٢</sup> = ٣٦ هو:",
+   "stem_text": "حل المعادلة س^٢ = ٣٦ هو:",
+   "explanation_html": "س = ±√٣٦ = ±٦.",
+   "explanation_text": "س = ±√٣٦ = ±٦.",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "س = ±٣",
+     "text": "س = ±٣"
+    },
+    {
+     "label": "ب",
+     "html": "س = ±٦",
+     "text": "س = ±٦"
+    },
+    {
+     "label": "ج",
+     "html": "س = ±٥",
+     "text": "س = ±٥"
+    },
+    {
+     "label": "د",
+     "html": "س = ±٤",
+     "text": "س = ±٤"
+    }
+   ],
+   "answer_index": 1,
+   "answer_text": "ب) س = ±٦",
+   "marks": 1
+  },
+  {
+   "id": "M32",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "قيمة العبارة ٣<sup>−٢</sup> تساوي:",
+   "stem_text": "قيمة العبارة ٣^−٢ تساوي:",
+   "explanation_html": "٣<sup>−٢</sup> = <span class=\"fr\"><i>١</i><b>٣</b></span><sup>٢</sup> = <span class=\"fr\"><i>١</i><b>٩</b></span>",
+   "explanation_text": "٣^−٢ = ١/٣^٢ = ١/٩",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "−٩",
+     "text": "−٩"
+    },
+    {
+     "label": "ب",
+     "html": "<span class=\"fr\"><i>٣</i><b>٩</b></span>",
+     "text": "٣/٩"
+    },
+    {
+     "label": "ج",
+     "html": "٩",
+     "text": "٩"
+    },
+    {
+     "label": "د",
+     "html": "<span class=\"fr\"><i>١</i><b>٩</b></span>",
+     "text": "١/٩"
+    }
+   ],
+   "answer_index": 3,
+   "answer_text": "د) ١/٩",
+   "marks": 1
+  },
+  {
+   "id": "M33",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "يكتب العدد ٦٫١ × ١٠<sup>−٢</sup> بالصيغة القياسية:",
+   "stem_text": "يكتب العدد ٦٫١ × ١٠^−٢ بالصيغة القياسية:",
+   "explanation_html": "الأس −٢ يعني تحريك الفاصلة خانتين إلى اليسار: ٠٫٠٦١.",
+   "explanation_text": "الأس −٢ يعني تحريك الفاصلة خانتين إلى اليسار: ٠٫٠٦١.",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٦١٠",
+     "text": "٦١٠"
+    },
+    {
+     "label": "ب",
+     "html": "٠٫٠٠٦١",
+     "text": "٠٫٠٠٦١"
+    },
+    {
+     "label": "ج",
+     "html": "٠٫٠٦١",
+     "text": "٠٫٠٦١"
+    },
+    {
+     "label": "د",
+     "html": "٦١",
+     "text": "٦١"
+    }
+   ],
+   "answer_index": 2,
+   "answer_text": "ج) ٠٫٠٦١",
+   "marks": 1
+  },
+  {
+   "id": "M34",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "تقدير <span class=\"sq\">√<span class=\"ov\">١٧</span></span> إلى أقرب عدد كلي يساوي:",
+   "stem_text": "تقدير √(١٧) إلى أقرب عدد كلي يساوي:",
+   "explanation_html": "٤<sup>٢</sup> = ١٦ و٥<sup>٢</sup> = ٢٥، والعدد ١٧ أقرب إلى ١٦.",
+   "explanation_text": "٤^٢ = ١٦ و٥^٢ = ٢٥، والعدد ١٧ أقرب إلى ١٦.",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٤",
+     "text": "٤"
+    },
+    {
+     "label": "ب",
+     "html": "٦",
+     "text": "٦"
+    },
+    {
+     "label": "ج",
+     "html": "٥",
+     "text": "٥"
+    },
+    {
+     "label": "د",
+     "html": "٣",
+     "text": "٣"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) ٤",
+   "marks": 1
+  },
+  {
+   "id": "M44",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "أوجد قيمة ±<span class=\"sq\">√<span class=\"ov\">٣٦</span></span>:",
+   "stem_text": "أوجد قيمة ±√(٣٦):",
+   "explanation_html": "√٣٦ = ٦، فالقيمة ±٦.",
+   "explanation_text": "√٣٦ = ٦، فالقيمة ±٦.",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "±٦",
+     "text": "±٦"
+    },
+    {
+     "label": "ب",
+     "html": "±٧",
+     "text": "±٧"
+    },
+    {
+     "label": "ج",
+     "html": "±٥",
+     "text": "±٥"
+    },
+    {
+     "label": "د",
+     "html": "±٨",
+     "text": "±٨"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) ±٦",
+   "marks": 1
+  },
+  {
+   "id": "M45",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "حل المعادلة ب<sup>٢</sup> = ١٠٠ هو:",
+   "stem_text": "حل المعادلة ب^٢ = ١٠٠ هو:",
+   "explanation_html": "ب = ±√١٠٠ = ±١٠.",
+   "explanation_text": "ب = ±√١٠٠ = ±١٠.",
+   "models": [],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "±١٠",
+     "text": "±١٠"
+    },
+    {
+     "label": "ب",
+     "html": "١٢",
+     "text": "١٢"
+    },
+    {
+     "label": "ج",
+     "html": "−١٢",
+     "text": "−١٢"
+    },
+    {
+     "label": "د",
+     "html": "±٥",
+     "text": "±٥"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) ±١٠",
+   "marks": 1
+  },
+  {
+   "id": "M46",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "تم ترتيب ٢٢٥ مقعداً في حفل مسرحي على شكل مربع، ما عدد المقاعد في كل صف؟",
+   "stem_text": "تم ترتيب ٢٢٥ مقعداً في حفل مسرحي على شكل مربع، ما عدد المقاعد في كل صف؟",
+   "explanation_html": "عدد المقاعد في الصف = √٢٢٥ = ١٥.",
+   "explanation_text": "عدد المقاعد في الصف = √٢٢٥ = ١٥.",
+   "models": [],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "١٠",
+     "text": "١٠"
+    },
+    {
+     "label": "ب",
+     "html": "١٢",
+     "text": "١٢"
+    },
+    {
+     "label": "ج",
+     "html": "١٥",
+     "text": "١٥"
+    },
+    {
+     "label": "د",
+     "html": "٢٠",
+     "text": "٢٠"
+    }
+   ],
+   "answer_index": 2,
+   "answer_text": "ج) ١٥",
+   "marks": 1
+  },
+  {
+   "id": "M51",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "نكتب العبارة ٢×٢×٢×٤×٤×٤ باستعمال الأسس بالشكل:",
+   "stem_text": "نكتب العبارة ٢×٢×٢×٤×٤×٤ باستعمال الأسس بالشكل:",
+   "explanation_html": "العدد ٢ مكرر ثلاث مرات و٤ مكرر ثلاث مرات: ٢<sup>٣</sup> × ٤<sup>٣</sup>.",
+   "explanation_text": "العدد ٢ مكرر ثلاث مرات و٤ مكرر ثلاث مرات: ٢^٣ × ٤^٣.",
+   "models": [],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٢<sup>٢</sup> × ٤<sup>٢</sup>",
+     "text": "٢^٢ × ٤^٢"
+    },
+    {
+     "label": "ب",
+     "html": "٢<sup>٢</sup> × ٤<sup>٣</sup>",
+     "text": "٢^٢ × ٤^٣"
+    },
+    {
+     "label": "ج",
+     "html": "٢<sup>٣</sup> × ٤<sup>٣</sup>",
+     "text": "٢^٣ × ٤^٣"
+    },
+    {
+     "label": "د",
+     "html": "٢<sup>٤</sup> × ٤<sup>٣</sup>",
+     "text": "٢^٤ × ٤^٣"
+    }
+   ],
+   "answer_index": 2,
+   "answer_text": "ج) ٢^٣ × ٤^٣",
+   "marks": 1
+  },
+  {
+   "id": "M52",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "نكتب العدد ٩٫٠٣ × ١٠<sup>−٢</sup> بالصيغة القياسية بالشكل:",
+   "stem_text": "نكتب العدد ٩٫٠٣ × ١٠^−٢ بالصيغة القياسية بالشكل:",
+   "explanation_html": "تحريك الفاصلة خانتين إلى اليسار: ٠٫٠٩٠٣.",
+   "explanation_text": "تحريك الفاصلة خانتين إلى اليسار: ٠٫٠٩٠٣.",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٠٫٠٩٠١",
+     "text": "٠٫٠٩٠١"
+    },
+    {
+     "label": "ب",
+     "html": "٠٫٠٩٠٢",
+     "text": "٠٫٠٩٠٢"
+    },
+    {
+     "label": "ج",
+     "html": "٠٫٠٩٠٣",
+     "text": "٠٫٠٩٠٣"
+    },
+    {
+     "label": "د",
+     "html": "٠٫٠٩٠٤",
+     "text": "٠٫٠٩٠٤"
+    }
+   ],
+   "answer_index": 2,
+   "answer_text": "ج) ٠٫٠٩٠٣",
+   "marks": 1
+  },
+  {
+   "id": "P8",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "(أ) اكتب باستعمال الأسس: ٥ × ٥ × ٢ × د × د × د.   (ب) يبين الجدول طول ثامر عند عمر ٨ سنوات (١٣٠ سم) وعمر ١١ سنة (١٤٥ سم)، أوجد معدل التغير في طوله خلال هذين العمرين.",
+   "stem_text": "(أ) اكتب باستعمال الأسس: ٥ × ٥ × ٢ × د × د × د.   (ب) يبين الجدول طول ثامر عند عمر ٨ سنوات (١٣٠ سم) وعمر ١١ سنة (١٤٥ سم)، أوجد معدل التغير في طوله خلال هذين العمرين.",
+   "explanation_html": "(أ) ٥ مكرر مرتين و د مكرر ثلاث مرات.   (ب) (١٤٥ − ١٣٠) ÷ (١١ − ٨) = ٥ سم/سنة.",
+   "explanation_text": "(أ) ٥ مكرر مرتين و د مكرر ثلاث مرات.   (ب) (١٤٥ − ١٣٠) ÷ (١١ − ٨) = ٥ سم/سنة.",
+   "models": [
+    3
+   ],
+   "type": "short",
+   "answer_text": "(أ) ٥^٢ × ٢ × د^٣   (ب) ٥ سم/سنة",
+   "marks": 4
+  },
+  {
+   "id": "T03",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "حل المعادلة ف<sup>٢</sup> = ٣٦ يساوي ±٦.",
+   "stem_text": "حل المعادلة ف^٢ = ٣٦ يساوي ±٦.",
+   "explanation_html": "صح: ف = ±√٣٦ = ±٦.",
+   "explanation_text": "صح: ف = ±√٣٦ = ±٦.",
+   "models": [
+    1
+   ],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "T07",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "العدد غير النسبي يمكن كتابته على صورة كسر.",
+   "stem_text": "العدد غير النسبي يمكن كتابته على صورة كسر.",
+   "explanation_html": "خطأ: العدد النسبي هو الذي يمكن كتابته على صورة كسر، أما غير النسبي فلا.",
+   "explanation_text": "خطأ: العدد النسبي هو الذي يمكن كتابته على صورة كسر، أما غير النسبي فلا.",
+   "models": [
+    2
+   ],
+   "type": "truefalse",
+   "answer": false,
+   "answer_text": "خطأ ✗",
+   "marks": 1
+  },
+  {
+   "id": "T09",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "الصيغة العلمية طريقة مختصرة لكتابة الأعداد التي قيمتها المطلقة كبيرة جداً أو صغيرة جداً.",
+   "stem_text": "الصيغة العلمية طريقة مختصرة لكتابة الأعداد التي قيمتها المطلقة كبيرة جداً أو صغيرة جداً.",
+   "explanation_html": "صح: الصيغة العلمية تكتب العدد على صورة أ × ١٠ⁿ حيث ١ ≤ أ < ١٠.",
+   "explanation_text": "صح: الصيغة العلمية تكتب العدد على صورة أ × ١٠ⁿ حيث ١ ≤ أ < ١٠.",
+   "models": [
+    1
+   ],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "T14",
+   "unit": 2,
+   "unit_name": "الأعداد الحقيقية والأسس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "تشكل مجموعتا الأعداد النسبية وغير النسبية معاً الأعداد الحقيقية.",
+   "stem_text": "تشكل مجموعتا الأعداد النسبية وغير النسبية معاً الأعداد الحقيقية.",
+   "explanation_html": "صح: الأعداد الحقيقية = النسبية ∪ غير النسبية.",
+   "explanation_text": "صح: الأعداد الحقيقية = النسبية ∪ غير النسبية.",
+   "models": [
+    3
+   ],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "F16",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "حل التناسب: <span class=\"fr\"><i>ت</i><b>٤</b></span> = <span class=\"fr\"><i>٩</i><b>٦</b></span>",
+   "stem_text": "حل التناسب: ت/٤ = ٩/٦",
+   "explanation_html": "ت = ٤ × <span class=\"fr\"><i>٩</i><b>٦</b></span> = ٦.",
+   "explanation_text": "ت = ٤ × ٩/٦ = ٦.",
+   "models": [],
+   "type": "fill",
+   "answer_text": "ت = ٦",
+   "marks": 1
+  },
+  {
+   "id": "F17",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "حل التناسب: <span class=\"fr\"><i>ن</i><b>١٠</b></span> = <span class=\"fr\"><i>٤</i><b>٥</b></span>",
+   "stem_text": "حل التناسب: ن/١٠ = ٤/٥",
+   "explanation_html": "ن = ١٠ × <span class=\"fr\"><i>٤</i><b>٥</b></span> = ٨.",
+   "explanation_text": "ن = ١٠ × ٤/٥ = ٨.",
+   "models": [],
+   "type": "fill",
+   "answer_text": "ن = ٨",
+   "marks": 1
+  },
+  {
+   "id": "F19",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "يبين الجدول طول ثامر عند عمر ٨ سنوات (١٣٠ سم) وعمر ١١ سنة (١٤٥ سم). أوجد معدل التغير في طوله خلال هذين العمرين.",
+   "stem_text": "يبين الجدول طول ثامر عند عمر ٨ سنوات (١٣٠ سم) وعمر ١١ سنة (١٤٥ سم). أوجد معدل التغير في طوله خلال هذين العمرين.",
+   "explanation_html": "معدل التغير = (١٤٥ − ١٣٠) ÷ (١١ − ٨) = ١٥ ÷ ٣ = ٥ سم/سنة.",
+   "explanation_text": "معدل التغير = (١٤٥ − ١٣٠) ÷ (١١ − ٨) = ١٥ ÷ ٣ = ٥ سم/سنة.",
+   "models": [],
+   "type": "fill",
+   "answer_text": "٥ سم/سنة",
+   "marks": 1
+  },
+  {
+   "id": "F20",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "أوجد حل التناسب: <span class=\"fr\"><i>ك</i><b>٥</b></span> = <span class=\"fr\"><i>٤</i><b>٢</b></span>",
+   "stem_text": "أوجد حل التناسب: ك/٥ = ٤/٢",
+   "explanation_html": "ك = ٥ × <span class=\"fr\"><i>٤</i><b>٢</b></span> = ١٠.",
+   "explanation_text": "ك = ٥ × ٤/٢ = ١٠.",
+   "models": [
+    3
+   ],
+   "type": "fill",
+   "answer_text": "ك = ١٠",
+   "marks": 1
+  },
+  {
+   "id": "F21",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "يبين الجدول طول ثامر عند عمر ٦ سنوات (١٢٠ سم) وعمر ١١ سنة (١٣٠ سم). أوجد معدل التغير في طوله خلال هذين العمرين.",
+   "stem_text": "يبين الجدول طول ثامر عند عمر ٦ سنوات (١٢٠ سم) وعمر ١١ سنة (١٣٠ سم). أوجد معدل التغير في طوله خلال هذين العمرين.",
+   "explanation_html": "معدل التغير = (١٣٠ − ١٢٠) ÷ (١١ − ٦) = ١٠ ÷ ٥ = ٢ سم/سنة.",
+   "explanation_text": "معدل التغير = (١٣٠ − ١٢٠) ÷ (١١ − ٦) = ١٠ ÷ ٥ = ٢ سم/سنة.",
+   "models": [
+    2
+   ],
+   "type": "fill",
+   "answer_text": "٢ سم/سنة",
+   "marks": 1
+  },
+  {
+   "id": "F22",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "ثمن بيع كتاب ٨٠ ريالاً يصبح إذا ربح ٢٠٪ يساوي ………",
+   "stem_text": "ثمن بيع كتاب ٨٠ ريالاً يصبح إذا ربح ٢٠٪ يساوي ………",
+   "explanation_html": "الربح = ٢٠٪ × ٨٠ = ١٦ ريالاً، فثمن البيع = ٨٠ + ١٦ = ٩٦ ريالاً.",
+   "explanation_text": "الربح = ٢٠٪ × ٨٠ = ١٦ ريالاً، فثمن البيع = ٨٠ + ١٦ = ٩٦ ريالاً.",
+   "models": [],
+   "type": "fill",
+   "answer_text": "٩٦ ريالاً",
+   "marks": 1
+  },
+  {
+   "id": "F24",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "صُممت مقاعد مسرح المدرسة على النحو التالي: في الصف الأول ١٢ مقعداً، وفي الصف الثاني ١٧ مقعداً، وفي الصف الثالث ٢٢ مقعداً … فما عدد المقاعد في الصف التاسع؟",
+   "stem_text": "صُممت مقاعد مسرح المدرسة على النحو التالي: في الصف الأول ١٢ مقعداً، وفي الصف الثاني ١٧ مقعداً، وفي الصف الثالث ٢٢ مقعداً … فما عدد المقاعد في الصف التاسع؟",
+   "explanation_html": "متتابعة حسابية أساسها ٥: الحد التاسع = ١٢ + ٨ × ٥ = ٥٢.",
+   "explanation_text": "متتابعة حسابية أساسها ٥: الحد التاسع = ١٢ + ٨ × ٥ = ٥٢.",
+   "models": [],
+   "type": "fill",
+   "answer_text": "٥٢ مقعداً",
+   "marks": 1
+  },
+  {
+   "id": "F27",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "حل التناسب: <span class=\"fr\"><i>١٤</i><b>٥</b></span> = <span class=\"fr\"><i>س</i><b>٢</b></span>",
+   "stem_text": "حل التناسب: ١٤/٥ = س/٢",
+   "explanation_html": "س = ٢ × <span class=\"fr\"><i>١٤</i><b>٥</b></span> = <span class=\"fr\"><i>٢٨</i><b>٥</b></span> = ٥٫٦",
+   "explanation_text": "س = ٢ × ١٤/٥ = ٢٨/٥ = ٥٫٦",
+   "models": [],
+   "type": "fill",
+   "answer_text": "س = ٢٨/٥ = ٥٫٦",
+   "marks": 1
+  },
+  {
+   "id": "M08",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "حساب ١٠٪ من ٣٥٠ ذهنياً يساوي:",
+   "stem_text": "حساب ١٠٪ من ٣٥٠ ذهنياً يساوي:",
+   "explanation_html": "١٠٪ تعني القسمة على ١٠: ٣٥٠ ÷ ١٠ = ٣٥.",
+   "explanation_text": "١٠٪ تعني القسمة على ١٠: ٣٥٠ ÷ ١٠ = ٣٥.",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٣٥",
+     "text": "٣٥"
+    },
+    {
+     "label": "ب",
+     "html": "١٥",
+     "text": "١٥"
+    },
+    {
+     "label": "ج",
+     "html": "٦",
+     "text": "٦"
+    },
+    {
+     "label": "د",
+     "html": "٥",
+     "text": "٥"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) ٣٥",
+   "marks": 1
+  },
+  {
+   "id": "M09",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "تقدير النسبة المئوية لـ ٩ من ٢٥ يساوي:",
+   "stem_text": "تقدير النسبة المئوية لـ ٩ من ٢٥ يساوي:",
+   "explanation_html": "<span class=\"fr\"><i>٩</i><b>٢٥</b></span> = ٠٫٣٦ = ٣٦٪، وأقرب تقدير ٤٠٪.",
+   "explanation_text": "٩/٢٥ = ٠٫٣٦ = ٣٦٪، وأقرب تقدير ٤٠٪.",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "١٠٪",
+     "text": "١٠٪"
+    },
+    {
+     "label": "ب",
+     "html": "٢٠٪",
+     "text": "٢٠٪"
+    },
+    {
+     "label": "ج",
+     "html": "٢٥٪",
+     "text": "٢٥٪"
+    },
+    {
+     "label": "د",
+     "html": "٤٠٪",
+     "text": "٤٠٪"
+    }
+   ],
+   "answer_index": 3,
+   "answer_text": "د) ٤٠٪",
+   "marks": 1
+  },
+  {
+   "id": "M29",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "حل التناسب <span class=\"fr\"><i>س</i><b>٤</b></span> = <span class=\"fr\"><i>٩</i><b>١٠</b></span> يساوي:",
+   "stem_text": "حل التناسب س/٤ = ٩/١٠ يساوي:",
+   "explanation_html": "س = ٤ × <span class=\"fr\"><i>٩</i><b>١٠</b></span> = ٣٫٦.",
+   "explanation_text": "س = ٤ × ٩/١٠ = ٣٫٦.",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٣٫٤",
+     "text": "٣٫٤"
+    },
+    {
+     "label": "ب",
+     "html": "٣٫٢",
+     "text": "٣٫٢"
+    },
+    {
+     "label": "ج",
+     "html": "٣٫٨",
+     "text": "٣٫٨"
+    },
+    {
+     "label": "د",
+     "html": "٣٫٦",
+     "text": "٣٫٦"
+    }
+   ],
+   "answer_index": 3,
+   "answer_text": "د) ٣٫٦",
+   "marks": 1
+  },
+  {
+   "id": "M37",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "النسبة المئوية للعدد ١٥ من ٦٠ تساوي:",
+   "stem_text": "النسبة المئوية للعدد ١٥ من ٦٠ تساوي:",
+   "explanation_html": "<span class=\"fr\"><i>١٥</i><b>٦٠</b></span> = ٠٫٢٥ = ٢٥٪",
+   "explanation_text": "١٥/٦٠ = ٠٫٢٥ = ٢٥٪",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٤٥٪",
+     "text": "٤٥٪"
+    },
+    {
+     "label": "ب",
+     "html": "٢٥٪",
+     "text": "٢٥٪"
+    },
+    {
+     "label": "ج",
+     "html": "٢٠٪",
+     "text": "٢٠٪"
+    },
+    {
+     "label": "د",
+     "html": "١٥٪",
+     "text": "١٥٪"
+    }
+   ],
+   "answer_index": 1,
+   "answer_text": "ب) ٢٥٪",
+   "marks": 1
+  },
+  {
+   "id": "M38",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "احسب ذهنياً ٥٠٪ من ١٢٠:",
+   "stem_text": "احسب ذهنياً ٥٠٪ من ١٢٠:",
+   "explanation_html": "٥٠٪ نصف العدد: ١٢٠ ÷ ٢ = ٦٠.",
+   "explanation_text": "٥٠٪ نصف العدد: ١٢٠ ÷ ٢ = ٦٠.",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٤٠",
+     "text": "٤٠"
+    },
+    {
+     "label": "ب",
+     "html": "٧٠",
+     "text": "٧٠"
+    },
+    {
+     "label": "ج",
+     "html": "٨٠",
+     "text": "٨٠"
+    },
+    {
+     "label": "د",
+     "html": "٦٠",
+     "text": "٦٠"
+    }
+   ],
+   "answer_index": 3,
+   "answer_text": "د) ٦٠",
+   "marks": 1
+  },
+  {
+   "id": "M39",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "إذا كانت الكمية الجديدة أكبر من الكمية الأصلية فإن التغير المئوي يسمى:",
+   "stem_text": "إذا كانت الكمية الجديدة أكبر من الكمية الأصلية فإن التغير المئوي يسمى:",
+   "explanation_html": "زيادة الكمية عن الأصلية تسمى زيادة مئوية، والنقص عنها نقصاناً مئوياً.",
+   "explanation_text": "زيادة الكمية عن الأصلية تسمى زيادة مئوية، والنقص عنها نقصاناً مئوياً.",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "الزيادة المئوية",
+     "text": "الزيادة المئوية"
+    },
+    {
+     "label": "ب",
+     "html": "النقصان المئوي",
+     "text": "النقصان المئوي"
+    },
+    {
+     "label": "ج",
+     "html": "ثمن البيع",
+     "text": "ثمن البيع"
+    },
+    {
+     "label": "د",
+     "html": "الخصم",
+     "text": "الخصم"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) الزيادة المئوية",
+   "marks": 1
+  },
+  {
+   "id": "M53",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "تسمى النسبة المئوية لمقدار التغير من الكمية الأصلية:",
+   "stem_text": "تسمى النسبة المئوية لمقدار التغير من الكمية الأصلية:",
+   "explanation_html": "التغير المئوي = (مقدار التغير ÷ الكمية الأصلية) × ١٠٠.",
+   "explanation_text": "التغير المئوي = (مقدار التغير ÷ الكمية الأصلية) × ١٠٠.",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "التغير المئوي",
+     "text": "التغير المئوي"
+    },
+    {
+     "label": "ب",
+     "html": "النسبة",
+     "text": "النسبة"
+    },
+    {
+     "label": "ج",
+     "html": "الكمية",
+     "text": "الكمية"
+    },
+    {
+     "label": "د",
+     "html": "المقدار",
+     "text": "المقدار"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) التغير المئوي",
+   "marks": 1
+  },
+  {
+   "id": "M55",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "تسمى العلاقة التي تمثل بيانياً بخط مستقيم علاقة:",
+   "stem_text": "تسمى العلاقة التي تمثل بيانياً بخط مستقيم علاقة:",
+   "explanation_html": "التمثيل البياني بخط مستقيم يعني علاقة خطية.",
+   "explanation_text": "التمثيل البياني بخط مستقيم يعني علاقة خطية.",
+   "models": [],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "خطية",
+     "text": "خطية"
+    },
+    {
+     "label": "ب",
+     "html": "غير خطية",
+     "text": "غير خطية"
+    },
+    {
+     "label": "ج",
+     "html": "معدل ثابت",
+     "text": "معدل ثابت"
+    },
+    {
+     "label": "د",
+     "html": "غير ذلك",
+     "text": "غير ذلك"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) خطية",
+   "marks": 1
+  },
+  {
+   "id": "P2",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "مع راشد في بداية العام الدراسي ٤٢٠ ريالاً، إذا ادخر ٢٠ ريالاً كل أسبوع، وضّح هل يتناسب المبلغ الإجمالي لكل أسبوع مع عدد الأسابيع؟ (بفرض أن عدد الأسابيع ٤)",
+   "stem_text": "مع راشد في بداية العام الدراسي ٤٢٠ ريالاً، إذا ادخر ٢٠ ريالاً كل أسبوع، وضّح هل يتناسب المبلغ الإجمالي لكل أسبوع مع عدد الأسابيع؟ (بفرض أن عدد الأسابيع ٤)",
+   "explanation_html": "بعد ١ أسبوع: ٤٤٠، وبعد ٢: ٤٦٠، وبعد ٤: ٥٠٠. النسبة ٤٤٠/١ ≠ ٤٦٠/٢، فالنسبة غير ثابتة، إذن لا يتناسب.",
+   "explanation_text": "بعد ١ أسبوع: ٤٤٠، وبعد ٢: ٤٦٠، وبعد ٤: ٥٠٠. النسبة ٤٤٠/١ ≠ ٤٦٠/٢، فالنسبة غير ثابتة، إذن لا يتناسب.",
+   "models": [
+    2
+   ],
+   "type": "short",
+   "answer_text": "لا يتناسب",
+   "marks": 4
+  },
+  {
+   "id": "P3",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "حوض سعته ٥٠٠ لتر، يصب فيه الماء بمقدار ٢٠ لتراً كل ٦ دقائق. ما عدد الدقائق اللازمة لملء الحوض؟",
+   "stem_text": "حوض سعته ٥٠٠ لتر، يصب فيه الماء بمقدار ٢٠ لتراً كل ٦ دقائق. ما عدد الدقائق اللازمة لملء الحوض؟",
+   "explanation_html": "٥٠٠ ÷ ٢٠ = ٢٥ مرة، و٢٥ × ٦ = ١٥٠ دقيقة (ساعتان وثلاثون دقيقة).",
+   "explanation_text": "٥٠٠ ÷ ٢٠ = ٢٥ مرة، و٢٥ × ٦ = ١٥٠ دقيقة (ساعتان وثلاثون دقيقة).",
+   "models": [
+    1
+   ],
+   "type": "short",
+   "answer_text": "١٥٠ دقيقة",
+   "marks": 4
+  },
+  {
+   "id": "P4",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "أجرى عمر مسحاً لـ ٨٥ طالباً في مدرسته حول الرياضات التي يلعبونها، فوجد ٤٠ منهم يلعبون كرة القدم، و٣١ يلعبون كرة السلة، و١٢ يلعبون كرة القدم وكرة السلة. كم طالباً لا يلعب كرة القدم ولا كرة السلة؟",
+   "stem_text": "أجرى عمر مسحاً لـ ٨٥ طالباً في مدرسته حول الرياضات التي يلعبونها، فوجد ٤٠ منهم يلعبون كرة القدم، و٣١ يلعبون كرة السلة، و١٢ يلعبون كرة القدم وكرة السلة. كم طالباً لا يلعب كرة القدم ولا كرة السلة؟",
+   "explanation_html": "عدد من يلعب رياضة واحدة على الأقل = ٤٠ + ٣١ − ١٢ = ٥٩، فلا يلعب أياً منهما ٨٥ − ٥٩ = ٢٦ طالباً.",
+   "explanation_text": "عدد من يلعب رياضة واحدة على الأقل = ٤٠ + ٣١ − ١٢ = ٥٩، فلا يلعب أياً منهما ٨٥ − ٥٩ = ٢٦ طالباً.",
+   "models": [
+    1
+   ],
+   "type": "short",
+   "answer_text": "٢٦ طالباً",
+   "marks": 4
+  },
+  {
+   "id": "P6",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "احسب ذهنياً ٢٥٪ من ٩٣.",
+   "stem_text": "احسب ذهنياً ٢٥٪ من ٩٣.",
+   "explanation_html": "٢٥٪ = الربع، و٩٣ ÷ ٤ = ٢٣٫٢٥.",
+   "explanation_text": "٢٥٪ = الربع، و٩٣ ÷ ٤ = ٢٣٫٢٥.",
+   "models": [
+    2
+   ],
+   "type": "short",
+   "answer_text": "٢٣٫٢٥",
+   "marks": 4
+  },
+  {
+   "id": "P7",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "حل كل تناسب مما يأتي: (أ) <span class=\"fr\"><i>ت</i><b>٤</b></span> = <span class=\"fr\"><i>٩</i><b>٦</b></span>   (ب) <span class=\"fr\"><i>ن</i><b>١٠</b></span> = <span class=\"fr\"><i>٤</i><b>٥</b></span>",
+   "stem_text": "حل كل تناسب مما يأتي: (أ) ت/٤ = ٩/٦   (ب) ن/١٠ = ٤/٥",
+   "explanation_html": "(أ) ت = ٤ × <span class=\"fr\"><i>٩</i><b>٦</b></span> = ٦.   (ب) ن = ١٠ × <span class=\"fr\"><i>٤</i><b>٥</b></span> = ٨.",
+   "explanation_text": "(أ) ت = ٤ × ٩/٦ = ٦.   (ب) ن = ١٠ × ٤/٥ = ٨.",
+   "models": [
+    3
+   ],
+   "type": "short",
+   "answer_text": "ت = ٦ ، ن = ٨",
+   "marks": 4
+  },
+  {
+   "id": "P9",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "(أ) ثمن بيع كتاب ٨٠ ريالاً يصبح إذا ربح ٢٠٪ يساوي …   (ب) صُممت مقاعد مسرح المدرسة: الصف الأول ١٢ مقعداً، والثاني ١٧، والثالث ٢٢ … فما عدد مقاعد الصف التاسع؟",
+   "stem_text": "(أ) ثمن بيع كتاب ٨٠ ريالاً يصبح إذا ربح ٢٠٪ يساوي …   (ب) صُممت مقاعد مسرح المدرسة: الصف الأول ١٢ مقعداً، والثاني ١٧، والثالث ٢٢ … فما عدد مقاعد الصف التاسع؟",
+   "explanation_html": "(أ) ٨٠ + ٠٫٢ × ٨٠ = ٩٦.   (ب) متتابعة أساسها ٥: ١٢ + ٨ × ٥ = ٥٢.",
+   "explanation_text": "(أ) ٨٠ + ٠٫٢ × ٨٠ = ٩٦.   (ب) متتابعة أساسها ٥: ١٢ + ٨ × ٥ = ٥٢.",
+   "models": [
+    3
+   ],
+   "type": "short",
+   "answer_text": "(أ) ٩٦ ريالاً   (ب) ٥٢ مقعداً",
+   "marks": 4
+  },
+  {
+   "id": "T04",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "٨٥٪ من ٩٢٠ تساوي ٧٨٢.",
+   "stem_text": "٨٥٪ من ٩٢٠ تساوي ٧٨٢.",
+   "explanation_html": "صح: ٠٫٨٥ × ٩٢٠ = ٧٨٢.",
+   "explanation_text": "صح: ٠٫٨٥ × ٩٢٠ = ٧٨٢.",
+   "models": [
+    1
+   ],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "T06",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "مع عزام ٣٥٠ ريالاً، ويريد أن يشتري مجموعة من الملابس. إذا كان سعر الثوب ١٥٤ ريالاً، وسعر الغترة ٩٠ ريالاً، فإن المبلغ الذي يتبقى معه يكفي لشراء حذاء بمبلغ ١٢٦ ريالاً.",
+   "stem_text": "مع عزام ٣٥٠ ريالاً، ويريد أن يشتري مجموعة من الملابس. إذا كان سعر الثوب ١٥٤ ريالاً، وسعر الغترة ٩٠ ريالاً، فإن المبلغ الذي يتبقى معه يكفي لشراء حذاء بمبلغ ١٢٦ ريالاً.",
+   "explanation_html": "خطأ: يتبقى ٣٥٠ − ١٥٤ − ٩٠ = ١٠٦ ريالات، وهي أقل من ١٢٦.",
+   "explanation_text": "خطأ: يتبقى ٣٥٠ − ١٥٤ − ٩٠ = ١٠٦ ريالات، وهي أقل من ١٢٦.",
+   "models": [
+    1
+   ],
+   "type": "truefalse",
+   "answer": false,
+   "answer_text": "خطأ ✗",
+   "marks": 1
+  },
+  {
+   "id": "T10",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "معدل التغير معدل يصف كيف تتغير كمية ما في علاقتها مع كمية أخرى.",
+   "stem_text": "معدل التغير معدل يصف كيف تتغير كمية ما في علاقتها مع كمية أخرى.",
+   "explanation_html": "صح: معدل التغير = التغير في الكمية الثانية ÷ التغير في الكمية الأولى.",
+   "explanation_text": "صح: معدل التغير = التغير في الكمية الثانية ÷ التغير في الكمية الأولى.",
+   "models": [
+    2
+   ],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "T11",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "التناسب معادلة تبين أن نسبتين أو معدلين متكافئان.",
+   "stem_text": "التناسب معادلة تبين أن نسبتين أو معدلين متكافئان.",
+   "explanation_html": "صح: هذا تعريف التناسب.",
+   "explanation_text": "صح: هذا تعريف التناسب.",
+   "models": [
+    2
+   ],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "T18",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "يسمى المبلغ الذي يتم طرحه من المبلغ الأصلي خصماً.",
+   "stem_text": "يسمى المبلغ الذي يتم طرحه من المبلغ الأصلي خصماً.",
+   "explanation_html": "صح: الخصم هو المبلغ المطروح من السعر الأصلي.",
+   "explanation_text": "صح: الخصم هو المبلغ المطروح من السعر الأصلي.",
+   "models": [
+    3
+   ],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "T19",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "التغير المئوي = مقدار التغير ÷ الكمية الأصلية.",
+   "stem_text": "التغير المئوي = مقدار التغير ÷ الكمية الأصلية.",
+   "explanation_html": "صح، وتكتب عادة مضروبة في ١٠٠ لتصبح نسبة مئوية.",
+   "explanation_text": "صح، وتكتب عادة مضروبة في ١٠٠ لتصبح نسبة مئوية.",
+   "models": [],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "T25",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "تسمى العلاقة التي تمثل بيانياً بخط مستقيم علاقة خطية.",
+   "stem_text": "تسمى العلاقة التي تمثل بيانياً بخط مستقيم علاقة خطية.",
+   "explanation_html": "صح: تمثيلها البياني خط مستقيم.",
+   "explanation_text": "صح: تمثيلها البياني خط مستقيم.",
+   "models": [],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "T26",
+   "unit": 3,
+   "unit_name": "التناسب والنسبة المئوية",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "إذا كانت الكميتان متناسبتان فإن النسبة بينهما ثابتة.",
+   "stem_text": "إذا كانت الكميتان متناسبتان فإن النسبة بينهما ثابتة.",
+   "explanation_html": "صح: ثبات النسبة هو معنى التناسب.",
+   "explanation_text": "صح: ثبات النسبة هو معنى التناسب.",
+   "models": [],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "F07",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "مجموع الزوايا المتكاملة هو ………",
+   "stem_text": "مجموع الزوايا المتكاملة هو ………",
+   "explanation_html": "الزاويتان المتكاملتان مجموعهما ١٨٠°.",
+   "explanation_text": "الزاويتان المتكاملتان مجموعهما ١٨٠°.",
+   "models": [
+    1
+   ],
+   "type": "fill",
+   "answer_text": "°١٨٠",
+   "marks": 1
+  },
+  {
+   "id": "F08",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "……… هو الضلع المقابل للزاوية القائمة وهو أطول أضلاع المثلث.",
+   "stem_text": "……… هو الضلع المقابل للزاوية القائمة وهو أطول أضلاع المثلث.",
+   "explanation_html": "الوتر يقابل الزاوية القائمة وهو أطول الأضلاع.",
+   "explanation_text": "الوتر يقابل الزاوية القائمة وهو أطول الأضلاع.",
+   "models": [
+    2
+   ],
+   "type": "fill",
+   "answer_text": "الوتر",
+   "marks": 1
+  },
+  {
+   "id": "F09",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "التمدد الذي معامل مقياسه أكبر من ١ يؤدي إلى ………",
+   "stem_text": "التمدد الذي معامل مقياسه أكبر من ١ يؤدي إلى ………",
+   "explanation_html": "عامل مقياس أكبر من ١ يكبر الشكل، وأصغر من ١ يصغره.",
+   "explanation_text": "عامل مقياس أكبر من ١ يكبر الشكل، وأصغر من ١ يصغره.",
+   "models": [
+    1
+   ],
+   "type": "fill",
+   "answer_text": "تكبير",
+   "marks": 1
+  },
+  {
+   "id": "F10",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "التمدد الذي معامل مقياسه أصغر من ١ يؤدي إلى ………",
+   "stem_text": "التمدد الذي معامل مقياسه أصغر من ١ يؤدي إلى ………",
+   "explanation_html": "عامل مقياس بين ٠ و١ يصغر الشكل.",
+   "explanation_text": "عامل مقياس بين ٠ و١ يصغر الشكل.",
+   "models": [
+    2
+   ],
+   "type": "fill",
+   "answer_text": "تصغير",
+   "marks": 1
+  },
+  {
+   "id": "F11",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "نقطة تقاطع المحور الصادي مع المحور السيني تسمى ………",
+   "stem_text": "نقطة تقاطع المحور الصادي مع المحور السيني تسمى ………",
+   "explanation_html": "تقاطع المحورين هو النقطة (٠ ، ٠) وتسمى نقطة الأصل.",
+   "explanation_text": "تقاطع المحورين هو النقطة (٠ ، ٠) وتسمى نقطة الأصل.",
+   "models": [
+    3
+   ],
+   "type": "fill",
+   "answer_text": "نقطة الأصل",
+   "marks": 1
+  },
+  {
+   "id": "F12",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "مجموع زوايا المضلع السداسي هو ………",
+   "stem_text": "مجموع زوايا المضلع السداسي هو ………",
+   "explanation_html": "(٦ − ٢) × ١٨٠ = ٤ × ١٨٠ = ٧٢٠°.",
+   "explanation_text": "(٦ − ٢) × ١٨٠ = ٤ × ١٨٠ = ٧٢٠°.",
+   "models": [
+    3
+   ],
+   "type": "fill",
+   "answer_text": "°٧٢٠",
+   "marks": 1
+  },
+  {
+   "id": "F13",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "……… هو انتقال الشكل دون تدويره.",
+   "stem_text": "……… هو انتقال الشكل دون تدويره.",
+   "explanation_html": "الانسحاب إزاحة دون دوران أو انعكاس.",
+   "explanation_text": "الانسحاب إزاحة دون دوران أو انعكاس.",
+   "models": [
+    1
+   ],
+   "type": "fill",
+   "answer_text": "الانسحاب",
+   "marks": 1
+  },
+  {
+   "id": "F25",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "الزاويتان متكاملتان، وقياس إحداهما °٣٨. أوجد قياس الأخرى.",
+   "stem_text": "الزاويتان متكاملتان، وقياس إحداهما °٣٨. أوجد قياس الأخرى.",
+   "explanation_html": "١٨٠ − ٣٨ = ١٤٢°.",
+   "explanation_text": "١٨٠ − ٣٨ = ١٤٢°.",
+   "models": [
+    1
+   ],
+   "type": "fill",
+   "answer_text": "°١٤٢",
+   "marks": 1
+  },
+  {
+   "id": "F26",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٦ · ١٤٤٧",
+   "stem_html": "زاويتان متقابلتان بالرأس، وقياس إحداهما °١٥٠. أوجد قياس الأخرى.",
+   "stem_text": "زاويتان متقابلتان بالرأس، وقياس إحداهما °١٥٠. أوجد قياس الأخرى.",
+   "explanation_html": "الزاويتان المتقابلتان بالرأس متطابقتان.",
+   "explanation_text": "الزاويتان المتقابلتان بالرأس متطابقتان.",
+   "models": [
+    3
+   ],
+   "type": "fill",
+   "answer_text": "°١٥٠",
+   "marks": 1
+  },
+  {
+   "id": "M07",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "تشكل كل خلية من خلايا النحل مضلعاً سداسياً منتظماً مجموع زواياه الداخلية °٧٢٠، فإن قياس إحدى الزوايا الداخلية لهذه الخلية يساوي:",
+   "stem_text": "تشكل كل خلية من خلايا النحل مضلعاً سداسياً منتظماً مجموع زواياه الداخلية °٧٢٠، فإن قياس إحدى الزوايا الداخلية لهذه الخلية يساوي:",
+   "explanation_html": "٧٢٠ ÷ ٦ = ١٢٠°.",
+   "explanation_text": "٧٢٠ ÷ ٦ = ١٢٠°.",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "°١٠٠",
+     "text": "°١٠٠"
+    },
+    {
+     "label": "ب",
+     "html": "°١٠٥",
+     "text": "°١٠٥"
+    },
+    {
+     "label": "ج",
+     "html": "°١١٠",
+     "text": "°١١٠"
+    },
+    {
+     "label": "د",
+     "html": "°١٢٠",
+     "text": "°١٢٠"
+    }
+   ],
+   "answer_index": 3,
+   "answer_text": "د) °١٢٠",
+   "marks": 1
+  },
+  {
+   "id": "M10",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "مجموع قياسات الزوايا الداخلية لمضلع خماسي تساوي:",
+   "stem_text": "مجموع قياسات الزوايا الداخلية لمضلع خماسي تساوي:",
+   "explanation_html": "(٥ − ٢) × ١٨٠ = ٣ × ١٨٠ = ٥٤٠°.",
+   "explanation_text": "(٥ − ٢) × ١٨٠ = ٣ × ١٨٠ = ٥٤٠°.",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "°٥٤٠",
+     "text": "°٥٤٠"
+    },
+    {
+     "label": "ب",
+     "html": "°٥٠٠",
+     "text": "°٥٠٠"
+    },
+    {
+     "label": "ج",
+     "html": "°٤٦٠",
+     "text": "°٤٦٠"
+    },
+    {
+     "label": "د",
+     "html": "°٣٠٠",
+     "text": "°٣٠٠"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) °٥٤٠",
+   "marks": 1
+  },
+  {
+   "id": "M11",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "صورة النقطة أ(٣ ، −٥) هي أَ(−٥ ، −٣) بدوران مركزه نقطة الأصل وزاويته:",
+   "stem_text": "صورة النقطة أ(٣ ، −٥) هي أَ(−٥ ، −٣) بدوران مركزه نقطة الأصل وزاويته:",
+   "explanation_html": "دوران ٢٧٠° عكس عقارب الساعة يحوّل (س ، ص) إلى (ص ، −س): (٣ ، −٥) ← (−٥ ، −٣).",
+   "explanation_text": "دوران ٢٧٠° عكس عقارب الساعة يحوّل (س ، ص) إلى (ص ، −س): (٣ ، −٥) ← (−٥ ، −٣).",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "°٩٠",
+     "text": "°٩٠"
+    },
+    {
+     "label": "ب",
+     "html": "°١٨٠",
+     "text": "°١٨٠"
+    },
+    {
+     "label": "ج",
+     "html": "°٢٧٠",
+     "text": "°٢٧٠"
+    },
+    {
+     "label": "د",
+     "html": "°٣٦٠",
+     "text": "°٣٦٠"
+    }
+   ],
+   "answer_index": 2,
+   "answer_text": "ج) °٢٧٠",
+   "marks": 1
+  },
+  {
+   "id": "M23",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "أي الأطوال التالية تشكل أطوال أضلاع مثلث قائم الزاوية؟",
+   "stem_text": "أي الأطوال التالية تشكل أطوال أضلاع مثلث قائم الزاوية؟",
+   "explanation_html": "٦<sup>٢</sup> + ٨<sup>٢</sup> = ٣٦ + ٦٤ = ١٠٠ = ١٠<sup>٢</sup>.",
+   "explanation_text": "٦^٢ + ٨^٢ = ٣٦ + ٦٤ = ١٠٠ = ١٠^٢.",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "٤ ، ٥ ، ٧",
+     "text": "٤ ، ٥ ، ٧"
+    },
+    {
+     "label": "ب",
+     "html": "٦ ، ٨ ، ١٠",
+     "text": "٦ ، ٨ ، ١٠"
+    },
+    {
+     "label": "ج",
+     "html": "٣ ، ٤ ، ٦",
+     "text": "٣ ، ٤ ، ٦"
+    },
+    {
+     "label": "د",
+     "html": "٢ ، ٣ ، ٥",
+     "text": "٢ ، ٣ ، ٥"
+    }
+   ],
+   "answer_index": 1,
+   "answer_text": "ب) ٦ ، ٨ ، ١٠",
+   "marks": 1
+  },
+  {
+   "id": "M28",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "إحداثيا نقطة المنتصف للقطعة المستقيمة بين النقطتين (٥ ، −١٠) ، (٥ ، ٨) هما:",
+   "stem_text": "إحداثيا نقطة المنتصف للقطعة المستقيمة بين النقطتين (٥ ، −١٠) ، (٥ ، ٨) هما:",
+   "explanation_html": "((٥+٥)÷٢ ، (−١٠+٨)÷٢) = (٥ ، −١).",
+   "explanation_text": "((٥+٥)÷٢ ، (−١٠+٨)÷٢) = (٥ ، −١).",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "(−١٠ ، −١)",
+     "text": "(−١٠ ، −١)"
+    },
+    {
+     "label": "ب",
+     "html": "(−٢ ، ٥)",
+     "text": "(−٢ ، ٥)"
+    },
+    {
+     "label": "ج",
+     "html": "(٥ ، −١)",
+     "text": "(٥ ، −١)"
+    },
+    {
+     "label": "د",
+     "html": "(٤ ، ١)",
+     "text": "(٤ ، ١)"
+    }
+   ],
+   "answer_index": 2,
+   "answer_text": "ج) (٥ ، −١)",
+   "marks": 1
+  },
+  {
+   "id": "M35",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "تسمى المضلعات التي لها الشكل نفسه:",
+   "stem_text": "تسمى المضلعات التي لها الشكل نفسه:",
+   "explanation_html": "المضلعات المتشابهة لها الشكل نفسه والزوايا المتناظرة متطابقة.",
+   "explanation_text": "المضلعات المتشابهة لها الشكل نفسه والزوايا المتناظرة متطابقة.",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "مضلعات متعامدة",
+     "text": "مضلعات متعامدة"
+    },
+    {
+     "label": "ب",
+     "html": "مضلعات متطابقة",
+     "text": "مضلعات متطابقة"
+    },
+    {
+     "label": "ج",
+     "html": "مضلعات متقاطعة",
+     "text": "مضلعات متقاطعة"
+    },
+    {
+     "label": "د",
+     "html": "مضلعات متشابهة",
+     "text": "مضلعات متشابهة"
+    }
+   ],
+   "answer_index": 3,
+   "answer_text": "د) مضلعات متشابهة",
+   "marks": 1
+  },
+  {
+   "id": "M36",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "تسمى الصورة الناتجة عن تكبير شكل معطى أو تصغيره:",
+   "stem_text": "تسمى الصورة الناتجة عن تكبير شكل معطى أو تصغيره:",
+   "explanation_html": "الصورة الناتجة عن التكبير أو التصغير تسمى تمدداً.",
+   "explanation_text": "الصورة الناتجة عن التكبير أو التصغير تسمى تمدداً.",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "تمدداً",
+     "text": "تمدداً"
+    },
+    {
+     "label": "ب",
+     "html": "تكبيراً",
+     "text": "تكبيراً"
+    },
+    {
+     "label": "ج",
+     "html": "مركز التمدد",
+     "text": "مركز التمدد"
+    },
+    {
+     "label": "د",
+     "html": "تصغيراً",
+     "text": "تصغيراً"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) تمدداً",
+   "marks": 1
+  },
+  {
+   "id": "M40",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "مجموع قياسات الزوايا الداخلية في المضلع الرباعي:",
+   "stem_text": "مجموع قياسات الزوايا الداخلية في المضلع الرباعي:",
+   "explanation_html": "(٤ − ٢) × ١٨٠ = ٣٦٠°.",
+   "explanation_text": "(٤ − ٢) × ١٨٠ = ٣٦٠°.",
+   "models": [
+    1
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "°١٦٠",
+     "text": "°١٦٠"
+    },
+    {
+     "label": "ب",
+     "html": "°١٨٠",
+     "text": "°١٨٠"
+    },
+    {
+     "label": "ج",
+     "html": "°٣٦٠",
+     "text": "°٣٦٠"
+    },
+    {
+     "label": "د",
+     "html": "°٢٨٠",
+     "text": "°٢٨٠"
+    }
+   ],
+   "answer_index": 2,
+   "answer_text": "ج) °٣٦٠",
+   "marks": 1
+  },
+  {
+   "id": "M41",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "صورة النقطة (١ ، −١) بالانعكاس حول محور السينات هي:",
+   "stem_text": "صورة النقطة (١ ، −١) بالانعكاس حول محور السينات هي:",
+   "explanation_html": "الانعكاس حول محور السينات يغيّر إشارة الإحداثي الصادي فقط: (١ ، ١).",
+   "explanation_text": "الانعكاس حول محور السينات يغيّر إشارة الإحداثي الصادي فقط: (١ ، ١).",
+   "models": [
+    2
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "(−١ ، −١)",
+     "text": "(−١ ، −١)"
+    },
+    {
+     "label": "ب",
+     "html": "(−١ ، ١)",
+     "text": "(−١ ، ١)"
+    },
+    {
+     "label": "ج",
+     "html": "(١ ، ١)",
+     "text": "(١ ، ١)"
+    },
+    {
+     "label": "د",
+     "html": "(٢ ، −١)",
+     "text": "(٢ ، −١)"
+    }
+   ],
+   "answer_index": 2,
+   "answer_text": "ج) (١ ، ١)",
+   "marks": 1
+  },
+  {
+   "id": "M42",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "يسمى المستقيمان اللذان يتقاطعان بزاوية قائمة:",
+   "stem_text": "يسمى المستقيمان اللذان يتقاطعان بزاوية قائمة:",
+   "explanation_html": "التقاطع بزاوية قائمة يعني التعامد.",
+   "explanation_text": "التقاطع بزاوية قائمة يعني التعامد.",
+   "models": [
+    3
+   ],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "مستقيمان متعامدان",
+     "text": "مستقيمان متعامدان"
+    },
+    {
+     "label": "ب",
+     "html": "مستقيمان متناظران",
+     "text": "مستقيمان متناظران"
+    },
+    {
+     "label": "ج",
+     "html": "مستقيمان متوازيان",
+     "text": "مستقيمان متوازيان"
+    },
+    {
+     "label": "د",
+     "html": "مستقيمان متطابقان",
+     "text": "مستقيمان متطابقان"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) مستقيمان متعامدان",
+   "marks": 1
+  },
+  {
+   "id": "M54",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "الزاويتان المتتامتان هما الزاويتان اللتان مجموع قياسيهما يساوي:",
+   "stem_text": "الزاويتان المتتامتان هما الزاويتان اللتان مجموع قياسيهما يساوي:",
+   "explanation_html": "المتتامتان مجموعهما ٩٠°، والمتكاملتان مجموعهما ١٨٠°.",
+   "explanation_text": "المتتامتان مجموعهما ٩٠°، والمتكاملتان مجموعهما ١٨٠°.",
+   "models": [],
+   "type": "mcq",
+   "options": [
+    {
+     "label": "أ",
+     "html": "°٩٠",
+     "text": "°٩٠"
+    },
+    {
+     "label": "ب",
+     "html": "°١٨٠",
+     "text": "°١٨٠"
+    },
+    {
+     "label": "ج",
+     "html": "°٦٠",
+     "text": "°٦٠"
+    },
+    {
+     "label": "د",
+     "html": "°٣٦٠",
+     "text": "°٣٦٠"
+    }
+   ],
+   "answer_index": 0,
+   "answer_text": "أ) °٩٠",
+   "marks": 1
+  },
+  {
+   "id": "P1",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "ساقا المثلث القائم الزاوية المتطابق الضلعين متساويتان في القياس. إذا كان طول إحدى ساقي مثلث قائم الزاوية متطابق الضلعين هو ٤ سم، فما طول الوتر؟",
+   "stem_text": "ساقا المثلث القائم الزاوية المتطابق الضلعين متساويتان في القياس. إذا كان طول إحدى ساقي مثلث قائم الزاوية متطابق الضلعين هو ٤ سم، فما طول الوتر؟",
+   "explanation_html": "بفيثاغورس: الوتر<sup>٢</sup> = ٤<sup>٢</sup> + ٤<sup>٢</sup> = ٣٢، فالوتر = √٣٢ = ٤√٢ ≈ ٥٫٧ سم.",
+   "explanation_text": "بفيثاغورس: الوتر^٢ = ٤^٢ + ٤^٢ = ٣٢، فالوتر = √٣٢ = ٤√٢ ≈ ٥٫٧ سم.",
+   "models": [
+    1
+   ],
+   "type": "short",
+   "answer_text": "الوتر = ٤√٢ ≈ ٥٫٧ سم",
+   "marks": 4
+  },
+  {
+   "id": "P5",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "في مثلث قائم الزاوية طول الساق الأولى ٦ سم وطول الثانية ٨ سم. اكتب معادلة لإيجاد طول الضلع المجهول (ج)، ثم أوجده.",
+   "stem_text": "في مثلث قائم الزاوية طول الساق الأولى ٦ سم وطول الثانية ٨ سم. اكتب معادلة لإيجاد طول الضلع المجهول (ج)، ثم أوجده.",
+   "explanation_html": "ج<sup>٢</sup> = ٦<sup>٢</sup> + ٨<sup>٢</sup> = ٣٦ + ٦٤ = ١٠٠، إذن ج = √١٠٠ = ١٠ سم.",
+   "explanation_text": "ج^٢ = ٦^٢ + ٨^٢ = ٣٦ + ٦٤ = ١٠٠، إذن ج = √١٠٠ = ١٠ سم.",
+   "models": [
+    2
+   ],
+   "type": "short",
+   "answer_text": "ج = ١٠ سم",
+   "marks": 4
+  },
+  {
+   "id": "T01",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "لعلم المملكة العربية السعودية محور تماثل.",
+   "stem_text": "لعلم المملكة العربية السعودية محور تماثل.",
+   "explanation_html": "خطأ: العلم السعودي ليس له محور تماثل.",
+   "explanation_text": "خطأ: العلم السعودي ليس له محور تماثل.",
+   "models": [
+    1
+   ],
+   "type": "truefalse",
+   "answer": false,
+   "answer_text": "خطأ ✗",
+   "marks": 1
+  },
+  {
+   "id": "T02",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "أطوال الأضلاع ٤ م ، ٧ م ، ٥ م تمثل مثلثاً قائم الزاوية.",
+   "stem_text": "أطوال الأضلاع ٤ م ، ٧ م ، ٥ م تمثل مثلثاً قائم الزاوية.",
+   "explanation_html": "خطأ: ٤<sup>٢</sup> + ٥<sup>٢</sup> = ٤١ و٧<sup>٢</sup> = ٤٩، فلا تحقق نظرية فيثاغورس.",
+   "explanation_text": "خطأ: ٤^٢ + ٥^٢ = ٤١ و٧^٢ = ٤٩، فلا تحقق نظرية فيثاغورس.",
+   "models": [
+    2
+   ],
+   "type": "truefalse",
+   "answer": false,
+   "answer_text": "خطأ ✗",
+   "marks": 1
+  },
+  {
+   "id": "T05",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "الباحة ١٤٤٧",
+   "stem_html": "إذا كان △ أ ب جـ ≌ △ س ص ع فإن ∠أ ≌ ∠ع.",
+   "stem_text": "إذا كان △ أ ب جـ ≌ △ س ص ع فإن ∠أ ≌ ∠ع.",
+   "explanation_html": "خطأ: الترتيب يعني أن ∠أ تناظر ∠س لا ∠ع.",
+   "explanation_text": "خطأ: الترتيب يعني أن ∠أ تناظر ∠س لا ∠ع.",
+   "models": [
+    3
+   ],
+   "type": "truefalse",
+   "answer": false,
+   "answer_text": "خطأ ✗",
+   "marks": 1
+  },
+  {
+   "id": "T08",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "تصف نظرية فيثاغورس العلاقة بين الساقين والوتر في أي مثلث قائم الزاوية.",
+   "stem_text": "تصف نظرية فيثاغورس العلاقة بين الساقين والوتر في أي مثلث قائم الزاوية.",
+   "explanation_html": "صح: مربع الوتر يساوي مجموع مربعي الساقين في المثلث القائم.",
+   "explanation_text": "صح: مربع الوتر يساوي مجموع مربعي الساقين في المثلث القائم.",
+   "models": [
+    2
+   ],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "T12",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "تسمى المضلعات التي لها الشكل نفسه المضلعات المتشابهة.",
+   "stem_text": "تسمى المضلعات التي لها الشكل نفسه المضلعات المتشابهة.",
+   "explanation_html": "صح: المتشابهة لها الشكل نفسه والزوايا المتناظرة متطابقة.",
+   "explanation_text": "صح: المتشابهة لها الشكل نفسه والزوايا المتناظرة متطابقة.",
+   "models": [
+    3
+   ],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "T13",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "جازان ١٤٤٥",
+   "stem_html": "التمدد الذي عامل مقياسه أكبر من ١ يؤدي إلى تصغير.",
+   "stem_text": "التمدد الذي عامل مقياسه أكبر من ١ يؤدي إلى تصغير.",
+   "explanation_html": "خطأ: عامل المقياس أكبر من ١ يؤدي إلى تكبير، وأصغر من ١ إلى تصغير.",
+   "explanation_text": "خطأ: عامل المقياس أكبر من ١ يؤدي إلى تكبير، وأصغر من ١ إلى تصغير.",
+   "models": [
+    3
+   ],
+   "type": "truefalse",
+   "answer": false,
+   "answer_text": "خطأ ✗",
+   "marks": 1
+  },
+  {
+   "id": "T16",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "الإحداثي السيني للزوج المرتب (٦ ، ٧) هو ٧.",
+   "stem_text": "الإحداثي السيني للزوج المرتب (٦ ، ٧) هو ٧.",
+   "explanation_html": "خطأ: الإحداثي السيني هو ٦، والصادي هو ٧.",
+   "explanation_text": "خطأ: الإحداثي السيني هو ٦، والصادي هو ٧.",
+   "models": [
+    2
+   ],
+   "type": "truefalse",
+   "answer": false,
+   "answer_text": "خطأ ✗",
+   "marks": 1
+  },
+  {
+   "id": "T20",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "الزاويتان المتكاملتان هما الزاويتان اللتان مجموع قياسيهما يساوي °٩٠.",
+   "stem_text": "الزاويتان المتكاملتان هما الزاويتان اللتان مجموع قياسيهما يساوي °٩٠.",
+   "explanation_html": "خطأ: المتكاملتان مجموعهما ١٨٠°، والمتتامتان ٩٠°.",
+   "explanation_text": "خطأ: المتكاملتان مجموعهما ١٨٠°، والمتتامتان ٩٠°.",
+   "models": [],
+   "type": "truefalse",
+   "answer": false,
+   "answer_text": "خطأ ✗",
+   "marks": 1
+  },
+  {
+   "id": "T21",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "يقال إن الشكل متماثل حول محور إذا أمكن طيه فوق مستقيم.",
+   "stem_text": "يقال إن الشكل متماثل حول محور إذا أمكن طيه فوق مستقيم.",
+   "explanation_html": "صح: إذا انطبق نصفاه عند الطي فالشكل متماثل حول ذلك المحور.",
+   "explanation_text": "صح: إذا انطبق نصفاه عند الطي فالشكل متماثل حول ذلك المحور.",
+   "models": [],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "T22",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٤ · ١٤٤٧",
+   "stem_html": "الانسحاب هو انتقال الشكل من موقع إلى آخر دون تدويره.",
+   "stem_text": "الانسحاب هو انتقال الشكل من موقع إلى آخر دون تدويره.",
+   "explanation_html": "صح: الانسحاب إزاحة دون دوران أو انعكاس.",
+   "explanation_text": "صح: الانسحاب إزاحة دون دوران أو انعكاس.",
+   "models": [
+    1
+   ],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "T23",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "تسمى الصورة الناتجة عن تكبير شكل معطى أو تصغيره تمدداً.",
+   "stem_text": "تسمى الصورة الناتجة عن تكبير شكل معطى أو تصغيره تمدداً.",
+   "explanation_html": "صح: هذا تعريف التمدد.",
+   "explanation_text": "صح: هذا تعريف التمدد.",
+   "models": [],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  },
+  {
+   "id": "T24",
+   "unit": 4,
+   "unit_name": "الهندسة والقياس",
+   "source": "نموذج ٧ · ١٤٤٧",
+   "stem_html": "تسمى الأجزاء المتقابلة في الأشكال المتشابهة أجزاء متناظرة.",
+   "stem_text": "تسمى الأجزاء المتقابلة في الأشكال المتشابهة أجزاء متناظرة.",
+   "explanation_html": "صح: الأضلاع والزوايا المتناظرة هي المتقابلة في الشكلين المتشابهين.",
+   "explanation_text": "صح: الأضلاع والزوايا المتناظرة هي المتقابلة في الشكلين المتشابهين.",
+   "models": [],
+   "type": "truefalse",
+   "answer": true,
+   "answer_text": "صح ✓",
+   "marks": 1
+  }
+ ]
+}
