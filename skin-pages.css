@@ -867,7 +867,10 @@ button, .btn, .hbtn {
 .htb .wm>svg.hex{display:none!important}
 .htb .wm::before{content:"";flex:0 0 auto;width:31px;height:31px;background:url(assets/wordmark-icon.svg) center/contain no-repeat}
 .htb .wm .wmT .wtx{font-size:19px!important;font-weight:900!important;letter-spacing:-.2px;color:#132649}
-@media (min-width:751px){.htb .wm::before{width:42px;height:42px}.htb .wm .wmT .wtx{font-size:26px!important}}
-
-.htb .wm .wmT .wsub{display:block!important;font-size:11px!important;font-weight:700!important;color:#5b6e8b!important;margin-top:2px!important;letter-spacing:0!important;line-height:1.2!important}
-@media (min-width:751px){.htb .wm .wmT .wsub{font-size:15px!important}}
+.htb .wm .wmT .wsub{display:block!important;font-size:0!important;line-height:1!important;margin-top:3px!important;letter-spacing:0!important;color:#5b6e8b!important}
+.htb .wm .wmT .wsub::after{content:"التعليمية";font-size:11px;font-weight:700;color:#5b6e8b}
+@media (min-width:751px){
+  .htb .wm::before{width:42px;height:42px}
+  .htb .wm .wmT .wtx{font-size:26px!important}
+  .htb .wm .wmT .wsub::after{font-size:15px}
+}
