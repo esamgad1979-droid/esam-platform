@@ -558,12 +558,14 @@ async function gradeLanding(){
   root.append(el('div',{class:'sstandard-pair'},
   el('section',{class:'sstandard-model'},E('h2',null,'الاختبار المعياري الأول'),P('رياضيات · ٢٥ سؤالًا. أُعيدت صياغة سؤال ٨ وصُحّح تعليل الاختيار (ب) في سؤال ١٩.','snote'),E('div','sgrid',[pair('ورقة الاختبار (PDF)','نسخة منسّقة للطباعة.',mu+'sa8t1-standard-2026-paper.pdf'),pair('نموذج الإجابة المشروح (PDF)','راجع الحل بعد الإجابة.',mu+'sa8t1-standard-2026-key.pdf'),pair('الاختبار التفاعلي','يظهر التصحيح والشرح بعد اختيار الإجابة.',tests('sa8t1-standard-2026'))])),
   el('section',{class:'sstandard-model'},E('h2',null,'الاختبار المعياري الثاني'),P('رياضيات · ٢٥ سؤالًا.','snote'),E('div','sgrid',[pair('ورقة الاختبار (PDF)','نسخة منسّقة للطباعة.',mu+'sa8t1-standard-2026-2-paper.pdf'),pair('نموذج الإجابة المشروح (PDF)','راجع الحل بعد الإجابة.',mu+'sa8t1-standard-2026-2-key.pdf'),pair('الاختبار التدريبي','تظهر الدرجة وشرح الإجابات بعد التسليم.',tests('sa8t1-standard-2026-2'))])),
-  el('section',{class:'sstandard-model'},E('h2',null,'الاختبار المعياري الثالث'),P('رياضيات · ٥٠ سؤالًا. عشرة أسئلة من كل فصل من فصول الفصل الدراسي الأول.','snote'),E('div','sgrid',[pair('ورقة الاختبار (PDF)','نسخة منسّقة للطباعة.',mu+'sa8t1-standard-2026-3-paper.pdf'),pair('نموذج الإجابة المشروح (PDF)','راجع الحل بعد الإجابة.',mu+'sa8t1-standard-2026-3-key.pdf'),pair('الاختبار التفاعلي','يظهر التصحيح والشرح بعد اختيار الإجابة.',tests('sa8t1-standard-2026-3'))]))
+  el('section',{class:'sstandard-model'},E('h2',null,'الاختبار المعياري الثالث'),P('رياضيات · ٥٠ سؤالًا. عشرة أسئلة من كل فصل من فصول الفصل الدراسي الأول.','snote'),E('div','sgrid',[pair('ورقة الاختبار (PDF)','نسخة منسّقة للطباعة.',mu+'sa8t1-standard-2026-3-paper.pdf'),pair('نموذج الإجابة المشروح (PDF)','راجع الحل بعد الإجابة.',mu+'sa8t1-standard-2026-3-key.pdf'),pair('الاختبار التفاعلي','يظهر التصحيح والشرح بعد اختيار الإجابة.',tests('sa8t1-standard-2026-3'))])),
+  el('section',{class:'sstandard-model'},E('h2',null,'الاختبار المعياري الرابع'),P('رياضيات · ٥٠ سؤالًا. عشرة أسئلة من كل فصل من فصول الفصل الدراسي الأول.','snote'),E('div','sgrid',[pair('ورقة الاختبار (PDF)','نسخة منسّقة للطباعة.',mu+'sa8t1-standard-2026-4-paper.pdf'),pair('نموذج الإجابة المشروح (PDF)','راجع الحل بعد الإجابة.',mu+'sa8t1-standard-2026-4-key.pdf'),pair('الاختبار التفاعلي','يظهر التصحيح والشرح بعد اختيار الإجابة.',tests('sa8t1-standard-2026-4'))])),
+  el('section',{class:'sstandard-model'},E('h2',null,'الاختبار المعياري الخامس'),P('رياضيات · ٥٠ سؤالًا. عشرة أسئلة من كل فصل من فصول الفصل الدراسي الأول.','snote'),E('div','sgrid',[pair('ورقة الاختبار (PDF)','نسخة منسّقة للطباعة.',mu+'sa8t1-standard-2026-5-paper.pdf'),pair('نموذج الإجابة المشروح (PDF)','راجع الحل بعد الإجابة.',mu+'sa8t1-standard-2026-5-key.pdf'),pair('الاختبار التفاعلي','يظهر التصحيح والشرح بعد اختيار الإجابة.',tests('sa8t1-standard-2026-5'))]))
  ));
   return;
  }
  frame(gradeLabels[g],stageName+' · '+terms[t],trail);
- if(standardGrade&&!Object.hasOwn(gradeFolderSpecs,gradeSection))root.append(E('div','sgrid sfolders',[pair(standard26Title,'النموذج الأول التفاعلي، والنموذج الثاني التدريبي، والنموذج الثالث التفاعلي، وفيديوهات الشرح.',standard26Route())]));
+ if(standardGrade&&!Object.hasOwn(gradeFolderSpecs,gradeSection))root.append(E('div','sgrid sfolders',[pair(standard26Title,'النموذج الأول التفاعلي، والنموذج الثاني التدريبي، والنموذج الثالث التفاعلي، والنموذجان الرابع والخامس التفاعليان، وفيديوهات الشرح.',standard26Route())]));
  const scored=[],practice=[],videos=[],library=[],pastScored=[],pastPractice=[];
  if(t===1){
   if(verifiedSaudiPrimaryT1.includes(g)){scored.push(pair('نماذج الرياضيات التفاعلية',(g===6?'١٠ نماذج · ٢٩ أو ٣٠ سؤالًا حسب النموذج · تظهر الدرجة بعد التسليم.':'١٠ نماذج · ٣٠ سؤالًا · تظهر الدرجة بعد التسليم.'),tests(`sa${g}t1-scored`)));practice.push(pair('نماذج الرياضيات التدريبية',(g===6?'١٠ نماذج بأسئلة مختلفة · ٢٩ أو ٣٠ سؤالًا حسب النموذج · تصحيح بعد كل محاولة.':'١٠ نماذج بأسئلة مختلفة · ٣٠ سؤالًا · تصحيح بعد كل محاولة.'),tests(`sa${g}t1-practice`)));}
@@ -1784,7 +1786,7 @@ function sim1Math(value){
   return [el('span',{role:'math','aria-label':speak(x)},el('span',{'aria-hidden':'true'},nodes))];
  });
 }
-const standard26Bank=k=>k==='sa8t1-standard-2026'||k==='sa8t1-standard-2026-2'||k==='sa8t1-standard-2026-3';
+const standard26Bank=k=>k==='sa8t1-standard-2026'||k==='sa8t1-standard-2026-2'||k==='sa8t1-standard-2026-3'||k==='sa8t1-standard-2026-4'||k==='sa8t1-standard-2026-5';
 const unknownQuiz=Error('Quiz not found');
 async function getQuiz(k){
  const mathCandidate=tahMathCandidateMode(k);
