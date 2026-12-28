@@ -850,7 +850,7 @@ button, .btn, .hbtn {
 .study-page .sqnav button[aria-current="step"], .study-page .sqnav button[aria-current="step"]:hover { background:#2258eb!important; border-color:#2258eb!important; color:#fff!important; }
 .study-page .sqnav button[aria-current="step"] *, .study-page .sqnav button[aria-current="step"] b, .study-page .sqnav button[aria-current="step"] span { color:#fff!important; }
 /* desktop / laptop: same design, full-width column instead of a phone frame */
-@media (min-width:900px){
+@media (min-width:751px){
   html{background:#eef3f9 !important}
   body.study-page{max-width:none !important;background:#f7fbff !important}
   body.study-page .skin-contact, body.study-page .htb, body.study-page .swrap, body.study-page .ft{max-width:1080px !important;margin-inline:auto !important}
@@ -861,4 +861,4 @@ button, .btn, .hbtn {
   body.study-page .sqnav{grid-template-columns:repeat(10,minmax(0,1fr)) !important}
   body.study-page .scell{padding:20px 20px 18px !important}
 }
-@media (min-width:900px){ body.study-page .swrap{padding-bottom:130px !important} }
+@media (min-width:751px){ body.study-page .swrap{padding-bottom:130px !important} }
