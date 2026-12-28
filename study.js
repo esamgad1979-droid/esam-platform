@@ -595,6 +595,8 @@ async function gradeLanding(){
   if([3,8].includes(g)){scored.push(pair('اختبار مركزي تجريبي','تقييم ذاتي من غير مراقبة.',tests(`c${g}scored`)));practice.push(pair('تدريب على الاختبار المركزي','تحقق من الإجابة بعد المحاولة.',tests(`c${g}practice`)));}
   if(g===8){const pdfs=pair('مذكرة الاختبارات المركزية','نماذج ١ إلى ٥ · نسخة للطباعة.',hub({track:'central',grade:8}));scored.push(pdfs);library.push(pdfs.cloneNode(true));}
   if(g>=3&&g<=9)practice.push(pair('النموذج المركزي السابق والروابط','نماذج تدريبية وروابط التجميع حسب الصف.',hub({track:'central',grade:g})));
+  if(g===9)scored.push(pair('النماذج الوزارية ٢٠٢٧','١٠ نماذج · تصحيح فوري بعد كل سؤال.',tests('c9-ministry-2027-practice')));
+  if(g===8)scored.push(pair('محاكاة الاختبارات المركزية ٢٠٢٧','نماذج ١ إلى ٣ · ٤٠ سؤالًا لكل نموذج · تصحيح فوري بعد كل سؤال.',tests('sim-central-2027-practice')));
   if([3,4,5,6,9,10].includes(g))for(const [a,title] of [['notes','مذكرة مراجعة'],['a','النموذج الورقي الأول'],['b','النموذج الورقي الثاني']])library.push(pair(title,'ملف الطالب (PDF).',mu+`g${g}-${a}.pdf`));
   if(g===7){scored.push(pair('اختبارات تفاعلية من المراجعة العامة','١٠ نماذج بأرقام جديدة · تظهر الدرجة والتصحيح بعد التسليم.',tests('sa7-review-t1-scored')));practice.push(pair('تدريبات من المراجعة العامة','١٠ نماذج بأسئلة مختلفة · تحقق من إجابتك بعد كل محاولة.',tests('sa7-review-t1-practice')));}
   if(g===7){
@@ -610,6 +612,8 @@ async function gradeLanding(){
  const lessonCourse=st==='middle'&&g===7&&t===1;
  const active=gradeRoute({stage:st,term:t,grade:g});
  const folder=(section)=>gradeRoute({stage:st,term:t,grade:g,section});
+ if(t===1&&g===9)row('أحدث ما أُضيف',null,[pair('النماذج الوزارية ٢٠٢٧','١٠ نماذج من اختبارات مركزية · تصحيح فوري بعد كل سؤال.',tests('c9-ministry-2027-practice'))]);
+ if(t===1&&g===8)row('أحدث ما أُضيف',null,[pair('محاكاة الاختبارات المركزية ٢٠٢٧','نماذج ١ إلى ٣ · ٤٠ سؤالًا لكل نموذج · تصحيح فوري بعد كل سؤال.',tests('sim-central-2027-practice')),pair('الاختبارات المعيارية ٣ و٤ و٥','خمسون سؤالًا لكل اختبار، والخيارات الأربعة في صف واحد كما في الورقة.',tests('standard-2026-scored'))]);
  if(gradeFolders(Q.get('section'),folder,active,trail,gradeLabels[g],{
   lessons:[...(lessonCourse?grade7LessonVideoGroups():[]),['فيديوهات الشرح',videos]],
   practice:[...(lessonCourse?grade7SchoolBankGroups('practice'):[]),...(g===9&&t===1?[['تدريبات بحسب فصول الكتاب',grade9ChapterEntries(true)]]:[]),['تدريبات الفصل',practice],['تدريبات على النماذج السابقة',pastPractice]],
