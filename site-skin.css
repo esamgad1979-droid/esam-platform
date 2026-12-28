@@ -1,0 +1,60 @@
+/* إضافات المنصة فوق طبقة التصميم: تصحيحات صغيرة خاصة بمحتوى الموقع،
+   ليست من باقة التصميم. تُحمّل بعد style.css. */
+
+/* شريط التواصل: لا يفيض على الشاشات الصغيرة */
+.contact-row { flex-wrap: wrap; row-gap: 4px; }
+.contact-phone, .chat-link { min-width: 0; }
+.contact-phone span { white-space: nowrap; }
+@media (max-width: 420px) {
+  .contact-person { display: none; }
+  .contact-bar { font-size: 12.5px; }
+}
+
+/* الشريط السفلي: صندوق بحدود الصندوق حتى لا يفيض على 320 */
+.bottom-links { box-sizing: border-box; width: 100%; max-width: 100vw; overflow: hidden; }
+
+/* الشريط السفلي: تسميات لا تلتف */
+.bottom-links a { min-width: 0; }
+.bottom-links span { white-space: nowrap; font-size: 11.5px; }
+
+/* صور المحتوى: لا تتجاوز الإطار */
+.office-shot img { max-height: 460px; object-fit: cover; }
+.lesson-cover .cover-art { max-height: 82%; }
+
+/* عنوان الهيرو: يحافظ على سطرين إلى ثلاثة على الجوال */
+@media (max-width: 520px) {
+  .hero-grid { grid-template-columns: 66% 34%; }
+  .hero h1 { font-size: clamp(20px, 5.85vw, 26px); line-height: 1.34; }
+  .hero .intro-copy { font-size: 14.5px; }
+  .teacher-visual { width: 26vw; }
+}
+
+/* أرقام عربية في بطاقات المحتوى مع اتجاه صحيح */
+.lesson-meta, .card-foot, .cover-time { font-variant-numeric: normal; }
+
+/* أقسام المكتبة: تسمح بالالتفاف على الشاشات الضيقة بدل الفيض */
+.pills { max-width: 100%; }
+@media (max-width: 460px) {
+  .library-shortcut .category-links { flex-wrap: wrap; justify-content: center; }
+  .library-shortcut .category-links { gap: 6px; }
+  .library-shortcut .category-links a { flex: 0 1 auto; padding-inline: 9px; font-size: 12.5px; min-height: 38px; }
+}
+
+/* رأس الصفحة الرئيسية: شعارنا + أيقونة بحث + زر أزرق + قائمة، مثل بقية الصفحات */
+.site-head .icon-btn { width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid #e3e9f3; border-radius: 999px; background: #f7fbff; color: #132649; }
+.site-head .icon-btn svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2; }
+.site-head .icon-btn img { width: 20px; height: 20px; }
+.site-head .brand { gap: 9px; }
+.site-head .brand .hex { flex: none; }
+.site-head .brand span { font-family: var(--display, "Alexandria", sans-serif); font-weight: 800; color: #132649; letter-spacing: 0; }
+.site-head .header-controls .btn-blue { background: #2258eb; border-color: #2258eb; color: #fff; border-radius: 999px; font-weight: 700; }
+@media (max-width: 400px) {
+  .site-head .header-content { gap: 2px; }
+  .site-head .brand { gap: 5px; min-width: 0; }
+  .site-head .brand .hex { width: 26px; height: 26px; }
+  .site-head .brand span { font-size: 15px; white-space: nowrap; }
+  .site-head .header-controls { gap: 4px; }
+  .site-head .icon-btn { width: 32px; height: 32px; }
+  .site-head .icon-btn svg { width: 16px; height: 16px; }
+  .site-head .header-controls .btn-blue { padding-inline: 9px; font-size: 12px; min-height: 32px; }
+}

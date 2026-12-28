@@ -1,0 +1,370 @@
+/* طبقة تصميم المنصة على الصفحات الداخلية.
+   تحوّل ألوان وخطوط وأشكال الصفحات القديمة إلى لغة التصميم المعتمدة،
+   دون تغيير أي محتوى أو مسار أو نص. تُحمّل بعد أنماط كل صفحة. */
+
+@import url('css/fonts.css');
+
+:root {
+  --cream: #f7fbff;
+  --paper: #ffffff;
+  --mint: #e9f5ee;
+  --olive: #2258eb;
+  --olive-d: #132649;
+  --orange: #ffcc20;
+  --gold: #ffcc20;
+  --ink: #132649;
+  --grey: #5b6e8b;
+  --muted: #5b6e8b;
+  --line: #e3e9f3;
+  --copy: #425575;
+  --blue: #2258eb;
+  --navy: #132649;
+  --pale: #f7fbff;
+  --body: 'Readex Pro Variable', 'Readex Pro', system-ui, sans-serif;
+  --display: 'Alexandria Variable', 'Alexandria', system-ui, sans-serif;
+  --hero-type: 'Cairo Variable', 'Cairo', system-ui, sans-serif;
+}
+
+html, body {
+  font-family: var(--body);
+  color: var(--ink);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, .ttl, .wtx, .wmT, .abio h2, .sbrand {
+  font-family: var(--display);
+  color: var(--ink);
+  letter-spacing: 0;
+}
+
+p, li, .tx, .sub, .cap, .hint { color: var(--copy); }
+
+/* توحيد الخطوط: كل النصوص بخط النص، والعناوين بخط العرض */
+body * { font-family: inherit; }
+h1, h2, h3, h4, h5, h6,
+.wtx, .wmT .wtx, .ttl, .sbrand, .abio h2, .hero-title {
+  font-family: var(--display);
+}
+
+/* أزرار */
+button, .btn, .hbtn, a.hbtn, .cta, .pf {
+  border-radius: 13px;
+}
+button, .btn, .hbtn {
+  min-height: 48px;
+  font-family: var(--body);
+  font-weight: 600;
+}
+
+/* بطاقات */
+.ccard, .rv, .sgrid, .scell, .card, .box, .panel, .pv, .sq {
+  border-radius: 21px;
+  border-color: var(--line);
+}
+
+/* شعار الهيكس في رأس الصفحات القديمة: من الذهبي إلى النيلي/الأزرق */
+.hex polygon { stroke: var(--navy) !important; }
+.hex g[fill] path, .hex path[fill]:not([fill="none"]) { fill: var(--blue) !important; }
+.hex path[stroke]:not([fill]) { stroke: var(--blue) !important; }
+.hex circle { fill: var(--blue) !important; }
+
+/* شريط صفحات الدراسة */
+.sbar {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 6px 22px #1326490a;
+  font-family: var(--body);
+}
+.sbar .sbrand { font-family: var(--display); color: var(--ink); }
+.sbar nav a { color: var(--grey); border-radius: 10px; }
+.sbar nav a:hover, .sbar nav a[aria-current="page"] { color: var(--blue); }
+
+/* الأرقام والوحدات تبقى كما هي، مع تباعد أوضح */
+.num, .count { font-variant-numeric: tabular-nums; }
+
+/* على الشاشات الضيقة: لا فيض أفقي */
+@media (max-width: 460px) {
+  body { overflow-x: hidden; }
+  .ccard, .rv, .sgrid, .scell { border-radius: 17px; }
+}
+
+/* ===== صفحات الدراسة (study.html): لغة التصميم الجديدة ===== */
+.study-page {
+  background: #f7fbff;
+  color: #132649;
+  font-family: var(--body);
+}
+.study-page .sbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: #fff;
+  color: #132649;
+  border-bottom: 1px solid #e3e9f3;
+  box-shadow: 0 6px 22px #1326490a;
+}
+.study-page .sbar a { color: #425575; border-radius: 10px; }
+.study-page .sbar a:hover { color: #2258eb; background: #f2f7ff; }
+.study-page .sbrand { color: #132649; }
+.study-page .swrap h1,
+.study-page .swrap h2,
+.study-page .swrap h3 { color: #132649; }
+
+.study-page .scell,
+.study-page .sqbox {
+  background: #fff;
+  border: 1px solid #e3e9f3;
+  border-radius: 21px;
+  box-shadow: 0 6px 20px #1326490a;
+}
+.study-page .scell p,
+.study-page .snote { color: #425575; }
+
+.study-page .sbtn,
+.study-page button,
+.study-page select {
+  border-radius: 13px;
+  border-color: #e3e9f3;
+  background: #fff;
+  color: #132649;
+  min-height: 48px;
+  font-family: var(--body);
+  font-weight: 600;
+}
+.study-page .sbtn:hover,
+.study-page button:hover:not(:disabled) { background: #f2f7ff; }
+.study-page .sbtn.primary,
+.study-page button[aria-pressed="true"] { background: #2258eb; border-color: #2258eb; color: #fff; }
+.study-page :focus-visible { outline: 3px solid #2258eb; outline-offset: 2px; }
+
+.study-page .sfeedback { background: #e9f5ee; border-radius: 16px; }
+.study-page .sfeedback[data-mark="bad"],
+.study-page .salert { background: #fdecec; }
+.study-page .seg-tag { background: #e9f5ee; color: #132649; }
+.study-page .seg-tree .scell { border-inline-start: 1px solid #e3e9f3; }
+
+/* ألوان البطاقات: تدرجات المسارات في التصميم */
+#study.study-colors { --study-red: #132649; --study-green: #2258eb; --study-blue: #2258eb; --study-purple: #2258eb; --study-teal: #2258eb; }
+#study.study-colors > h1,
+#study.study-colors .r8-hero > h1 {
+  color: #132649;
+  border-inline-start-color: #2258eb;
+  font-family: var(--display);
+}
+#study.study-colors > h2,
+#study.study-colors .seg-tree > h2,
+#study.study-colors .r8-section-head h2 { color: #132649; font-family: var(--display); }
+#study.study-colors .r8-hero > h1 { color: #fff; }
+#study.study-colors .r8-chapter :is(h3, .r8-eyebrow) { color: #2258eb; }
+
+#study.study-colors :is(.scell, .study-stages > .sbtn):where([data-palette]) {
+  border: 1px solid #e3e9f3;
+  border-inline-start-width: 1px;
+  color: #132649;
+  box-shadow: 0 6px 20px #1326490a;
+}
+#study.study-colors :is(.scell, .study-stages > .sbtn)[data-palette="mint"] { --card-fill: #e9f5ee; --card-edge: #d3ecdf; --card-ink: #132649; }
+#study.study-colors :is(.scell, .study-stages > .sbtn)[data-palette="sky"] { --card-fill: #e9f5ff; --card-edge: #cfe6fb; --card-ink: #132649; }
+#study.study-colors :is(.scell, .study-stages > .sbtn)[data-palette="violet"] { --card-fill: #f2ecff; --card-edge: #e2d6fb; --card-ink: #132649; }
+#study.study-colors :is(.scell, .study-stages > .sbtn)[data-palette="sun"] { --card-fill: #fff6d9; --card-edge: #f6e4ad; --card-ink: #132649; }
+#study.study-colors :is(.scell, .study-stages > .sbtn)[data-palette="rose"] { --card-fill: #fff0f3; --card-edge: #f8d9e1; --card-ink: #132649; }
+
+/* ===== رأس وهيرو الصفحات الداخلية ===== */
+.shero { background: radial-gradient(120% 90% at 50% 10%, #2258eb 0%, #132649 52%, #0f1d38 100%) !important; }
+.htb { background: transparent !important; box-shadow: none !important; }
+
+/* الشريط السفلي في الصفحات الداخلية */
+.tabbar { background: #fff !important; border-top: 1px solid #e3e9f3 !important; box-shadow: 0 -6px 22px #1326490f !important; }
+.tabbar a { color: #5b6e8b !important; }
+.tabbar a[aria-current="page"], .tabbar a.on { color: #2258eb !important; }
+
+/* الأزرار الأساسية */
+.go a, .acta .btn, .cta .btn, a.btn.primary, .hbtn.primary {
+  background: #2258eb !important;
+  color: #fff !important;
+  border-color: #2258eb !important;
+  border-radius: 13px;
+  min-height: 48px;
+  box-shadow: 0 8px 20px #2258eb24;
+}
+
+/* بطاقات وألواح المحتوى: بيضاء بحدود رقيقة */
+.shero + * .wrap, .card, .panel { border-radius: 21px; }
+
+/* أزرار بطاقات الدراسة: أبيض بحد أزرق */
+.study-page .scell .sbtn,
+.study-page .sfolders .sbtn {
+  background: #fff;
+  border-color: #2258eb;
+  color: #2258eb;
+}
+.study-page .scell .sbtn:hover,
+.study-page .sfolders .sbtn:hover { background: #eef4ff; }
+
+/* شريط الرأس: نيلي موحّد على كل الصفحات الداخلية */
+.htb { background: #132649 !important; }
+.htb .wtx { color: #fff; }
+.htb .wsub { color: #9fb0c9; }
+.htb .sp.hbtn { color: #fff; border-color: #ffffff2e; background: #ffffff12; }
+.htb .pf { color: #fff; border-color: #ffffff2e; }
+
+/* ===== شريط التواصل في الصفحات الداخلية ===== */
+.skin-contact { background: #e9f5ee; color: #132649; font-family: var(--body); font-size: 13px; }
+.skin-contact-row {
+  max-width: 1050px; margin: auto; padding: 7px 16px;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+}
+.skin-phone, .skin-chat {
+  display: inline-flex; align-items: center; gap: 6px;
+  color: #132649; text-decoration: none; font-weight: 600; font-size: 13px;
+}
+.skin-phone bdi { font-variant-numeric: tabular-nums; }
+.skin-phone img, .skin-chat img { flex: none; }
+
+/* رأس أبيض مثل الصفحة الرئيسية */
+.htb { background: #fff !important; box-shadow: 0 1px 0 #e3e9f3 !important; color: #132649; }
+.htb .wtx { color: #132649; font-family: var(--display); }
+.htb .wsub { color: #5b6e8b; }
+.htb .sp.hbtn { color: #132649; background: #f7fbff; border-color: #e3e9f3; }
+.htb .pf { background: #2258eb; color: #fff; border-color: #2258eb; }
+.htb .hex polygon { stroke: #132649 !important; }
+
+/* بطاقات المكتبة والكورسات */
+.ccard { background: #fff; border: 1px solid #e3e9f3; border-radius: 21px; overflow: hidden; box-shadow: 0 8px 24px #1326490d; }
+.ccard .bnr { border-radius: 0; }
+.ccard .bd b { font-family: var(--display); color: #132649; }
+.ccard .bd p { color: #425575; }
+.ccard .acts .p { background: #2258eb; color: #fff; border-color: #2258eb; border-radius: 13px; min-height: 48px; }
+.ccard .acts .s { background: #fff; color: #2258eb; border: 1px solid #2258eb; border-radius: 13px; min-height: 48px; }
+
+/* تذييل الصفحات الداخلية */
+.credit { background: #f7fbff; border-top: 1px solid #e3e9f3; color: #5b6e8b; }
+.credit-name { color: #2258eb; }
+
+/* أيقونات الرأس: واضحة على الأبيض */
+.htb .sp.hbtn { color: #132649 !important; }
+.htb .sp.hbtn svg, .htb .sp.hbtn .ico { stroke: #132649 !important; fill: none; color: #132649 !important; }
+.htb .pf svg { stroke: #fff !important; }
+.htb .pf { color: #fff !important; }
+
+/* أزرار بطاقات الدراسة */
+.study-page .scell .sbtn { background: #fff !important; border: 1px solid #2258eb !important; color: #2258eb !important; }
+.htb .sp.hbtn svg * { stroke: #132649 !important; }
+.htb .sp.hbtn svg [fill]:not([fill="none"]) { fill: #132649 !important; }
+
+/* ===== رأس مثل تصميم شهد: بحث + زر أزرق + قائمة ===== */
+.skin-cta {
+  display: inline-flex; align-items: center; justify-content: center;
+  background: #2258eb; color: #fff !important; font-family: var(--body); font-weight: 700;
+  font-size: 13.5px; min-height: 40px; padding: 0 16px; border-radius: 12px;
+  text-decoration: none; box-shadow: 0 6px 16px #2258eb2e; white-space: nowrap;
+}
+.skin-menu-btn { display: inline-flex; }
+.skin-menu {
+  display: none; position: absolute; inset-inline-end: 16px; top: 100%; z-index: 40;
+  background: #fff; border: 1px solid #e3e9f3; border-radius: 16px; padding: 8px;
+  box-shadow: 0 18px 40px #1326491a; min-width: 180px;
+}
+.skin-menu.open { display: grid; gap: 2px; }
+.skin-menu a { padding: 10px 12px; border-radius: 10px; color: #132649; text-decoration: none; font-size: 14px; font-weight: 600; }
+.skin-menu a:hover { background: #f2f7ff; color: #2258eb; }
+.htb { position: relative; }
+.skin-search-link { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 12px; background: #f7fbff; color: #132649; }
+.skin-search-link svg { width: 20px; height: 20px; }
+
+/* ===== مكتبة الدروس: ترويسة وبطاقات ===== */
+.crumb { font-size: 12.5px; color: #5b6e8b; margin: 0 0 6px; }
+.crumb a { color: #2258eb; text-decoration: none; }
+.lsearch { position: relative; margin: 14px 0 10px; }
+.lsearch input {
+  width: 100%; box-sizing: border-box; min-height: 50px; border-radius: 16px;
+  border: 1px solid #e3e9f3; background: #fff; padding: 0 46px 0 16px;
+  font-family: var(--body); font-size: 14.5px; color: #132649;
+}
+.lsearch svg { position: absolute; inset-inline-start: 16px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; color: #5b6e8b; }
+.ccard { display: flex; flex-direction: column; background: #fff; border: 1px solid #e3e9f3; border-radius: 21px; overflow: hidden; box-shadow: 0 10px 26px #1326490f; }
+.ccard .bnr {
+  position: relative; aspect-ratio: 2.1; background: linear-gradient(160deg, #ceebff, #e9f5ff);
+  display: grid; place-items: center; padding: 0; background-size: cover;
+}
+.ccard .bnr .cover-art { width: 58%; max-height: 84%; object-fit: contain; }
+.ccard .bnr .cat {
+  position: absolute; top: 12px; inset-inline-start: 12px; background: #ffffffd9; color: #132649;
+  border-radius: 999px; padding: 5px 12px; font-size: 11.5px; font-weight: 700;
+}
+.ccard .bd { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; }
+.ccard .bd b { font-family: var(--display); font-size: 18px; color: #132649; }
+.ccard .bd p { font-size: 13.5px; color: #425575; margin: 0; }
+.ccard .acts { display: flex; gap: 8px; margin-top: 4px; }
+.ccard .acts a { flex: 1; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 12px; font-weight: 700; font-size: 13.5px; text-decoration: none; }
+.ccard .acts .p { background: #2258eb; color: #fff; }
+.ccard .acts .s { background: #fff; color: #2258eb; border: 1px solid #2258eb; }
+
+/* ===== صفحة الدرس ===== */
+.shero.lhero { background: #f7fbff !important; padding-bottom: 0 !important; }
+.shero.lhero .sin { padding-block: 10px 18px; }
+.shero.lhero .kick { color: #2258eb; }
+.shero.lhero h1 { color: #132649; }
+.lcrumb { max-width: 1050px; margin: 0 auto; padding: 14px 16px 0; font-size: 12.5px; color: #5b6e8b; }
+.lcrumb a { color: #2258eb; text-decoration: none; }
+.video {
+  aspect-ratio: 2.1; border-radius: 21px; background: linear-gradient(160deg, #ceebff, #e9f5ff);
+  display: grid; place-items: center; overflow: hidden;
+  margin: 0 auto 12px; max-width: 1050px; width: calc(100% - 32px);
+}
+/* عندما يحمل البطاقة فيديو حقيقي: نسبة 16/9 حتى يملأ الإطار بلا أشرطة */
+.video.ratio-player { aspect-ratio: 16 / 9; background: #e8f1fd; }
+.video.ratio-player video { border-radius: 21px; }
+.shero.lhero + .video { margin-top: 14px; }
+.ratio-direct { font-size: 12.5px !important; font-weight: 600 !important; color: #2258eb !important; margin: 6px 16px 0 !important; }
+.video video { width: 100%; height: 100%; object-fit: contain; background: #0f1d38; border-radius: 21px; }
+.video .pb { background: #2258eb; color: #fff; border-radius: 999px; }
+.lacts .btn { background: #2258eb !important; color: #fff !important; border-color: #2258eb !important; border-radius: 13px; min-height: 48px; }
+.lacts .btn.out { background: #fff !important; color: #2258eb !important; border: 1px solid #2258eb !important; }
+
+/* ===== روابط كورسات التأسيس كشرائح مثل تصميمها ===== */
+.newcourses { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; padding: 0; }
+.newcourses a {
+  display: inline-flex; align-items: center; min-height: 38px; padding: 0 15px;
+  border: 1px solid #dbe4f2; border-radius: 999px; background: #fff; color: #132649;
+  font-size: 12.5px; font-weight: 700; text-decoration: none; line-height: 1.3;
+}
+
+/* ===== أزرار بطاقات المراحل ===== */
+.study-page .scell .sbtn, .study-page .study-stages > .sbtn {
+  background: #fff !important; border: 1px solid #2258eb !important; color: #2258eb !important;
+  border-radius: 999px !important; min-height: 40px; padding-inline: 18px; font-weight: 700;
+}
+
+/* رأس الجوال: لا تزاحم بين الشعار والأزرار */
+.htb { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-inline: 14px; }
+.htb .wm { min-width: 0; }
+.htb .end { gap: 8px; flex: none; }
+@media (max-width: 560px) {
+  .htb .wsub { display: none; }
+  .htb .wtx { font-size: 16px; white-space: nowrap; }
+  .htb .wm svg { width: 30px; height: 30px; }
+  .htb .wm img { width: 30px; height: 30px; }
+  .skin-cta { font-size: 12.5px; padding: 0 12px; min-height: 38px; }
+  .htb .sp.hbtn { width: 36px; height: 36px; min-height: 36px; padding: 0; }
+  .htb .sp.hbtn svg { width: 18px; height: 18px; }
+}
+
+/* الشريط السفلي (.tabs) بألوان التصميم */
+.tabs { background: #fff !important; border-top: 1px solid #e3e9f3 !important; box-shadow: 0 -6px 22px #1326490f !important; }
+.tabs a { color: #5b6e8b !important; }
+.tabs a.on, .tabs a[aria-current="page"] { color: #2258eb !important; }
+.tabs .pill { background: #e9f1ff !important; }
+
+/* غلاف البطاقة: الصورة داخل الإطار */
+.ccard .bnr { aspect-ratio: 2.1; overflow: hidden; }
+.ccard .bnr .cover-art { width: auto !important; height: 76% !important; max-width: 78% !important; object-fit: contain; }
+.ccard > .bnr {
+  height: auto !important; aspect-ratio: 2.1 !important; overflow: hidden !important;
+  display: grid !important; place-items: center !important;
+  background: linear-gradient(160deg, #ceebff, #e9f5ff) !important;
+}
+.ccard > .bnr::after { display: none !important; }
+.ccard > .bnr > .cover-art { height: 74% !important; width: auto !important; max-width: 80% !important; position: static !important; }
+.ccard > .bnr > .cat { background: #ffffffd9 !important; color: #132649 !important; backdrop-filter: none !important; }
