@@ -80,3 +80,12 @@
   }
   .main-links.open a { display: block; width: 100%; min-height: 44px; line-height: 44px; padding-inline: 6px; }
 }
+
+/* header wordmark: graduation cap over open book + bigger bold name (28 Dec 2026) */
+.site-head .brand>svg.hex{display:none!important}
+.site-head .brand::before{content:"";flex:none;width:32px;height:32px;background:url(assets/wordmark-icon.svg) center/contain no-repeat}
+.site-head .brand span{font-size:19px;font-weight:900;letter-spacing:-.2px;color:#132649}
+@media (min-width:751px){.site-head .brand::before{width:43px;height:43px}.site-head .brand span{font-size:27px}}
+
+.site-head .brand span{display:flex;flex-direction:column;line-height:1.08}
+.site-head .brand span::after{content:"التعليمية";font-size:.52em;font-weight:700;color:#5b6e8b;letter-spacing:0;margin-top:1px}

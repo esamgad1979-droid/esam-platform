@@ -862,3 +862,12 @@ button, .btn, .hbtn {
   body.study-page .scell{padding:20px 20px 18px !important}
 }
 @media (min-width:751px){ body.study-page .swrap{padding-bottom:130px !important} }
+
+/* header wordmark: graduation cap over open book + bigger bold name (28 Dec 2026) */
+.htb .wm>svg.hex{display:none!important}
+.htb .wm::before{content:"";flex:0 0 auto;width:31px;height:31px;background:url(assets/wordmark-icon.svg) center/contain no-repeat}
+.htb .wm .wmT .wtx{font-size:19px!important;font-weight:900!important;letter-spacing:-.2px;color:#132649}
+@media (min-width:751px){.htb .wm::before{width:42px;height:42px}.htb .wm .wmT .wtx{font-size:26px!important}}
+
+.htb .wm .wmT .wsub{display:block!important;font-size:11px!important;font-weight:700!important;color:#5b6e8b!important;margin-top:2px!important;letter-spacing:0!important;line-height:1.2!important}
+@media (min-width:751px){.htb .wm .wmT .wsub{font-size:15px!important}}
