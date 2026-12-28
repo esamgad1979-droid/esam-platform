@@ -252,3 +252,119 @@ button, .btn, .hbtn {
 .study-page .scell .sbtn { background: #fff !important; border: 1px solid #2258eb !important; color: #2258eb !important; }
 .htb .sp.hbtn svg * { stroke: #132649 !important; }
 .htb .sp.hbtn svg [fill]:not([fill="none"]) { fill: #132649 !important; }
+
+/* ===== رأس مثل تصميم شهد: بحث + زر أزرق + قائمة ===== */
+.skin-cta {
+  display: inline-flex; align-items: center; justify-content: center;
+  background: #2258eb; color: #fff !important; font-family: var(--body); font-weight: 700;
+  font-size: 13.5px; min-height: 40px; padding: 0 16px; border-radius: 12px;
+  text-decoration: none; box-shadow: 0 6px 16px #2258eb2e; white-space: nowrap;
+}
+.skin-menu-btn { display: inline-flex; }
+.skin-menu {
+  display: none; position: absolute; inset-inline-end: 16px; top: 100%; z-index: 40;
+  background: #fff; border: 1px solid #e3e9f3; border-radius: 16px; padding: 8px;
+  box-shadow: 0 18px 40px #1326491a; min-width: 180px;
+}
+.skin-menu.open { display: grid; gap: 2px; }
+.skin-menu a { padding: 10px 12px; border-radius: 10px; color: #132649; text-decoration: none; font-size: 14px; font-weight: 600; }
+.skin-menu a:hover { background: #f2f7ff; color: #2258eb; }
+.htb { position: relative; }
+.skin-search-link { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 12px; background: #f7fbff; color: #132649; }
+.skin-search-link svg { width: 20px; height: 20px; }
+
+/* ===== مكتبة الدروس: ترويسة وبطاقات ===== */
+.crumb { font-size: 12.5px; color: #5b6e8b; margin: 0 0 6px; }
+.crumb a { color: #2258eb; text-decoration: none; }
+.lsearch { position: relative; margin: 14px 0 10px; }
+.lsearch input {
+  width: 100%; box-sizing: border-box; min-height: 50px; border-radius: 16px;
+  border: 1px solid #e3e9f3; background: #fff; padding: 0 46px 0 16px;
+  font-family: var(--body); font-size: 14.5px; color: #132649;
+}
+.lsearch svg { position: absolute; inset-inline-start: 16px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; color: #5b6e8b; }
+.ccard { display: flex; flex-direction: column; background: #fff; border: 1px solid #e3e9f3; border-radius: 21px; overflow: hidden; box-shadow: 0 10px 26px #1326490f; }
+.ccard .bnr {
+  position: relative; aspect-ratio: 2.1; background: linear-gradient(160deg, #ceebff, #e9f5ff);
+  display: grid; place-items: center; padding: 0; background-size: cover;
+}
+.ccard .bnr .cover-art { width: 58%; max-height: 84%; object-fit: contain; }
+.ccard .bnr .cat {
+  position: absolute; top: 12px; inset-inline-start: 12px; background: #ffffffd9; color: #132649;
+  border-radius: 999px; padding: 5px 12px; font-size: 11.5px; font-weight: 700;
+}
+.ccard .bd { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; }
+.ccard .bd b { font-family: var(--display); font-size: 18px; color: #132649; }
+.ccard .bd p { font-size: 13.5px; color: #425575; margin: 0; }
+.ccard .acts { display: flex; gap: 8px; margin-top: 4px; }
+.ccard .acts a { flex: 1; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 12px; font-weight: 700; font-size: 13.5px; text-decoration: none; }
+.ccard .acts .p { background: #2258eb; color: #fff; }
+.ccard .acts .s { background: #fff; color: #2258eb; border: 1px solid #2258eb; }
+
+/* ===== صفحة الدرس ===== */
+.shero.lhero { background: #f7fbff !important; padding-bottom: 0 !important; }
+.shero.lhero .sin { padding-block: 10px 18px; }
+.shero.lhero .kick { color: #2258eb; }
+.shero.lhero h1 { color: #132649; }
+.lcrumb { max-width: 1050px; margin: 0 auto; padding: 14px 16px 0; font-size: 12.5px; color: #5b6e8b; }
+.lcrumb a { color: #2258eb; text-decoration: none; }
+.video {
+  aspect-ratio: 2.1; border-radius: 21px; background: linear-gradient(160deg, #ceebff, #e9f5ff);
+  display: grid; place-items: center; overflow: hidden;
+  margin: 0 auto 12px; max-width: 1050px; width: calc(100% - 32px);
+}
+/* عندما يحمل البطاقة فيديو حقيقي: نسبة 16/9 حتى يملأ الإطار بلا أشرطة */
+.video.ratio-player { aspect-ratio: 16 / 9; background: #e8f1fd; }
+.video.ratio-player video { border-radius: 21px; }
+.shero.lhero + .video { margin-top: 14px; }
+.ratio-direct { font-size: 12.5px !important; font-weight: 600 !important; color: #2258eb !important; margin: 6px 16px 0 !important; }
+.video video { width: 100%; height: 100%; object-fit: contain; background: #0f1d38; border-radius: 21px; }
+.video .pb { background: #2258eb; color: #fff; border-radius: 999px; }
+.lacts .btn { background: #2258eb !important; color: #fff !important; border-color: #2258eb !important; border-radius: 13px; min-height: 48px; }
+.lacts .btn.out { background: #fff !important; color: #2258eb !important; border: 1px solid #2258eb !important; }
+
+/* ===== روابط كورسات التأسيس كشرائح مثل تصميمها ===== */
+.newcourses { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; padding: 0; }
+.newcourses a {
+  display: inline-flex; align-items: center; min-height: 38px; padding: 0 15px;
+  border: 1px solid #dbe4f2; border-radius: 999px; background: #fff; color: #132649;
+  font-size: 12.5px; font-weight: 700; text-decoration: none; line-height: 1.3;
+}
+
+/* ===== أزرار بطاقات المراحل ===== */
+.study-page .scell .sbtn, .study-page .study-stages > .sbtn {
+  background: #fff !important; border: 1px solid #2258eb !important; color: #2258eb !important;
+  border-radius: 999px !important; min-height: 40px; padding-inline: 18px; font-weight: 700;
+}
+
+/* رأس الجوال: لا تزاحم بين الشعار والأزرار */
+.htb { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-inline: 14px; }
+.htb .wm { min-width: 0; }
+.htb .end { gap: 8px; flex: none; }
+@media (max-width: 560px) {
+  .htb .wsub { display: none; }
+  .htb .wtx { font-size: 16px; white-space: nowrap; }
+  .htb .wm svg { width: 30px; height: 30px; }
+  .htb .wm img { width: 30px; height: 30px; }
+  .skin-cta { font-size: 12.5px; padding: 0 12px; min-height: 38px; }
+  .htb .sp.hbtn { width: 36px; height: 36px; min-height: 36px; padding: 0; }
+  .htb .sp.hbtn svg { width: 18px; height: 18px; }
+}
+
+/* الشريط السفلي (.tabs) بألوان التصميم */
+.tabs { background: #fff !important; border-top: 1px solid #e3e9f3 !important; box-shadow: 0 -6px 22px #1326490f !important; }
+.tabs a { color: #5b6e8b !important; }
+.tabs a.on, .tabs a[aria-current="page"] { color: #2258eb !important; }
+.tabs .pill { background: #e9f1ff !important; }
+
+/* غلاف البطاقة: الصورة داخل الإطار */
+.ccard .bnr { aspect-ratio: 2.1; overflow: hidden; }
+.ccard .bnr .cover-art { width: auto !important; height: 76% !important; max-width: 78% !important; object-fit: contain; }
+.ccard > .bnr {
+  height: auto !important; aspect-ratio: 2.1 !important; overflow: hidden !important;
+  display: grid !important; place-items: center !important;
+  background: linear-gradient(160deg, #ceebff, #e9f5ff) !important;
+}
+.ccard > .bnr::after { display: none !important; }
+.ccard > .bnr > .cover-art { height: 74% !important; width: auto !important; max-width: 80% !important; position: static !important; }
+.ccard > .bnr > .cat { background: #ffffffd9 !important; color: #132649 !important; backdrop-filter: none !important; }
