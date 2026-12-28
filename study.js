@@ -612,9 +612,25 @@ async function gradeLanding(){
  const lessonCourse=st==='middle'&&g===7&&t===1;
  const active=gradeRoute({stage:st,term:t,grade:g});
  const folder=(section)=>gradeRoute({stage:st,term:t,grade:g,section});
+ const isFolderView=Object.hasOwn(gradeFolderSpecs,Q.get('section'));
+ if(!isFolderView){
+  const kinds=[];
+  const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+  const cnt=n=>n===1?'بطاقة واحدة':n===2?'بطاقتان':ar(n)+' بطاقات';
+  const addKind=(title,desc,count,href)=>{if(count<1)return;const t=title+' · '+cnt(count);kinds.push(href?pair(t,desc,href):card(t,desc));};
+  addKind('اختبارات تفاعلية','تظهر الدرجة والشرح بعد التسليم.',scored.length,folder('interactive'));
+  addKind('تدريبات تفاعلية','تصحيح بعد كل محاولة.',practice.length,folder('practice'));
+  addKind('شروح بالفيديو','دروس مرتبة بالفيديو.',videos.length,folder('lessons'));
+  addKind('اختبارات سابقة','نماذج سابقة للتدريب، مع الدرجة والشرح.',pastScored.length+pastPractice.length,'#past');
+  addKind('كتب ومذكرات وملفات','ملفات الطالب والكتب للطباعة.',library.length,'#library');
+  if(kinds.length)root.append(E('h2',null,'اختر نوع المحتوى'),P('كل ما في هذه الصفحة مرتب بحسب نوعه.','snote'),E('div','sgrid',kinds));
+ }
+ {const pastItems=[...pastScored,...pastPractice];
+  if(pastItems.length&&!isFolderView){root.append(E('h2',{id:'past'},'اختبارات سابقة'),E('div','sgrid',pastItems));
+   if(location.hash==='#past'){try{document.getElementById('past').scrollIntoView();}catch(e){}}}}
  if(t===1&&g===9)row('أحدث ما أُضيف',null,[pair('النماذج الوزارية ٢٠٢٧','١٠ نماذج من اختبارات مركزية · تصحيح فوري بعد كل سؤال.',tests('c9-ministry-2027-practice'))]);
  if(t===1&&g===8)row('أحدث ما أُضيف',null,[pair('محاكاة الاختبارات المركزية ٢٠٢٧','نماذج ١ إلى ٣ · ٤٠ سؤالًا لكل نموذج · تصحيح فوري بعد كل سؤال.',tests('sim-central-2027-practice')),pair('الاختبارات المعيارية ٣ و٤ و٥','خمسون سؤالًا لكل اختبار، والخيارات الأربعة في صف واحد كما في الورقة.',tests('standard-2026-scored'))]);
- if(gradeFolders(Q.get('section'),folder,active,trail,gradeLabels[g],{
+ if(isFolderView&&gradeFolders(Q.get('section'),folder,active,trail,gradeLabels[g],{
   lessons:[...(lessonCourse?grade7LessonVideoGroups():[]),['فيديوهات الشرح',videos]],
   practice:[...(lessonCourse?grade7SchoolBankGroups('practice'):[]),...(g===9&&t===1?[['تدريبات بحسب فصول الكتاب',grade9ChapterEntries(true)]]:[]),['تدريبات الفصل',practice],['تدريبات على النماذج السابقة',pastPractice]],
   interactive:[...(lessonCourse?grade7SchoolBankGroups('scored'):[]),...(g===9&&t===1?[['اختبارات بحسب فصول الكتاب',grade9ChapterEntries(false)]]:[]),['اختبارات الفصل',scored],['اختبارات سابقة',pastScored]]
@@ -623,7 +639,7 @@ async function gradeLanding(){
  if(st==='middle'&&g===8&&t===1)row('المراجعة الشاملة',null,[pair('مراجعة الرياضيات بالحل','تدريبات الفصول، واختبارات تفاعلية، وسبورة لكتابة خطوات الحل.',hub({track:'grade8-review'}))]);
  if(st==='secondary'&&g===12)row('كتاب الرياضيات',null,[card('الوصول إلى كتاب الرياضيات من خلال مدرستي','لا يتوفر هنا رابط مباشر للكتاب. تتطلب خدمة مقرراتي حسابًا فعالًا على منصة مدرستي.',external('افتح خدمة مقرراتي','https://moe.gov.sa/ar/services/unified-services-guide/courses'))]);
  else {const books=await saBookCards(g,t);if(books.length){const heading=el('h2',{id:'school-math-books'},'كتاب الرياضيات');root.append(heading,E('div','sgrid',books));if(location.hash==='#school-math-books')heading.scrollIntoView();}}
- if(library.length)row('المذكرات وملفات الطالب',null,library);
+ if(library.length){root.append(E('h2',{id:'library'},'المذكرات وملفات الطالب'),E('div','sgrid',library));}
  root.append(E('div','schips',A('اختيار صف آخر',gradeRoute({stage:st,term:t})),A('تغيير الفصل الدراسي',gradeRoute({stage:st})),A('كل المراحل والموارد الإضافية',gradeRoute())));
 }
 
@@ -1045,7 +1061,18 @@ async function egyptLanding(){
  if(originalPrep2){practice.push(pair('تدريبات في الرياضيات · من أوراق المراجعة','38 تدريبًا في 5 مهارات · تحقّق من إجابتك واقرأ الشرح.',tests('egm2t1-paper-review-practice')));scored.push(pair('اختبار تفاعلي في الرياضيات · من أوراق المراجعة','44 سؤالًا · تقييم ذاتي بلا مراقبة أو مؤقت.',tests('egm2t1-paper-review-scored')));}
  const folder=(view)=>egPart('arabic',{stage:st,term,grade:g,view});
  const past=st==='middle'&&verifiedEgyptPrepT1.includes(g)&&term===1;
- if(gradeFolders(Q.get('view')||section,folder,egPart('arabic',{stage:st,term,grade:g}),trail,grades[g],{
+ const egIsFolderView=Object.hasOwn(gradeFolderSpecs,Q.get('view')||section);
+ if(!egIsFolderView){
+  const kinds=[];
+  const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+  const cnt=n=>n===1?'بطاقة واحدة':n===2?'بطاقتان':ar(n)+' بطاقات';
+  const addKind=(title,desc,count,href)=>{if(count<1)return;const t=title+' · '+cnt(count);kinds.push(href?pair(t,desc,href):card(t,desc));};
+  addKind('اختبارات تفاعلية','تظهر الدرجة والشرح بعد التسليم.',scored.length,folder('interactive'));
+  addKind('تدريبات تفاعلية','تصحيح بعد كل محاولة.',practice.length,folder('practice'));
+  addKind('كتب وملفات الطالب','الكتب الرسمية والمذكرات للطباعة.',books.length,'#library');
+  if(kinds.length)root.append(E('h2',null,'اختر نوع المحتوى'),P('كل ما في هذه الصفحة مرتب بحسب نوعه.','snote'),E('div','sgrid',kinds));
+ }
+ if(egIsFolderView&&gradeFolders(Q.get('view')||section,folder,egPart('arabic',{stage:st,term,grade:g}),trail,grades[g],{
   practice:[['تدريبات الفصل',practice],['امتحانات المحافظات · الفصل الأول',st==='middle'&&g===3&&term===egGovActiveTerm?[egGovEntry('practice')]:[]],['تدريبات على النماذج السابقة',past?[pair('التدريب على النماذج الشاملة السابقة','نفس النماذج · تصحيح بعد كل محاولة.',hub({track:'quiz',bank:'eg'+g,practice:1}))]:[]]],
   interactive:[['اختبارات الفصل',scored],['امتحانات المحافظات · الفصل الأول',st==='middle'&&g===3&&term===egGovActiveTerm?[egGovEntry('scored')]:[]],['اختبارات سابقة',past?[pair('اختبارات شاملة سابقة','3 نماذج · 40 سؤالًا لكل نموذج.',tests('eg'+g))]:[]]]
  },st==='primary'&&term===1&&g<=2))return;
