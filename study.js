@@ -539,15 +539,21 @@ function grade7SchoolBankGroups(mode){
 async function gradeLanding(){
  const st=Q.get('stage'),data=Object.hasOwn(stages,st)?stages[st]:null,t=Number(Q.get('term')),valid=Object.hasOwn(terms,t),g=Number(Q.get('grade'));
  const trail=[['المراحل الدراسية',gradeRoute()]];
- if(!data){
-   const saudi=Q.get('section')==='saudi';
-   frame(saudi?'المنهج السعودي':'المراحل الدراسية','اختر المرحلة، ثم الفصل الدراسي، ثم الصف.');
-   row('المرحلة التعليمية',null,Object.entries(stages).map(([k,[name]])=>pair(name,null,gradeRoute({stage:k}))));
-   if(!saudi)row('موارد إضافية',null,[pair('القدرات','تدريبات واختبارات كمية ولفظية.',hub({track:'qudurat'})),pair('الموهبة','موهبة ١ و٢ و٣.',hub({track:'mawhiba'})),pair('المنهج المصري','كتب وتدريبات واختبارات للقسم العربي وقسم اللغات.',egRoute())]);return;
+ const saudiSection=Q.get('section')==='saudi';
+ const secParam=saudiSection?{section:'saudi'}:{};
+ if(!valid){
+   frame(saudiSection?'المنهج السعودي':'المراحل الدراسية','اختر الفصل الدراسي، ثم المرحلة.',trail);
+   row('الفصل الدراسي',null,[1,2].map(term=>pair(terms[term],term===activeSchoolTerm?null:'قريباً',gradeRoute(Object.assign({term},secParam,st&&data?{stage:st}:{})))));
+   return;
  }
- const [stageName,grades]=data;trail.push([stageName,gradeRoute({stage:st})]);
- if(!valid){frame(stageName,'اختر الفصل الدراسي.',trail.slice(0,-1));row('الفصل الدراسي',null,[1,2].map(term=>pair(terms[term],term===activeSchoolTerm?null:'قريباً',gradeRoute({stage:st,term}))));return;}
- trail.push([terms[t],gradeRoute({stage:st,term:t})]);
+ trail.push([terms[t],gradeRoute(Object.assign({term:t},secParam,st&&data?{stage:st}:{}))]);
+ if(!data){
+   frame(terms[t],'اختر المرحلة.',trail);
+   row('المرحلة التعليمية',null,Object.entries(stages).map(([k,[name]])=>pair(name,null,gradeRoute(Object.assign({stage:k,term:t},secParam)))));
+   if(!saudiSection)row('موارد إضافية',null,[pair('القدرات','تدريبات واختبارات كمية ولفظية.',hub({track:'qudurat'})),pair('الموهبة','موهبة ١ و٢ و٣.',hub({track:'mawhiba'})),pair('المنهج المصري','كتب وتدريبات واختبارات للقسم العربي وقسم اللغات.',egRoute())]);
+   return;
+ }
+ const [stageName,grades]=data;trail.push([stageName,gradeRoute({stage:st,term:t})]);
  if(!grades.includes(g)){frame(terms[t],stageName+' · اختر الصف.',trail.slice(0,-1));row('الصفوف',null,grades.map(grade=>pair(gradeLabels[grade],null,gradeRoute({stage:st,term:t,grade}))));return;}
  const standardGrade=st==='middle'&&g===8&&t===1;
  const gradeSection=Q.get('section');
@@ -783,21 +789,21 @@ async function egPrepLevelsLanding(part,g,level){
 }
 function egSectionView(part,st){
  const data=egSections[part],visible=egVisibleStages(part);
- if(!visible.includes(st)){
-  frame(data.title,part==='arabic'?'الرياضيات بالعربية · المنهج المصري':'الرياضيات بالإنجليزية · المنهج المصري',egBaseTrail());
-  egPathCards('اختر المرحلة',visible.map(id=>egOpen(egStageNames[id],id==='secondary'?(egSecondaryRows(part).length?'كتب الرياضيات، وتدريبات واختبارات بحسب الصف.':'كتب الرياضيات الرسمية فقط.'):null,egPart(part,{stage:id}))));
-  if(part==='arabic')row('امتحانات الصف الثالث الإعدادي',null,[egOpen(egPastTitle,'الفصل الدراسي الأول · ورقة الامتحان بجانب الحل المراجع.',egPastRoute()),egOpen(egGovTitle,'الفصل الدراسي الأول · اختبر نفسك أو تدرّب مع التصحيح.',egGovRoute())]);return;
- }
  const egTerm=Number(Q.get('term')),egHasGrade=!!Q.get('grade');
  if(!egHasGrade&&egTerm!==1&&egTerm!==2){
-  frame(egStageNames[st],'اختر الفصل الدراسي.',[...egPartTrail(part),[egStageNames[st],egPart(part,{stage:st})]]);
-  row('الفصل الدراسي',null,[1,2].map(t=>pair(terms[t],t===1?null:'قريباً',egPart(part,{stage:st,term:t}))));
+  frame(data.title,part==='arabic'?'الرياضيات بالعربية · المنهج المصري':'الرياضيات بالإنجليزية · المنهج المصري',egBaseTrail());
+  row('الفصل الدراسي',null,[1,2].map(t=>pair(terms[t],t===1?null:'قريباً',egPart(part,{term:t}))));
   return;
  }
  if(!egHasGrade&&egTerm===2){
-  frame(terms[2],'قريباً · المحتوى قيد الإعداد. المتاح الآن هو الفصل الدراسي الأول.',[...egPartTrail(part),[egStageNames[st],egPart(part,{stage:st})],[terms[2],egPart(part,{stage:st,term:2})]]);
-  root.append(E('div','schips',chip('ارجع إلى الفصل الدراسي الأول',egPart(part,{stage:st,term:1}))));
+  frame(terms[2],'قريباً · المحتوى قيد الإعداد. المتاح الآن هو الفصل الدراسي الأول.',[...egPartTrail(part),[terms[2],egPart(part,{term:2})]]);
+  root.append(E('div','schips',chip('ارجع إلى الفصل الدراسي الأول',egPart(part,{term:1}))));
   return;
+ }
+ if(!visible.includes(st)){
+  frame(data.title,part==='arabic'?'الرياضيات بالعربية · المنهج المصري':'الرياضيات بالإنجليزية · المنهج المصري',egBaseTrail());
+  egPathCards('اختر المرحلة',visible.map(id=>egOpen(egStageNames[id],id==='secondary'?(egSecondaryRows(part).length?'كتب الرياضيات، وتدريبات واختبارات بحسب الصف.':'كتب الرياضيات الرسمية فقط.'):null,egPart(part,{stage:id,term:egTerm}))));
+  if(part==='arabic')row('امتحانات الصف الثالث الإعدادي',null,[egOpen(egPastTitle,'الفصل الدراسي الأول · ورقة الامتحان بجانب الحل المراجع.',egPastRoute()),egOpen(egGovTitle,'الفصل الدراسي الأول · اختبر نفسك أو تدرّب مع التصحيح.',egGovRoute())]);return;
  }
  frame(egStageNames[st],data.short+' · المنهج المصري',egPartTrail(part));
  const grades=st==='secondary'?egBookGrades.secondary:egStages[st][1];
@@ -990,7 +996,7 @@ async function egyptLanding(){
  if(Q.get('section')==='books')return egyptBooksLanding();
  const st=Q.get('stage'), section=Q.get('section'), data=Object.hasOwn(egStages,st)?egStages[st]:null,t=Number(Q.get('term')),g=Number(Q.get('grade'));
  if(!section&&!st){
-  frame('رياضيات المنهج المصري · عربي ولغات','اختر القسم، ثم المرحلة والصف. المتاح هنا رياضيات الفصل الدراسي الأول.',[['المراحل والموارد',gradeRoute()]]);
+  frame('رياضيات المنهج المصري · عربي ولغات','اختر القسم، ثم الفصل الدراسي، ثم المرحلة والصف.',[['المراحل والموارد',gradeRoute()]]);
   egPathCards('اختر القسم',Object.entries(egSections).map(([id,d])=>card(d.title,d.detail,E('div','seg-choice',el('span',{class:'seg-tag','aria-hidden':'true'},d.mark),el('a',{href:egPart(id),class:'sbtn primary','aria-label':'افتح '+d.short},'افتح القسم')))));row('مسارات مستقلة',null,[ebEntry()]);return;
  }
  if(st==='secondary'&&Object.hasOwn(egBookGrades.secondary,g)){if((g===3?Q.get('scope')==='annual':t!==2)&&egSecondaryRows('arabic',g).length)return egSecondaryLanding('arabic',g);return egyptBooksLanding();}
