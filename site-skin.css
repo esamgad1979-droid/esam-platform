@@ -39,3 +39,22 @@
   .library-shortcut .category-links { gap: 6px; }
   .library-shortcut .category-links a { flex: 0 1 auto; padding-inline: 9px; font-size: 12.5px; min-height: 38px; }
 }
+
+/* رأس الصفحة الرئيسية: شعارنا + أيقونة بحث + زر أزرق + قائمة، مثل بقية الصفحات */
+.site-head .icon-btn { width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid #e3e9f3; border-radius: 999px; background: #f7fbff; color: #132649; }
+.site-head .icon-btn svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2; }
+.site-head .icon-btn img { width: 20px; height: 20px; }
+.site-head .brand { gap: 9px; }
+.site-head .brand .hex { flex: none; }
+.site-head .brand span { font-family: var(--display, "Alexandria", sans-serif); font-weight: 800; color: #132649; letter-spacing: 0; }
+.site-head .header-controls .btn-blue { background: #2258eb; border-color: #2258eb; color: #fff; border-radius: 999px; font-weight: 700; }
+@media (max-width: 400px) {
+  .site-head .header-content { gap: 2px; }
+  .site-head .brand { gap: 5px; min-width: 0; }
+  .site-head .brand .hex { width: 26px; height: 26px; }
+  .site-head .brand span { font-size: 15px; white-space: nowrap; }
+  .site-head .header-controls { gap: 4px; }
+  .site-head .icon-btn { width: 32px; height: 32px; }
+  .site-head .icon-btn svg { width: 16px; height: 16px; }
+  .site-head .header-controls .btn-blue { padding-inline: 9px; font-size: 12px; min-height: 32px; }
+}
