@@ -260,8 +260,8 @@ button, .btn, .hbtn {
   font-size: 13.5px; min-height: 40px; padding: 0 16px; border-radius: 12px;
   text-decoration: none; box-shadow: 0 6px 16px #2258eb2e; white-space: nowrap;
 }
-.skin-menu-btn { display: none; }
-@media (max-width:1010px) { .skin-menu-btn { display: inline-flex; } }
+.skin-menu-btn { display: inline-flex; }
+@media (min-width:1011px) { .htb .end .skin-menu-btn { display: none !important; } }
 .skin-menu {
   display: none; position: absolute; inset-inline-end: 16px; top: 100%; z-index: 40;
   background: #fff; border: 1px solid #e3e9f3; border-radius: 16px; padding: 8px;
