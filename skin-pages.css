@@ -260,7 +260,8 @@ button, .btn, .hbtn {
   font-size: 13.5px; min-height: 40px; padding: 0 16px; border-radius: 12px;
   text-decoration: none; box-shadow: 0 6px 16px #2258eb2e; white-space: nowrap;
 }
-.skin-menu-btn { display: inline-flex; }
+.skin-menu-btn { display: none; }
+@media (max-width:1010px) { .skin-menu-btn { display: inline-flex; } }
 .skin-menu {
   display: none; position: absolute; inset-inline-end: 16px; top: 100%; z-index: 40;
   background: #fff; border: 1px solid #e3e9f3; border-radius: 16px; padding: 8px;
@@ -744,10 +745,18 @@ button, .btn, .hbtn {
   /* ---------- production shell ---------- */
   html{background:#132649;-webkit-text-size-adjust:100%}
   body{font-family:'Noto Kufi Arabic',system-ui,-apple-system,sans-serif}
-  body{max-width:430px;margin:0 auto;background:var(--cream);min-height:100vh;
-    box-shadow:0 0 0 1px rgba(0,0,0,.06);padding-bottom:96px}
-  .tabbar,.fixedbtm{inset-inline:auto;left:50%;transform:translateX(-50%);
-    width:100%;max-width:430px}
+  body{background:var(--cream);min-height:100vh;padding-bottom:96px}
+  /* الهاتف فقط: يبقى الصندوق بعرض ٤٣٠ بكسل، وعلى الشاشات الكبيرة يمتد المحتوى */
+  @media (max-width:430px){
+    body{max-width:430px;margin:0 auto;box-shadow:0 0 0 1px rgba(0,0,0,.06)}
+    .tabbar,.fixedbtm{inset-inline:auto;left:50%;transform:translateX(-50%);
+      width:100%;max-width:430px}
+  }
+  @media (min-width:431px){
+    .swrap,.step,.form,.ft,.wrap,.panel,.sin{max-width:760px;margin-inline:auto}
+    .tabbar,.fixedbtm{inset-inline:auto;left:50%;transform:translateX(-50%);
+      width:100%;max-width:760px}
+  }
   img{max-width:100%}
   /* real fields, same look as the approved field */
   .fld .box input.val{border:0;background:transparent;outline:0;padding:0;margin:0;
