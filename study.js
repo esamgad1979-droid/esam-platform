@@ -892,7 +892,7 @@ async function egyptLanguagesLanding(){
  if(p4Levels&&p4Level&&await egP4Landing('languages',p4Level))return;
  const prepLevels=egPrepLevelsOn(st,g,t),prepLevel=egPrepLevelsParse(Q.get('level'));
  if(prepLevels&&prepLevel&&await egPrepLevelsLanding('languages',g,prepLevel))return;
- if(st==='secondary'&&g&&(g===3?Q.get('scope')==='annual':t===1)&&egSecondaryRows('languages',g).length)return egSecondaryLanding('languages',g);
+ if(st==='secondary'&&g&&(g===3||t===1)&&egSecondaryRows('languages',g).length)return egSecondaryLanding('languages',g);
  if(t===1&&Object.hasOwn(egStages,st)&&Object.hasOwn(egStages[st][1],g)){
   const title=egStages[st][1][g]+' · الرياضيات بالإنجليزية', type=st==='middle'?'prep':'primary';
   const parts=egStageTrail('languages',st);
@@ -1030,7 +1030,7 @@ async function egyptLanding(){
   frame('رياضيات المنهج المصري · عربي ولغات','اختر القسم، ثم الفصل الدراسي، ثم المرحلة والصف.',[['المراحل والموارد',gradeRoute()]]);
   egPathCards('اختر القسم',Object.entries(egSections).map(([id,d])=>card(d.title,d.detail,E('div','seg-choice',el('span',{class:'seg-tag','aria-hidden':'true'},d.mark),el('a',{href:egPart(id),class:'sbtn primary','aria-label':'افتح '+d.short},'افتح القسم')))));row('مسارات مستقلة',null,[ebEntry()]);return;
  }
- if(st==='secondary'&&Object.hasOwn(egBookGrades.secondary,g)){if((g===3?Q.get('scope')==='annual':t!==2)&&egSecondaryRows('arabic',g).length)return egSecondaryLanding('arabic',g);return egyptBooksLanding();}
+ if(st==='secondary'&&Object.hasOwn(egBookGrades.secondary,g)){if((g===3||t!==2)&&egSecondaryRows('arabic',g).length)return egSecondaryLanding('arabic',g);return egyptBooksLanding();}
  if(egUpperPrimary(st,g)&&await egUpperLanding('arabic',g,t))return;
  const p4Levels=egP4On(st,g,t),p4Level=['1','2','3'].includes(Q.get('level'))?Number(Q.get('level')):null;
  if(p4Levels&&p4Level&&await egP4Landing('arabic',p4Level))return;
