@@ -1,0 +1,186 @@
+@font-face{font-family:Cairo;src:url(fonts/cairo-ar.woff2) format('woff2');font-display:swap;font-weight:200 1000}
+.study-page{margin:0;background:#F7FBFF;color:#243020;font:500 15px/1.75 Cairo,system-ui,sans-serif}.sbar{background:#20281c;color:#ffdb81}.sbar>div,.swrap{max-width:1050px;margin:auto;padding:12px 16px}.sbar>div,.sbar nav,.sactions,.schips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.sbar>div{justify-content:space-between}.sbar a{color:inherit;text-decoration:none;padding:8px}.sbrand{font-weight:900}.swrap{padding-block:22px 55px}.swrap h1{font-size:clamp(1.6rem,5vw,2.3rem);margin:0 0 4px;line-height:1.35}.swrap h2{font-size:1.18rem;margin:1.2rem 0 .55rem}.swrap h3{font-size:1rem;margin:.25rem 0}.swrap p{margin:.35rem 0 .85rem}.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:10px}.scell,.sqbox{min-width:0;border:1px solid #c7cdab;background:#fffaf0;border-radius:14px;padding:12px;overflow-wrap:anywhere}.scell p,.snote{color:#4c5543}.sbtn,.study-page button,.study-page select{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;padding:.32em .77em;margin:0;border:1px solid #829267;border-radius:.55rem;background:#fffaf0;color:#263b1e;font:700 .94rem/1.55 Cairo,system-ui,sans-serif;text-decoration:none;text-align:center;cursor:pointer;white-space:normal}.sbtn:hover,.study-page button:hover:not(:disabled){background:#e6edd5}.study-page button[aria-pressed=true],.sbtn.primary{background:#395725;color:#fff;border-color:#395725}.study-page button:disabled{opacity:.55;cursor:default}.study-page :focus-visible{outline:3px solid #a4561e;outline-offset:2px}.sbread{display:flex;flex-wrap:wrap;gap:.5em;margin:0 0 .75rem;padding:0;list-style:none}.sbread a{color:#31521d}.sactions{margin-block:10px}.sqnav{display:grid;grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:5px;margin:12px 0}.sqnav button{padding:0;min-width:0}.sqnav button[data-mark=good],.study-page button[data-mark=good]{background:#deefcf;color:#263b1e}.sqnav button[data-mark=bad],.study-page button[data-mark=bad]{background:#fbe0d9;color:#6d2b20}.sqnav button[aria-current=step]{border:2px solid #253d19}.sqtitle{white-space:pre-line;font-size:1.08rem}.sopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:7px}.sopts button{min-height:50px;justify-content:flex-start;gap:.5rem;padding-inline:.75em}.sopts.sopts-four{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.sopts.sopts-four button{justify-content:center;text-align:center;padding:.28em .1em;min-height:58px;font-size:.82rem;line-height:1.4;gap:.15rem;min-width:0;overflow-wrap:anywhere;flex-wrap:wrap;row-gap:.1rem}.sopts.sopts-four button>span{min-width:0}.sopts.sopts-four .sfrac{font-size:.78em;margin-inline:0}.sopts.sopts-four button>b{flex:0 0 auto}@media (max-width:379px){.sopts.sopts-four{grid-template-columns:repeat(2,minmax(0,1fr))}}.sfeedback{margin-block:10px;padding:10px;background:#e6efd7;border-radius:10px}.sfeedback[data-mark=bad],.salert{background:#fbe8de}.sfeedback p{white-space:pre-line}.study-page label{display:block;margin:8px 0}.study-page input{box-sizing:border-box;display:block;width:min(100%,420px);margin:4px 0;padding:.45rem .55rem;border:1px solid #72845c;border-radius:.5rem;font:600 1rem Cairo,system-ui;min-height:44px}.sfig{margin:10px 0}.sfig img,.sfig svg{display:block;width:min(100%,450px);height:auto;margin:auto;background:white;border-radius:.6rem}.sfrac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.2;margin-inline:.15em}.sfrac>.stop{border-bottom:1px solid currentColor;padding-inline:.12em}.sbot{padding-inline:.12em}.srad{white-space:nowrap;direction:ltr;unicode-bidi:isolate;display:inline-block}.sradicand{border-top:1px solid currentColor}.sarray{display:grid;gap:7px;width:max-content;max-width:100%;margin:.5rem auto;padding:.6rem;border:1px solid #829267;border-radius:.4rem}.sarray span{width:9px;height:9px;background:#395725;border-radius:50%}.scomp,.svert{margin:10px auto;direction:ltr;text-align:center;font-size:1.3em;font-weight:800}.svert{min-width:5rem;max-width:6rem;text-align:right;border-bottom:2px solid #435c31}.svert div:last-child{display:flex;justify-content:space-between}.sreview-media{display:block;width:100%;height:auto;background:white}.sprint{display:inline-block;color:#31521d}.swrap [hidden]{display:none!important}
+
+.slessonvideo{display:block;width:100%;max-width:640px;height:auto;aspect-ratio:16/9;margin:.6rem auto 0;background:#1e2919;border-radius:.6rem;object-fit:contain}
+
+/* Explicit right-to-left sequence for the new Saudi review tokens only. */
+.srtlm,.srneg,.srpow,.sratom,.srpar{display:inline-flex;direction:rtl;align-items:baseline;white-space:nowrap;max-width:100%;unicode-bidi:isolate;vertical-align:middle}
+.srtlm{gap:.2em;align-items:center}.srneg,.sratom,.srpar{gap:.06em}.srpow{gap:.02em;align-items:baseline;position:relative;padding-top:.20em}
+.srpow>sup{font-size:.72em;position:relative;top:-1.12em;line-height:1}.srpar>.srtlm{gap:.1em}
+
+.srsqrt{display:inline-flex;direction:ltr;align-items:flex-start;white-space:nowrap;unicode-bidi:isolate;vertical-align:middle;padding-top:.14em;line-height:1.1;margin-inline:.08em}.ssqrtn{border-top:1.55px solid currentColor;min-width:.55em;text-align:center;padding:.12em .10em 0 .10em;direction:ltr}.ssqrtmark{display:inline-block;position:relative;width:.57em;height:1.1em;flex:none}.ssqrtmark:before{position:absolute;content:"";height:1.1em;width:.57em;top:0;right:0;background:currentColor;transform:scaleX(-1);clip-path:polygon(100% 0,84% 0,54% 81%,45% 88%,26% 51%,6% 58%,0 70%,20% 65%,44% 100%,57% 100%,92% 8%,100% 8%)}
+
+/* Keep Western formulas together inside Arabic text. */
+.stahmath,.stahwide{display:inline-block;white-space:nowrap;vertical-align:baseline}
+.stahwide{font-size:.82em}
+.stahmath .sradicand,.stahwide .sradicand{display:inline-block;line-height:1;padding-top:.04em}
+
+.sen-title,.senglish .sqtitle,.senglish .sopts button,.senglish .sen-expl{text-align:left}.sen-title{display:block}.senglish .sopts button{direction:ltr}
+
+.sfolders{margin-block:1rem 1.5rem}.sfolders .scell{display:flex;flex-direction:column;align-items:flex-start;gap:.2rem}.sfolders .scell p{flex:1}.sfolders h3{font-size:1.1rem}.sfolders .sbtn{margin-top:.3rem}
+
+/* Egyptian curriculum index: section, stage, then grade. */
+.seg-tree{margin-block:1.35rem}.seg-tree>h2{margin-block:0 .65rem}.seg-tree .sgrid{margin-block:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,248px),1fr))}.seg-tree .scell{min-width:0;border-inline-start:.24rem solid #8c9b69}.seg-tree .scell:focus-within{border-color:#365724}.seg-choice{display:flex;gap:.65rem;align-items:center;justify-content:space-between;flex-wrap:wrap;width:100%;margin-block-start:.3rem}.seg-tag{background:#e3ecd5;border-radius:2rem;color:#33481e;font-size:.8rem;padding:.16rem .7rem}.seg-tree .sbtn:focus-visible{outline:.14rem solid #365724;outline-offset:.17rem}
+
+/* Keep the selected option readable on hover in Egyptian secondary quizzes. */
+.study-page .seg-secondary-quiz .sopts button[aria-pressed=true]:hover:not(:disabled){background:#395725;color:#fff}
+
+/* Keep Baccalaureate choices readable after scored submission. */
+.study-page .seb-quiz .sopts button:disabled{opacity:1}
+
+/* Curriculum display, scoped away from Mawhiba and quiz logic. */
+#study.study-colors {--study-red:#a63245;--study-green:#2b6c3f;--study-blue:#285c97;--study-purple:#74438d;--study-teal:#1e6e68}
+#study.study-colors > h1,#study.study-colors .r8-hero > h1 {
+ color:var(--tone,var(--study-red));font-size:clamp(1.9rem,7.4vw,2.75rem);font-weight:850;
+ line-height:1.28;text-wrap:balance;padding-inline-start:.65rem;
+ border-inline-start:4px solid currentColor;margin-block:.2rem .45rem;
+}
+#study.study-colors > h2,#study.study-colors .seg-tree > h2,#study.study-colors .r8-section-head h2 {
+ color:var(--tone,var(--study-blue));font-size:clamp(1.27rem,4.6vw,1.56rem);font-weight:800;
+ line-height:1.45;margin-block:1.25rem .62rem;
+}
+#study.study-colors .r8-hero > h1 {color:#ffccc8}
+#study.study-colors .r8-chapter :is(h3,.r8-eyebrow) {color:var(--tone,var(--study-green))}
+
+#study.study-colors .study-stages {display:grid;grid-template-columns:minmax(0,1fr);align-items:stretch;gap:.55rem}
+#study.study-colors .study-stages > .sbtn {box-sizing:border-box;width:100%;text-align:start;padding-inline:.8rem;min-height:44px}
+
+#study.study-colors :is(.scell,.study-stages > .sbtn):where([data-palette]) {
+ background:var(--card-fill);border-color:var(--card-edge);border-inline-start-width:5px;
+}
+#study.study-colors :is(.scell,.study-stages > .sbtn)[data-palette="mint"] {--card-fill:#d7f2e6;--card-edge:#33836a;--card-ink:#155742}
+#study.study-colors :is(.scell,.study-stages > .sbtn)[data-palette="sky"] {--card-fill:#ddecff;--card-edge:#477dbd;--card-ink:#214d84}
+#study.study-colors :is(.scell,.study-stages > .sbtn)[data-palette="violet"] {--card-fill:#ebdfff;--card-edge:#8956aa;--card-ink:#613479}
+#study.study-colors :is(.scell,.study-stages > .sbtn)[data-palette="sun"] {--card-fill:#fff0cc;--card-edge:#ae7421;--card-ink:#744711}
+#study.study-colors :is(.scell,.study-stages > .sbtn)[data-palette="rose"] {--card-fill:#fbdfe8;--card-edge:#bc5576;--card-ink:#86324d}
+#study.study-colors .scell[data-palette] h3,#study.study-colors .study-stages > .sbtn[data-palette] {color:var(--card-ink)}
+#study.study-colors .scell[data-palette] .seg-tag {background:color-mix(in srgb,var(--card-edge) 18%,white);color:var(--card-ink)}
+#study.study-colors .scell[data-palette] .sbtn {background:#fffdf7;border-color:var(--card-edge);color:var(--card-ink)}
+#study.study-colors .scell[data-palette] .sbtn.primary,#study.study-colors .study-stages > .sbtn[data-palette].primary {background:var(--card-ink);border-color:var(--card-ink);color:#fff}
+#study.study-colors :is(.scell,.study-stages)[data-palette] :focus-visible,#study.study-colors .study-stages > .sbtn[data-palette]:focus-visible {outline:2px solid var(--card-ink);outline-offset:2px}
+
+
+/* Practice group controls keep their existing action and order. */
+#study.study-colors :is(.practice-model,.maw-model)[data-palette] > button {
+ background:#fffdf7;border-color:var(--card-edge);color:var(--card-ink);
+}
+#study.study-colors :is(.practice-model,.maw-model)[data-palette] > button:hover {
+ background:var(--card-ink);border-color:var(--card-ink);color:#fff;
+}
+
+/* Colored reading ink, kept separate from answer and feedback states. */
+#study.study-colors {color:#295b86}
+#study.study-colors :is(.snote,.scell p) {color:#3f5c80}
+#study.study-colors .scell[data-palette] p {color:color-mix(in srgb,var(--card-ink) 71%,#354a70)}
+#study.study-colors :is(.sbread,.sprint) a,#study.study-colors a.sprint {color:#654187}
+#study.study-colors :is(button,.sbtn,select):where(:not(.primary,[aria-pressed="true"],[data-mark])) {color:#2e5d88}
+#study.study-colors .sactions input,#study.study-colors .sqbox input {color:#295b86}
+#study.study-colors .sfeedback[data-mark="good"] {color:#266350}
+#study.study-colors .sfeedback[data-mark="bad"],#study.study-colors .salert {color:#8e2840}
+
+/* Main section titles, distinct from descriptions and quiz controls. */
+#study.study-colors > h2,#study.study-colors .seg-tree > h2 {
+ font-size:clamp(1.45rem,5.4vw,1.75rem);
+}
+#study.maw-landing .scell[data-palette] h3,#study.maw-selector .maw-model h3 {
+ font-size:clamp(1.15rem,4.4vw,1.32rem);font-weight:850;line-height:1.45;
+}
+#study:is(.maw-landing,.maw-selector,.maw-run) > .snote {font-size:1.025rem}
+#study.maw-run > h1 {--tone:var(--study-purple)}
+#study.maw-run .sqbox :is(.snote,.sfeedback) {font-size:1.02rem}
+#study.maw-run .sqbox section[aria-label] > p {color:#202020;font-size:1.03rem}
+#study.maw-run .sqbox section[aria-label] > h3 {color:#2b6c3f;font-size:1.2rem}
+#study.maw-run .sqbox #qud-blocks button:not([aria-current=step]) {background:#e9f2fb;color:#214d84;border-color:#7595bd}
+#study.maw-run .sqbox #qud-blocks button[aria-current=step] {background:#315b89;color:#fff;border-color:#315b89}
+#study.maw-run #maw-clock bdi {color:#64408a}
+
+/* Egyptian past paper archive. All styles are local to this route. */
+.seg-past-intro{max-width:58ch;margin:0 0 .45rem;line-height:1.8}
+.seg-past-season{margin-top:1.65rem;border-top:1px solid #cfdfdf;padding-top:.15rem}
+.seg-past-season h2{margin-bottom:.12rem}
+.seg-past-term,.seg-past-source{color:#39545a}
+.seg-past-term{margin:.15rem 0 1.2rem}
+.seg-past-gov{margin:.95rem 0 .55rem;font-size:1.1rem}
+.seg-past-grid{display:grid;gap:.65rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin-bottom:1.15rem}
+.seg-past-card h4{margin:.1rem 0 .4rem;font-size:1.14rem;line-height:1.5}
+.seg-past-card .seg-past-tools{margin:.75rem 0 .45rem}
+.seg-past-tools{display:flex;flex-wrap:wrap;gap:.52rem;margin:.7rem 0 1.2rem}
+.seg-past-tools .sbtn{margin:0;min-height:42px}
+.seg-past .seg-past-source{font-size:.88rem;line-height:1.55;margin:.45rem 0 0}
+.seg-past-source a{color:#07585c;text-decoration:underline;text-underline-offset:.15em}
+.seg-past-note,.seg-past-status{background:#e8f4f2;border-radius:.8rem;border-inline-start:4px solid #137775;padding:.85rem 1rem;color:#15393a;line-height:1.7}
+.seg-past-status{margin-top:1.45rem}
+.seg-past-status h2,.seg-past-status p{margin:.3rem 0}
+.seg-past-choices,.seg-past-written{padding-inline-start:1.85rem;margin-top:.5rem;line-height:1.85}
+.seg-past-choices{display:grid;grid-template-columns:repeat(auto-fill,minmax(133px,1fr));gap:.38rem 1.45rem;max-width:760px}
+.seg-past-written li{padding:.4rem .25rem .4rem 0;border-bottom:1px solid #cfdfdf}
+.seg-past-math{display:inline-block;max-width:100%;direction:ltr;unicode-bidi:isolate;font-family:system-ui,sans-serif;font-weight:650;overflow-wrap:anywhere}
+.seg-past-choices li::marker,.seg-past-written li::marker{font-family:system-ui,sans-serif;color:#31575b;font-weight:650}
+
+/* Keep Grade 8 central powers aligned with the surrounding equation. */
+.study-page .school-sa .central8-power {vertical-align:baseline;padding-block-start:0;}
+.study-page .school-sa .central8-power > sup {top:-1.12em;}
+.seg-past-keygroup{border-top:1px solid #cfdfdf;padding-top:.75rem;margin-top:1.6rem}
+
+/* Qudurat navigation: four square links for each of the two areas. */
+.q-area-deck {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1rem 0 1.5rem}
+.q-area-panel {min-width:0;padding:.85rem 1rem 1rem;border:1px solid #aab598;border-radius:1rem;background:#f9f8ee}
+.q-area-verbal {border-color:#b6afc8;background:#faf7fb}
+.q-area-head {display:flex;justify-content:space-between;align-items:baseline;gap:.4rem .8rem;flex-wrap:wrap;margin-bottom:.8rem}
+#study .q-area-head h2,.q-area-head p {margin:0}
+#study .q-area-link {text-decoration:none;color:#304a2b}
+#study .q-area-verbal .q-area-link {color:#563e67}
+#study .q-area-link:hover {text-decoration:underline}
+.q-section-tiles {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem}
+#study .q-section-tile {aspect-ratio:1;box-sizing:border-box;min-width:0;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.2rem;padding:.45rem .35rem 1.15rem;border:1px solid #a5b49b;border-radius:.8rem;background:#eef3e8;color:#2a4129;text-decoration:none;line-height:1.45}
+#study .q-section-tile strong {font-size:clamp(.91rem,1.25vw,1.12rem);font-weight:800}
+#study .q-section-tile span:not(.q-tile-arrow) {font-size:clamp(.73rem,.98vw,.88rem);color:inherit}
+#study .q-section-tile-latest {background:#e9f0fa;border-color:#9fb2cf;color:#264565}
+#study .q-section-tile-december {background:#fff1d7;border-color:#c6ab74;color:#65481f}
+#study .q-section-tile-older {background:#f1edf7;border-color:#b6abc7;color:#513f61}
+#study .q-section-tile:hover {border-color:currentColor;box-shadow:0 2px 6px #29322226;text-decoration:underline}
+#study .q-section-tile:focus-visible,#study .q-area-link:focus-visible,#study .q-start-path summary:focus-visible {outline:3px solid #275685;outline-offset:2px}
+.q-tile-arrow {position:absolute;inset-inline-end:.7rem;bottom:.64rem;width:.38rem;height:.38rem;border:solid currentColor;border-width:0 0 2px 2px;transform:rotate(45deg)}
+.q-area-single {grid-template-columns:minmax(0,42rem)}
+.q-single-tile {grid-template-columns:minmax(8rem,11rem);margin:1rem 0 1.5rem}
+.q-start-path {margin:1rem 0;padding:.65rem .9rem;border:1px solid #bdc3ac;border-radius:.8rem;background:#f9f7ed}
+.q-start-path summary {cursor:pointer;color:#304a2b;font-weight:800}
+.q-start-path .sgrid {margin-top:.8rem}
+@media(max-width:1000px) {
+ .q-area-deck {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .q-area-single {grid-template-columns:minmax(0,34rem)}
+ .q-section-tiles {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .q-single-tile {grid-template-columns:minmax(8rem,11rem)}
+}
+@media(max-width:700px) {
+ .q-area-deck {grid-template-columns:minmax(0,1fr);gap:.8rem}
+ .q-area-panel {padding:.65rem .7rem .75rem}
+ .q-section-tiles {grid-template-columns:repeat(2,minmax(0,9rem));justify-content:center;gap:.5rem}
+ .q-single-tile {grid-template-columns:minmax(8rem,11rem);justify-content:start}
+}
+
+/* ---- festive/bigger type pass (28 Dec 2026, second step bigger) ---- */
+h1,h2{font-weight:900!important;letter-spacing:-.4px}
+h2{font-size:clamp(24px,5.6vw,38px)!important;line-height:1.25!important;position:relative;padding-bottom:12px}
+h2::after{content:"";position:absolute;bottom:0;inset-inline-end:0;width:72px;height:6px;border-radius:999px;background:linear-gradient(90deg,#FFCC20,#E0A21F)}
+.scell h3{font-size:clamp(19px,4.4vw,22px)!important;font-weight:900!important;line-height:1.35!important}
+.scell p{font-size:clamp(15px,3.7vw,18px)!important;line-height:1.75!important}
+.snote{font-size:clamp(15px,3.6vw,17px)!important}
+.scell{border-radius:20px!important;box-shadow:0 6px 20px rgba(19,38,73,.07)!important}
+.sbtn{font-size:clamp(15px,3.8vw,17px)!important;font-weight:900!important;border-radius:14px!important;padding:11px 20px!important}
+/* quiz question view */
+.sqtitle{font-size:clamp(19px,4.6vw,24px)!important;line-height:1.55!important;font-weight:800!important}
+.sqbox p,.sqbox li{font-size:clamp(16px,4vw,19px)!important;line-height:1.8!important}
+.sqbox .passage,.sqbox [class*=passage]{font-size:clamp(16px,4vw,19px)!important;line-height:1.85!important}
+.sqnav button{font-size:clamp(15px,3.8vw,17px)!important;font-weight:800!important}
+.sqbox label,.sqbox .opt{font-size:clamp(16px,4vw,19px)!important;line-height:1.7!important}
+
+/* stage map: the three steps of a grade's learning path */
+.sstage-map{background:linear-gradient(180deg,#f7fbff,#eef5ff);border:1px solid #d7e6f7;border-radius:18px;padding:14px 16px;margin:0 0 18px}
+.sstage-title{margin:0 0 10px;font-weight:700;color:#1f3b63;font-size:1rem}
+.sstage-list{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0;padding:0}
+.sstage-step{position:relative;background:#fff;border:1px solid #e2ecf8;border-radius:14px;padding:10px 12px 10px 44px;min-height:64px}
+.sstage-num{position:absolute;inset-inline-start:10px;top:10px;width:26px;height:26px;border-radius:50%;background:#1f6feb;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem}
+.sstage-name{display:block;font-size:.95rem;color:#12304f}
+.sstage-desc{display:block;font-size:.8rem;color:#546b85;margin-top:3px;line-height:1.5}
+@media(max-width:560px){.sstage-list{grid-template-columns:1fr}.sstage-step{min-height:0}}
