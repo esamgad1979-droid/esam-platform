@@ -1,6 +1,6 @@
 {
- "version": "v3",
- "count": 75,
+ "version": "v4",
+ "count": 76,
  "models": [
   {
    "id": "qud-quant-blend-01",
@@ -601,6 +601,14 @@
    "subject": "quant",
    "count": 16,
    "group": "تسريبات ديسمبر ٢٠٢٦"
+  },
+  {
+   "id": "qud-dec29-quant-01",
+   "title": "تجميعات الثلاثاء ٢٩ ديسمبر · كمي",
+   "bank": "qud-dec26-quant-scored",
+   "subject": "quant",
+   "group": "تسريبات ديسمبر ٢٠٢٦",
+   "count": 115
   }
  ]
 }
