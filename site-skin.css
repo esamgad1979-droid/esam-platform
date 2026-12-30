@@ -89,3 +89,23 @@
 
 .site-head .brand span{display:flex;flex-direction:column;line-height:1.08}
 .site-head .brand span::after{content:"التعليمية";font-size:.52em;font-weight:700;color:#5b6e8b;letter-spacing:0;margin-top:1px}
+
+/* ===== phone type: bigger, clearer, stronger colour (added 2026-12-30) ===== */
+@media (max-width: 720px), (pointer: coarse) and (max-width: 1100px){
+  html{ -webkit-text-size-adjust: 100%; }
+  body{ font-size: 18px; line-height: 1.85; color: #16232c; }
+  p, li, dd, dt, label, small, .snote, .muted, .lesson-meta, .path-details,
+  .card p, .tile p, .lesson-caption, .cover-time, .head-link, figcaption{
+    font-size: 17px !important; line-height: 1.85 !important;
+  }
+  h1{ font-size: 27px !important; line-height: 1.35 !important; }
+  h2{ font-size: 24px !important; line-height: 1.35 !important; }
+  h3, h4{ font-size: 20px !important; line-height: 1.45 !important; }
+  .tile, .tile-title, .path-card, .lesson-card, .round-link, .country-flag{
+    font-size: 17px !important;
+  }
+  .tile h2, .tile h3, .tile-title, .path-details strong, .lesson-caption strong,
+  .card h2, .card h3{ font-size: 19px !important; line-height: 1.4 !important; }
+  .btn, button, .sbtn, a.btn, .head-link{ font-size: 17px !important; }
+  .schips a, .schips button{ font-size: 16px !important; padding: 10px 14px !important; }
+}
