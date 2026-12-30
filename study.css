@@ -225,3 +225,12 @@ h2::after{content:"";position:absolute;bottom:0;inset-inline-end:0;width:72px;he
   #study .q-section-tile span:not(.q-tile-arrow){ display: block; }
   #study .q-area-panel h2, #study .q-area-deck h2{ font-size: 26px !important; }
 }
+
+/* ===== drill-down: back control + top-of-screen landing (2026-12-30) ===== */
+.sbackwrap{margin:.2rem 0 .5rem}
+.sback{display:inline-flex;align-items:center;gap:.35rem;padding:10px 18px;border-radius:.7rem;
+  background:#123a55;color:#fff !important;text-decoration:none;font-weight:800;font-size:17px !important}
+.sback:hover,.sback:focus-visible{background:#0b2a3e}
+@media (max-width: 720px), (pointer: coarse) and (max-width: 1100px){
+  .sback{font-size:18px !important;padding:12px 20px !important}
+}
