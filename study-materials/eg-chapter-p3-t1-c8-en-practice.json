@@ -1,0 +1,3661 @@
+{
+  "title": "Chapter 8: Division with Remainders · Practice",
+  "source": {
+    "title": "Ministry of Education and Technical Education · Primary 3 Mathematics, Term 1 (2026/2027)",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/Math_EN_P3_T1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-chapter-p3-t1-c8-en-practice-1",
+      "title": "Practice A",
+      "items": [
+        {
+          "id": "p3-c8-en-practice-1-01",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Point!, how many groups",
+          "lesson": "8-1",
+          "skill": "div-quotient",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In 89 ÷ 3, how many whole groups can you make?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "31"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "29"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 29 = 87"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "3 × 30 = 90"
+                ]
+              ],
+              ". ",
+              [
+                "ltr",
+                [
+                  "90"
+                ]
+              ],
+              " is greater than ",
+              [
+                "ltr",
+                [
+                  "89"
+                ]
+              ],
+              ", so there are ",
+              [
+                "ltr",
+                [
+                  "29"
+                ]
+              ],
+              " whole groups."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-02",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Point!, what is left over",
+          "lesson": "8-1",
+          "skill": "div-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "96 ÷ 7: what is the remainder?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "7 × 13 = 91"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "96 − 91 = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-03",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Example, largest product smaller than the dividend",
+          "lesson": "8-1",
+          "skill": "div-table-product",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In 98 ÷ 5, which product from the multiplication table of 5 is the largest one smaller than 98?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "106"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "95"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 19 = 95"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "5 × 20 = 100"
+                ]
+              ],
+              ", so the product is ",
+              [
+                "ltr",
+                [
+                  "95"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-04",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Point!, the remainder is smaller than the divisor",
+          "lesson": "8-1",
+          "skill": "div-remainder-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In 65 ÷ 7, the remainder must always be smaller than what?"
+            ],
+            [
+              [
+                "The divisor"
+              ],
+              [
+                "The quotient"
+              ],
+              [
+                "The dividend"
+              ],
+              [
+                "Ten"
+              ]
+            ],
+            0,
+            [
+              "The remainder is always smaller than the divisor."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-05",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "Try, whole number of groups",
+          "lesson": "8-1",
+          "skill": "div-quotient-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "40 ÷ 6 = ? (the whole number of groups)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "6 × 6 = 36"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "6 × 7 = 42"
+                ]
+              ],
+              ". ",
+              [
+                "ltr",
+                [
+                  "42"
+                ]
+              ],
+              " is greater than ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              ", so there are ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " whole groups."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-06",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "Exercise, find the remainder",
+          "lesson": "8-1",
+          "skill": "div-remainder-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Find the remainder: 17 ÷ 6."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "6 × 2 = 12"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "17 − 12 = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-07",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "How to Solve, the product you use",
+          "lesson": "8-1",
+          "skill": "div-largest-product",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The largest product in the multiplication table of 4 that is smaller than 55 is what?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "56"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "63"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "52"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 13 = 52"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-08",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "Exercise, the remainder cannot equal the divisor",
+          "lesson": "8-1",
+          "skill": "div-impossible",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A pupil wrote 35 ÷ 7 = 4 remainder 7. Is this possible?"
+            ],
+            [
+              [
+                "No"
+              ],
+              [
+                "Yes"
+              ],
+              [
+                "Only if the dividend is even"
+              ],
+              [
+                "Only if the quotient is 1"
+              ]
+            ],
+            0,
+            [
+              "No: the remainder equals the divisor, so the answer must be ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-09",
+          "bookUnit": 8,
+          "bookPage": 84,
+          "bookPrintedPage": 84,
+          "bookPdfPage": 84,
+          "bookExercise": "Point! (1), what to check first",
+          "lesson": "8-2",
+          "skill": "check-first-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Before you check 37 ÷ 2 with multiplication, what must you check first?"
+            ],
+            [
+              [
+                "That the divisor is bigger than the dividend"
+              ],
+              [
+                "That the remainder is smaller than the divisor"
+              ],
+              [
+                "That the quotient is bigger than the dividend"
+              ],
+              [
+                "That the remainder is 0"
+              ]
+            ],
+            1,
+            [
+              "First check that the remainder is smaller than the divisor."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-10",
+          "bookUnit": 8,
+          "bookPage": 84,
+          "bookPrintedPage": 84,
+          "bookPdfPage": 84,
+          "bookExercise": "Point! (2), the checking sentence",
+          "lesson": "8-2",
+          "skill": "check-sentence",
+          "questionType": "mcq",
+          "q": [
+            [
+              "54 ÷ 4 = 13 remainder 2. Which sentence checks the answer?"
+            ],
+            [
+              [
+                "54 × 4 + 2 = 13"
+              ],
+              [
+                "4 + 13 × 2 = 54"
+              ],
+              [
+                "4 × 13 + 2 = 54"
+              ],
+              [
+                "4 × 13 + 2 = 52"
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 13 + 2 = 54"
+                ]
+              ],
+              ", the same as the dividend."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-11",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Point!, add 1 when the question needs it",
+          "lesson": "8-4",
+          "skill": "decide-add-one",
+          "questionType": "mcq",
+          "q": [
+            [
+              "You have 50 cookies and put 7 on each plate. The question asks how many plates are needed to hold ALL of them. What do you do with the remainder?"
+            ],
+            [
+              [
+                "Ignore the remainder"
+              ],
+              [
+                "Add the remainder to the quotient"
+              ],
+              [
+                "Multiply the remainder by the divisor"
+              ],
+              [
+                "Add 1 to the quotient"
+              ]
+            ],
+            3,
+            [
+              "The remainder also needs a plate, so add 1 to the quotient."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-12",
+          "bookUnit": 8,
+          "bookPage": 84,
+          "bookPrintedPage": 84,
+          "bookPdfPage": 84,
+          "bookExercise": "How to Solve (1), correct a remainder that is too big",
+          "lesson": "8-2",
+          "skill": "check-wrong-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "80 ÷ 8 = 9 remainder 8 cannot be right. What is the correct answer?"
+            ],
+            [
+              [
+                "10 remainder 0"
+              ],
+              [
+                "9 remainder 8"
+              ],
+              [
+                "10 remainder 8"
+              ],
+              [
+                "9 remainder 0"
+              ]
+            ],
+            0,
+            [
+              "The remainder 8 equals the divisor, so add 1: ",
+              [
+                "ltr",
+                [
+                  "80 ÷ 8 = 10"
+                ]
+              ],
+              " with no remainder."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-13",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Try, a correct answer",
+          "lesson": "8-2",
+          "skill": "check-true",
+          "questionType": "mcq",
+          "q": [
+            [
+              "67 ÷ 9 = 7 remainder 4. Is the answer correct?"
+            ],
+            [
+              [
+                "Only if the dividend is bigger than 50"
+              ],
+              [
+                "Yes"
+              ],
+              [
+                "No"
+              ],
+              [
+                "Only if the quotient is even"
+              ]
+            ],
+            1,
+            [
+              "Yes: the remainder 4 is smaller than 9, and ",
+              [
+                "ltr",
+                [
+                  "9 × 7 + 4 = 67"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-14",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Try, an incorrect answer",
+          "lesson": "8-2",
+          "skill": "check-false",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A pupil says 38 ÷ 9 = 3 remainder 2. Is the pupil right?"
+            ],
+            [
+              [
+                "Only if the remainder is 0"
+              ],
+              [
+                "Only if the divisor is 2"
+              ],
+              [
+                "No"
+              ],
+              [
+                "Yes"
+              ]
+            ],
+            2,
+            [
+              "No: ",
+              [
+                "ltr",
+                [
+                  "9 × 3 + 2 = 29"
+                ]
+              ],
+              ", not 38."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-15",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "How to Solve (3), the number does not match",
+          "lesson": "8-2",
+          "skill": "check-why-wrong",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A pupil wrote 98 ÷ 6 = 15 remainder 2 and checked it as 6 × 15 + 2 = 92. What does the check show?"
+            ],
+            [
+              [
+                "The answer is right: 6 × 15 + 2 = 98"
+              ],
+              [
+                "The remainder is bigger than the divisor"
+              ],
+              [
+                "The quotient must be bigger than the dividend"
+              ],
+              [
+                "The answer is wrong: 6 × 15 + 2 = 92, not 98"
+              ]
+            ],
+            3,
+            [
+              "The product and remainder give 92, which is not the dividend 98, so the answer is wrong."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-16",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Exercise, correct the remainder",
+          "lesson": "8-2",
+          "skill": "check-correct-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "55 ÷ 6 = 9 remainder 2 is wrong. What is the correct remainder?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "6 × 9 = 54"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "55 − 54 = 1"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-17",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Exercise, from the checking sentence to the division",
+          "lesson": "8-2",
+          "skill": "check-division",
+          "questionType": "mcq",
+          "q": [
+            [
+              "7 × 10 + 3 = 73. So what is 73 ÷ 7?"
+            ],
+            [
+              [
+                "73 remainder 7"
+              ],
+              [
+                "10 remainder 3"
+              ],
+              [
+                "10 remainder 0"
+              ],
+              [
+                "3 remainder 10"
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "73 ÷ 7"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " with remainder ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-18",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "How to Solve (1), how many each person gets",
+          "lesson": "8-3",
+          "skill": "share-quotient",
+          "questionType": "mcq",
+          "q": [
+            [
+              "63 sweets are shared equally among 8 people. How many does each person get?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "63 ÷ 8 = 7"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              ", so each gets ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-19",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "How to Solve (1), how many are left over",
+          "lesson": "8-3",
+          "skill": "share-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "59 sweets are shared equally among 5 people. How many sweets are left over?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 11 = 55"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "59 − 55 = 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-20",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "Point!, how many bags",
+          "lesson": "8-3",
+          "skill": "pack-count",
+          "questionType": "mcq",
+          "q": [
+            [
+              "27 sweets are packed 5 to a bag. How many full bags can you make?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "27 ÷ 5 = 5"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ", so there are ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " full bags."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-21",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "Point!, what is left over",
+          "lesson": "8-3",
+          "skill": "pack-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "87 sweets are packed 8 to a bag. How many sweets are left over?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 10 = 80"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "87 − 80 = 7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-22",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "Point!, the units of the answer and the remainder",
+          "lesson": "8-3",
+          "skill": "share-units",
+          "questionType": "mcq",
+          "q": [
+            [
+              "You have 35 pieces of candy and give 8 pieces to each person. You write 35 ÷ 8 = 4 remainder 3. What are the units of the answer and the remainder?"
+            ],
+            [
+              [
+                "Both numbers count people"
+              ],
+              [
+                "Both numbers count pieces of candy"
+              ],
+              [
+                "4 people and 3 pieces left over"
+              ],
+              [
+                "The answer counts pieces of candy and the remainder counts people"
+              ]
+            ],
+            2,
+            [
+              "The quotient counts people and the remainder counts pieces: 4 people, 3 pieces left over."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-23",
+          "bookUnit": 8,
+          "bookPage": 87,
+          "bookPrintedPage": 87,
+          "bookPdfPage": 87,
+          "bookExercise": "Try (1), share equally",
+          "lesson": "8-3",
+          "skill": "share-quotient-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "51 sheets of colored paper are shared equally among 8 people. How many sheets does each person get?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "51 ÷ 8 = 6"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-24",
+          "bookUnit": 8,
+          "bookPage": 87,
+          "bookPrintedPage": 87,
+          "bookPdfPage": 87,
+          "bookExercise": "Exercise (2), ribbon in cm",
+          "lesson": "8-3",
+          "skill": "share-ribbon",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A ribbon 43 cm long is shared equally among 8 people. How many cm does each person get?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "43 ÷ 8 = 5"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-25",
+          "bookUnit": 8,
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 88,
+          "bookExercise": "How to Solve (1), add 1 to the answer",
+          "lesson": "8-4",
+          "skill": "round-up-plates",
+          "questionType": "mcq",
+          "q": [
+            [
+              "53 cookies are put 6 on a plate. How many plates are needed to put all the cookies on plates?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "53 ÷ 6 = 8"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "; the ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " also need a plate, so ",
+              [
+                "ltr",
+                [
+                  "8 + 1 = 9"
+                ]
+              ],
+              " plates."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-26",
+          "bookUnit": 8,
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 88,
+          "bookExercise": "How to Solve (2), ignore the remainder",
+          "lesson": "8-4",
+          "skill": "ignore-boxes",
+          "questionType": "mcq",
+          "q": [
+            [
+              "52 balls are put 3 in a box. How many boxes have exactly 3 balls?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "52 ÷ 3 = 17"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              "; the remainder does not fill a box, so the answer is ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-27",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Try (1), seats for everyone",
+          "lesson": "8-4",
+          "skill": "round-up-seats",
+          "questionType": "mcq",
+          "q": [
+            [
+              "63 children sit 6 to a seat. How many seats are needed for everyone to sit down?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "63 ÷ 6 = 10"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "10 + 1 = 11"
+                ]
+              ],
+              " seats."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-28",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Try (3), how many cars",
+          "lesson": "8-4",
+          "skill": "ignore-cars",
+          "questionType": "mcq",
+          "q": [
+            [
+              "You have 51 tyres and one car needs 8 tyres. How many cars can you make?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "51 ÷ 8 = 6"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "; the remainder does not make a car, so ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " cars."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-29",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Exercise (1), trips to carry all",
+          "lesson": "8-4",
+          "skill": "round-up-trips",
+          "questionType": "mcq",
+          "q": [
+            [
+              "You have 31 books and carry 6 at a time. How many trips will it take to carry all the books?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "31 ÷ 6 = 5"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              ", so the last ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " books need one more trip: ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-1-30",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Exercise (2), carts for everyone",
+          "lesson": "8-4",
+          "skill": "round-up-carts",
+          "questionType": "mcq",
+          "q": [
+            [
+              "67 children ride in carts that hold 8 each. How many carts are needed for everyone to ride?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "67 ÷ 8 = 8"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "8 + 1 = 9"
+                ]
+              ],
+              " carts."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-chapter-p3-t1-c8-en-practice-2",
+      "title": "Practice B",
+      "items": [
+        {
+          "id": "p3-c8-en-practice-2-01",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "Exercise, the remainder cannot equal the divisor",
+          "lesson": "8-1",
+          "skill": "div-impossible",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A pupil wrote 9 ÷ 3 = 2 remainder 3. Is this possible?"
+            ],
+            [
+              [
+                "Only if the dividend is even"
+              ],
+              [
+                "Only if the quotient is 1"
+              ],
+              [
+                "No"
+              ],
+              [
+                "Yes"
+              ]
+            ],
+            2,
+            [
+              "No: the remainder equals the divisor, so the answer must be ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-02",
+          "bookUnit": 8,
+          "bookPage": 84,
+          "bookPrintedPage": 84,
+          "bookPdfPage": 84,
+          "bookExercise": "Point! (1), what to check first",
+          "lesson": "8-2",
+          "skill": "check-first-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Before you check 55 ÷ 2 with multiplication, what must you check first?"
+            ],
+            [
+              [
+                "That the quotient is bigger than the dividend"
+              ],
+              [
+                "That the remainder is 0"
+              ],
+              [
+                "That the divisor is bigger than the dividend"
+              ],
+              [
+                "That the remainder is smaller than the divisor"
+              ]
+            ],
+            3,
+            [
+              "First check that the remainder is smaller than the divisor."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-03",
+          "bookUnit": 8,
+          "bookPage": 84,
+          "bookPrintedPage": 84,
+          "bookPdfPage": 84,
+          "bookExercise": "Point! (2), the checking sentence",
+          "lesson": "8-2",
+          "skill": "check-sentence",
+          "questionType": "mcq",
+          "q": [
+            [
+              "71 ÷ 6 = 11 remainder 5. Which sentence checks the answer?"
+            ],
+            [
+              [
+                "6 × 11 + 5 = 71"
+              ],
+              [
+                "6 × 11 + 5 = 66"
+              ],
+              [
+                "71 × 6 + 5 = 11"
+              ],
+              [
+                "6 + 11 × 5 = 71"
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "6 × 11 + 5 = 71"
+                ]
+              ],
+              ", the same as the dividend."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-04",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Point!, add 1 when the question needs it",
+          "lesson": "8-4",
+          "skill": "decide-add-one",
+          "questionType": "mcq",
+          "q": [
+            [
+              "You have 52 cookies and put 6 on each plate. The question asks how many plates are needed to hold ALL of them. What do you do with the remainder?"
+            ],
+            [
+              [
+                "Multiply the remainder by the divisor"
+              ],
+              [
+                "Add 1 to the quotient"
+              ],
+              [
+                "Ignore the remainder"
+              ],
+              [
+                "Add the remainder to the quotient"
+              ]
+            ],
+            1,
+            [
+              "The remainder also needs a plate, so add 1 to the quotient."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-05",
+          "bookUnit": 8,
+          "bookPage": 84,
+          "bookPrintedPage": 84,
+          "bookPdfPage": 84,
+          "bookExercise": "How to Solve (1), correct a remainder that is too big",
+          "lesson": "8-2",
+          "skill": "check-wrong-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "12 ÷ 3 = 3 remainder 3 cannot be right. What is the correct answer?"
+            ],
+            [
+              [
+                "4 remainder 3"
+              ],
+              [
+                "3 remainder 0"
+              ],
+              [
+                "4 remainder 0"
+              ],
+              [
+                "3 remainder 3"
+              ]
+            ],
+            2,
+            [
+              "The remainder 3 equals the divisor, so add 1: ",
+              [
+                "ltr",
+                [
+                  "12 ÷ 3 = 4"
+                ]
+              ],
+              " with no remainder."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-06",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Try, a correct answer",
+          "lesson": "8-2",
+          "skill": "check-true",
+          "questionType": "mcq",
+          "q": [
+            [
+              "38 ÷ 9 = 4 remainder 2. Is the answer correct?"
+            ],
+            [
+              [
+                "No"
+              ],
+              [
+                "Only if the quotient is even"
+              ],
+              [
+                "Only if the dividend is bigger than 50"
+              ],
+              [
+                "Yes"
+              ]
+            ],
+            3,
+            [
+              "Yes: the remainder 2 is smaller than 9, and ",
+              [
+                "ltr",
+                [
+                  "9 × 4 + 2 = 38"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-07",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Try, an incorrect answer",
+          "lesson": "8-2",
+          "skill": "check-false",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A pupil says 57 ÷ 2 = 27 remainder 1. Is the pupil right?"
+            ],
+            [
+              [
+                "No"
+              ],
+              [
+                "Yes"
+              ],
+              [
+                "Only if the remainder is 0"
+              ],
+              [
+                "Only if the divisor is 2"
+              ]
+            ],
+            0,
+            [
+              "No: ",
+              [
+                "ltr",
+                [
+                  "2 × 27 + 1 = 55"
+                ]
+              ],
+              ", not 57."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-08",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "How to Solve (3), the number does not match",
+          "lesson": "8-2",
+          "skill": "check-why-wrong",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A pupil wrote 39 ÷ 9 = 3 remainder 3 and checked it as 9 × 3 + 3 = 30. What does the check show?"
+            ],
+            [
+              [
+                "The quotient must be bigger than the dividend"
+              ],
+              [
+                "The answer is wrong: 9 × 3 + 3 = 30, not 39"
+              ],
+              [
+                "The answer is right: 9 × 3 + 3 = 39"
+              ],
+              [
+                "The remainder is bigger than the divisor"
+              ]
+            ],
+            1,
+            [
+              "The product and remainder give 30, which is not the dividend 39, so the answer is wrong."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-09",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Exercise, correct the remainder",
+          "lesson": "8-2",
+          "skill": "check-correct-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "97 ÷ 9 = 10 remainder 8 is wrong. What is the correct remainder?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "9 × 10 = 90"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "97 − 90 = 7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-10",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Exercise, from the checking sentence to the division",
+          "lesson": "8-2",
+          "skill": "check-division",
+          "questionType": "mcq",
+          "q": [
+            [
+              "9 × 5 + 1 = 46. So what is 46 ÷ 9?"
+            ],
+            [
+              [
+                "5 remainder 0"
+              ],
+              [
+                "1 remainder 5"
+              ],
+              [
+                "46 remainder 9"
+              ],
+              [
+                "5 remainder 1"
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "46 ÷ 9"
+                ]
+              ],
+              " gives ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " with remainder ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-11",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "How to Solve (1), how many each person gets",
+          "lesson": "8-3",
+          "skill": "share-quotient",
+          "questionType": "mcq",
+          "q": [
+            [
+              "43 sweets are shared equally among 5 people. How many does each person get?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "43 ÷ 5 = 8"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ", so each gets ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-12",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "How to Solve (1), how many are left over",
+          "lesson": "8-3",
+          "skill": "share-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "86 sweets are shared equally among 5 people. How many sweets are left over?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 17 = 85"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "86 − 85 = 1"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-13",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "Point!, how many bags",
+          "lesson": "8-3",
+          "skill": "pack-count",
+          "questionType": "mcq",
+          "q": [
+            [
+              "38 sweets are packed 6 to a bag. How many full bags can you make?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "38 ÷ 6 = 6"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ", so there are ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " full bags."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-14",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "Point!, what is left over",
+          "lesson": "8-3",
+          "skill": "pack-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "51 sweets are packed 8 to a bag. How many sweets are left over?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 6 = 48"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "51 − 48 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-15",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "Point!, the units of the answer and the remainder",
+          "lesson": "8-3",
+          "skill": "share-units",
+          "questionType": "mcq",
+          "q": [
+            [
+              "You have 22 pieces of candy and give 4 pieces to each person. You write 22 ÷ 4 = 5 remainder 2. What are the units of the answer and the remainder?"
+            ],
+            [
+              [
+                "5 people and 2 pieces left over"
+              ],
+              [
+                "The answer counts pieces of candy and the remainder counts people"
+              ],
+              [
+                "Both numbers count people"
+              ],
+              [
+                "Both numbers count pieces of candy"
+              ]
+            ],
+            0,
+            [
+              "The quotient counts people and the remainder counts pieces: 5 people, 2 pieces left over."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-16",
+          "bookUnit": 8,
+          "bookPage": 87,
+          "bookPrintedPage": 87,
+          "bookPdfPage": 87,
+          "bookExercise": "Try (1), share equally",
+          "lesson": "8-3",
+          "skill": "share-quotient-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "43 sheets of colored paper are shared equally among 4 people. How many sheets does each person get?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "43 ÷ 4 = 10"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-17",
+          "bookUnit": 8,
+          "bookPage": 87,
+          "bookPrintedPage": 87,
+          "bookPdfPage": 87,
+          "bookExercise": "Exercise (2), ribbon in cm",
+          "lesson": "8-3",
+          "skill": "share-ribbon",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A ribbon 34 cm long is shared equally among 3 people. How many cm does each person get?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "34 ÷ 3 = 11"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-18",
+          "bookUnit": 8,
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 88,
+          "bookExercise": "How to Solve (1), add 1 to the answer",
+          "lesson": "8-4",
+          "skill": "round-up-plates",
+          "questionType": "mcq",
+          "q": [
+            [
+              "57 cookies are put 5 on a plate. How many plates are needed to put all the cookies on plates?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "57 ÷ 5 = 11"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              "; the ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " also need a plate, so ",
+              [
+                "ltr",
+                [
+                  "11 + 1 = 12"
+                ]
+              ],
+              " plates."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-19",
+          "bookUnit": 8,
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 88,
+          "bookExercise": "How to Solve (2), ignore the remainder",
+          "lesson": "8-4",
+          "skill": "ignore-boxes",
+          "questionType": "mcq",
+          "q": [
+            [
+              "51 balls are put 8 in a box. How many boxes have exactly 8 balls?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "51 ÷ 8 = 6"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "; the remainder does not fill a box, so the answer is ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-20",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Try (1), seats for everyone",
+          "lesson": "8-4",
+          "skill": "round-up-seats",
+          "questionType": "mcq",
+          "q": [
+            [
+              "65 children sit 4 to a seat. How many seats are needed for everyone to sit down?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "65 ÷ 4 = 16"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "16 + 1 = 17"
+                ]
+              ],
+              " seats."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-21",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Try (3), how many cars",
+          "lesson": "8-4",
+          "skill": "ignore-cars",
+          "questionType": "mcq",
+          "q": [
+            [
+              "You have 28 tyres and one car needs 5 tyres. How many cars can you make?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "28 ÷ 5 = 5"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "; the remainder does not make a car, so ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " cars."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-22",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Exercise (1), trips to carry all",
+          "lesson": "8-4",
+          "skill": "round-up-trips",
+          "questionType": "mcq",
+          "q": [
+            [
+              "You have 35 books and carry 3 at a time. How many trips will it take to carry all the books?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "35 ÷ 3 = 11"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ", so the last ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " books need one more trip: ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-23",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Exercise (2), carts for everyone",
+          "lesson": "8-4",
+          "skill": "round-up-carts",
+          "questionType": "mcq",
+          "q": [
+            [
+              "34 children ride in carts that hold 7 each. How many carts are needed for everyone to ride?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "34 ÷ 7 = 4"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "4 + 1 = 5"
+                ]
+              ],
+              " carts."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-24",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Point!, how many groups",
+          "lesson": "8-1",
+          "skill": "div-quotient",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In 81 ÷ 7, how many whole groups can you make?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "7 × 11 = 77"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "7 × 12 = 84"
+                ]
+              ],
+              ". ",
+              [
+                "ltr",
+                [
+                  "84"
+                ]
+              ],
+              " is greater than ",
+              [
+                "ltr",
+                [
+                  "81"
+                ]
+              ],
+              ", so there are ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " whole groups."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-25",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Point!, what is left over",
+          "lesson": "8-1",
+          "skill": "div-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "35 ÷ 8: what is the remainder?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 4 = 32"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "35 − 32 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-26",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Example, largest product smaller than the dividend",
+          "lesson": "8-1",
+          "skill": "div-table-product",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In 81 ÷ 5, which product from the multiplication table of 5 is the largest one smaller than 81?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "85"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "75"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "91"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "80"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 16 = 80"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "5 × 17 = 85"
+                ]
+              ],
+              ", so the product is ",
+              [
+                "ltr",
+                [
+                  "80"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-27",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Point!, the remainder is smaller than the divisor",
+          "lesson": "8-1",
+          "skill": "div-remainder-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In 25 ÷ 4, the remainder must always be smaller than what?"
+            ],
+            [
+              [
+                "The divisor"
+              ],
+              [
+                "The quotient"
+              ],
+              [
+                "The dividend"
+              ],
+              [
+                "Ten"
+              ]
+            ],
+            0,
+            [
+              "The remainder is always smaller than the divisor."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-28",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "Try, whole number of groups",
+          "lesson": "8-1",
+          "skill": "div-quotient-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "35 ÷ 3 = ? (the whole number of groups)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 11 = 33"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "3 × 12 = 36"
+                ]
+              ],
+              ". ",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              " is greater than ",
+              [
+                "ltr",
+                [
+                  "35"
+                ]
+              ],
+              ", so there are ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " whole groups."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-29",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "Exercise, find the remainder",
+          "lesson": "8-1",
+          "skill": "div-remainder-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Find the remainder: 23 ÷ 4."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 5 = 20"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "23 − 20 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-en-practice-2-30",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "How to Solve, the product you use",
+          "lesson": "8-1",
+          "skill": "div-largest-product",
+          "questionType": "mcq",
+          "q": [
+            [
+              "The largest product in the multiplication table of 4 that is smaller than 65 is what?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "68"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "75"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "64"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 16 = 64"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

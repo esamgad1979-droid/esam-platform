@@ -1,0 +1,3619 @@
+{
+  "title": "الفصل 8: القسمة مع الباقي · تدريب",
+  "source": {
+    "title": "وزارة التربية والتعليم · رياضيات الصف الثالث الابتدائي، الفصل الدراسي الأول 2026/2027",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/Math_Ar_prim3_t1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-chapter-p3-t1-c8-ar-practice-1",
+      "title": "تدريب 1",
+      "items": [
+        {
+          "id": "p3-c8-ar-practice-1-01",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Point!, how many groups",
+          "lesson": "8-1",
+          "skill": "div-quotient",
+          "questionType": "mcq",
+          "q": [
+            [
+              "في 89 ÷ 3، كم مجموعة كاملة يمكنك تكوينها؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "31"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "29"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 29 = 87"
+                ]
+              ],
+              " ثم ",
+              [
+                "ltr",
+                [
+                  "3 × 30 = 90"
+                ]
+              ],
+              ". وبما أن ",
+              [
+                "ltr",
+                [
+                  "90"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "89"
+                ]
+              ],
+              "، فعدد المجموعات ",
+              [
+                "ltr",
+                [
+                  "29"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-02",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Point!, what is left over",
+          "lesson": "8-1",
+          "skill": "div-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "96 ÷ 7: ما الباقي؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "7 × 13 = 91"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "96 − 91 = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-03",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Example, largest product smaller than the dividend",
+          "lesson": "8-1",
+          "skill": "div-table-product",
+          "questionType": "mcq",
+          "q": [
+            [
+              "في 98 ÷ 5، أي ناتج في جدول ضرب 5 هو أكبر ناتج أصغر من 98؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "106"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "95"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 19 = 95"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "5 × 20 = 100"
+                ]
+              ],
+              "، إذن الناتج ",
+              [
+                "ltr",
+                [
+                  "95"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-04",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Point!, the remainder is smaller than the divisor",
+          "lesson": "8-1",
+          "skill": "div-remainder-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "في 65 ÷ 7، يجب أن يكون الباقي دائمًا أصغر من ماذا؟"
+            ],
+            [
+              [
+                "المقسوم عليه"
+              ],
+              [
+                "ناتج القسمة"
+              ],
+              [
+                "المقسوم"
+              ],
+              [
+                "العشرة"
+              ]
+            ],
+            0,
+            [
+              "الباقي دائمًا أصغر من المقسوم عليه."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-05",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "Try, whole number of groups",
+          "lesson": "8-1",
+          "skill": "div-quotient-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "40 ÷ 6 = ؟ (عدد المجموعات الكاملة)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "6 × 6 = 36"
+                ]
+              ],
+              " ثم ",
+              [
+                "ltr",
+                [
+                  "6 × 7 = 42"
+                ]
+              ],
+              ". وبما أن ",
+              [
+                "ltr",
+                [
+                  "42"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              "، فعدد المجموعات ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-06",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "Exercise, find the remainder",
+          "lesson": "8-1",
+          "skill": "div-remainder-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "أوجد الباقي: 17 ÷ 6."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "6 × 2 = 12"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "17 − 12 = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-07",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "How to Solve, the product you use",
+          "lesson": "8-1",
+          "skill": "div-largest-product",
+          "questionType": "mcq",
+          "q": [
+            [
+              "أكبر ناتج في جدول ضرب 4 أصغر من 55 هو؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "56"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "63"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "52"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 13 = 52"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-08",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "Exercise, the remainder cannot equal the divisor",
+          "lesson": "8-1",
+          "skill": "div-impossible",
+          "questionType": "mcq",
+          "q": [
+            [
+              "كتب تلميذ 35 ÷ 7 = 4 والباقي 7. هل هذا ممكن؟"
+            ],
+            [
+              [
+                "لا"
+              ],
+              [
+                "نعم"
+              ],
+              [
+                "فقط إذا كان المقسوم زوجيًا"
+              ],
+              [
+                "فقط إذا كان ناتج القسمة 1"
+              ]
+            ],
+            0,
+            [
+              "لا: الباقي يساوي المقسوم عليه، إذن الإجابة ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-09",
+          "bookUnit": 8,
+          "bookPage": 84,
+          "bookPrintedPage": 84,
+          "bookPdfPage": 84,
+          "bookExercise": "Point! (1), what to check first",
+          "lesson": "8-2",
+          "skill": "check-first-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "قبل أن تتحقق من 37 ÷ 2 بالضرب، ما الذي تتحقق منه أولًا؟"
+            ],
+            [
+              [
+                "أن يكون المقسوم عليه أكبر من المقسوم"
+              ],
+              [
+                "أن يكون الباقي أصغر من المقسوم عليه"
+              ],
+              [
+                "أن يكون ناتج القسمة أكبر من المقسوم"
+              ],
+              [
+                "أن يكون الباقي 0"
+              ]
+            ],
+            1,
+            [
+              "تحقق أولًا أن الباقي أصغر من المقسوم عليه."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-10",
+          "bookUnit": 8,
+          "bookPage": 84,
+          "bookPrintedPage": 84,
+          "bookPdfPage": 84,
+          "bookExercise": "Point! (2), the checking sentence",
+          "lesson": "8-2",
+          "skill": "check-sentence",
+          "questionType": "mcq",
+          "q": [
+            [
+              "54 ÷ 4 = 13 والباقي 2. أي جملة تتحقق من الإجابة؟"
+            ],
+            [
+              [
+                "54 × 4 + 2 = 13"
+              ],
+              [
+                "4 + 13 × 2 = 54"
+              ],
+              [
+                "4 × 13 + 2 = 54"
+              ],
+              [
+                "4 × 13 + 2 = 52"
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 13 + 2 = 54"
+                ]
+              ],
+              "، وهو نفس المقسوم."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-11",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Point!, add 1 when the question needs it",
+          "lesson": "8-4",
+          "skill": "decide-add-one",
+          "questionType": "mcq",
+          "q": [
+            [
+              "لديك 50 قرصًا وتضع 7 في كل طبق. يسأل السؤال: كم طبقًا يلزم لوضعها كلها؟ ماذا تفعل بالباقي؟"
+            ],
+            [
+              [
+                "أهمل الباقي"
+              ],
+              [
+                "أضيف الباقي إلى ناتج القسمة"
+              ],
+              [
+                "أضرب الباقي في المقسوم عليه"
+              ],
+              [
+                "أضيف 1 إلى ناتج القسمة"
+              ]
+            ],
+            3,
+            [
+              "الباقي يحتاج طبقًا أيضًا، إذن نضيف 1 إلى ناتج القسمة."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-12",
+          "bookUnit": 8,
+          "bookPage": 84,
+          "bookPrintedPage": 84,
+          "bookPdfPage": 84,
+          "bookExercise": "How to Solve (1), correct a remainder that is too big",
+          "lesson": "8-2",
+          "skill": "check-wrong-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "80 ÷ 8 = 9 والباقي 8 غير صحيح. ما الإجابة الصحيحة؟"
+            ],
+            [
+              [
+                "10 والباقي 0"
+              ],
+              [
+                "9 والباقي 8"
+              ],
+              [
+                "10 والباقي 8"
+              ],
+              [
+                "9 والباقي 0"
+              ]
+            ],
+            0,
+            [
+              "الباقي 8 يساوي المقسوم عليه، إذن نضيف 1: ",
+              [
+                "ltr",
+                [
+                  "80 ÷ 8 = 10"
+                ]
+              ],
+              " بدون باقٍ."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-13",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Try, a correct answer",
+          "lesson": "8-2",
+          "skill": "check-true",
+          "questionType": "mcq",
+          "q": [
+            [
+              "67 ÷ 9 = 7 والباقي 4. هل الإجابة صحيحة؟"
+            ],
+            [
+              [
+                "فقط إذا كان المقسوم أكبر من 50"
+              ],
+              [
+                "نعم"
+              ],
+              [
+                "لا"
+              ],
+              [
+                "فقط إذا كان ناتج القسمة زوجيًا"
+              ]
+            ],
+            1,
+            [
+              "نعم: الباقي 4 أصغر من 9، و ",
+              [
+                "ltr",
+                [
+                  "9 × 7 + 4 = 67"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-14",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Try, an incorrect answer",
+          "lesson": "8-2",
+          "skill": "check-false",
+          "questionType": "mcq",
+          "q": [
+            [
+              "يقول تلميذ إن 38 ÷ 9 = 3 والباقي 2. هل التلميذ على صواب؟"
+            ],
+            [
+              [
+                "فقط إذا كان الباقي 0"
+              ],
+              [
+                "فقط إذا كان المقسوم عليه 2"
+              ],
+              [
+                "لا"
+              ],
+              [
+                "نعم"
+              ]
+            ],
+            2,
+            [
+              "لا: ",
+              [
+                "ltr",
+                [
+                  "9 × 3 + 2 = 29"
+                ]
+              ],
+              "، وليس 38."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-15",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "How to Solve (3), the number does not match",
+          "lesson": "8-2",
+          "skill": "check-why-wrong",
+          "questionType": "mcq",
+          "q": [
+            [
+              "كتب تلميذ 98 ÷ 6 = 15 والباقي 2 وتحقق منها: 6 × 15 + 2 = 92. ماذا يُظهر التحقق؟"
+            ],
+            [
+              [
+                "الإجابة صحيحة: 6 × 15 + 2 = 98"
+              ],
+              [
+                "الباقي أكبر من المقسوم عليه"
+              ],
+              [
+                "ناتج القسمة يجب أن يكون أكبر من المقسوم"
+              ],
+              [
+                "الإجابة خطأ: 6 × 15 + 2 = 92، وليس 98"
+              ]
+            ],
+            3,
+            [
+              "الناتج والباقي يعطيان 92، وهو ليس المقسوم 98، إذن الإجابة خطأ."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-16",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Exercise, correct the remainder",
+          "lesson": "8-2",
+          "skill": "check-correct-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "55 ÷ 6 = 9 والباقي 2 خطأ. ما الباقي الصحيح؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "6 × 9 = 54"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "55 − 54 = 1"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-17",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Exercise, from the checking sentence to the division",
+          "lesson": "8-2",
+          "skill": "check-division",
+          "questionType": "mcq",
+          "q": [
+            [
+              "7 × 10 + 3 = 73. إذن ما ناتج 73 ÷ 7؟"
+            ],
+            [
+              [
+                "73 والباقي 7"
+              ],
+              [
+                "10 والباقي 3"
+              ],
+              [
+                "10 والباقي 0"
+              ],
+              [
+                "3 والباقي 10"
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "73 ÷ 7"
+                ]
+              ],
+              " ناتجها ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-18",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "How to Solve (1), how many each person gets",
+          "lesson": "8-3",
+          "skill": "share-quotient",
+          "questionType": "mcq",
+          "q": [
+            [
+              "تُوزّع 63 حلوى بالتساوي على 8 أشخاص. كم يأخذ كل شخص؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "63 ÷ 8 = 7"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "، إذن يأخذ كل شخص ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-19",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "How to Solve (1), how many are left over",
+          "lesson": "8-3",
+          "skill": "share-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "تُوزّع 59 حلوى بالتساوي على 5 أشخاص. كم حلوى تبقى؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 11 = 55"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "59 − 55 = 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-20",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "Point!, how many bags",
+          "lesson": "8-3",
+          "skill": "pack-count",
+          "questionType": "mcq",
+          "q": [
+            [
+              "تُعبّأ 27 حلوى، 5 في كل كيس. كم كيسًا كاملًا يمكن تكوينه؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "27 ÷ 5 = 5"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              "، إذن عدد الأكياس الكاملة ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-21",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "Point!, what is left over",
+          "lesson": "8-3",
+          "skill": "pack-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "تُعبّأ 87 حلوى، 8 في كل كيس. كم حلوى تبقى؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 10 = 80"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "87 − 80 = 7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-22",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "Point!, the units of the answer and the remainder",
+          "lesson": "8-3",
+          "skill": "share-units",
+          "questionType": "mcq",
+          "q": [
+            [
+              "لديك 35 قطعة حلوى وتعطي كل شخص 8 قطع. تكتب 35 ÷ 8 = 4 والباقي 3. ما وحدات ناتج القسمة والباقي؟"
+            ],
+            [
+              [
+                "العددان يمثلان عدد الأشخاص"
+              ],
+              [
+                "العددان يمثلان قطع الحلوى"
+              ],
+              [
+                "4 أشخاص و3 قطع متبقية"
+              ],
+              [
+                "الإجابة تعدّ قطع الحلوى والباقي يعدّ الأشخاص"
+              ]
+            ],
+            2,
+            [
+              "ناتج القسمة عدد أشخاص والباقي قطع: 4 أشخاص و3 قطع متبقية."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-23",
+          "bookUnit": 8,
+          "bookPage": 87,
+          "bookPrintedPage": 87,
+          "bookPdfPage": 87,
+          "bookExercise": "Try (1), share equally",
+          "lesson": "8-3",
+          "skill": "share-quotient-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "تُوزّع 51 ورقة ملونة بالتساوي على 8 أشخاص. كم ورقة يأخذ كل شخص؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "51 ÷ 8 = 6"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-24",
+          "bookUnit": 8,
+          "bookPage": 87,
+          "bookPrintedPage": 87,
+          "bookPdfPage": 87,
+          "bookExercise": "Exercise (2), ribbon in cm",
+          "lesson": "8-3",
+          "skill": "share-ribbon",
+          "questionType": "mcq",
+          "q": [
+            [
+              "شريط طوله 43 سم يُوزّع بالتساوي على 8 أشخاص. كم سم يأخذ كل شخص؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "43 ÷ 8 = 5"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " سم."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-25",
+          "bookUnit": 8,
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 88,
+          "bookExercise": "How to Solve (1), add 1 to the answer",
+          "lesson": "8-4",
+          "skill": "round-up-plates",
+          "questionType": "mcq",
+          "q": [
+            [
+              "يُوضع 53 قرصًا، 6 في كل طبق. كم طبقًا يلزم لوضع كل الأقراص؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "53 ÷ 6 = 8"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "؛ يحتاج الباقي طبقًا أيضًا، إذن ",
+              [
+                "ltr",
+                [
+                  "8 + 1 = 9"
+                ]
+              ],
+              "، أي 9 أطباق."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-26",
+          "bookUnit": 8,
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 88,
+          "bookExercise": "How to Solve (2), ignore the remainder",
+          "lesson": "8-4",
+          "skill": "ignore-boxes",
+          "questionType": "mcq",
+          "q": [
+            [
+              "تُوضع 52 كرة، 3 في كل صندوق. كم صندوقًا يحتوي 3 كرات بالضبط؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "52 ÷ 3 = 17"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              "؛ الباقي لا يكمل صندوقًا، إذن الإجابة ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-27",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Try (1), seats for everyone",
+          "lesson": "8-4",
+          "skill": "round-up-seats",
+          "questionType": "mcq",
+          "q": [
+            [
+              "يجلس 63 طفلًا، 6 في كل مقعد. كم مقعدًا يلزم ليجلس الجميع؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "63 ÷ 6 = 10"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "10 + 1 = 11"
+                ]
+              ],
+              "، أي 11 مقعدًا."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-28",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Try (3), how many cars",
+          "lesson": "8-4",
+          "skill": "ignore-cars",
+          "questionType": "mcq",
+          "q": [
+            [
+              "لديك 51 إطارًا وتحتاج السيارة إلى 8 إطارات. كم سيارة يمكنك تجهيزها؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "51 ÷ 8 = 6"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "؛ الباقي لا يكفي لسيارة، إذن 6 سيارات."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-29",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Exercise (1), trips to carry all",
+          "lesson": "8-4",
+          "skill": "round-up-trips",
+          "questionType": "mcq",
+          "q": [
+            [
+              "لديك 31 كتابًا وتحمل 6 في كل مرة. كم رحلة تحتاج لحمل كل الكتب؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "31 ÷ 6 = 5"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              "، إذن الكتب الأخيرة تحتاج رحلة أخرى: ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-1-30",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Exercise (2), carts for everyone",
+          "lesson": "8-4",
+          "skill": "round-up-carts",
+          "questionType": "mcq",
+          "q": [
+            [
+              "يركب 67 طفلًا في عربات تحمل 8 لكل عربة. كم عربة تلزم ليركب الجميع؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "67 ÷ 8 = 8"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "8 + 1 = 9"
+                ]
+              ],
+              "، أي 9 عربات."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-chapter-p3-t1-c8-ar-practice-2",
+      "title": "تدريب 2",
+      "items": [
+        {
+          "id": "p3-c8-ar-practice-2-01",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "Exercise, the remainder cannot equal the divisor",
+          "lesson": "8-1",
+          "skill": "div-impossible",
+          "questionType": "mcq",
+          "q": [
+            [
+              "كتب تلميذ 9 ÷ 3 = 2 والباقي 3. هل هذا ممكن؟"
+            ],
+            [
+              [
+                "فقط إذا كان المقسوم زوجيًا"
+              ],
+              [
+                "فقط إذا كان ناتج القسمة 1"
+              ],
+              [
+                "لا"
+              ],
+              [
+                "نعم"
+              ]
+            ],
+            2,
+            [
+              "لا: الباقي يساوي المقسوم عليه، إذن الإجابة ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-02",
+          "bookUnit": 8,
+          "bookPage": 84,
+          "bookPrintedPage": 84,
+          "bookPdfPage": 84,
+          "bookExercise": "Point! (1), what to check first",
+          "lesson": "8-2",
+          "skill": "check-first-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "قبل أن تتحقق من 55 ÷ 2 بالضرب، ما الذي تتحقق منه أولًا؟"
+            ],
+            [
+              [
+                "أن يكون ناتج القسمة أكبر من المقسوم"
+              ],
+              [
+                "أن يكون الباقي 0"
+              ],
+              [
+                "أن يكون المقسوم عليه أكبر من المقسوم"
+              ],
+              [
+                "أن يكون الباقي أصغر من المقسوم عليه"
+              ]
+            ],
+            3,
+            [
+              "تحقق أولًا أن الباقي أصغر من المقسوم عليه."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-03",
+          "bookUnit": 8,
+          "bookPage": 84,
+          "bookPrintedPage": 84,
+          "bookPdfPage": 84,
+          "bookExercise": "Point! (2), the checking sentence",
+          "lesson": "8-2",
+          "skill": "check-sentence",
+          "questionType": "mcq",
+          "q": [
+            [
+              "71 ÷ 6 = 11 والباقي 5. أي جملة تتحقق من الإجابة؟"
+            ],
+            [
+              [
+                "6 × 11 + 5 = 71"
+              ],
+              [
+                "6 × 11 + 5 = 66"
+              ],
+              [
+                "71 × 6 + 5 = 11"
+              ],
+              [
+                "6 + 11 × 5 = 71"
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "6 × 11 + 5 = 71"
+                ]
+              ],
+              "، وهو نفس المقسوم."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-04",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Point!, add 1 when the question needs it",
+          "lesson": "8-4",
+          "skill": "decide-add-one",
+          "questionType": "mcq",
+          "q": [
+            [
+              "لديك 52 قرصًا وتضع 6 في كل طبق. يسأل السؤال: كم طبقًا يلزم لوضعها كلها؟ ماذا تفعل بالباقي؟"
+            ],
+            [
+              [
+                "أضرب الباقي في المقسوم عليه"
+              ],
+              [
+                "أضيف 1 إلى ناتج القسمة"
+              ],
+              [
+                "أهمل الباقي"
+              ],
+              [
+                "أضيف الباقي إلى ناتج القسمة"
+              ]
+            ],
+            1,
+            [
+              "الباقي يحتاج طبقًا أيضًا، إذن نضيف 1 إلى ناتج القسمة."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-05",
+          "bookUnit": 8,
+          "bookPage": 84,
+          "bookPrintedPage": 84,
+          "bookPdfPage": 84,
+          "bookExercise": "How to Solve (1), correct a remainder that is too big",
+          "lesson": "8-2",
+          "skill": "check-wrong-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "12 ÷ 3 = 3 والباقي 3 غير صحيح. ما الإجابة الصحيحة؟"
+            ],
+            [
+              [
+                "4 والباقي 3"
+              ],
+              [
+                "3 والباقي 0"
+              ],
+              [
+                "4 والباقي 0"
+              ],
+              [
+                "3 والباقي 3"
+              ]
+            ],
+            2,
+            [
+              "الباقي 3 يساوي المقسوم عليه، إذن نضيف 1: ",
+              [
+                "ltr",
+                [
+                  "12 ÷ 3 = 4"
+                ]
+              ],
+              " بدون باقٍ."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-06",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Try, a correct answer",
+          "lesson": "8-2",
+          "skill": "check-true",
+          "questionType": "mcq",
+          "q": [
+            [
+              "38 ÷ 9 = 4 والباقي 2. هل الإجابة صحيحة؟"
+            ],
+            [
+              [
+                "لا"
+              ],
+              [
+                "فقط إذا كان ناتج القسمة زوجيًا"
+              ],
+              [
+                "فقط إذا كان المقسوم أكبر من 50"
+              ],
+              [
+                "نعم"
+              ]
+            ],
+            3,
+            [
+              "نعم: الباقي 2 أصغر من 9، و ",
+              [
+                "ltr",
+                [
+                  "9 × 4 + 2 = 38"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-07",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Try, an incorrect answer",
+          "lesson": "8-2",
+          "skill": "check-false",
+          "questionType": "mcq",
+          "q": [
+            [
+              "يقول تلميذ إن 57 ÷ 2 = 27 والباقي 1. هل التلميذ على صواب؟"
+            ],
+            [
+              [
+                "لا"
+              ],
+              [
+                "نعم"
+              ],
+              [
+                "فقط إذا كان الباقي 0"
+              ],
+              [
+                "فقط إذا كان المقسوم عليه 2"
+              ]
+            ],
+            0,
+            [
+              "لا: ",
+              [
+                "ltr",
+                [
+                  "2 × 27 + 1 = 55"
+                ]
+              ],
+              "، وليس 57."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-08",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "How to Solve (3), the number does not match",
+          "lesson": "8-2",
+          "skill": "check-why-wrong",
+          "questionType": "mcq",
+          "q": [
+            [
+              "كتب تلميذ 39 ÷ 9 = 3 والباقي 3 وتحقق منها: 9 × 3 + 3 = 30. ماذا يُظهر التحقق؟"
+            ],
+            [
+              [
+                "ناتج القسمة يجب أن يكون أكبر من المقسوم"
+              ],
+              [
+                "الإجابة خطأ: 9 × 3 + 3 = 30، وليس 39"
+              ],
+              [
+                "الإجابة صحيحة: 9 × 3 + 3 = 39"
+              ],
+              [
+                "الباقي أكبر من المقسوم عليه"
+              ]
+            ],
+            1,
+            [
+              "الناتج والباقي يعطيان 30، وهو ليس المقسوم 39، إذن الإجابة خطأ."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-09",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Exercise, correct the remainder",
+          "lesson": "8-2",
+          "skill": "check-correct-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "97 ÷ 9 = 10 والباقي 8 خطأ. ما الباقي الصحيح؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "9 × 10 = 90"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "97 − 90 = 7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-10",
+          "bookUnit": 8,
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Exercise, from the checking sentence to the division",
+          "lesson": "8-2",
+          "skill": "check-division",
+          "questionType": "mcq",
+          "q": [
+            [
+              "9 × 5 + 1 = 46. إذن ما ناتج 46 ÷ 9؟"
+            ],
+            [
+              [
+                "5 والباقي 0"
+              ],
+              [
+                "1 والباقي 5"
+              ],
+              [
+                "46 والباقي 9"
+              ],
+              [
+                "5 والباقي 1"
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "46 ÷ 9"
+                ]
+              ],
+              " ناتجها ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-11",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "How to Solve (1), how many each person gets",
+          "lesson": "8-3",
+          "skill": "share-quotient",
+          "questionType": "mcq",
+          "q": [
+            [
+              "تُوزّع 43 حلوى بالتساوي على 5 أشخاص. كم يأخذ كل شخص؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "43 ÷ 5 = 8"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "، إذن يأخذ كل شخص ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-12",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "How to Solve (1), how many are left over",
+          "lesson": "8-3",
+          "skill": "share-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "تُوزّع 86 حلوى بالتساوي على 5 أشخاص. كم حلوى تبقى؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 17 = 85"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "86 − 85 = 1"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-13",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "Point!, how many bags",
+          "lesson": "8-3",
+          "skill": "pack-count",
+          "questionType": "mcq",
+          "q": [
+            [
+              "تُعبّأ 38 حلوى، 6 في كل كيس. كم كيسًا كاملًا يمكن تكوينه؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "38 ÷ 6 = 6"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              "، إذن عدد الأكياس الكاملة ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-14",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "Point!, what is left over",
+          "lesson": "8-3",
+          "skill": "pack-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "تُعبّأ 51 حلوى، 8 في كل كيس. كم حلوى تبقى؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 6 = 48"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "51 − 48 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-15",
+          "bookUnit": 8,
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 86,
+          "bookExercise": "Point!, the units of the answer and the remainder",
+          "lesson": "8-3",
+          "skill": "share-units",
+          "questionType": "mcq",
+          "q": [
+            [
+              "لديك 22 قطعة حلوى وتعطي كل شخص 4 قطع. تكتب 22 ÷ 4 = 5 والباقي 2. ما وحدات ناتج القسمة والباقي؟"
+            ],
+            [
+              [
+                "5 أشخاص وقطعتان متبقية"
+              ],
+              [
+                "الإجابة تعدّ قطع الحلوى والباقي يعدّ الأشخاص"
+              ],
+              [
+                "العددان يمثلان عدد الأشخاص"
+              ],
+              [
+                "العددان يمثلان قطع الحلوى"
+              ]
+            ],
+            0,
+            [
+              "ناتج القسمة عدد أشخاص والباقي قطع: 5 أشخاص وقطعتان متبقية."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-16",
+          "bookUnit": 8,
+          "bookPage": 87,
+          "bookPrintedPage": 87,
+          "bookPdfPage": 87,
+          "bookExercise": "Try (1), share equally",
+          "lesson": "8-3",
+          "skill": "share-quotient-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "تُوزّع 43 ورقة ملونة بالتساوي على 4 أشخاص. كم ورقة يأخذ كل شخص؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "43 ÷ 4 = 10"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-17",
+          "bookUnit": 8,
+          "bookPage": 87,
+          "bookPrintedPage": 87,
+          "bookPdfPage": 87,
+          "bookExercise": "Exercise (2), ribbon in cm",
+          "lesson": "8-3",
+          "skill": "share-ribbon",
+          "questionType": "mcq",
+          "q": [
+            [
+              "شريط طوله 34 سم يُوزّع بالتساوي على 3 أشخاص. كم سم يأخذ كل شخص؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "34 ÷ 3 = 11"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " سم."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-18",
+          "bookUnit": 8,
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 88,
+          "bookExercise": "How to Solve (1), add 1 to the answer",
+          "lesson": "8-4",
+          "skill": "round-up-plates",
+          "questionType": "mcq",
+          "q": [
+            [
+              "يُوضع 57 قرصًا، 5 في كل طبق. كم طبقًا يلزم لوضع كل الأقراص؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "57 ÷ 5 = 11"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              "؛ يحتاج الباقي طبقًا أيضًا، إذن ",
+              [
+                "ltr",
+                [
+                  "11 + 1 = 12"
+                ]
+              ],
+              "، أي 12 طبقًا."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-19",
+          "bookUnit": 8,
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 88,
+          "bookExercise": "How to Solve (2), ignore the remainder",
+          "lesson": "8-4",
+          "skill": "ignore-boxes",
+          "questionType": "mcq",
+          "q": [
+            [
+              "تُوضع 51 كرة، 8 في كل صندوق. كم صندوقًا يحتوي 8 كرات بالضبط؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "51 ÷ 8 = 6"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "؛ الباقي لا يكمل صندوقًا، إذن الإجابة ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-20",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Try (1), seats for everyone",
+          "lesson": "8-4",
+          "skill": "round-up-seats",
+          "questionType": "mcq",
+          "q": [
+            [
+              "يجلس 65 طفلًا، 4 في كل مقعد. كم مقعدًا يلزم ليجلس الجميع؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "65 ÷ 4 = 16"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "16 + 1 = 17"
+                ]
+              ],
+              "، أي 17 مقعدًا."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-21",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Try (3), how many cars",
+          "lesson": "8-4",
+          "skill": "ignore-cars",
+          "questionType": "mcq",
+          "q": [
+            [
+              "لديك 28 إطارًا وتحتاج السيارة إلى 5 إطارات. كم سيارة يمكنك تجهيزها؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "28 ÷ 5 = 5"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "؛ الباقي لا يكفي لسيارة، إذن 5 سيارات."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-22",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Exercise (1), trips to carry all",
+          "lesson": "8-4",
+          "skill": "round-up-trips",
+          "questionType": "mcq",
+          "q": [
+            [
+              "لديك 35 كتابًا وتحمل 3 في كل مرة. كم رحلة تحتاج لحمل كل الكتب؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "35 ÷ 3 = 11"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              "، إذن الكتب الأخيرة تحتاج رحلة أخرى: ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-23",
+          "bookUnit": 8,
+          "bookPage": 89,
+          "bookPrintedPage": 89,
+          "bookPdfPage": 89,
+          "bookExercise": "Exercise (2), carts for everyone",
+          "lesson": "8-4",
+          "skill": "round-up-carts",
+          "questionType": "mcq",
+          "q": [
+            [
+              "يركب 34 طفلًا في عربات تحمل 7 لكل عربة. كم عربة تلزم ليركب الجميع؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "34 ÷ 7 = 4"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "4 + 1 = 5"
+                ]
+              ],
+              "، أي 5 عربات."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-24",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Point!, how many groups",
+          "lesson": "8-1",
+          "skill": "div-quotient",
+          "questionType": "mcq",
+          "q": [
+            [
+              "في 81 ÷ 7، كم مجموعة كاملة يمكنك تكوينها؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "7 × 11 = 77"
+                ]
+              ],
+              " ثم ",
+              [
+                "ltr",
+                [
+                  "7 × 12 = 84"
+                ]
+              ],
+              ". وبما أن ",
+              [
+                "ltr",
+                [
+                  "84"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "81"
+                ]
+              ],
+              "، فعدد المجموعات ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-25",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Point!, what is left over",
+          "lesson": "8-1",
+          "skill": "div-remainder",
+          "questionType": "mcq",
+          "q": [
+            [
+              "35 ÷ 8: ما الباقي؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 4 = 32"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "35 − 32 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-26",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Example, largest product smaller than the dividend",
+          "lesson": "8-1",
+          "skill": "div-table-product",
+          "questionType": "mcq",
+          "q": [
+            [
+              "في 81 ÷ 5، أي ناتج في جدول ضرب 5 هو أكبر ناتج أصغر من 81؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "85"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "75"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "91"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "80"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 16 = 80"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "5 × 17 = 85"
+                ]
+              ],
+              "، إذن الناتج ",
+              [
+                "ltr",
+                [
+                  "80"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-27",
+          "bookUnit": 8,
+          "bookPage": 82,
+          "bookPrintedPage": 82,
+          "bookPdfPage": 82,
+          "bookExercise": "Point!, the remainder is smaller than the divisor",
+          "lesson": "8-1",
+          "skill": "div-remainder-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "في 25 ÷ 4، يجب أن يكون الباقي دائمًا أصغر من ماذا؟"
+            ],
+            [
+              [
+                "المقسوم عليه"
+              ],
+              [
+                "ناتج القسمة"
+              ],
+              [
+                "المقسوم"
+              ],
+              [
+                "العشرة"
+              ]
+            ],
+            0,
+            [
+              "الباقي دائمًا أصغر من المقسوم عليه."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-28",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "Try, whole number of groups",
+          "lesson": "8-1",
+          "skill": "div-quotient-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "35 ÷ 3 = ؟ (عدد المجموعات الكاملة)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 11 = 33"
+                ]
+              ],
+              " ثم ",
+              [
+                "ltr",
+                [
+                  "3 × 12 = 36"
+                ]
+              ],
+              ". وبما أن ",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "35"
+                ]
+              ],
+              "، فعدد المجموعات ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-29",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "Exercise, find the remainder",
+          "lesson": "8-1",
+          "skill": "div-remainder-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "أوجد الباقي: 23 ÷ 4."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 5 = 20"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "23 − 20 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c8-ar-practice-2-30",
+          "bookUnit": 8,
+          "bookPage": 83,
+          "bookPrintedPage": 83,
+          "bookPdfPage": 83,
+          "bookExercise": "How to Solve, the product you use",
+          "lesson": "8-1",
+          "skill": "div-largest-product",
+          "questionType": "mcq",
+          "q": [
+            [
+              "أكبر ناتج في جدول ضرب 4 أصغر من 65 هو؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "68"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "75"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "64"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 16 = 64"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
