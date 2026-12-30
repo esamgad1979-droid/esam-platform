@@ -908,3 +908,19 @@ button, .btn, .hbtn {
   .btn, button, .sbtn, a.btn, .head-link{ font-size: 17px !important; }
   .schips a, .schips button{ font-size: 16px !important; padding: 10px 14px !important; }
 }
+
+/* ===== phone in desktop mode: force readable mobile layout (2026-12-30) ===== */
+html.force-mobile{ zoom: 2.5; }
+html.force-mobile body{ font-size: 19px; line-height: 1.8; color: #16232c; }
+html.force-mobile p, html.force-mobile li, html.force-mobile small, html.force-mobile .snote,
+html.force-mobile .lesson-meta, html.force-mobile .path-details, html.force-mobile .lesson-caption,
+html.force-mobile .card p{ font-size: 17px !important; line-height: 1.8 !important; }
+html.force-mobile h1{ font-size: 26px !important; }
+html.force-mobile h2{ font-size: 23px !important; }
+html.force-mobile h3, html.force-mobile h4{ font-size: 20px !important; }
+html.force-mobile .btn, html.force-mobile button, html.force-mobile a.btn, html.force-mobile .sbtn{ font-size: 17px !important; }
+html.force-mobile .q-section-tiles{ grid-template-columns: 1fr !important; }
+html.force-mobile .q-section-tile{ aspect-ratio: auto !important; flex-direction: row !important;
+  justify-content: space-between !important; text-align: right !important; padding: 14px !important; min-height: 70px !important; }
+html.force-mobile .q-section-tile strong{ font-size: 22px !important; font-weight: 900 !important; }
+html.force-mobile .q-section-tile span:not(.q-tile-arrow){ font-size: 16px !important; }
