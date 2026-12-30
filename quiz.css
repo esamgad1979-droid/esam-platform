@@ -388,6 +388,7 @@
 
 /* ===== phone: readable figure labels (2026-12-30) ===== */
 @media (max-width: 720px){
-  .study-page svg text, .swrap svg text{ font-size: 26px; }
+  /* figure label sizes live in each figure (viewBox units), chosen so labels stay
+     readable at phone width without colliding. Do not force one size here. */
   .study-page svg, .swrap svg{ max-width: 100%; height: auto; }
 }
