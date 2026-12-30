@@ -10,7 +10,7 @@
 <link rel="preload" href="fonts/readex-pro-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="site-skin.css?v=menu4">
+<link rel="stylesheet" href="site-skin.css?v=menu5">
 <style>
 /* بطاقة المشاركة (٢٩ ديسمبر ٢٠٢٦) */
 .share-band{margin:26px 0 6px}
@@ -288,5 +288,13 @@
     });
   });
 })();</script>
+
+/* phone in desktop mode: force the mobile layout so text is readable */
+(function(){try{
+  var coarse=(window.matchMedia&&window.matchMedia('(pointer: coarse)').matches)||('ontouchstart' in window);
+  var sw=Math.min(screen.width||0,screen.height||0);
+  if(coarse&&sw>0&&sw<720&&window.innerWidth>720){document.documentElement.classList.add('force-mobile');}
+}catch(e){}})();
+
 </body>
 </html>
