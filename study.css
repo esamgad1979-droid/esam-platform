@@ -204,3 +204,12 @@ h2::after{content:"";position:absolute;bottom:0;inset-inline-end:0;width:72px;he
   .btn, button, .sbtn, a.btn, .head-link{ font-size: 17px !important; }
   .schips a, .schips button{ font-size: 16px !important; padding: 10px 14px !important; }
 }
+
+/* ===== phone type pass 2: landing tiles (2026-12-30) ===== */
+@media (max-width: 720px), (pointer: coarse) and (max-width: 1100px){
+  .q-section-tile{ padding: 14px 12px !important; }
+  .q-section-tile strong{ font-size: 21px !important; line-height: 1.45 !important; }
+  .q-section-tile span{ font-size: 16px !important; line-height: 1.65 !important; }
+  .q-area-panel h2, .q-area-deck h2, .q-area-panel h3{ font-size: 24px !important; }
+  .q-area-deck .q-area-panel{ margin-bottom: 14px; }
+}
