@@ -251,3 +251,9 @@ html.force-mobile .q-section-tile{ aspect-ratio: auto !important; flex-direction
   justify-content: space-between !important; text-align: right !important; padding: 24px !important; min-height: 0 !important; }
 html.force-mobile .q-section-tile strong{ font-size: 48px !important; font-weight: 900 !important; }
 html.force-mobile .q-section-tile span:not(.q-tile-arrow){ font-size: 36px !important; }
+
+html.force-mobile{ overflow-x: hidden; }
+html.force-mobile body{ max-width: 100%; overflow-x: hidden; }
+html.force-mobile header, html.force-mobile nav, html.force-mobile .shell, html.force-mobile .container,
+html.force-mobile .wrap, html.force-mobile main{ flex-wrap: wrap !important; max-width: 100% !important; }
+html.force-mobile img, html.force-mobile svg{ max-width: 100% !important; height: auto !important; }
