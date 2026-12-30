@@ -349,3 +349,13 @@
 /* Primary 4 leveled models only: keep individual feedback equations together when they fit. */
 .study-page .sq-eg-primary4-levels #sq-feedback .sltr { display:inline-block; max-inline-size:100%; overflow-wrap:anywhere; direction:ltr; unicode-bidi:isolate; vertical-align:baseline; }
 .study-page .sq-eg-primary4-levels:not(.senglish) :is(.sqtitle,#sq-feedback) .sltr { margin-inline:.12em; }
+
+/* Phone readability: questions large, clear and colourful without zooming. */
+@media (max-width:700px){
+ .study-page .sq-pilot .sqtitle{font-size:clamp(1.35rem,6.2vw,1.62rem);line-height:1.9}
+ .study-page .sq-pilot .sqtitle.sqtitle-long{font-size:clamp(1.22rem,5.4vw,1.42rem);line-height:1.95}
+ .study-page .sq-pilot .sopts button{font-size:1.08rem;line-height:1.65;min-block-size:60px}
+ .study-page .sq-pilot .sopts.sopts-four button{font-size:1rem}
+ .study-page .sq-pilot .sopts button>b{flex:0 0 2.2rem;inline-size:2.2rem;block-size:2.2rem;font-size:1.02rem}
+ .study-page #sq-feedback{font-size:1.05rem;line-height:1.85}
+}
