@@ -368,3 +368,15 @@
  html body .sopts.sopts-four button{font-size:1rem!important}
  html body #sq-feedback{font-size:1.05rem!important;line-height:1.85!important}
 }
+
+/* Phone readability (v3): beats the skin's fixed 17px, and colours questions everywhere. */
+@media (max-width:700px){
+ .study-page .swrap .sqtitle{font-size:clamp(1.3rem,6vw,1.6rem)!important;line-height:1.9!important}
+ .study-page .swrap .sqtitle.sqtitle-long{font-size:clamp(1.18rem,5.4vw,1.4rem)!important;line-height:1.95!important}
+ .study-page .swrap .sopts button{font-size:1.08rem!important;line-height:1.65!important;min-block-size:60px}
+ .study-page .swrap .sopts.sopts-four button{font-size:1rem!important}
+ .study-page .swrap #sq-feedback{font-size:1.05rem!important;line-height:1.85!important}
+}
+.study-page .study-colors .sqtitle[data-question-tone]{color:var(--question-tone)}
+.study-page .study-colors .sqtitle[data-question-tone] :is(.sqnum,.sqp-frac,.sqcompare-value){color:var(--question-tone)}
+.study-page .study-colors .sopts button:not([data-mark],[aria-pressed="true"])>span{color:#3a5689}
