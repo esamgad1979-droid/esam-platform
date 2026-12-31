@@ -180,6 +180,13 @@ html.force-mobile .sgrid .scell button{ font-size: 26px !important; }
     if(quizPage()) return true;
     var t=g.innerText||''; return /ابدأ|اختبر/.test(t);
   }
+  function fixSups(main){
+    [].slice.call(main.querySelectorAll('sup')).forEach(function(s){
+      if(s.classList.contains('sup-left')) return;
+      var prev=s.previousElementSibling;
+      if(prev){ prev.parentNode.insertBefore(s, prev); s.classList.add('sup-left'); }
+    });
+  }
   function tidy(){
     var main=document.querySelector('main.swrap');
     if(!main) return;
@@ -190,13 +197,27 @@ html.force-mobile .sgrid .scell button{ font-size: 26px !important; }
       if(n.id==='maw-clock' || n.classList.contains('snote-foot')) return false;
       return true;
     });
-    if(!notes.length) return;
+    if(!notes.length){ fixSups(main); return; }
     var text=notes.map(function(n){return (n.textContent||'').trim();}).filter(Boolean).join(' ');
     notes.forEach(function(n){ n.parentNode.removeChild(n); });
     var foot=document.getElementById('quiz-intro-foot');
     if(!foot){ foot=document.createElement('p'); foot.id='quiz-intro-foot'; foot.className='snote snote-foot'; }
     foot.textContent=text;
     main.appendChild(foot);
+    var sq=main.querySelector('.sqbox');
+    if(sq){
+      var more=[].slice.call(sq.querySelectorAll('p.snote')).filter(function(n){
+        return n.id!=='maw-clock' && !/^\s*السؤال/.test(n.textContent||'');
+      });
+      if(more.length){
+        var extra=more.map(function(n){return (n.textContent||'').trim();}).filter(Boolean).join(' ');
+        more.forEach(function(n){ n.parentNode.removeChild(n); });
+        foot.textContent=(foot.textContent+' '+extra).trim();
+      }
+      var btns=[].slice.call(main.children).filter(function(c){ return c.tagName==='BUTTON'; });
+      btns.forEach(function(b){ if(sq.nextSibling) main.insertBefore(b, sq.nextSibling); else main.appendChild(b); });
+    }
+    fixSups(main);
   }
   var tmr=null;
   function later(){ clearTimeout(tmr); tmr=setTimeout(tidy,120); }
