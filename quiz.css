@@ -419,8 +419,19 @@
   color: #3a2c05 !important;
 }
 .study-page .sopts button > b{
-  font-size: 1em !important;
-  color: #8a6d00 !important;
+  color: #ffffff !important;
+  background: #33501f !important;
+  font-size: 24px !important;
+  font-weight: 900 !important;
+  inline-size: 38px !important;
+  block-size: 38px !important;
+  min-inline-size: 38px !important;
+  line-height: 38px !important;
+  border-radius: 50% !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 auto !important;
 }
 .study-page .sopts.sopts-four button{
   font-size: 26px !important;
