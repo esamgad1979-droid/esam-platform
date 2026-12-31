@@ -23,7 +23,7 @@
  * and ٪ percentages.
  */
 (function () {
-  if (window.MN && window.MN.version === 'mn-8') return;
+  if (window.MN && window.MN.version === 'mn-9') return;
 
   var AR = /[\u0660-\u0669\u06F0-\u06F9]/;
   var AR_LETTER = /[\u0621-\u064A]/;
@@ -534,6 +534,12 @@
         var ok = MATH_CH.test(c) || RAISED.indexOf(c) >= 0 || (depth > 0 && c === ' ');
         // a letter directly after / or ^ belongs to the formula (denominator, exponent)
         if (!ok && /[\/^]\s*$/.test(run) && /[\u0621-\u064A]/.test(c)) ok = true;
+        // a space inside a non-Arabic formula run does not end the run
+        if (!ok && c === ' ' && !/[\u0621-\u064A]/.test(run)) {
+          var k9 = j;
+          while (k9 < s.length && s[k9] === ' ') k9++;
+          if (k9 < s.length && (MATH_CH.test(s[k9]) || RAISED.indexOf(s[k9]) >= 0)) ok = true;
+        }
         if (s.startsWith('<sup>', j)) { var se = s.indexOf('</sup>', j); if (se < 0) break; run += s.slice(j, se + 6); j = se + 6; continue; }
         if (!ok) break;
         run += c; j++;
@@ -568,7 +574,7 @@
     return [];
   }
 
-  window.MN = { version: 'mn-8', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
+  window.MN = { version: 'mn-9', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
 })();
 
 /* ---------- hook: make the site's math renderers use this one ---------- */
