@@ -207,12 +207,14 @@ html.force-mobile .sgrid .scell button{ font-size: 26px !important; }
       else {
         var tn=s.previousSibling;
         if(!tn || tn.nodeType!==3) return;
-        var m=(tn.textContent||'').match(/^([\s\S]*?)(\S)\s*$/);
+        var txt=tn.textContent||'';
+        var m=txt.match(/((?:[\u2212-]\s*)?(?:\([^()]*\)|[\u0660-\u06690-9]+(?:[\u066b.,][\u0660-\u06690-9]+)?))\s*$/u);
         if(!m) return;
+        var idx=txt.lastIndexOf(m[1]);
         baseEl=document.createElement('span');
         baseEl.className='psb';
-        baseEl.textContent=m[2];
-        tn.textContent=m[1];
+        baseEl.textContent=m[1];
+        tn.textContent=txt.slice(0,idx);
         s.parentNode.insertBefore(baseEl, s);
       }
       var parent=s.parentNode;
