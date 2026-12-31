@@ -131,4 +131,69 @@
   if (window.visualViewport) window.visualViewport.addEventListener('resize', apply);
 })();
 </script>
+<style id="quiz-landing-css">
+/* ===== Dec 31 18:30: quiz landings - models first, one small intro note at the very bottom, bigger model names, black numbers ===== */
+.study-page main.swrap > p.snote.snote-foot, #study main.swrap > p.snote.snote-foot{
+  font-size: 13px !important;
+  line-height: 1.75 !important;
+  font-family: 'Readex Pro',sans-serif !important;
+  color: #111 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  margin: 26px 0 10px !important;
+  padding: 0 !important;
+  opacity: 1 !important;
+  text-align: start !important;
+  max-inline-size: 100% !important;
+}
+.sgrid .scell h3{
+  font-size: 27px !important;
+  line-height: 1.35 !important;
+  color: #000 !important;
+  font-weight: 900 !important;
+}
+.sgrid .scell p{
+  font-size: 19px !important;
+  color: #000 !important;
+  opacity: 1 !important;
+}
+html.force-mobile .study-page main.swrap > p.snote.snote-foot, html.force-mobile #study main.swrap > p.snote.snote-foot{
+  font-size: 21px !important;
+  line-height: 1.8 !important;
+}
+html.force-mobile .sgrid .scell h3{ font-size: 44px !important; line-height: 1.4 !important; }
+html.force-mobile .sgrid .scell p{ font-size: 32px !important; }
+</style>
+<script id="quiz-landing-v1">
+(function(){
+  function grid(main){ return main.querySelector('.sgrid'); }
+  function wanted(main){
+    var g=grid(main); if(!g) return false;
+    if(/track=quiz/.test(location.search)) return true;
+    var t=g.innerText||''; return /ابدأ|اختبر/.test(t);
+  }
+  function tidy(){
+    var main=document.querySelector('main.swrap');
+    if(!main||!wanted(main)) return;
+    var notes=[].slice.call(main.children).filter(function(n){
+      return n.tagName==='P' && n.classList.contains('snote') && !n.classList.contains('snote-foot');
+    });
+    if(!notes.length) return;
+    var text=notes.map(function(n){return (n.textContent||'').trim();}).filter(Boolean).join(' ');
+    notes.forEach(function(n){ n.parentNode.removeChild(n); });
+    var foot=document.getElementById('quiz-intro-foot');
+    if(!foot){ foot=document.createElement('p'); foot.id='quiz-intro-foot'; foot.className='snote snote-foot'; }
+    foot.textContent=text;
+    main.appendChild(foot);
+  }
+  var tmr=null;
+  function later(){ clearTimeout(tmr); tmr=setTimeout(tidy,120); }
+  document.addEventListener('DOMContentLoaded', later);
+  window.addEventListener('hashchange', later);
+  window.addEventListener('popstate', later);
+  try{ new MutationObserver(later).observe(document.documentElement,{childList:true,subtree:true}); }catch(e){}
+  later();
+})();
+</script>
 </body></html>
