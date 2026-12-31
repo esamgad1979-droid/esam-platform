@@ -78,12 +78,15 @@
     /* root: hook on the reading side, bar joined over the whole radicand */
     '.mn-root{display:inline-flex;align-items:stretch;unicode-bidi:isolate;white-space:nowrap;vertical-align:middle;margin-inline:.11em;position:relative}',
     '.mn-root[dir=rtl]{direction:rtl}.mn-root[dir=ltr]{direction:ltr}',
-    '.mn-hook{position:relative;flex:none;width:.60em;min-height:1em;align-self:stretch}',
-    '.mn-hook::before{position:absolute;inset:0;content:"";background:currentColor;',
-    'clip-path:polygon(100% 0,74% 0,45% 64%,30% 41%,0 51%,7% 63%,22% 57%,48% 88%,58% 88%,93% 0)}',
-    '.mn-root[dir=rtl] .mn-hook::before{transform:scaleX(-1)}',
+    '.mn-hook{position:relative;flex:none;width:.50em;min-height:1em;align-self:stretch}',
+    '.mn-hook>svg{display:block;width:100%;height:100%;overflow:visible}',
+    '.mn-hook>svg path{fill:none;stroke:currentColor;stroke-width:6;stroke-linejoin:miter;stroke-linecap:butt}',
+    '.mn-root[dir=rtl] .mn-hook>svg{transform:scaleX(-1)}',
     '.mn-idx{position:absolute;top:-.02em;inset-inline-start:-.02em;font-size:.52em;line-height:1;font-weight:700}',
-    '.mn-rad{display:block;border-top:.075em solid currentColor;padding:.04em .17em 0 .12em;margin-inline-start:-.02em;line-height:1;align-self:stretch}',
+    '.mn-rad{display:block;border-top:.07em solid currentColor;padding:.02em 0 0 0;padding-inline-end:.08em;margin-inline-start:-.06em;line-height:1;align-self:stretch}',
+    /* signed fraction: the sign is drawn level with the fraction bar */
+    '.mn-signfrac{position:relative;display:inline-flex;align-items:center;vertical-align:middle;margin-inline:.20em}',
+    '.mn-signfrac>.mn-signbar{position:absolute;top:50%;margin-top:-.035em;width:.38em;height:.07em;background:currentColor}',
     '.mn-grp{display:inline-flex;align-items:center;unicode-bidi:isolate;white-space:nowrap}',
     '.mn-pct{display:inline-flex;align-items:center;unicode-bidi:isolate;white-space:nowrap}',
     '.mn-pct[dir=rtl]{direction:rtl}.mn-pct[dir=ltr]{direction:ltr}',
@@ -131,8 +134,17 @@
   function frac(top, bot, dir) {
     return span('mn-frac', { dir: dir }, span('mn-top', null, top), span('mn-bot', null, bot));
   }
+  var SVGNS = 'http://www.w3.org/2000/svg';
   function root(mark, inside, dir, index) {
     var hook = span('mn-hook', null);
+    var svg = document.createElementNS(SVGNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 50 100');
+    svg.setAttribute('preserveAspectRatio', 'none');
+    svg.setAttribute('aria-hidden', 'true');
+    var path = document.createElementNS(SVGNS, 'path');
+    path.setAttribute('d', 'M50 3 L45 3 L25 62 L17 40 L2 47');
+    svg.appendChild(path);
+    hook.appendChild(svg);
     if (index != null && index !== '' && index !== '2') hook.appendChild(span('mn-idx', null, index));
     return span('mn-root', { dir: dir }, hook, span('mn-rad', null, inside));
   }
@@ -223,6 +235,16 @@
         // A numeric body must be isolated, or the RTL flow reorders a decimal separator.
         if (bodyNodes.length === 1 && bodyNodes[0].nodeType === 3 && /[0-9\u0660-\u0669]/.test(bodyNodes[0].textContent)) {
           bodyNodes = [num(bodyNodes[0].textContent)];
+        }
+        // A signed fraction: draw the sign level with the fraction bar instead of
+        // letting font metrics decide where the glyph lands.
+        if (bodyNodes.length === 1 && bodyNodes[0].nodeType === 1 && bodyNodes[0].classList && bodyNodes[0].classList.contains('mn-frac')) {
+          var signWrap = span('mn-eq mn-signfrac', { dir: dir }, bodyNodes[0], span('mn-signbar', null));
+          var bar = signWrap.lastChild;
+          if (dir === 'rtl') { bar.style.left = '100%'; bar.style.marginLeft = '.12em'; signWrap.style.marginInlineStart = '.58em'; }
+          else { bar.style.right = '100%'; bar.style.marginRight = '.12em'; signWrap.style.marginInlineEnd = '.58em'; }
+          signWrap.style.marginInlineEnd = dir === 'rtl' ? '.20em' : signWrap.style.marginInlineEnd || '.20em';
+          return signWrap;
         }
         // Arabic flow: the sign sits on the value's right, so it comes first.
         return span('mn-eq', { dir: dir }, String(sign), bodyNodes);
@@ -510,7 +532,7 @@
     return [];
   }
 
-  window.MN = { version: 'mn-5', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
+  window.MN = { version: 'mn-6', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
 })();
 
 /* ---------- hook: make the site's math renderers use this one ---------- */
