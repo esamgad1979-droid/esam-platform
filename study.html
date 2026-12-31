@@ -190,16 +190,18 @@ html.force-mobile .sgrid .scell button{ font-size: 26px !important; }
         if(!tn || tn.nodeType!==3) return;
         var m=(tn.textContent||'').match(/^([\s\S]*?)(\S)\s*$/);
         if(!m) return;
-        tn.textContent=m[1];
         baseEl=document.createElement('span');
+        baseEl.className='psb';
         baseEl.textContent=m[2];
+        tn.textContent=m[1];
+        s.parentNode.insertBefore(baseEl, s);
       }
       var parent=s.parentNode;
       var wrap=document.createElement('span');
-      wrap.className='powsup';
-      wrap.setAttribute('dir','rtl');
-      parent.insertBefore(wrap, baseEl.parentNode===parent?baseEl:null);
+      wrap.className='ps';
+      parent.insertBefore(wrap, baseEl);
       wrap.appendChild(baseEl);
+      if(!baseEl.classList.contains('psb')) baseEl.classList.add('psb');
       wrap.appendChild(s);
       s.classList.add('sup-left');
     });
@@ -261,7 +263,9 @@ html.force-mobile #rg-card p,html.force-mobile #rg-card label{font-size:28px}
 html.force-mobile #rg-card input{font-size:32px;padding:16px}
 html.force-mobile #rg-card button{font-size:34px;padding:20px}
 html.force-mobile #rg-err{font-size:26px}
-.powsup{display:inline-block;direction:rtl;unicode-bidi:isolate;white-space:nowrap}
+.ps{display:inline-block;direction:rtl;unicode-bidi:isolate;white-space:nowrap}
+.psb{unicode-bidi:isolate}
+sup.ssup{unicode-bidi:isolate;direction:rtl}
 sup.ssup{font-size:.62em !important;vertical-align:super !important;margin-inline-end:.02em}
 </style>
 <script id="reg-gate-v1">
