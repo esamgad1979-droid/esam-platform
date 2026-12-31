@@ -180,6 +180,25 @@ html.force-mobile .sgrid .scell button{ font-size: 26px !important; }
     if(quizPage()) return true;
     var t=g.innerText||''; return /ابدأ|اختبر/.test(t);
   }
+  function fixRad(main){
+    [].slice.call(main.querySelectorAll('.srad')).forEach(function(r){
+      if(r.querySelector('.radsign')) return;
+      var tn=r.firstChild;
+      if(!tn || tn.nodeType!==3) return;
+      var txt=tn.textContent||'';
+      var i=txt.indexOf('\u221a');
+      if(i<0) return;
+      var before=document.createTextNode(txt.slice(0,i));
+      var sign=document.createElement('span');
+      sign.className='radsign';
+      sign.textContent='\u221a';
+      var after=document.createTextNode(txt.slice(i+1));
+      r.insertBefore(after, tn);
+      r.insertBefore(sign, after);
+      r.insertBefore(before, sign);
+      r.removeChild(tn);
+    });
+  }
   function fixSups(main){
     [].slice.call(main.querySelectorAll('sup')).forEach(function(s){
       if(s.classList.contains('sup-left')) return;
@@ -216,6 +235,7 @@ html.force-mobile .sgrid .scell button{ font-size: 26px !important; }
       if(n.id==='maw-clock' || n.classList.contains('snote-foot')) return false;
       return true;
     });
+    fixRad(main);
     if(!notes.length){ fixSups(main); return; }
     var text=notes.map(function(n){return (n.textContent||'').trim();}).filter(Boolean).join(' ');
     notes.forEach(function(n){ n.parentNode.removeChild(n); });
@@ -267,6 +287,18 @@ html.force-mobile #rg-err{font-size:26px}
 .psb{unicode-bidi:isolate}
 sup.ssup{unicode-bidi:isolate;direction:rtl}
 sup.ssup{font-size:.62em !important;vertical-align:super !important;margin-inline-end:.02em}
+/* Dec 31 19:02: Arabic radical - hook on the right, bar to the left, index mirrored */
+.srad{display:inline-block;white-space:nowrap;direction:rtl;unicode-bidi:isolate}
+.radsign{display:inline-block;transform:scaleX(-1);margin-inline-end:-.04em}
+.sradicand{border-top:2px solid currentColor;padding-top:.08em;margin-inline-start:.03em}
+html.force-mobile .sradicand{border-top-width:4px}
+.srad sup{transform:scaleX(-1)}
+/* Dec 31 19:02: strong colours for quiz controls and choice text */
+.sactions button{color:#132649 !important;font-weight:800 !important;border-color:#9fb4d6 !important;background:#fff !important}
+.sopts button{color:#111 !important}
+.study-page footer,.study-page .sfoot{color:#132649 !important}
+html.force-mobile .sactions button{color:#132649 !important;font-weight:800 !important}
+html.force-mobile .sopts button{color:#111 !important}
 </style>
 <script id="reg-gate-v1">
 (function(){
