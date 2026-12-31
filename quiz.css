@@ -461,3 +461,35 @@
   .study-page .sqtitle, .study-page .sq-pilot .sqtitle{ font-size: 29px !important; }
   .study-page .sqtitle.sqtitle-long, .study-page .sq-pilot .sqtitle.sqtitle-long{ font-size: 26px !important; }
 }
+/* ===== desktop-site mode on a phone: the page is scaled down by the browser,
+   so quiz type has to be much larger in CSS px to stay readable ===== */
+html.force-mobile .sqtitle,
+html.force-mobile .sq-pilot .sqtitle,
+html.force-mobile .sqtitle.sqtitle-long,
+html.force-mobile .sq-pilot .sqtitle.sqtitle-long{
+  font-size: 58px !important;
+  line-height: 1.65 !important;
+  color: #b3261e !important;
+  font-weight: 900 !important;
+}
+html.force-mobile .sopts button{
+  font-size: 54px !important;
+  line-height: 1.5 !important;
+  min-block-size: 132px !important;
+  font-weight: 800 !important;
+  background: #fff8e1 !important;
+  border-color: #e0b64a !important;
+  color: #3a2c05 !important;
+}
+html.force-mobile .sopts button > b{
+  font-size: 34px !important;
+  inline-size: 54px !important;
+  block-size: 54px !important;
+  min-inline-size: 54px !important;
+  line-height: 54px !important;
+  color: #fff !important;
+  background: #33501f !important;
+  border-radius: 50% !important;
+}
+html.force-mobile .sopts.sopts-four{ grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
+html.force-mobile .sfeedback{ font-size: 40px !important; line-height: 1.6 !important; }
