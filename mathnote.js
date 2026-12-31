@@ -23,7 +23,7 @@
  * and ٪ percentages.
  */
 (function () {
-  if (window.MN && window.MN.version === 'mn-1') return;
+  if (window.MN && window.MN.version === 'mn-2') return;
 
   var AR = /[\u0660-\u0669\u06F0-\u06F9]/;
   var AR_LETTER = /[\u0621-\u064A]/;
@@ -61,12 +61,14 @@
     '.mn-eq[dir=ltr]{direction:ltr;flex-direction:row}',
     '.mn-num{unicode-bidi:isolate;direction:ltr;font-variant-numeric:lining-nums}',
     /* power: base then exponent; the row direction decides which side the exponent lands on */
-    '.mn-pow{display:inline-flex;align-items:flex-start;unicode-bidi:isolate;white-space:nowrap;vertical-align:middle}',
+    '.mn-pow{display:inline-flex;align-items:baseline;unicode-bidi:isolate;white-space:nowrap;vertical-align:middle}',
     '.mn-pow[dir=rtl]{direction:rtl}',
     '.mn-pow[dir=ltr]{direction:ltr}',
-    '.mn-pow>sup{font-size:.62em;line-height:1;position:relative;top:-.42em;margin-inline:.03em}',
+    '.mn-pow-frac{align-items:flex-start}',
+    '.mn-pow-frac>sup{top:-.10em}',
+    '.mn-pow>sup{font-size:.62em;line-height:1;position:relative;top:-.45em;margin-inline:.03em}',
     '.mn-pow>sup .mn-frac{font-size:.92em;margin-block:.05em}',
-    '.mn-sub{display:inline-flex;align-items:flex-start;unicode-bidi:isolate;white-space:nowrap}',
+    '.mn-sub{display:inline-flex;align-items:baseline;unicode-bidi:isolate;white-space:nowrap}',
     '.mn-sub[dir=rtl]{direction:rtl}.mn-sub[dir=ltr]{direction:ltr}',
     '.mn-sub>sub{font-size:.62em;line-height:1;position:relative;bottom:-.22em;margin-inline:.03em}',
     /* stacked fraction */
@@ -120,7 +122,8 @@
   /* ---------- atoms ---------- */
   function power(base, exp, dir) {
     var sup = el('sup', null, exp);
-    return span('mn-pow', { dir: dir }, base, sup);
+    var cls = (base && base.nodeType === 1 && base.classList && base.classList.contains('mn-frac')) ? 'mn-pow mn-pow-frac' : 'mn-pow';
+    return span(cls, { dir: dir }, base, sup);
   }
   function subbed(base, s, dir) {
     return span('mn-sub', { dir: dir }, base, el('sub', null, s));
@@ -502,7 +505,7 @@
     return [];
   }
 
-  window.MN = { version: 'mn-1', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
+  window.MN = { version: 'mn-2', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
 })();
 
 /* ---------- hook: make the site's math renderers use this one ---------- */
@@ -525,3 +528,4 @@
   else apply();
   window.addEventListener('load', apply);
 })();
+
