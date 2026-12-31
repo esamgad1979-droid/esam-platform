@@ -441,7 +441,7 @@
 
   // A plain string may mix Arabic prose with formula runs. It returns atoms, so a
   // following <sup>/<sub> token can attach to the last atom (the base itself).
-  var MATH_CH = /[0-9\u0660-\u0669\u06F0-\u06F9\u221A\u221B\u221C\u00D7\u00F7+\u2212=<>%\u066A\/\u2044\u2215^(),.[\]A-Za-z|]/;
+  var MATH_CH = /[0-9\u0660-\u0669\u06F0-\u06F9\u221A\u221B\u221C\u00D7\u00F7+\u2212=<>%\u066A\u066B\u066C\/\u2044\u2215^(),.[\]A-Za-z|]/;
   function text(s, dir) {
     s = String(s == null ? '' : s);
     if (!/[0-9\u0660-\u0669\u06F0-\u06F9\u221A\u221B\u221C<]/.test(s)) return [s];
@@ -510,7 +510,7 @@
     return [];
   }
 
-  window.MN = { version: 'mn-4', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
+  window.MN = { version: 'mn-5', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
 })();
 
 /* ---------- hook: make the site's math renderers use this one ---------- */
