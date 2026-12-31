@@ -1,5 +1,6 @@
 const teacher='إعداد الأستاذ عصام جاد';
 const schools='متوسطة مشكاة الندى · مدارس المشكاة الأهلية';
+const supervisor='إشراف أ. محمد رمضان';
 const chapters=['الأعداد النسبية','الأعداد الحقيقية ونظرية فيثاغورس','التناسب والتشابه','النسبة المئوية','الهندسة والاستدلال المكاني'];
 const bench=/^r8t1-(chapter([1-5])-(practice|scored)|trial([12])|final([12]))$/;
 let loads={},style;
@@ -13,7 +14,7 @@ export function createGrade8Review({root,ar,el,E,B,A,P,hub,frame,load,classic}){
  }
  function ready(){root.classList.add('r8');return boardReady();}
  function modeChip(text){return E('span','r8-tag',text);}
- function credit(full){return full?E('div','r8-credits',E('strong',null,teacher),P(schools)):E('span','r8-lesson-credit',teacher);}
+ function credit(full){return full?E('div','r8-credits',E('strong',null,teacher),P(schools),P(supervisor)):E('span','r8-lesson-credit',teacher);}
  function sketchboard(english=false){
   const words=(ar,en)=>english?en:ar;
   let ink=[],undoLog=[],live=null,tool='pen';
