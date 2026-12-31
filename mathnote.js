@@ -144,7 +144,7 @@
     svg.setAttribute('preserveAspectRatio', 'none');
     svg.setAttribute('aria-hidden', 'true');
     var path = document.createElementNS(SVGNS, 'path');
-    path.setAttribute('d', 'M40 0 L8 100 L1 0');
+    path.setAttribute('d', 'M40 0 L8 100 L1 44 L-4 36');
     svg.appendChild(path);
     hook.appendChild(svg);
     if (index != null && index !== '' && index !== '2') hook.appendChild(span('mn-idx', null, index));
