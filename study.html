@@ -183,18 +183,23 @@ html.force-mobile .sgrid .scell button{ font-size: 26px !important; }
   function fixSups(main){
     [].slice.call(main.querySelectorAll('sup')).forEach(function(s){
       if(s.classList.contains('sup-left')) return;
-      var prev=s.previousElementSibling;
-      if(prev){ prev.parentNode.insertBefore(s, prev); s.classList.add('sup-left'); return; }
-      var tn=s.previousSibling;
-      if(!tn || tn.nodeType!==3) return;
-      var m=(tn.textContent||'').match(/^([\s\S]*?)(\S)\s*$/);
-      if(!m) return;
-      var base=document.createElement('span');
-      base.className='sup-base';
-      base.textContent=m[2];
-      tn.textContent=m[1];
-      s.parentNode.insertBefore(base, s);
-      s.parentNode.insertBefore(s, base);
+      var baseEl=null, prev=s.previousElementSibling;
+      if(prev){ baseEl=prev; }
+      else {
+        var tn=s.previousSibling;
+        if(!tn || tn.nodeType!==3) return;
+        var m=(tn.textContent||'').match(/^([\s\S]*?)(\S)\s*$/);
+        if(!m) return;
+        tn.textContent=m[1];
+        baseEl=document.createElement('span');
+        baseEl.textContent=m[2];
+      }
+      var wrap=document.createElement('span');
+      wrap.className='powsup';
+      wrap.setAttribute('dir','rtl');
+      baseEl.parentNode.insertBefore(wrap, baseEl);
+      wrap.appendChild(baseEl);
+      wrap.appendChild(s);
       s.classList.add('sup-left');
     });
   }
@@ -255,7 +260,7 @@ html.force-mobile #rg-card p,html.force-mobile #rg-card label{font-size:28px}
 html.force-mobile #rg-card input{font-size:32px;padding:16px}
 html.force-mobile #rg-card button{font-size:34px;padding:20px}
 html.force-mobile #rg-err{font-size:26px}
-.sup-base{unicode-bidi:isolate}
+.powsup{display:inline-block;direction:rtl;unicode-bidi:isolate;white-space:nowrap}
 sup.ssup{font-size:.62em !important;vertical-align:super !important;margin-inline-end:.02em}
 </style>
 <script id="reg-gate-v1">
