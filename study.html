@@ -303,7 +303,7 @@ html.force-mobile .sopts button{color:#111 !important}
 <script id="reg-gate-v1">
 (function(){
   var KEY='shahd-student-v2';
-  var GATE_ON=false; // entries are not reaching the form yet, so the gate stays off
+  var GATE_ON=true;
   var EP='https://docs.google.com/forms/d/e/1FAIpQLSfPmhzYnwvoh7N5un2y_nuhUVZK3Sq0B52yDl4KOrtiRLwrhA/formResponse';
   var EN='entry.993798675', EPH='entry.605560787';
   function stored(){ try{ var v=JSON.parse(localStorage.getItem(KEY)||'null'); return (v&&v.name&&v.phone)?v:null; }catch(e){ return null; } }
