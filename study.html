@@ -266,7 +266,8 @@ sup.ssup{font-size:.62em !important;vertical-align:super !important;margin-inlin
 </style>
 <script id="reg-gate-v1">
 (function(){
-  var KEY='shahd-student-v1';
+  var KEY='shahd-student-v2';
+  var GATE_ON=false; // entries are not reaching the form yet, so the gate stays off
   var EP='https://docs.google.com/forms/d/e/1FAIpQLSfPmhzYnwvoh7N5un2y_nuhUVZK3Sq0B52yDl4KOrtiRLwrhA/formResponse';
   var EN='entry.993798675', EPH='entry.605560787';
   function stored(){ try{ var v=JSON.parse(localStorage.getItem(KEY)||'null'); return (v&&v.name&&v.phone)?v:null; }catch(e){ return null; } }
@@ -316,6 +317,7 @@ sup.ssup{font-size:.62em !important;vertical-align:super !important;margin-inlin
     return true;
   }
   document.addEventListener('click',function(ev){
+    if(!GATE_ON) return;
     if(!isQuiz()) return;
     if(stored()) return;
     var t=ev.target;
@@ -328,6 +330,7 @@ sup.ssup{font-size:.62em !important;vertical-align:super !important;margin-inlin
     gateStart(btn);
   },true);
   function blockAttempt(){
+    if(!GATE_ON) return;
     if(!isQuiz()||stored()) return;
     if(!document.querySelector('.sqbox')) return;
     if(document.getElementById('rg-ov')) return;
