@@ -23,7 +23,7 @@
  * and ٪ percentages.
  */
 (function () {
-  if (window.MN && window.MN.version === 'mn-4') return;
+  if (window.MN && window.MN.version === 'mn-7') return;
 
   var AR = /[\u0660-\u0669\u06F0-\u06F9]/;
   var AR_LETTER = /[\u0621-\u064A]/;
@@ -78,9 +78,10 @@
     /* root: hook on the reading side, bar joined over the whole radicand */
     '.mn-root{display:inline-flex;align-items:stretch;unicode-bidi:isolate;white-space:nowrap;vertical-align:middle;margin-inline:.11em;position:relative}',
     '.mn-root[dir=rtl]{direction:rtl}.mn-root[dir=ltr]{direction:ltr}',
-    '.mn-hook{position:relative;flex:none;width:.50em;min-height:1em;align-self:stretch}',
-    '.mn-hook>svg{display:block;width:100%;height:100%;overflow:visible}',
-    '.mn-hook>svg path{fill:none;stroke:currentColor;stroke-width:6;stroke-linejoin:miter;stroke-linecap:butt}',
+    '.mn-hook{position:relative;flex:none;width:.52em;min-height:1em;align-self:stretch}',
+    '.mn-hook>svg{display:block;overflow:visible}',
+    '.mn-hook>.mn-stem{position:absolute;inset:0;width:100%;height:100%}',
+    '.mn-hook>svg path{fill:none;stroke:currentColor;stroke-width:.055em;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}',
     '.mn-root[dir=rtl] .mn-hook>svg{transform:scaleX(-1)}',
     '.mn-idx{position:absolute;top:-.02em;inset-inline-start:-.02em;font-size:.52em;line-height:1;font-weight:700}',
     '.mn-rad{display:block;border-top:.07em solid currentColor;padding:.02em 0 0 0;padding-inline-end:.08em;margin-inline-start:-.06em;line-height:1;align-self:stretch}',
@@ -138,11 +139,12 @@
   function root(mark, inside, dir, index) {
     var hook = span('mn-hook', null);
     var svg = document.createElementNS(SVGNS, 'svg');
-    svg.setAttribute('viewBox', '0 0 50 100');
+    svg.setAttribute('class', 'mn-stem');
+    svg.setAttribute('viewBox', '0 0 40 100');
     svg.setAttribute('preserveAspectRatio', 'none');
     svg.setAttribute('aria-hidden', 'true');
     var path = document.createElementNS(SVGNS, 'path');
-    path.setAttribute('d', 'M50 3 L45 3 L25 62 L17 40 L2 47');
+    path.setAttribute('d', 'M40 0 L8 100 L1 0');
     svg.appendChild(path);
     hook.appendChild(svg);
     if (index != null && index !== '' && index !== '2') hook.appendChild(span('mn-idx', null, index));
@@ -532,7 +534,7 @@
     return [];
   }
 
-  window.MN = { version: 'mn-6', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
+  window.MN = { version: 'mn-7', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
 })();
 
 /* ---------- hook: make the site's math renderers use this one ---------- */
