@@ -194,10 +194,11 @@ html.force-mobile .sgrid .scell button{ font-size: 26px !important; }
         baseEl=document.createElement('span');
         baseEl.textContent=m[2];
       }
+      var parent=s.parentNode;
       var wrap=document.createElement('span');
       wrap.className='powsup';
       wrap.setAttribute('dir','rtl');
-      baseEl.parentNode.insertBefore(wrap, baseEl);
+      parent.insertBefore(wrap, baseEl.parentNode===parent?baseEl:null);
       wrap.appendChild(baseEl);
       wrap.appendChild(s);
       s.classList.add('sup-left');
