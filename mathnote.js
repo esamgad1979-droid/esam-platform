@@ -23,7 +23,7 @@
  * and ٪ percentages.
  */
 (function () {
-  if (window.MN && window.MN.version === 'mn-9') return;
+  if (window.MN && window.MN.version === 'mn-10') return;
 
   var AR = /[\u0660-\u0669\u06F0-\u06F9]/;
   var AR_LETTER = /[\u0621-\u064A]/;
@@ -59,6 +59,10 @@
     '.mn-eq{display:inline-flex;align-items:center;unicode-bidi:isolate;white-space:nowrap;vertical-align:middle;max-width:100%}',
     '.mn-eq[dir=rtl]{direction:rtl;flex-direction:row}',
     '.mn-eq[dir=ltr]{direction:ltr;flex-direction:row}',
+    /* a lone operator stays in the text flow: an inline-flex box is an atomic
+       inline, and a line may break beside it even without a space, which drops
+       the operator onto the next line away from its operands */
+    '.mn-eq.mn-op{display:inline;white-space:nowrap;vertical-align:baseline}',
     '.mn-num{unicode-bidi:isolate;direction:ltr;font-variant-numeric:lining-nums}',
     /* power: base then exponent; the row direction decides which side the exponent lands on */
     '.mn-pow{display:inline-flex;align-items:baseline;unicode-bidi:isolate;white-space:nowrap;vertical-align:middle}',
@@ -66,7 +70,7 @@
     '.mn-pow[dir=ltr]{direction:ltr}',
     '.mn-pow-frac{align-items:flex-start}',
     '.mn-pow-frac>sup{top:-.10em}',
-    '.mn-pow>sup{font-size:.62em;line-height:1;position:relative;top:-.45em;margin-inline:.03em}',
+    '.mn-pow>sup{font-size:.62em;line-height:1;position:relative;top:-.72em;margin-inline:.03em}',
     '.mn-pow>sup .mn-frac{font-size:.92em;margin-block:.05em}',
     '.mn-sub{display:inline-flex;align-items:baseline;unicode-bidi:isolate;white-space:nowrap}',
     '.mn-sub[dir=rtl]{direction:rtl}.mn-sub[dir=ltr]{direction:ltr}',
@@ -383,6 +387,12 @@
         while (j < s.length && RAISED.indexOf(s[j]) >= 0) j++;
         var expTxt = supToPlain(s.slice(i, j));
         var b3 = prev();
+        // the exponent is written in the same numerals as the base: an Arabic-Indic
+        // base takes an Arabic-Indic exponent, a Latin base keeps Latin digits
+        var baseTxt = b3 && b3.textContent ? b3.textContent : '';
+        if (/[\u0660-\u0669]/.test(baseTxt) && !/[0-9]/.test(baseTxt)) {
+          expTxt = expTxt.replace(/[0-9]/g, function (d) { return String.fromCharCode(0x0660 + (+d)); });
+        }
         if (b3) setPrev(power(b3, num(expTxt), dir));
         i = j; continue;
       }
@@ -427,7 +437,7 @@
 
       // binary operators: isolate each one so RTL flow cannot swallow it as a sign
       if ('+\u2212-\u00D7\u00F7=\u003C\u003E\u2264\u2265\u2260\u2248'.indexOf(ch) >= 0) {
-        nodes.push(span('mn-eq', { dir: 'ltr' }, ch === '-' ? '\u2212' : ch));
+        nodes.push(span('mn-eq mn-op', { dir: 'ltr' }, ch === '-' ? '\u2212' : ch));
         i++; continue;
       }
 
@@ -497,8 +507,14 @@
   // A plain string may mix Arabic prose with formula runs. It returns atoms, so a
   // following <sup>/<sub> token can attach to the last atom (the base itself).
   var MATH_CH = /[0-9\u0660-\u0669\u06F0-\u06F9\u221A\u221B\u221C\u00D7\u00F7+\u2212=<>%\u066A\u066B\u066C\/\u2044\u2215^(),.[\]A-Za-z|]/;
+  var BINOP_GLUE = / ([\u002B\u2212\u00D7\u00F7=<>\u2264\u2265\u2260\u2248-]) /gu;
   function text(s, dir) {
     s = String(s == null ? '' : s);
+    // A spaced binary operator holds its equation together. With a plain space on
+    // each side a line break falls between the operator and its operand, so the
+    // "=" or "+" lands at the start of the next line beside the previous
+    // equation's comma. A no-break space on both sides keeps the equation whole.
+    s = s.replace(BINOP_GLUE, '\u00A0$1\u00A0');
     if (!/[0-9\u0660-\u0669\u06F0-\u06F9\u221A\u221B\u221C<]/.test(s)) return [s];
     // A string with no Arabic letters is one formula: Latin letters mean LTR flow.
     if (!AR_LETTER.test(s)) {
@@ -547,7 +563,10 @@
       if (!run) { out.push(s[i]); i++; continue; }
       var d = runDir(run);
       var atoms = parseMath(run, d === 'ltr' ? 'ltr' : dir);
-      if (d === 'ltr') out.push(span('mn-eq', { dir: 'ltr' }, atoms));
+      if (d === 'ltr') {
+        var only = atoms.length === 1 && atoms[0] && atoms[0].nodeType === 1 && atoms[0].classList && atoms[0].classList.contains('mn-eq');
+        if (only) out.push(atoms[0]); else out.push(span('mn-eq', { dir: 'ltr' }, atoms));
+      }
       else for (var k = 0; k < atoms.length; k++) out.push(atoms[k]);
       i = j;
     }
@@ -574,7 +593,7 @@
     return [];
   }
 
-  window.MN = { version: 'mn-9', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
+  window.MN = { version: 'mn-10', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
 })();
 
 /* ---------- hook: make the site's math renderers use this one ---------- */
