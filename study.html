@@ -132,31 +132,37 @@
 })();
 </script>
 <style id="quiz-landing-css">
-/* ===== Dec 31 18:30: quiz landings - models first, one small intro note at the very bottom, bigger model names, black numbers ===== */
+/* ===== Dec 31 18:33: quiz pages - models first, one small coloured note at the very bottom, bigger coloured model names, coloured numbers ===== */
 .study-page main.swrap > p.snote.snote-foot, #study main.swrap > p.snote.snote-foot{
   font-size: 13px !important;
   line-height: 1.75 !important;
   font-family: 'Readex Pro',sans-serif !important;
-  color: #111 !important;
-  background: transparent !important;
-  border: 0 !important;
-  border-radius: 0 !important;
+  color: #1b3a6b !important;
+  background: #f4f8ff !important;
+  border: 1px solid #dbe6f7 !important;
+  border-radius: 12px !important;
   margin: 26px 0 10px !important;
-  padding: 0 !important;
+  padding: 10px 12px !important;
   opacity: 1 !important;
   text-align: start !important;
   max-inline-size: 100% !important;
+  font-weight: 600 !important;
 }
 .sgrid .scell h3{
   font-size: 27px !important;
   line-height: 1.35 !important;
-  color: #000 !important;
+  color: #132649 !important;
   font-weight: 900 !important;
 }
 .sgrid .scell p{
   font-size: 19px !important;
-  color: #000 !important;
+  color: #1a4fd6 !important;
+  font-weight: 700 !important;
   opacity: 1 !important;
+}
+.sgrid .scell button{
+  color: #0d4a2f !important;
+  font-weight: 800 !important;
 }
 html.force-mobile .study-page main.swrap > p.snote.snote-foot, html.force-mobile #study main.swrap > p.snote.snote-foot{
   font-size: 21px !important;
@@ -164,20 +170,25 @@ html.force-mobile .study-page main.swrap > p.snote.snote-foot, html.force-mobile
 }
 html.force-mobile .sgrid .scell h3{ font-size: 44px !important; line-height: 1.4 !important; }
 html.force-mobile .sgrid .scell p{ font-size: 32px !important; }
+html.force-mobile .sgrid .scell button{ font-size: 26px !important; }
 </style>
 <script id="quiz-landing-v1">
 (function(){
-  function grid(main){ return main.querySelector('.sgrid'); }
-  function wanted(main){
-    var g=grid(main); if(!g) return false;
-    if(/track=quiz/.test(location.search)) return true;
+  function quizPage(){ return /track=quiz/.test(location.search); }
+  function landing(main){
+    var g=main.querySelector('.sgrid'); if(!g) return false;
+    if(quizPage()) return true;
     var t=g.innerText||''; return /ابدأ|اختبر/.test(t);
   }
   function tidy(){
     var main=document.querySelector('main.swrap');
-    if(!main||!wanted(main)) return;
+    if(!main) return;
+    var isLanding=landing(main);
+    if(!isLanding && !quizPage()) return;
     var notes=[].slice.call(main.children).filter(function(n){
-      return n.tagName==='P' && n.classList.contains('snote') && !n.classList.contains('snote-foot');
+      if(n.tagName!=='P' || !n.classList.contains('snote')) return false;
+      if(n.id==='maw-clock' || n.classList.contains('snote-foot')) return false;
+      return true;
     });
     if(!notes.length) return;
     var text=notes.map(function(n){return (n.textContent||'').trim();}).filter(Boolean).join(' ');
