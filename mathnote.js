@@ -23,7 +23,7 @@
  * and ٪ percentages.
  */
 (function () {
-  if (window.MN && window.MN.version === 'mn-7') return;
+  if (window.MN && window.MN.version === 'mn-8') return;
 
   var AR = /[\u0660-\u0669\u06F0-\u06F9]/;
   var AR_LETTER = /[\u0621-\u064A]/;
@@ -405,6 +405,32 @@
         }
       }
 
+      // ^ exponent: base^exp, base^(exp), base^x
+      if (ch === '^') {
+        var b7 = prev();
+        if (b7) {
+          var ex = null, adv = 1;
+          if (s[i + 1] === '(' || s[i + 1] === '[') {
+            var cl7 = matchBracket(s, i + 1);
+            if (cl7 > 0) { ex = s.slice(i + 2, cl7); adv = cl7 - i + 1; }
+          } else {
+            var me7 = s.slice(i + 1).match(numRe);
+            if (me7) { ex = me7[0]; adv = 1 + me7[0].length; }
+            else {
+              var mm7 = s.slice(i + 1).match(/^[A-Za-z\u0621-\u064A]/u);
+              if (mm7) { ex = mm7[0]; adv = 1 + mm7[0].length; }
+            }
+          }
+          if (ex != null) { setPrev(power(b7, parseMath(ex, dir), dir)); i += adv; continue; }
+        }
+      }
+
+      // binary operators: isolate each one so RTL flow cannot swallow it as a sign
+      if ('+\u2212-\u00D7\u00F7=\u003C\u003E\u2264\u2265\u2260\u2248'.indexOf(ch) >= 0) {
+        nodes.push(span('mn-eq', { dir: 'ltr' }, ch === '-' ? '\u2212' : ch));
+        i++; continue;
+      }
+
       // a/b fraction
       if (ch === '/' || ch === '\u2044' || ch === '\u2215') {
         var b5 = prev();
@@ -412,6 +438,11 @@
         if (b5 && right) {
           setPrev(frac([b5], [num(right[0])], dir));
           i += 1 + right[0].length; continue;
+        }
+        var ml5 = s.slice(i + 1).match(/^[A-Za-z\u0621-\u064A](?![A-Za-z\u0621-\u064A])/u);
+        if (b5 && ml5) {
+          setPrev(frac([b5], [ml5[0]], dir));
+          i += 1 + ml5[0].length; continue;
         }
       }
 
@@ -424,7 +455,7 @@
 
       // anything else: plain character run
       var j2 = i + 1;
-      while (j2 < s.length && !/[\u221A\u221B\u221C0-9\u0660-\u0669\u06F0-\u06F9(<\[%\u066A\/\u2044\u2215]/.test(s[j2]) && RAISED.indexOf(s[j2]) < 0) j2++;
+      while (j2 < s.length && !/[\u221A\u221B\u221C0-9\u0660-\u0669\u06F0-\u06F9(<\[%\u066A\/\u2044\u2215+\u2212\-\u00D7\u00F7=\u003C\u003E\u2264\u2265\u2260\u2248^]/.test(s[j2]) && RAISED.indexOf(s[j2]) < 0) j2++;
       nodes.push(s.slice(i, j2));
       i = j2;
     }
@@ -471,7 +502,8 @@
     if (!/[0-9\u0660-\u0669\u06F0-\u06F9\u221A\u221B\u221C<]/.test(s)) return [s];
     // A string with no Arabic letters is one formula: Latin letters mean LTR flow.
     if (!AR_LETTER.test(s)) {
-      var d0 = /[A-Za-z]/.test(s) ? 'ltr' : dir;
+      var bare = s.replace(/<\/?(?:sup|sub)>/g, '');
+      var d0 = /[A-Za-z]/.test(bare) ? 'ltr' : dir;
       var atoms0 = parseMath(s, d0);
       return d0 === 'ltr' ? [span('mn-eq', { dir: 'ltr' }, atoms0)] : atoms0;
     }
@@ -500,6 +532,8 @@
         if (c === '(' || c === '[') depth++;
         if (c === ')' || c === ']') depth = Math.max(0, depth - 1);
         var ok = MATH_CH.test(c) || RAISED.indexOf(c) >= 0 || (depth > 0 && c === ' ');
+        // a letter directly after / or ^ belongs to the formula (denominator, exponent)
+        if (!ok && /[\/^]\s*$/.test(run) && /[\u0621-\u064A]/.test(c)) ok = true;
         if (s.startsWith('<sup>', j)) { var se = s.indexOf('</sup>', j); if (se < 0) break; run += s.slice(j, se + 6); j = se + 6; continue; }
         if (!ok) break;
         run += c; j++;
@@ -534,7 +568,7 @@
     return [];
   }
 
-  window.MN = { version: 'mn-7', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
+  window.MN = { version: 'mn-8', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
 })();
 
 /* ---------- hook: make the site's math renderers use this one ---------- */
