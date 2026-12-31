@@ -1,0 +1,3409 @@
+{
+  "title": "الفصل 9: أعداد أكبر من 10,000 · اختبار",
+  "source": {
+    "title": "وزارة التربية والتعليم · رياضيات الصف الثالث الابتدائي، الفصل الدراسي الأول 2026/2027",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/Math_Ar_prim3_t1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-chapter-p3-t1-c9-ar-scored-1",
+      "title": "اختبار 1",
+      "items": [
+        {
+          "id": "p3-c9-ar-scored-1-01",
+          "bookUnit": 9,
+          "bookPage": 95,
+          "bookPrintedPage": 95,
+          "bookPdfPage": 95,
+          "bookExercise": "Exercise (3), the digit is in what place",
+          "lesson": "9-1",
+          "skill": "which-place",
+          "questionType": "mcq",
+          "q": [
+            [
+              "في العدد 617,851، الرقم 8 في أي خانة؟"
+            ],
+            [
+              [
+                "مئات الآلاف"
+              ],
+              [
+                "عشرات الآلاف"
+              ],
+              [
+                "الآلاف"
+              ],
+              [
+                "المئات"
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "617,851"
+                ]
+              ],
+              ": الرقم ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " في خانة المئات."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-02",
+          "bookUnit": 9,
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Example, the value of a digit",
+          "lesson": "9-1",
+          "skill": "digit-value",
+          "questionType": "mcq",
+          "q": [
+            [
+              "في العدد 172,346، كم تساوي قيمة الرقم 7؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "70,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "700,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " في خانة عشرات الآلاف، إذن قيمته ",
+              [
+                "ltr",
+                [
+                  "70,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-03",
+          "bookUnit": 9,
+          "bookPage": 94,
+          "bookPrintedPage": 94,
+          "bookPdfPage": 94,
+          "bookExercise": "Exercise (1), write the number in digits",
+          "lesson": "9-1",
+          "skill": "write-digits-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "اكتب هذا العدد بالأرقام: خمسمئة وسبعة وستون ألفًا وأربعمئة وواحد وأربعون."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "567,541"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "567,441"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "568,441"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "566,441"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "567,441"
+                ]
+              ],
+              ": خمسمئة وسبعة وستون ألفًا وأربعمئة وواحد وأربعون فيها 567 من الآلاف و441."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-04",
+          "bookUnit": 9,
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Point!, groups of three digits",
+          "lesson": "9-1",
+          "skill": "groups-of-three",
+          "questionType": "mcq",
+          "q": [
+            [
+              "في العدد 393,688، تُفصل الأرقام إلى مجموعات من كم رقمًا، بدءًا من اليمين؟"
+            ],
+            [
+              [
+                "4"
+              ],
+              [
+                "1"
+              ],
+              [
+                "3"
+              ],
+              [
+                "2"
+              ]
+            ],
+            2,
+            [
+              "من اليمين تُجمَّع الأرقام ثلاثة ثلاثة: آحاد وعشرات ومئات، ثم الآلاف."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-05",
+          "bookUnit": 9,
+          "bookPage": 96,
+          "bookPrintedPage": 96,
+          "bookPdfPage": 96,
+          "bookExercise": "How to Solve (2), add after removing zeros",
+          "lesson": "9-2",
+          "skill": "add-big",
+          "questionType": "mcq",
+          "q": [
+            [
+              "470,000 + 5,000 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "485,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "465,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "476,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "475,000"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحذف الأصفار: ",
+              [
+                "ltr",
+                [
+                  "470 + 5 = 475"
+                ]
+              ],
+              "، ثم نعيد الأصفار."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-06",
+          "bookUnit": 9,
+          "bookPage": 96,
+          "bookPrintedPage": 96,
+          "bookPdfPage": 96,
+          "bookExercise": "How to Solve (2), subtract after removing zeros",
+          "lesson": "9-2",
+          "skill": "sub-big",
+          "questionType": "mcq",
+          "q": [
+            [
+              "53,000 − 40,000 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "13,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "23,000"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحذف الأصفار: ",
+              [
+                "ltr",
+                [
+                  "53 − 40 = 13"
+                ]
+              ],
+              "، ثم نعيد الأصفار."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-07",
+          "bookUnit": 9,
+          "bookPage": 96,
+          "bookPrintedPage": 96,
+          "bookPdfPage": 96,
+          "bookExercise": "How to Solve (1), the smallest unit on the scale",
+          "lesson": "9-2",
+          "skill": "scale-unit",
+          "questionType": "mcq",
+          "q": [
+            [
+              "على مقياس من 50,000 إلى 60,000، المسافة مقسومة إلى 10 أجزاء متساوية. ما أصغر وحدة على المقياس؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10,000"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "10,000 ÷ 10 = 1,000"
+                ]
+              ],
+              "، إذن كل وحدة صغيرة ",
+              [
+                "ltr",
+                [
+                  "1,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-08",
+          "bookUnit": 9,
+          "bookPage": 96,
+          "bookPrintedPage": 96,
+          "bookPdfPage": 96,
+          "bookExercise": "How to Solve (1), read a mark on the scale",
+          "lesson": "9-2",
+          "skill": "scale-read",
+          "questionType": "mcq",
+          "q": [
+            [
+              "يبدأ مقياس من 50,000 وكل وحدة صغيرة 1,000. علامة تبعد 5 وحدات عن 50,000. ما العدد الذي تُشير إليه؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "54,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "65,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "55,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "56,000"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 1,000 = 5,000"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "50,000 + 5,000 = 55,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-09",
+          "bookUnit": 9,
+          "bookPage": 97,
+          "bookPrintedPage": 97,
+          "bookPdfPage": 97,
+          "bookExercise": "Try (2), large addition",
+          "lesson": "9-2",
+          "skill": "add-big-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "530,000 + 49,000 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "589,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "569,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "580,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "579,000"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحذف الأصفار: ",
+              [
+                "ltr",
+                [
+                  "530 + 49 = 579"
+                ]
+              ],
+              "، ثم نعيد الأصفار."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-10",
+          "bookUnit": 9,
+          "bookPage": 97,
+          "bookPrintedPage": 97,
+          "bookPdfPage": 97,
+          "bookExercise": "Try (2), large subtraction",
+          "lesson": "9-2",
+          "skill": "sub-big-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "630,000 − 70,000 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "560,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "561,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "559,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "570,000"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحذف الأصفار: ",
+              [
+                "ltr",
+                [
+                  "630 − 70 = 560"
+                ]
+              ],
+              "، ثم نعيد الأصفار."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-11",
+          "bookUnit": 9,
+          "bookPage": 99,
+          "bookPrintedPage": 99,
+          "bookPdfPage": 99,
+          "bookExercise": "Exercise (2), hundreds of thousands",
+          "lesson": "9-2",
+          "skill": "add-big-3",
+          "questionType": "mcq",
+          "q": [
+            [
+              "680,000 + 64,000 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "745,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "744,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "754,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "734,000"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحذف الأصفار: ",
+              [
+                "ltr",
+                [
+                  "680 + 64 = 744"
+                ]
+              ],
+              "، ثم نعيد الأصفار."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-12",
+          "bookUnit": 9,
+          "bookPage": 99,
+          "bookPrintedPage": 99,
+          "bookPdfPage": 99,
+          "bookExercise": "Exercise (2), remove three zeros first",
+          "lesson": "9-2",
+          "skill": "zeros-removed",
+          "questionType": "mcq",
+          "q": [
+            [
+              "لإيجاد 73,000 − 1,000 نحذف ثلاثة أصفار أولًا. ما ناتج 73 − 1؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "62"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "73"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "72"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "82"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "73 − 1 = 72"
+                ]
+              ],
+              "، ثم نعيد الأصفار الثلاثة فنحصل على ",
+              [
+                "ltr",
+                [
+                  "72,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-13",
+          "bookUnit": 9,
+          "bookPage": 100,
+          "bookPrintedPage": 100,
+          "bookPdfPage": 100,
+          "bookExercise": "How to Solve (1), more digits is greater",
+          "lesson": "9-3",
+          "skill": "compare-diff-digits",
+          "questionType": "mcq",
+          "q": [
+            [
+              "قارن: 201,000 و40,500. أي رمز يوضع بينهما؟"
+            ],
+            [
+              [
+                "<"
+              ],
+              [
+                "="
+              ],
+              [
+                "≤"
+              ],
+              [
+                ">"
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "201,000"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "40,500"
+                ]
+              ],
+              "، إذن الرمز ",
+              [
+                "ltr",
+                [
+                  ">"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-14",
+          "bookUnit": 9,
+          "bookPage": 100,
+          "bookPrintedPage": 100,
+          "bookPdfPage": 100,
+          "bookExercise": "How to Solve (2), compare from the left",
+          "lesson": "9-3",
+          "skill": "compare-same-digits",
+          "questionType": "mcq",
+          "q": [
+            [
+              "قارن: 709,000 و707,000. أي رمز يوضع بينهما؟"
+            ],
+            [
+              [
+                ">"
+              ],
+              [
+                "<"
+              ],
+              [
+                "="
+              ],
+              [
+                "≤"
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "709,000"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "707,000"
+                ]
+              ],
+              "، إذن الرمز ",
+              [
+                "ltr",
+                [
+                  ">"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-15",
+          "bookUnit": 9,
+          "bookPage": 101,
+          "bookPrintedPage": 101,
+          "bookPdfPage": 101,
+          "bookExercise": "How to Solve (4), calculate the right side first",
+          "lesson": "9-3",
+          "skill": "compare-calc-sub",
+          "questionType": "mcq",
+          "q": [
+            [
+              "قارن: 500,000 و700,000 − 200,000. أي رمز يوضع بينهما؟"
+            ],
+            [
+              [
+                "≤"
+              ],
+              [
+                "="
+              ],
+              [
+                ">"
+              ],
+              [
+                "<"
+              ]
+            ],
+            1,
+            [
+              "احسب الطرف الأيمن أولًا: ",
+              [
+                "ltr",
+                [
+                  "700,000 − 200,000 = 500,000"
+                ]
+              ],
+              "، إذن الرمز ",
+              [
+                "ltr",
+                [
+                  "="
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-16",
+          "bookUnit": 9,
+          "bookPage": 100,
+          "bookPrintedPage": 100,
+          "bookPdfPage": 100,
+          "bookExercise": "Point!, more digits means greater",
+          "lesson": "9-3",
+          "skill": "compare-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "عدد له 5 أرقام وعدد آخر له 7 أرقام. أيهما أكبر؟"
+            ],
+            [
+              [
+                "العدد الذي يبدأ برقم أكبر"
+              ],
+              [
+                "يتساويان"
+              ],
+              [
+                "العدد الذي له أرقام أكثر"
+              ],
+              [
+                "العدد الذي له أرقام أقل"
+              ]
+            ],
+            2,
+            [
+              "العدد الذي له أرقام أكثر هو الأكبر."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-17",
+          "bookUnit": 9,
+          "bookPage": 101,
+          "bookPrintedPage": 101,
+          "bookPdfPage": 101,
+          "bookExercise": "Try (4), numbers close together",
+          "lesson": "9-3",
+          "skill": "compare-close",
+          "questionType": "mcq",
+          "q": [
+            [
+              "قارن: 305,000 و305,100. أي رمز يوضع بينهما؟"
+            ],
+            [
+              [
+                ">"
+              ],
+              [
+                "="
+              ],
+              [
+                "≤"
+              ],
+              [
+                "<"
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "305,000"
+                ]
+              ],
+              " أصغر من ",
+              [
+                "ltr",
+                [
+                  "305,100"
+                ]
+              ],
+              "، إذن الرمز ",
+              [
+                "ltr",
+                [
+                  "<"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-18",
+          "bookUnit": 9,
+          "bookPage": 101,
+          "bookPrintedPage": 101,
+          "bookPdfPage": 101,
+          "bookExercise": "Try (6), calculate the right side first",
+          "lesson": "9-3",
+          "skill": "compare-calc-add",
+          "questionType": "mcq",
+          "q": [
+            [
+              "قارن: 800,000 و100,000 + 10,000. أي رمز يوضع بينهما؟"
+            ],
+            [
+              [
+                ">"
+              ],
+              [
+                "<"
+              ],
+              [
+                "="
+              ],
+              [
+                "≤"
+              ]
+            ],
+            0,
+            [
+              "احسب الطرف الأيمن أولًا: ",
+              [
+                "ltr",
+                [
+                  "100,000 + 10,000 = 110,000"
+                ]
+              ],
+              "، إذن الرمز ",
+              [
+                "ltr",
+                [
+                  ">"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-19",
+          "bookUnit": 9,
+          "bookPage": 100,
+          "bookPrintedPage": 100,
+          "bookPdfPage": 100,
+          "bookExercise": "How to Solve (2), where to start comparing",
+          "lesson": "9-3",
+          "skill": "compare-start",
+          "questionType": "mcq",
+          "q": [
+            [
+              "عددان لكل منهما 4 أرقام. من أين تبدأ المقارنة بينهما؟"
+            ],
+            [
+              [
+                "من أصغر رقم"
+              ],
+              [
+                "من اليسار"
+              ],
+              [
+                "من اليمين"
+              ],
+              [
+                "من الوسط"
+              ]
+            ],
+            1,
+            [
+              "نقارن من اليسار، خانة بعد خانة."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-20",
+          "bookUnit": 9,
+          "bookPage": 102,
+          "bookPrintedPage": 102,
+          "bookPdfPage": 102,
+          "bookExercise": "How to Solve (2), multiply by 10",
+          "lesson": "9-4",
+          "skill": "mul-ten",
+          "questionType": "mcq",
+          "q": [
+            [
+              "60 × 10 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "610"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "590"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "600"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6,000"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "الضرب في 10 يضيف صفرًا واحدًا: ",
+              [
+                "ltr",
+                [
+                  "60 × 10 = 600"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-21",
+          "bookUnit": 9,
+          "bookPage": 103,
+          "bookPrintedPage": 103,
+          "bookPdfPage": 103,
+          "bookExercise": "Try (2), multiply by 100",
+          "lesson": "9-4",
+          "skill": "mul-hundred",
+          "questionType": "mcq",
+          "q": [
+            [
+              "510 × 100 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5,100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "510,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "51,100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "51,000"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "الضرب في 100 يضيف صفرين: ",
+              [
+                "ltr",
+                [
+                  "510 × 100 = 51,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-22",
+          "bookUnit": 9,
+          "bookPage": 102,
+          "bookPrintedPage": 102,
+          "bookPdfPage": 102,
+          "bookExercise": "How to Solve (2), divide by 10",
+          "lesson": "9-4",
+          "skill": "div-ten",
+          "questionType": "mcq",
+          "q": [
+            [
+              "880 ÷ 10 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "88"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8,800"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "880"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "القسمة على 10 تحذف صفرًا واحدًا: ",
+              [
+                "ltr",
+                [
+                  "880 ÷ 10 = 88"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-23",
+          "bookUnit": 9,
+          "bookPage": 103,
+          "bookPrintedPage": 103,
+          "bookPdfPage": 103,
+          "bookExercise": "Exercise (2), multiply by 10",
+          "lesson": "9-4",
+          "skill": "mul-ten-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "41 × 10 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "400"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "410"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4,100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "420"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "الضرب في 10 يضيف صفرًا واحدًا: ",
+              [
+                "ltr",
+                [
+                  "41 × 10 = 410"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-24",
+          "bookUnit": 9,
+          "bookPage": 103,
+          "bookPrintedPage": 103,
+          "bookPdfPage": 103,
+          "bookExercise": "Exercise (2), multiply by 100",
+          "lesson": "9-4",
+          "skill": "mul-hundred-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "250 × 100 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "250,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "25,100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "25,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,500"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "الضرب في 100 يضيف صفرين: ",
+              [
+                "ltr",
+                [
+                  "250 × 100 = 25,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-25",
+          "bookUnit": 9,
+          "bookPage": 103,
+          "bookPrintedPage": 103,
+          "bookPdfPage": 103,
+          "bookExercise": "Exercise (2), divide by 10",
+          "lesson": "9-4",
+          "skill": "div-ten-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "760 ÷ 10 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7,600"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "760"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "76"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "القسمة على 10 تحذف صفرًا واحدًا: ",
+              [
+                "ltr",
+                [
+                  "760 ÷ 10 = 76"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-26",
+          "bookUnit": 9,
+          "bookPage": 102,
+          "bookPrintedPage": 102,
+          "bookPdfPage": 102,
+          "bookExercise": "Point!, multiplying by 100 adds two zeros",
+          "lesson": "9-4",
+          "skill": "mul-zero-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "ضرب العدد 77 في 100 يضيف كم صفرًا إلى طرفه الأيمن؟"
+            ],
+            [
+              [
+                "صفرين"
+              ],
+              [
+                "صفرًا واحدًا"
+              ],
+              [
+                "ثلاثة أصفار"
+              ],
+              [
+                "لا صفر"
+              ]
+            ],
+            0,
+            [
+              "الضرب في 100 يضيف صفرين إلى الطرف الأيمن."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-27",
+          "bookUnit": 9,
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Warm Up (1), write the number in digits",
+          "lesson": "9-1",
+          "skill": "write-digits",
+          "questionType": "mcq",
+          "q": [
+            [
+              "اكتب هذا العدد بالأرقام: سبعمئة وأربعة وعشرون ألفًا وسبعمئة وسبعون."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "724,870"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "724,770"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "725,770"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "723,770"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "724,770"
+                ]
+              ],
+              ": سبعمئة وأربعة وعشرون ألفًا وسبعمئة وسبعون فيها 724 من الآلاف و770."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-28",
+          "bookUnit": 9,
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Warm Up (1)-(2), the number made by combining parts",
+          "lesson": "9-1",
+          "skill": "combine-parts",
+          "questionType": "mcq",
+          "q": [
+            [
+              "العدد الذي يتكوّن من 7 × 100,000 و6 × 10,000."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "670,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "706,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "760,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,300,000"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "7 × 100,000 = 700,000"
+                ]
+              ],
+              " ثم ",
+              [
+                "ltr",
+                [
+                  "6 × 10,000 = 60,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-29",
+          "bookUnit": 9,
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "How to Solve (2), how many 1,000s",
+          "lesson": "9-1",
+          "skill": "count-thousands",
+          "questionType": "mcq",
+          "q": [
+            [
+              "كم ألفًا في العدد 295,000؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2,950"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "305"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "29"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "295"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "295,000 ÷ 1,000 = 295"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-1-30",
+          "bookUnit": 9,
+          "bookPage": 93,
+          "bookPrintedPage": 93,
+          "bookPdfPage": 93,
+          "bookExercise": "Try (3), the digit in a place",
+          "lesson": "9-1",
+          "skill": "digit-in-place",
+          "questionType": "mcq",
+          "q": [
+            [
+              "في العدد 195,101، ما الرقم في خانة الآلاف؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "195,101"
+                ]
+              ],
+              ": رقم خانة الآلاف هو ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-chapter-p3-t1-c9-ar-scored-2",
+      "title": "اختبار 2",
+      "items": [
+        {
+          "id": "p3-c9-ar-scored-2-01",
+          "bookUnit": 9,
+          "bookPage": 96,
+          "bookPrintedPage": 96,
+          "bookPdfPage": 96,
+          "bookExercise": "How to Solve (1), the smallest unit on the scale",
+          "lesson": "9-2",
+          "skill": "scale-unit",
+          "questionType": "mcq",
+          "q": [
+            [
+              "على مقياس من 30,000 إلى 40,000، المسافة مقسومة إلى 10 أجزاء متساوية. ما أصغر وحدة على المقياس؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "10,000 ÷ 10 = 1,000"
+                ]
+              ],
+              "، إذن كل وحدة صغيرة ",
+              [
+                "ltr",
+                [
+                  "1,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-02",
+          "bookUnit": 9,
+          "bookPage": 96,
+          "bookPrintedPage": 96,
+          "bookPdfPage": 96,
+          "bookExercise": "How to Solve (2), subtract after removing zeros",
+          "lesson": "9-2",
+          "skill": "sub-big",
+          "questionType": "mcq",
+          "q": [
+            [
+              "28,000 − 25,000 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "13,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,000"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحذف الأصفار: ",
+              [
+                "ltr",
+                [
+                  "28 − 25 = 3"
+                ]
+              ],
+              "، ثم نعيد الأصفار."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-03",
+          "bookUnit": 9,
+          "bookPage": 96,
+          "bookPrintedPage": 96,
+          "bookPdfPage": 96,
+          "bookExercise": "How to Solve (2), add after removing zeros",
+          "lesson": "9-2",
+          "skill": "add-big",
+          "questionType": "mcq",
+          "q": [
+            [
+              "110,000 + 4,000 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "104,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "115,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "114,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "124,000"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحذف الأصفار: ",
+              [
+                "ltr",
+                [
+                  "110 + 4 = 114"
+                ]
+              ],
+              "، ثم نعيد الأصفار."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-04",
+          "bookUnit": 9,
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Point!, groups of three digits",
+          "lesson": "9-1",
+          "skill": "groups-of-three",
+          "questionType": "mcq",
+          "q": [
+            [
+              "في العدد 306,361، تُفصل الأرقام إلى مجموعات من كم رقمًا، بدءًا من اليمين؟"
+            ],
+            [
+              [
+                "2"
+              ],
+              [
+                "4"
+              ],
+              [
+                "1"
+              ],
+              [
+                "3"
+              ]
+            ],
+            3,
+            [
+              "من اليمين تُجمَّع الأرقام ثلاثة ثلاثة: آحاد وعشرات ومئات، ثم الآلاف."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-05",
+          "bookUnit": 9,
+          "bookPage": 94,
+          "bookPrintedPage": 94,
+          "bookPdfPage": 94,
+          "bookExercise": "Exercise (1), write the number in digits",
+          "lesson": "9-1",
+          "skill": "write-digits-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "اكتب هذا العدد بالأرقام: سبعمئة وستة عشر ألفًا وسبعمئة وثمانية وثلاثون."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "716,738"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "717,738"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "715,738"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "716,838"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "716,738"
+                ]
+              ],
+              ": سبعمئة وستة عشر ألفًا وسبعمئة وثمانية وثلاثون فيها 716 من الآلاف و738."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-06",
+          "bookUnit": 9,
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Example, the value of a digit",
+          "lesson": "9-1",
+          "skill": "digit-value",
+          "questionType": "mcq",
+          "q": [
+            [
+              "في العدد 932,500، كم تساوي قيمة الرقم 3؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "300,000"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " في خانة عشرات الآلاف، إذن قيمته ",
+              [
+                "ltr",
+                [
+                  "30,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-07",
+          "bookUnit": 9,
+          "bookPage": 95,
+          "bookPrintedPage": 95,
+          "bookPdfPage": 95,
+          "bookExercise": "Exercise (3), the digit is in what place",
+          "lesson": "9-1",
+          "skill": "which-place",
+          "questionType": "mcq",
+          "q": [
+            [
+              "في العدد 793,473، الرقم 4 في أي خانة؟"
+            ],
+            [
+              [
+                "عشرات الآلاف"
+              ],
+              [
+                "الآلاف"
+              ],
+              [
+                "المئات"
+              ],
+              [
+                "مئات الآلاف"
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "793,473"
+                ]
+              ],
+              ": الرقم ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " في خانة المئات."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-08",
+          "bookUnit": 9,
+          "bookPage": 93,
+          "bookPrintedPage": 93,
+          "bookPdfPage": 93,
+          "bookExercise": "Try (3), the digit in a place",
+          "lesson": "9-1",
+          "skill": "digit-in-place",
+          "questionType": "mcq",
+          "q": [
+            [
+              "في العدد 681,046، ما الرقم في خانة الآحاد؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "681,046"
+                ]
+              ],
+              ": رقم خانة الآحاد هو ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-09",
+          "bookUnit": 9,
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "How to Solve (2), how many 1,000s",
+          "lesson": "9-1",
+          "skill": "count-thousands",
+          "questionType": "mcq",
+          "q": [
+            [
+              "كم ألفًا في العدد 320,000؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "320"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,200"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "330"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "320,000 ÷ 1,000 = 320"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-10",
+          "bookUnit": 9,
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Warm Up (1)-(2), the number made by combining parts",
+          "lesson": "9-1",
+          "skill": "combine-parts",
+          "questionType": "mcq",
+          "q": [
+            [
+              "العدد الذي يتكوّن من 3 × 100,000 و9 × 10,000."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "309,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "390,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,200,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "930,000"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 100,000 = 300,000"
+                ]
+              ],
+              " ثم ",
+              [
+                "ltr",
+                [
+                  "9 × 10,000 = 90,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-11",
+          "bookUnit": 9,
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Warm Up (1), write the number in digits",
+          "lesson": "9-1",
+          "skill": "write-digits",
+          "questionType": "mcq",
+          "q": [
+            [
+              "اكتب هذا العدد بالأرقام: سبعمئة وسبعة وتسعون ألفًا ومئة وأربعة."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "796,104"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "797,204"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "797,104"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "798,104"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "797,104"
+                ]
+              ],
+              ": سبعمئة وسبعة وتسعون ألفًا ومئة وأربعة فيها 797 من الآلاف و104."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-12",
+          "bookUnit": 9,
+          "bookPage": 102,
+          "bookPrintedPage": 102,
+          "bookPdfPage": 102,
+          "bookExercise": "Point!, multiplying by 100 adds two zeros",
+          "lesson": "9-4",
+          "skill": "mul-zero-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "ضرب العدد 18 في 100 يضيف كم صفرًا إلى طرفه الأيمن؟"
+            ],
+            [
+              [
+                "صفرًا واحدًا"
+              ],
+              [
+                "ثلاثة أصفار"
+              ],
+              [
+                "لا صفر"
+              ],
+              [
+                "صفرين"
+              ]
+            ],
+            3,
+            [
+              "الضرب في 100 يضيف صفرين إلى الطرف الأيمن."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-13",
+          "bookUnit": 9,
+          "bookPage": 103,
+          "bookPrintedPage": 103,
+          "bookPdfPage": 103,
+          "bookExercise": "Exercise (2), divide by 10",
+          "lesson": "9-4",
+          "skill": "div-ten-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "30 ÷ 10 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "300"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "القسمة على 10 تحذف صفرًا واحدًا: ",
+              [
+                "ltr",
+                [
+                  "30 ÷ 10 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-14",
+          "bookUnit": 9,
+          "bookPage": 103,
+          "bookPrintedPage": 103,
+          "bookPdfPage": 103,
+          "bookExercise": "Exercise (2), multiply by 100",
+          "lesson": "9-4",
+          "skill": "mul-hundred-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "500 × 100 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "50,100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "50,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "500,000"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "الضرب في 100 يضيف صفرين: ",
+              [
+                "ltr",
+                [
+                  "500 × 100 = 50,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-15",
+          "bookUnit": 9,
+          "bookPage": 103,
+          "bookPrintedPage": 103,
+          "bookPdfPage": 103,
+          "bookExercise": "Exercise (2), multiply by 10",
+          "lesson": "9-4",
+          "skill": "mul-ten-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "31 × 10 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "320"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "300"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "310"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,100"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "الضرب في 10 يضيف صفرًا واحدًا: ",
+              [
+                "ltr",
+                [
+                  "31 × 10 = 310"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-16",
+          "bookUnit": 9,
+          "bookPage": 102,
+          "bookPrintedPage": 102,
+          "bookPdfPage": 102,
+          "bookExercise": "How to Solve (2), divide by 10",
+          "lesson": "9-4",
+          "skill": "div-ten",
+          "questionType": "mcq",
+          "q": [
+            [
+              "690 ÷ 10 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6,900"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "690"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "69"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "القسمة على 10 تحذف صفرًا واحدًا: ",
+              [
+                "ltr",
+                [
+                  "690 ÷ 10 = 69"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-17",
+          "bookUnit": 9,
+          "bookPage": 103,
+          "bookPrintedPage": 103,
+          "bookPdfPage": 103,
+          "bookExercise": "Try (2), multiply by 100",
+          "lesson": "9-4",
+          "skill": "mul-hundred",
+          "questionType": "mcq",
+          "q": [
+            [
+              "910 × 100 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "91,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9,100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "910,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "91,100"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "الضرب في 100 يضيف صفرين: ",
+              [
+                "ltr",
+                [
+                  "910 × 100 = 91,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-18",
+          "bookUnit": 9,
+          "bookPage": 102,
+          "bookPrintedPage": 102,
+          "bookPdfPage": 102,
+          "bookExercise": "How to Solve (2), multiply by 10",
+          "lesson": "9-4",
+          "skill": "mul-ten",
+          "questionType": "mcq",
+          "q": [
+            [
+              "69 × 10 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "680"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "690"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6,900"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "700"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "الضرب في 10 يضيف صفرًا واحدًا: ",
+              [
+                "ltr",
+                [
+                  "69 × 10 = 690"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-19",
+          "bookUnit": 9,
+          "bookPage": 100,
+          "bookPrintedPage": 100,
+          "bookPdfPage": 100,
+          "bookExercise": "How to Solve (2), where to start comparing",
+          "lesson": "9-3",
+          "skill": "compare-start",
+          "questionType": "mcq",
+          "q": [
+            [
+              "عددان لكل منهما 6 أرقام. من أين تبدأ المقارنة بينهما؟"
+            ],
+            [
+              [
+                "من الوسط"
+              ],
+              [
+                "من أصغر رقم"
+              ],
+              [
+                "من اليسار"
+              ],
+              [
+                "من اليمين"
+              ]
+            ],
+            2,
+            [
+              "نقارن من اليسار، خانة بعد خانة."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-20",
+          "bookUnit": 9,
+          "bookPage": 101,
+          "bookPrintedPage": 101,
+          "bookPdfPage": 101,
+          "bookExercise": "Try (6), calculate the right side first",
+          "lesson": "9-3",
+          "skill": "compare-calc-add",
+          "questionType": "mcq",
+          "q": [
+            [
+              "قارن: 200,000 و100,000 + 10,000. أي رمز يوضع بينهما؟"
+            ],
+            [
+              [
+                "<"
+              ],
+              [
+                "="
+              ],
+              [
+                "≤"
+              ],
+              [
+                ">"
+              ]
+            ],
+            3,
+            [
+              "احسب الطرف الأيمن أولًا: ",
+              [
+                "ltr",
+                [
+                  "100,000 + 10,000 = 110,000"
+                ]
+              ],
+              "، إذن الرمز ",
+              [
+                "ltr",
+                [
+                  ">"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-21",
+          "bookUnit": 9,
+          "bookPage": 101,
+          "bookPrintedPage": 101,
+          "bookPdfPage": 101,
+          "bookExercise": "Try (4), numbers close together",
+          "lesson": "9-3",
+          "skill": "compare-close",
+          "questionType": "mcq",
+          "q": [
+            [
+              "قارن: 807,000 و806,900. أي رمز يوضع بينهما؟"
+            ],
+            [
+              [
+                ">"
+              ],
+              [
+                "<"
+              ],
+              [
+                "="
+              ],
+              [
+                "≤"
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "807,000"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "806,900"
+                ]
+              ],
+              "، إذن الرمز ",
+              [
+                "ltr",
+                [
+                  ">"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-22",
+          "bookUnit": 9,
+          "bookPage": 100,
+          "bookPrintedPage": 100,
+          "bookPdfPage": 100,
+          "bookExercise": "Point!, more digits means greater",
+          "lesson": "9-3",
+          "skill": "compare-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "عدد له 4 أرقام وعدد آخر له 6 أرقام. أيهما أكبر؟"
+            ],
+            [
+              [
+                "يتساويان"
+              ],
+              [
+                "العدد الذي له أرقام أكثر"
+              ],
+              [
+                "العدد الذي له أرقام أقل"
+              ],
+              [
+                "العدد الذي يبدأ برقم أكبر"
+              ]
+            ],
+            1,
+            [
+              "العدد الذي له أرقام أكثر هو الأكبر."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-23",
+          "bookUnit": 9,
+          "bookPage": 101,
+          "bookPrintedPage": 101,
+          "bookPdfPage": 101,
+          "bookExercise": "How to Solve (4), calculate the right side first",
+          "lesson": "9-3",
+          "skill": "compare-calc-sub",
+          "questionType": "mcq",
+          "q": [
+            [
+              "قارن: 600,000 و700,000 − 100,000. أي رمز يوضع بينهما؟"
+            ],
+            [
+              [
+                "<"
+              ],
+              [
+                "≤"
+              ],
+              [
+                "="
+              ],
+              [
+                ">"
+              ]
+            ],
+            2,
+            [
+              "احسب الطرف الأيمن أولًا: ",
+              [
+                "ltr",
+                [
+                  "700,000 − 100,000 = 600,000"
+                ]
+              ],
+              "، إذن الرمز ",
+              [
+                "ltr",
+                [
+                  "="
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-24",
+          "bookUnit": 9,
+          "bookPage": 100,
+          "bookPrintedPage": 100,
+          "bookPdfPage": 100,
+          "bookExercise": "How to Solve (2), compare from the left",
+          "lesson": "9-3",
+          "skill": "compare-same-digits",
+          "questionType": "mcq",
+          "q": [
+            [
+              "قارن: 302,000 و301,000. أي رمز يوضع بينهما؟"
+            ],
+            [
+              [
+                "<"
+              ],
+              [
+                "="
+              ],
+              [
+                "≤"
+              ],
+              [
+                ">"
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "302,000"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "301,000"
+                ]
+              ],
+              "، إذن الرمز ",
+              [
+                "ltr",
+                [
+                  ">"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-25",
+          "bookUnit": 9,
+          "bookPage": 100,
+          "bookPrintedPage": 100,
+          "bookPdfPage": 100,
+          "bookExercise": "How to Solve (1), more digits is greater",
+          "lesson": "9-3",
+          "skill": "compare-diff-digits",
+          "questionType": "mcq",
+          "q": [
+            [
+              "قارن: 607,000 و50,700. أي رمز يوضع بينهما؟"
+            ],
+            [
+              [
+                ">"
+              ],
+              [
+                "<"
+              ],
+              [
+                "="
+              ],
+              [
+                "≤"
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "607,000"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "50,700"
+                ]
+              ],
+              "، إذن الرمز ",
+              [
+                "ltr",
+                [
+                  ">"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-26",
+          "bookUnit": 9,
+          "bookPage": 99,
+          "bookPrintedPage": 99,
+          "bookPdfPage": 99,
+          "bookExercise": "Exercise (2), remove three zeros first",
+          "lesson": "9-2",
+          "skill": "zeros-removed",
+          "questionType": "mcq",
+          "q": [
+            [
+              "لإيجاد 55,000 − 4,000 نحذف ثلاثة أصفار أولًا. ما ناتج 55 − 4؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "52"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "51"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "61"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "41"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "55 − 4 = 51"
+                ]
+              ],
+              "، ثم نعيد الأصفار الثلاثة فنحصل على ",
+              [
+                "ltr",
+                [
+                  "51,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-27",
+          "bookUnit": 9,
+          "bookPage": 99,
+          "bookPrintedPage": 99,
+          "bookPdfPage": 99,
+          "bookExercise": "Exercise (2), hundreds of thousands",
+          "lesson": "9-2",
+          "skill": "add-big-3",
+          "questionType": "mcq",
+          "q": [
+            [
+              "90,000 + 55,000 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "135,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "146,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "145,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "155,000"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحذف الأصفار: ",
+              [
+                "ltr",
+                [
+                  "90 + 55 = 145"
+                ]
+              ],
+              "، ثم نعيد الأصفار."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-28",
+          "bookUnit": 9,
+          "bookPage": 97,
+          "bookPrintedPage": 97,
+          "bookPdfPage": 97,
+          "bookExercise": "Try (2), large subtraction",
+          "lesson": "9-2",
+          "skill": "sub-big-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "180,000 − 40,000 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "141,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "139,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "150,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "140,000"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحذف الأصفار: ",
+              [
+                "ltr",
+                [
+                  "180 − 40 = 140"
+                ]
+              ],
+              "، ثم نعيد الأصفار."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-29",
+          "bookUnit": 9,
+          "bookPage": 97,
+          "bookPrintedPage": 97,
+          "bookPdfPage": 97,
+          "bookExercise": "Try (2), large addition",
+          "lesson": "9-2",
+          "skill": "add-big-2",
+          "questionType": "mcq",
+          "q": [
+            [
+              "240,000 + 25,000 = ؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "265,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "275,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "255,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "266,000"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحذف الأصفار: ",
+              [
+                "ltr",
+                [
+                  "240 + 25 = 265"
+                ]
+              ],
+              "، ثم نعيد الأصفار."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c9-ar-scored-2-30",
+          "bookUnit": 9,
+          "bookPage": 96,
+          "bookPrintedPage": 96,
+          "bookPdfPage": 96,
+          "bookExercise": "How to Solve (1), read a mark on the scale",
+          "lesson": "9-2",
+          "skill": "scale-read",
+          "questionType": "mcq",
+          "q": [
+            [
+              "يبدأ مقياس من 30,000 وكل وحدة صغيرة 1,000. علامة تبعد 5 وحدات عن 30,000. ما العدد الذي تُشير إليه؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "45,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "35,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "36,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "34,000"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 1,000 = 5,000"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "30,000 + 5,000 = 35,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
