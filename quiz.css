@@ -496,6 +496,16 @@ html.force-mobile .sopts button > b{
   border-radius: 50% !important;
 }
 html.force-mobile #study .sopts.sopts-four,
+html.force-mobile #study .sqtitle,
+html.force-mobile .sqtitle,
+html.force-mobile #study .sq-pilot .sqtitle,
+html.force-mobile .sq-pilot .sqtitle{
+  max-inline-size: 100% !important;
+  inline-size: 100% !important;
+  inset-inline-start: 0 !important;
+  padding-inline: 12px !important;
+  box-sizing: border-box !important;
+}
 html.force-mobile .sopts.sopts-four{ grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
 html.force-mobile #study .sfeedback,
 html.force-mobile .sfeedback{ font-size: 40px !important; line-height: 1.6 !important; }
