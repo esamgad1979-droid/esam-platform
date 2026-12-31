@@ -509,3 +509,25 @@ html.force-mobile .sq-pilot .sqtitle{
 html.force-mobile .sopts.sopts-four{ grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
 html.force-mobile #study .sfeedback,
 html.force-mobile .sfeedback{ font-size: 40px !important; line-height: 1.6 !important; }
+
+/* ===== Dec 31 13:41: the fraction bar must be black, thick and obvious ===== */
+.study-page .sfrac > .stop,
+#study .sfrac > .stop{
+  border-bottom: 3px solid #000 !important;
+  padding-inline: .2em !important;
+  padding-block-end: .05em !important;
+}
+.study-page .sfrac,
+#study .sfrac{
+  vertical-align: middle !important;
+  margin-inline: .22em !important;
+}
+.study-page .sfrac > .sbot,
+#study .sfrac > .sbot{
+  padding-block-start: .06em !important;
+}
+html.force-mobile .sfrac > .stop,
+html.force-mobile #study .sfrac > .stop{
+  border-bottom: 6px solid #000 !important;
+  padding-inline: .22em !important;
+}
