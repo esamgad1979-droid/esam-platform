@@ -23,7 +23,7 @@
  * and ٪ percentages.
  */
 (function () {
-  if (window.MN && window.MN.version === 'mn-2') return;
+  if (window.MN && window.MN.version === 'mn-3') return;
 
   var AR = /[\u0660-\u0669\u06F0-\u06F9]/;
   var AR_LETTER = /[\u0621-\u064A]/;
@@ -80,10 +80,10 @@
     '.mn-root[dir=rtl]{direction:rtl}.mn-root[dir=ltr]{direction:ltr}',
     '.mn-hook{position:relative;flex:none;width:.60em;min-height:1em;align-self:stretch}',
     '.mn-hook::before{position:absolute;inset:0;content:"";background:currentColor;',
-    'clip-path:polygon(100% 0,74% 0,45% 72%,30% 46%,0 57%,7% 70%,22% 64%,48% 100%,58% 100%,93% 0)}',
+    'clip-path:polygon(100% 0,74% 0,45% 64%,30% 41%,0 51%,7% 63%,22% 57%,48% 88%,58% 88%,93% 0)}',
     '.mn-root[dir=rtl] .mn-hook::before{transform:scaleX(-1)}',
     '.mn-idx{position:absolute;top:-.02em;inset-inline-start:-.02em;font-size:.52em;line-height:1;font-weight:700}',
-    '.mn-rad{display:block;border-top:.075em solid currentColor;padding:.08em .12em .04em .10em;margin-inline-start:-.02em;line-height:1.2;align-self:stretch}',
+    '.mn-rad{display:block;border-top:.075em solid currentColor;padding:.04em .12em 0 .10em;margin-inline-start:-.02em;line-height:1;align-self:stretch}',
     '.mn-grp{display:inline-flex;align-items:center;unicode-bidi:isolate;white-space:nowrap}',
     '.mn-pct{display:inline-flex;align-items:center;unicode-bidi:isolate;white-space:nowrap}',
     '.mn-pct[dir=rtl]{direction:rtl}.mn-pct[dir=ltr]{direction:ltr}',
@@ -219,8 +219,13 @@
       case 'rneg': {
         var parts2 = asTokenList(p);
         var sign = parts2[0], body = parts2.slice(1);
+        var bodyNodes = build(body, dir);
+        // A numeric body must be isolated, or the RTL flow reorders a decimal separator.
+        if (bodyNodes.length === 1 && bodyNodes[0].nodeType === 3 && /[0-9\u0660-\u0669]/.test(bodyNodes[0].textContent)) {
+          bodyNodes = [num(bodyNodes[0].textContent)];
+        }
         // Arabic flow: the sign sits on the value's right, so it comes first.
-        return span('mn-eq', { dir: dir }, String(sign), build(body, dir));
+        return span('mn-eq', { dir: dir }, String(sign), bodyNodes);
       }
       case 'rpow': {
         var pp = asTokenList(p);
@@ -505,7 +510,7 @@
     return [];
   }
 
-  window.MN = { version: 'mn-2', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
+  window.MN = { version: 'mn-3', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
 })();
 
 /* ---------- hook: make the site's math renderers use this one ---------- */
