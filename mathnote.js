@@ -142,7 +142,7 @@
       if (!Array.isArray(t) || typeof t[0] !== 'string') continue;
       var tag = t[0];
       if (tag === 'sup' || tag === 'sub') {
-        var exp = build(asSeq(t[1]), dir);
+        var exp = build(asTokenList(t[1]), dir);
         if (!nodes.length) { for (var e = 0; e < exp.length; e++) nodes.push(exp[e]); continue; }
         var base = nodes.pop();
         var baseDir = dir;
@@ -155,7 +155,14 @@
     }
     return nodes;
   }
+  var TAGS = /^(ltr|rtlm|frac|sup|sub|rpow|rneg|rad|radicand|rsqrt|sqrtn|root|fraction|matrix|det|abs|number-power|frmath|srformula|simbr|top|bot)$/;
   function asSeq(v) {
+    if (Array.isArray(v)) return v;
+    return [v];
+  }
+  // A payload that is itself one token (["frac", ...]) must stay one token.
+  function asTokenList(v) {
+    if (Array.isArray(v) && typeof v[0] === 'string' && TAGS.test(v[0])) return [v];
     if (Array.isArray(v)) return v;
     return [v];
   }
@@ -175,7 +182,7 @@
           if (Array.isArray(pt) && pt[0] === 'top') top = pt[1];
           else if (Array.isArray(pt) && pt[0] === 'bot') bot = pt[1];
         }
-        return frac(build(asSeq(top), dir), build(asSeq(bot), dir), dir);
+        return frac(build(asTokenList(top), dir), build(asTokenList(bot), dir), dir);
       }
       case 'top': return frac(build(asSeq(p), dir), [], dir);
       case 'bot': return frac([], build(asSeq(p), dir), dir);
@@ -198,25 +205,25 @@
           mark = payload[0]; payload = payload[1];
         }
         var inside;
-        if (Array.isArray(payload) && payload[0] === 'radicand') inside = asSeq(payload[1]);
+        if (Array.isArray(payload) && payload[0] === 'radicand') inside = asTokenList(payload[1]);
         else if (Array.isArray(payload)) inside = payload;
         else inside = [payload];
         var idx = mark === '\u221B' ? '3' : mark === '\u221C' ? '4' : null;
         return root(mark, build(inside, dir), dir, idx);
       }
-      case 'radicand': return span('mn-eq', { dir: dir }, build(asSeq(p), dir));
+      case 'radicand': return span('mn-eq', { dir: dir }, build(asTokenList(p), dir));
       case 'rsqrt': {
         var inner = asSeq(p);
         var idx = null;
-        if (Array.isArray(inner[0]) && inner[0][0] === 'sqrtn') { inner = asSeq(inner[0][1]); }
+        if (Array.isArray(inner[0]) && inner[0][0] === 'sqrtn') { inner = asTokenList(inner[0][1]); }
         return root('\u221A', build(inner, dir), dir, idx);
       }
-      case 'sqrtn': return span('mn-eq', { dir: dir }, build(asSeq(p), dir));
+      case 'sqrtn': return span('mn-eq', { dir: dir }, build(asTokenList(p), dir));
       case 'root': {
         var index = q != null ? String(q) : '';
-        return root('\u221A', build(asSeq(p), dir), dir, index);
+        return root('\u221A', build(asTokenList(p), dir), dir, index);
       }
-      case 'abs': return span('mn-abs', { dir: dir }, '|', build(asSeq(p), dir), '|');
+      case 'abs': return span('mn-abs', { dir: dir }, '|', build(asTokenList(p), dir), '|');
       case 'number-power': {
         var base3 = build(asSeq(p), dir);
         var ex = Array.isArray(q) ? q : [q];
@@ -490,4 +497,3 @@
   else apply();
   window.addEventListener('load', apply);
 })();
-
