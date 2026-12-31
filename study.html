@@ -207,4 +207,98 @@ html.force-mobile .sgrid .scell button{ font-size: 26px !important; }
   later();
 })();
 </script>
+<style id="reg-gate-css">
+#rg-ov{position:fixed;inset:0;background:rgba(8,24,48,.62);z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box}
+#rg-card{background:#fff;border-radius:20px;max-inline-size:520px;inline-size:100%;padding:22px 20px;box-shadow:0 24px 60px rgba(8,24,48,.35);font-family:'Readex Pro',sans-serif;direction:rtl;text-align:start;max-block-size:92vh;overflow:auto}
+#rg-card h2{margin:0 0 8px;font-size:24px;color:#132649;font-weight:900;line-height:1.35}
+#rg-card p{margin:0 0 14px;font-size:16px;color:#1b3a6b;line-height:1.7}
+#rg-card label{display:block;font-size:16px;color:#132649;font-weight:800;margin:12px 0 6px}
+#rg-card input{inline-size:100%;box-sizing:border-box;font:600 18px/1.4 'Readex Pro',sans-serif;padding:12px 14px;border:2px solid #c7d7ee;border-radius:12px;color:#0d1b33;background:#fbfdff}
+#rg-card input:focus{outline:none;border-color:#2258eb;background:#fff}
+#rg-card button{margin-block-start:16px;inline-size:100%;border:0;border-radius:14px;background:#2258eb;color:#fff;font:800 19px/1.3 'Readex Pro',sans-serif;padding:14px 16px;cursor:pointer}
+#rg-card button:disabled{opacity:.6}
+#rg-err{color:#b3261e;font-size:15px;font-weight:700;margin-block-start:10px;min-block-size:20px}
+html.force-mobile #rg-card h2{font-size:38px}
+html.force-mobile #rg-card p,html.force-mobile #rg-card label{font-size:28px}
+html.force-mobile #rg-card input{font-size:32px;padding:16px}
+html.force-mobile #rg-card button{font-size:34px;padding:20px}
+html.force-mobile #rg-err{font-size:26px}
+</style>
+<script id="reg-gate-v1">
+(function(){
+  var KEY='shahd-student-v1';
+  var EP='https://docs.google.com/forms/d/e/1FAIpQLSfPmhzYnwvoh7N5un2y_nuhUVZK3Sq0B52yDl4KOrtiRLwrhA/formResponse';
+  var EN='entry.993798675', EPH='entry.605560787';
+  function stored(){ try{ var v=JSON.parse(localStorage.getItem(KEY)||'null'); return (v&&v.name&&v.phone)?v:null; }catch(e){ return null; } }
+  function digits(v){ return (v||'').replace(/[^0-9+]/g,''); }
+  function validPhone(v){
+    var d=digits(v);
+    if(/^(?:\+966|00966|966|0)?5[0-9]{8}$/.test(d)) return d.replace(/^(\+966|00966|966)/,'0');
+    if(/^(?:\+20|0020|20|0)?1[0125][0-9]{8}$/.test(d)) return d.replace(/^(\+20|0020|20)/,'0');
+    return null;
+  }
+  function isQuiz(){ return /track=quiz/.test(location.search); }
+  function post(name,phone){
+    try{
+      var b=new URLSearchParams(); b.set(EN,name); b.set(EPH,phone);
+      fetch(EP,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8'},body:b.toString()});
+    }catch(e){}
+  }
+  var onDone=null;
+  function openModal(after){
+    onDone=after||null;
+    if(document.getElementById('rg-ov')) return;
+    var ov=document.createElement('div'); ov.id='rg-ov';
+    var card=document.createElement('div'); card.id='rg-card';
+    card.innerHTML='<h2>سجّل اسمك مرة واحدة</h2><p>اكتب اسمك ورقم جوالك ليفتح لك الاختبار، ولن نطلبها مرة أخرى على هذا الجهاز.</p>'
+      +'<label for="rg-name">الاسم</label><input id="rg-name" type="text" autocomplete="name" inputmode="text" placeholder="اكتب اسمك">'
+      +'<label for="rg-phone">رقم الجوال</label><input id="rg-phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="05xxxxxxxx أو 01xxxxxxxxx">'
+      +'<div id="rg-err"></div><button id="rg-go" type="button">افتح الاختبار</button>';
+    ov.appendChild(card); document.body.appendChild(ov);
+    var nm=card.querySelector('#rg-name'), ph=card.querySelector('#rg-phone'), err=card.querySelector('#rg-err'), go=card.querySelector('#rg-go');
+    nm.focus();
+    go.addEventListener('click',function(){
+      var name=(nm.value||'').trim(), phone=validPhone(ph.value);
+      if(name.length<3){ err.textContent='اكتب الاسم كاملًا.'; nm.focus(); return; }
+      if(!phone){ err.textContent='رقم الجوال غير صحيح. اكتب رقمًا سعوديًا يبدأ بـ 05 أو مصريًا يبدأ بـ 01.'; ph.focus(); return; }
+      go.disabled=true; err.textContent='';
+      try{ localStorage.setItem(KEY,JSON.stringify({name:name,phone:phone,ts:Date.now()})); }catch(e){}
+      post(name,phone);
+      ov.remove();
+      if(onDone) onDone();
+    });
+    ph.addEventListener('keydown',function(e){ if(e.key==='Enter') go.click(); });
+    nm.addEventListener('keydown',function(e){ if(e.key==='Enter') ph.focus(); });
+  }
+  function gateStart(el){
+    if(stored()) return false;
+    openModal(function(){ try{ el.click(); }catch(e){} });
+    return true;
+  }
+  document.addEventListener('click',function(ev){
+    if(!isQuiz()) return;
+    if(stored()) return;
+    var t=ev.target;
+    if(!t||!t.closest) return;
+    var btn=t.closest('.sgrid .scell button, .sgrid .scell a, button.sbtn');
+    if(!btn) return;
+    var txt=(btn.textContent||'').trim();
+    if(!/ابدأ|اختبر|استئناف/.test(txt)) return;
+    ev.preventDefault(); ev.stopPropagation();
+    gateStart(btn);
+  },true);
+  function blockAttempt(){
+    if(!isQuiz()||stored()) return;
+    if(!document.querySelector('.sqbox')) return;
+    if(document.getElementById('rg-ov')) return;
+    openModal(function(){ location.reload(); });
+  }
+  var tmr=null;
+  function later(){ clearTimeout(tmr); tmr=setTimeout(blockAttempt,300); }
+  document.addEventListener('DOMContentLoaded', later);
+  window.addEventListener('hashchange', later);
+  try{ new MutationObserver(later).observe(document.documentElement,{childList:true,subtree:true}); }catch(e){}
+  later();
+})();
+</script>
 </body></html>
