@@ -102,6 +102,21 @@
     (document.head || document.documentElement).appendChild(s);
   }
 
+
+  // A bracket pair stored in visual order (")" first, "(" last) must open from the
+  // right in Arabic flow, so swap the two bracket characters back.
+  function swapPair(nodes, dir) {
+    if (dir !== 'rtl' || nodes.length < 2) return nodes;
+    var a = nodes[0], b = nodes[nodes.length - 1];
+    var txt = function (x) { return typeof x === 'string' ? x.trim() : (x && x.nodeType === 3 ? x.textContent.trim() : ''); };
+    var ta = txt(a), tb = txt(b);
+    if ((ta === ')' && tb === '(') || (ta === ']' && tb === '[')) {
+      nodes[0] = ta === ')' ? '(' : '[';
+      nodes[nodes.length - 1] = ta === ')' ? ')' : ']';
+    }
+    return nodes;
+  }
+
   /* ---------- atoms ---------- */
   function power(base, exp, dir) {
     var sup = el('sup', null, exp);
@@ -153,9 +168,20 @@
       var node = atom(t, dir);
       if (node) nodes.push(node);
     }
+    // Some banks store a bracket pair in visual order (")" first, "(" last).
+    // In right-to-left flow the opening bracket must come first, so swap them back.
+    if (dir === 'rtl' && nodes.length > 1) {
+      var a0 = nodes[0], aN = nodes[nodes.length - 1];
+      var t0 = a0 && a0.nodeType === 3 ? a0.textContent.trim() : '';
+      var tN = aN && aN.nodeType === 3 ? aN.textContent.trim() : '';
+      if ((t0 === ')' && tN === '(') || (t0 === ']' && tN === '[')) {
+        nodes[0] = document.createTextNode(tN === '(' ? '(' : '[');
+        nodes[nodes.length - 1] = document.createTextNode(t0);
+      }
+    }
     return nodes;
   }
-  var TAGS = /^(ltr|rtlm|frac|sup|sub|rpow|rneg|rad|radicand|rsqrt|sqrtn|root|fraction|matrix|det|abs|number-power|frmath|srformula|simbr|top|bot)$/;
+  var TAGS = /^(ltr|rtlm|frac|sup|sub|rpow|rneg|rad|radicand|rsqrt|sqrtn|root|fraction|matrix|det|abs|number-power|frmath|srformula|simbr|top|bot|ratom|rpar|sqrtmark|tahmath|tahwide|stdmath|stdsigned|stdpct|stdgroup|mgv|log|lim|sin|cos|tan|cot|sec|csc)$/;
   function asSeq(v) {
     if (Array.isArray(v)) return v;
     return [v];
@@ -186,18 +212,19 @@
       }
       case 'top': return frac(build(asSeq(p), dir), [], dir);
       case 'bot': return frac([], build(asSeq(p), dir), dir);
-      case 'fraction': return frac(build(asSeq(p), 'ltr'), build(asSeq(q), 'ltr'), 'ltr');
+      case 'fraction': return frac(build(asTokenList(p), 'ltr'), build(asTokenList(q), 'ltr'), 'ltr');
       case 'rneg': {
-        var parts2 = asSeq(p);
+        var parts2 = asTokenList(p);
         var sign = parts2[0], body = parts2.slice(1);
         // Arabic flow: the sign sits on the value's right, so it comes first.
         return span('mn-eq', { dir: dir }, String(sign), build(body, dir));
       }
       case 'rpow': {
-        var pp = asSeq(p);
+        var pp = asTokenList(p);
         var baseTok = pp[0], expTok = pp[1];
         var exp = Array.isArray(expTok) && expTok[0] === 'sup' ? asSeq(expTok[1]) : asSeq(expTok);
-        return power(build(asSeq(baseTok), dir).length === 1 ? build(asSeq(baseTok), dir)[0] : span('mn-eq', { dir: dir }, build(asSeq(baseTok), dir)), build(exp, dir), dir);
+        var baseNodes = build(asTokenList(baseTok), dir);
+        return power(baseNodes.length === 1 ? baseNodes[0] : span('mn-eq', { dir: dir }, baseNodes), build(exp, dir), dir);
       }
       case 'rad': {
         var mark = '\u221A', payload = p;
@@ -225,8 +252,8 @@
       }
       case 'abs': return span('mn-abs', { dir: dir }, '|', build(asTokenList(p), dir), '|');
       case 'number-power': {
-        var base3 = build(asSeq(p), dir);
-        var ex = Array.isArray(q) ? q : [q];
+        var base3 = build(asTokenList(p), dir);
+        var ex = asTokenList(q);
         return power(base3.length === 1 ? base3[0] : span('mn-eq', { dir: dir }, base3), build(asSeq(ex), dir), dir);
       }
       case 'matrix':
@@ -238,10 +265,11 @@
       }
       case 'simbr': return el('br');
       default: {
-        // unknown token: render its payload as a sequence, never drop content
+        // wrapper token (ratom, rpar, tahmath, ...): render its payload, never its name
         var kids = [];
-        for (var j = 1; j < t.length; j++) kids = kids.concat(asSeq(t[j]));
-        return span('mn-eq', { dir: dir }, build(kids, dir));
+        for (var j = 1; j < t.length; j++) kids = kids.concat(asTokenList(t[j]));
+        var built = build(kids, dir);
+        return span('mn-eq', { dir: dir }, swapPair(built, dir));
       }
     }
   }
