@@ -1,0 +1,4236 @@
+{
+  "release": "eg-primary-2-levels-t1-v1",
+  "numerals": "western",
+  "language": "ar",
+  "mode": "scored",
+  "note": "الفصل الدراسي الأول 2026/2027 · أسئلة مبنية على كتاب الوزارة، وليست امتحانات رسمية.",
+  "title": "رياضيات الصف الثاني الابتدائي · نماذج المستويات · Test",
+  "source": {
+    "title": "وزارة التربية والتعليم · رياضيات الصف الثاني الابتدائي، الفصل الدراسي الأول 2026/2027",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Math_Ar_prim2_t1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-primary-2-t1-levels-ar-scored-l1-m1",
+      "level": 1,
+      "title": "المستوى الأول · نموذج 1",
+      "note": "تطبيق مباشر · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m1-q01",
+          "skill": "data_read",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 4,
+          "bookPrintedPage": 4,
+          "bookPdfPage": 4,
+          "bookExercise": "Unit 1 · Graphs and Charts",
+          "q": [
+            [
+              "الرسم بالصور يبيّن عدد نور. كم؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نور لديه ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m1-q02",
+          "skill": "add",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 16,
+          "bookPrintedPage": 16,
+          "bookPdfPage": 16,
+          "bookExercise": "Unit 2 · Vertical Addition",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "581 + 530 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,111"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,121"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,011"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,211"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "581 + 530 = 1111"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m1-q03",
+          "skill": "sub",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 30,
+          "bookPrintedPage": 30,
+          "bookPdfPage": 30,
+          "bookExercise": "Unit 3 · Vertical Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "867 - 164 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "803"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "703"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "713"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "693"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "867 - 164 = 703"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m1-q04",
+          "skill": "time_end",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 48,
+          "bookPrintedPage": 48,
+          "bookPdfPage": 48,
+          "bookExercise": "Unit 4 · Time and Duration",
+          "q": [
+            [
+              "الساعة الآن ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              ". كم تكون بعد ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " دقيقة؟"
+            ],
+            [
+              [
+                "5:15"
+              ],
+              [
+                "4:00"
+              ],
+              [
+                "5:00"
+              ],
+              [
+                "6:00"
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "4:30 + 30 دقيقة = 5:00"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m1-q05",
+          "skill": "len_mm",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Unit 5 · Units of Length",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " سم و",
+              [
+                "ltr",
+                [
+                  "25"
+                ]
+              ],
+              " ملم كم مليمترًا؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "92"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "72"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "182"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "82"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "8 × 10 = 80"
+                ]
+              ],
+              " ملم، ثم نضيف ",
+              [
+                "ltr",
+                [
+                  "25"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "82"
+                ]
+              ],
+              " ملم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m1-q06",
+          "skill": "place",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "في العدد ",
+              [
+                "ltr",
+                [
+                  "476"
+                ]
+              ],
+              "، ما الرقم في خانة المئات؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "476"
+                ]
+              ],
+              ": رقم خانة المئات هو ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m1-q07",
+          "skill": "capacity",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 98,
+          "bookPrintedPage": 98,
+          "bookPdfPage": 98,
+          "bookExercise": "Unit 7 · Units of Capacity",
+          "q": [
+            [
+              "لتر واحد و",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " ديسيلتر كم ديسيلترًا؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "1 × 10 = 10"
+                ]
+              ],
+              "، ثم نضيف ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " ديسيلتر."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m1-q08",
+          "skill": "hundreds_regroup",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 104,
+          "bookPrintedPage": 104,
+          "bookPdfPage": 104,
+          "bookExercise": "Unit 8 · Vertical Addition and Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "816 - 208"
+                ]
+              ],
+              " = ؟ (نستلف من المئات)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "508"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "618"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "608"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "708"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "816 - 208 = 608"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m1-q09",
+          "skill": "mental_ten",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 118,
+          "bookPrintedPage": 118,
+          "bookPdfPage": 118,
+          "bookExercise": "Unit 9 · Mental Math Strategies",
+          "q": [
+            [
+              "أي عدد يكمل ",
+              [
+                "ltr",
+                [
+                  "32"
+                ]
+              ],
+              " إلى العشرة التالية؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "32 + 8 = 40"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m1-q10",
+          "skill": "place",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "في العدد ",
+              [
+                "ltr",
+                [
+                  "359"
+                ]
+              ],
+              "، ما الرقم في خانة الآحاد؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "359"
+                ]
+              ],
+              ": رقم خانة الآحاد هو ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-2-t1-levels-ar-scored-l1-m2",
+      "level": 1,
+      "title": "المستوى الأول · نموذج 2",
+      "note": "تطبيق مباشر · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m2-q01",
+          "skill": "len_mm",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Unit 5 · Units of Length",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " سم و",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              " ملم كم مليمترًا؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "110"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "200"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "10 × 10 = 100"
+                ]
+              ],
+              " ملم، ثم نضيف ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "100"
+                ]
+              ],
+              " ملم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m2-q02",
+          "skill": "place",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "في العدد ",
+              [
+                "ltr",
+                [
+                  "829"
+                ]
+              ],
+              "، ما الرقم في خانة الآحاد؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "829"
+                ]
+              ],
+              ": رقم خانة الآحاد هو ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m2-q03",
+          "skill": "capacity",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 98,
+          "bookPrintedPage": 98,
+          "bookPdfPage": 98,
+          "bookExercise": "Unit 7 · Units of Capacity",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " لترات و",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " ديسيلتر كم ديسيلترًا؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "35"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "55"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "4 × 10 = 40"
+                ]
+              ],
+              "، ثم نضيف ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "45"
+                ]
+              ],
+              " ديسيلتر."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m2-q04",
+          "skill": "hundreds_regroup",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 104,
+          "bookPrintedPage": 104,
+          "bookPdfPage": 104,
+          "bookExercise": "Unit 8 · Vertical Addition and Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "772 - 336"
+                ]
+              ],
+              " = ؟ (نستلف من المئات)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "536"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "336"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "446"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "436"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "772 - 336 = 436"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m2-q05",
+          "skill": "mental_ten",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 118,
+          "bookPrintedPage": 118,
+          "bookPdfPage": 118,
+          "bookExercise": "Unit 9 · Mental Math Strategies",
+          "q": [
+            [
+              "أي عدد يكمل ",
+              [
+                "ltr",
+                [
+                  "48"
+                ]
+              ],
+              " إلى العشرة التالية؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "48 + 2 = 50"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m2-q06",
+          "skill": "place",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "في العدد ",
+              [
+                "ltr",
+                [
+                  "673"
+                ]
+              ],
+              "، ما الرقم في خانة الآحاد؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "673"
+                ]
+              ],
+              ": رقم خانة الآحاد هو ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m2-q07",
+          "skill": "data_read",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 4,
+          "bookPrintedPage": 4,
+          "bookPdfPage": 4,
+          "bookExercise": "Unit 1 · Graphs and Charts",
+          "q": [
+            [
+              "الرسم بالصور يبيّن عدد سارة. كم؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "سارة لديه ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m2-q08",
+          "skill": "add",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 16,
+          "bookPrintedPage": 16,
+          "bookPdfPage": 16,
+          "bookExercise": "Unit 2 · Vertical Addition",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "132 + 541 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "683"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "573"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "773"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "673"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "132 + 541 = 673"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m2-q09",
+          "skill": "sub",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 30,
+          "bookPrintedPage": 30,
+          "bookPdfPage": 30,
+          "bookExercise": "Unit 3 · Vertical Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "612 - 304 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "308"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "318"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "298"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "408"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "612 - 304 = 308"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l1-m2-q10",
+          "skill": "time_end",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 48,
+          "bookPrintedPage": 48,
+          "bookPdfPage": 48,
+          "bookExercise": "Unit 4 · Time and Duration",
+          "q": [
+            [
+              "الساعة الآن ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              ". كم تكون بعد ",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              " دقيقة؟"
+            ],
+            [
+              [
+                "2:15"
+              ],
+              [
+                "3:15"
+              ],
+              [
+                "4:15"
+              ],
+              [
+                "3:30"
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "2:15 + 60 دقيقة = 3:15"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-2-t1-levels-ar-scored-l2-m1",
+      "level": 2,
+      "title": "المستوى الثاني · نموذج 1",
+      "note": "ربط خطوات أو تمثيلات · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m1-q01",
+          "skill": "data_compare",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 4,
+          "bookPrintedPage": 4,
+          "bookPdfPage": 4,
+          "bookExercise": "Unit 1 · Graphs and Charts",
+          "q": [
+            [
+              "المجموعة الأولى فيها ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " والثانية ",
+              [
+                "ltr",
+                [
+                  "27"
+                ]
+              ],
+              ". بكم يزيد الأكبر؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "22"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "34"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "7 - 27 = 20"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m1-q02",
+          "skill": "add_regroup",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 16,
+          "bookPrintedPage": 16,
+          "bookPdfPage": 16,
+          "bookExercise": "Unit 2 · Vertical Addition",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "415 + 352"
+                ]
+              ],
+              " = ؟ (نعيد التجميع إذا تجاوزت الآحاد العشرة)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "867"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "767"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "777"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "757"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "415 + 352 = 767"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m1-q03",
+          "skill": "sub_regroup",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 30,
+          "bookPrintedPage": 30,
+          "bookPdfPage": 30,
+          "bookExercise": "Unit 3 · Vertical Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "509 - 277"
+                ]
+              ],
+              " = ؟ (نستلف من العشرات)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "222"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "332"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "232"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "242"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "509 - 277 = 232"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m1-q04",
+          "skill": "time_minutes",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 48,
+          "bookPrintedPage": 48,
+          "bookPdfPage": 48,
+          "bookExercise": "Unit 4 · Time and Duration",
+          "q": [
+            [
+              "كم دقيقة في ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " ساعات و",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " دقيقة؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "315"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "195"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "270"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "255"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "4 × 60 = 240"
+                ]
+              ],
+              " دقيقة، ثم نضيف ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "255"
+                ]
+              ],
+              " دقيقة."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m1-q05",
+          "skill": "len_add",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Unit 5 · Units of Length",
+          "q": [
+            [
+              "شريط طوله ",
+              [
+                "ltr",
+                [
+                  "79"
+                ]
+              ],
+              " سم وآخر ",
+              [
+                "ltr",
+                [
+                  "84"
+                ]
+              ],
+              " سم. ما مجموعهما بالسنتيمتر؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "163"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "173"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "153"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "263"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "79 + 84 = 163"
+                ]
+              ],
+              " سم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m1-q06",
+          "skill": "value",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "في العدد ",
+              [
+                "ltr",
+                [
+                  "290"
+                ]
+              ],
+              "، كم تساوي قيمة الرقم ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "101"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "900"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " في خانة العشرات، إذن قيمته ",
+              [
+                "ltr",
+                [
+                  "90"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m1-q07",
+          "skill": "capacity_ml",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 98,
+          "bookPrintedPage": 98,
+          "bookPdfPage": 98,
+          "bookExercise": "Unit 7 · Units of Capacity",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " لترات كم مليلترًا؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "30,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "300"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "3 × 1,000 = 3,000"
+                ]
+              ],
+              " ملم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m1-q08",
+          "skill": "align",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 104,
+          "bookPrintedPage": 104,
+          "bookPdfPage": 104,
+          "bookExercise": "Unit 8 · Vertical Addition and Subtraction",
+          "q": [
+            [
+              "عند جمع ",
+              [
+                "ltr",
+                [
+                  "733"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "94"
+                ]
+              ],
+              " رأسيًا، ماذا نفعل أولًا؟"
+            ],
+            [
+              [
+                "نضع المئات تحت الآحاد"
+              ],
+              [
+                "نضع العدد الأصغر في الأعلى"
+              ],
+              [
+                "نتجاهل المنازل"
+              ],
+              [
+                "نضع الآحاد تحت الآحاد"
+              ]
+            ],
+            3,
+            [
+              "نضع الآحاد تحت الآحاد ثم العشرات ثم المئات: ",
+              [
+                "ltr",
+                [
+                  "733 + 94 = 827"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m1-q09",
+          "skill": "mental_split",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 118,
+          "bookPrintedPage": 118,
+          "bookPdfPage": 118,
+          "bookExercise": "Unit 9 · Mental Math Strategies",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "56 + 9"
+                ]
+              ],
+              " = ؟ (نكوّن عشرة أولًا)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "65"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "66"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "64"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "75"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نجزّئ 9 لتكتمل العشرة: ",
+              [
+                "ltr",
+                [
+                  "56 + 9 = 65"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m1-q10",
+          "skill": "value",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "في العدد ",
+              [
+                "ltr",
+                [
+                  "509"
+                ]
+              ],
+              "، كم تساوي قيمة الرقم ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "33"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "22"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              " في خانة العشرات، إذن قيمته ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-2-t1-levels-ar-scored-l2-m2",
+      "level": 2,
+      "title": "المستوى الثاني · نموذج 2",
+      "note": "ربط خطوات أو تمثيلات · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m2-q01",
+          "skill": "len_add",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Unit 5 · Units of Length",
+          "q": [
+            [
+              "شريط طوله ",
+              [
+                "ltr",
+                [
+                  "76"
+                ]
+              ],
+              " سم وآخر ",
+              [
+                "ltr",
+                [
+                  "34"
+                ]
+              ],
+              " سم. ما مجموعهما بالسنتيمتر؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "210"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "110"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "120"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "76 + 34 = 110"
+                ]
+              ],
+              " سم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m2-q02",
+          "skill": "value",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "في العدد ",
+              [
+                "ltr",
+                [
+                  "787"
+                ]
+              ],
+              "، كم تساوي قيمة الرقم ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "800"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "91"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "80"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " في خانة العشرات، إذن قيمته ",
+              [
+                "ltr",
+                [
+                  "80"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m2-q03",
+          "skill": "capacity_ml",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 98,
+          "bookPrintedPage": 98,
+          "bookPdfPage": 98,
+          "bookExercise": "Unit 7 · Units of Capacity",
+          "q": [
+            [
+              "لتران كم مليلترًا؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "200"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,000"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "2 × 1,000 = 2,000"
+                ]
+              ],
+              " ملم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m2-q04",
+          "skill": "align",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 104,
+          "bookPrintedPage": 104,
+          "bookPdfPage": 104,
+          "bookExercise": "Unit 8 · Vertical Addition and Subtraction",
+          "q": [
+            [
+              "عند جمع ",
+              [
+                "ltr",
+                [
+                  "319"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "41"
+                ]
+              ],
+              " رأسيًا، ماذا نفعل أولًا؟"
+            ],
+            [
+              [
+                "نضع الآحاد تحت الآحاد"
+              ],
+              [
+                "نضع المئات تحت الآحاد"
+              ],
+              [
+                "نضع العدد الأصغر في الأعلى"
+              ],
+              [
+                "نتجاهل المنازل"
+              ]
+            ],
+            0,
+            [
+              "نضع الآحاد تحت الآحاد ثم العشرات ثم المئات: ",
+              [
+                "ltr",
+                [
+                  "319 + 41 = 360"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m2-q05",
+          "skill": "mental_split",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 118,
+          "bookPrintedPage": 118,
+          "bookPdfPage": 118,
+          "bookExercise": "Unit 9 · Mental Math Strategies",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "30 + 9"
+                ]
+              ],
+              " = ؟ (نكوّن عشرة أولًا)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "49"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "39"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "38"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نجزّئ 9 لتكتمل العشرة: ",
+              [
+                "ltr",
+                [
+                  "30 + 9 = 39"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m2-q06",
+          "skill": "value",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "في العدد ",
+              [
+                "ltr",
+                [
+                  "414"
+                ]
+              ],
+              "، كم تساوي قيمة الرقم ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " في خانة العشرات، إذن قيمته ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m2-q07",
+          "skill": "data_compare",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 4,
+          "bookPrintedPage": 4,
+          "bookPdfPage": 4,
+          "bookExercise": "Unit 1 · Graphs and Charts",
+          "q": [
+            [
+              "المجموعة الأولى فيها ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " والثانية ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              ". بكم يزيد الأكبر؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "5 - 9 = 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m2-q08",
+          "skill": "add_regroup",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 16,
+          "bookPrintedPage": 16,
+          "bookPdfPage": 16,
+          "bookExercise": "Unit 2 · Vertical Addition",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "198 + 212"
+                ]
+              ],
+              " = ؟ (نعيد التجميع إذا تجاوزت الآحاد العشرة)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "410"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "420"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "400"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "510"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "198 + 212 = 410"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m2-q09",
+          "skill": "sub_regroup",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 30,
+          "bookPrintedPage": 30,
+          "bookPdfPage": 30,
+          "bookExercise": "Unit 3 · Vertical Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "880 - 184"
+                ]
+              ],
+              " = ؟ (نستلف من العشرات)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "796"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "696"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "706"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "686"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "880 - 184 = 696"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l2-m2-q10",
+          "skill": "time_minutes",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 48,
+          "bookPrintedPage": 48,
+          "bookPdfPage": 48,
+          "bookExercise": "Unit 4 · Time and Duration",
+          "q": [
+            [
+              "كم دقيقة في ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " ساعات و",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " دقيقة؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "150"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "225"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "210"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "270"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "3 × 60 = 180"
+                ]
+              ],
+              " دقيقة، ثم نضيف ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "210"
+                ]
+              ],
+              " دقيقة."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-2-t1-levels-ar-scored-l3-m1",
+      "level": 3,
+      "title": "المستوى الثالث · نموذج 1",
+      "note": "استدلال وتحدٍّ · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m1-q01",
+          "skill": "data_most",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 4,
+          "bookPrintedPage": 4,
+          "bookPdfPage": 4,
+          "bookExercise": "Unit 1 · Graphs and Charts",
+          "q": [
+            [
+              "من لديه الأكثر: علي ",
+              [
+                "ltr",
+                [
+                  "21"
+                ]
+              ],
+              "، سارة ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              "، عمر ",
+              [
+                "ltr",
+                [
+                  "21"
+                ]
+              ],
+              "، نور ",
+              [
+                "ltr",
+                [
+                  "21"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                "نور"
+              ],
+              [
+                "علي"
+              ],
+              [
+                "سارة"
+              ],
+              [
+                "عمر"
+              ]
+            ],
+            1,
+            [
+              "أكبر قيمة ",
+              [
+                "ltr",
+                [
+                  "21"
+                ]
+              ],
+              "، إذن هو علي."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m1-q02",
+          "skill": "add_order",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 16,
+          "bookPrintedPage": 16,
+          "bookPdfPage": 16,
+          "bookExercise": "Unit 2 · Vertical Addition",
+          "q": [
+            [
+              "أي تعبير يعطي المجموع نفسه لـ ",
+              [
+                "ltr",
+                [
+                  "360 + 305"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                "360 - 305"
+              ],
+              [
+                "360 × 305"
+              ],
+              [
+                "360 + 305"
+              ],
+              [
+                "305 + 360"
+              ]
+            ],
+            2,
+            [
+              "الجمع بالترتيب الآخر يعطي المجموع نفسه: ",
+              [
+                "ltr",
+                [
+                  "360 + 305 = 665"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m1-q03",
+          "skill": "sub_check",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 30,
+          "bookPrintedPage": 30,
+          "bookPdfPage": 30,
+          "bookExercise": "Unit 3 · Vertical Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "512 - 222"
+                ]
+              ],
+              " = ؟ تحقّق من إجابتك بالجمع."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "300"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "280"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "390"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "290"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "512 - 222 = 290"
+                ]
+              ],
+              "، و",
+              [
+                "ltr",
+                [
+                  "290 + 222 = 512"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m1-q04",
+          "skill": "time_noon",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 48,
+          "bookPrintedPage": 48,
+          "bookPdfPage": 48,
+          "bookExercise": "Unit 4 · Time and Duration",
+          "q": [
+            [
+              "تنطلق حافلة الساعة ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " وتستغرق الرحلة ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " دقيقة. متى تصل؟"
+            ],
+            [
+              [
+                "11:45"
+              ],
+              [
+                "11:15"
+              ],
+              [
+                "12:45"
+              ],
+              [
+                "10:45"
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "11:15 + 30 = 11:45"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m1-q05",
+          "skill": "len_ruler",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Unit 5 · Units of Length",
+          "q": [
+            [
+              "يبدأ قلم عند ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " سم على المسطرة وينتهي عند ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " سم. كم طوله بالمليمتر؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "50"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "12 - 8 = 4"
+                ]
+              ],
+              " سم، و",
+              [
+                "ltr",
+                [
+                  "4 × 10 = 40"
+                ]
+              ],
+              " ملم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m1-q06",
+          "skill": "compare3",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "أي العددين أكبر: ",
+              [
+                "ltr",
+                [
+                  "456"
+                ]
+              ],
+              " أم ",
+              [
+                "ltr",
+                [
+                  "409"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "466"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "446"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "456"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "409"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نقارن المئات أولًا: ",
+              [
+                "ltr",
+                [
+                  "456"
+                ]
+              ],
+              " هو الأكبر."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m1-q07",
+          "skill": "capacity_compare",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 98,
+          "bookPrintedPage": 98,
+          "bookPdfPage": 98,
+          "bookExercise": "Unit 7 · Units of Capacity",
+          "q": [
+            [
+              "أيهما أكثر: ",
+              [
+                "ltr",
+                [
+                  "1 لتر"
+                ]
+              ],
+              " أم ",
+              [
+                "ltr",
+                [
+                  "30 ديسيلتر"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                "الديسيلترات"
+              ],
+              [
+                "متساويان"
+              ],
+              [
+                "لا يمكن المعرفة"
+              ],
+              [
+                "اللترات"
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "1 × 1,000 = 1000"
+                ]
+              ],
+              " ملم و",
+              [
+                "ltr",
+                [
+                  "30 × 100 = 30"
+                ]
+              ],
+              " ملم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m1-q08",
+          "skill": "hundreds_regroup",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 104,
+          "bookPrintedPage": 104,
+          "bookPdfPage": 104,
+          "bookExercise": "Unit 8 · Vertical Addition and Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "750 - 417"
+                ]
+              ],
+              " = ؟ (نستلف من المئات)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "333"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "433"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "233"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "343"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "750 - 417 = 333"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m1-q09",
+          "skill": "mental_sub_split",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 118,
+          "bookPrintedPage": 118,
+          "bookPdfPage": 118,
+          "bookExercise": "Unit 9 · Mental Math Strategies",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "36 - 8"
+                ]
+              ],
+              " = ؟ (نجزّئ العدد المطروح)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "38"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "29"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "27"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نجزّئ 8 ونطرح على خطوتين: ",
+              [
+                "ltr",
+                [
+                  "36 - 8 = 28"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m1-q10",
+          "skill": "compare3",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "أي العددين أكبر: ",
+              [
+                "ltr",
+                [
+                  "419"
+                ]
+              ],
+              " أم ",
+              [
+                "ltr",
+                [
+                  "207"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "429"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "409"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "419"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "207"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نقارن المئات أولًا: ",
+              [
+                "ltr",
+                [
+                  "419"
+                ]
+              ],
+              " هو الأكبر."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-2-t1-levels-ar-scored-l3-m2",
+      "level": 3,
+      "title": "المستوى الثالث · نموذج 2",
+      "note": "استدلال وتحدٍّ · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m2-q01",
+          "skill": "len_ruler",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Unit 5 · Units of Length",
+          "q": [
+            [
+              "يبدأ قلم عند ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " سم على المسطرة وينتهي عند ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " سم. كم طوله بالمليمتر؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "8 - 6 = 2"
+                ]
+              ],
+              " سم، و",
+              [
+                "ltr",
+                [
+                  "2 × 10 = 20"
+                ]
+              ],
+              " ملم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m2-q02",
+          "skill": "compare3",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "أي العددين أكبر: ",
+              [
+                "ltr",
+                [
+                  "665"
+                ]
+              ],
+              " أم ",
+              [
+                "ltr",
+                [
+                  "876"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "665"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "886"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "866"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "876"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نقارن المئات أولًا: ",
+              [
+                "ltr",
+                [
+                  "876"
+                ]
+              ],
+              " هو الأكبر."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m2-q03",
+          "skill": "capacity_compare",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 98,
+          "bookPrintedPage": 98,
+          "bookPdfPage": 98,
+          "bookExercise": "Unit 7 · Units of Capacity",
+          "q": [
+            [
+              "أيهما أكثر: ",
+              [
+                "ltr",
+                [
+                  "2 لتر"
+                ]
+              ],
+              " أم ",
+              [
+                "ltr",
+                [
+                  "10 ديسيلتر"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                "اللترات"
+              ],
+              [
+                "الديسيلترات"
+              ],
+              [
+                "متساويان"
+              ],
+              [
+                "لا يمكن المعرفة"
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "2 × 1,000 = 2000"
+                ]
+              ],
+              " ملم و",
+              [
+                "ltr",
+                [
+                  "10 × 100 = 10"
+                ]
+              ],
+              " ملم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m2-q04",
+          "skill": "hundreds_regroup",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 104,
+          "bookPrintedPage": 104,
+          "bookPdfPage": 104,
+          "bookExercise": "Unit 8 · Vertical Addition and Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "892 - 244"
+                ]
+              ],
+              " = ؟ (نستلف من المئات)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "658"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "648"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "748"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "548"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "892 - 244 = 648"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m2-q05",
+          "skill": "mental_sub_split",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 118,
+          "bookPrintedPage": 118,
+          "bookPdfPage": 118,
+          "bookExercise": "Unit 9 · Mental Math Strategies",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "58 - 8"
+                ]
+              ],
+              " = ؟ (نجزّئ العدد المطروح)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "49"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "50"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "51"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نجزّئ 8 ونطرح على خطوتين: ",
+              [
+                "ltr",
+                [
+                  "58 - 8 = 50"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m2-q06",
+          "skill": "compare3",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "أي العددين أكبر: ",
+              [
+                "ltr",
+                [
+                  "304"
+                ]
+              ],
+              " أم ",
+              [
+                "ltr",
+                [
+                  "315"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "304"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "325"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "305"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "315"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نقارن المئات أولًا: ",
+              [
+                "ltr",
+                [
+                  "315"
+                ]
+              ],
+              " هو الأكبر."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m2-q07",
+          "skill": "data_most",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 4,
+          "bookPrintedPage": 4,
+          "bookPdfPage": 4,
+          "bookExercise": "Unit 1 · Graphs and Charts",
+          "q": [
+            [
+              "من لديه الأكثر: علي ",
+              [
+                "ltr",
+                [
+                  "21"
+                ]
+              ],
+              "، سارة ",
+              [
+                "ltr",
+                [
+                  "21"
+                ]
+              ],
+              "، عمر ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              "، نور ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                "علي"
+              ],
+              [
+                "سارة"
+              ],
+              [
+                "عمر"
+              ],
+              [
+                "نور"
+              ]
+            ],
+            0,
+            [
+              "أكبر قيمة ",
+              [
+                "ltr",
+                [
+                  "21"
+                ]
+              ],
+              "، إذن هو علي."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m2-q08",
+          "skill": "add_order",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 16,
+          "bookPrintedPage": 16,
+          "bookPdfPage": 16,
+          "bookExercise": "Unit 2 · Vertical Addition",
+          "q": [
+            [
+              "أي تعبير يعطي المجموع نفسه لـ ",
+              [
+                "ltr",
+                [
+                  "356 + 224"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                "356 × 224"
+              ],
+              [
+                "356 + 224"
+              ],
+              [
+                "224 + 356"
+              ],
+              [
+                "356 - 224"
+              ]
+            ],
+            1,
+            [
+              "الجمع بالترتيب الآخر يعطي المجموع نفسه: ",
+              [
+                "ltr",
+                [
+                  "356 + 224 = 580"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m2-q09",
+          "skill": "sub_check",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 30,
+          "bookPrintedPage": 30,
+          "bookPdfPage": 30,
+          "bookExercise": "Unit 3 · Vertical Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "304 - 260"
+                ]
+              ],
+              " = ؟ تحقّق من إجابتك بالجمع."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "34"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "144"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "44"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "54"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "304 - 260 = 44"
+                ]
+              ],
+              "، و",
+              [
+                "ltr",
+                [
+                  "44 + 260 = 304"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-ar-scored-l3-m2-q10",
+          "skill": "time_noon",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 48,
+          "bookPrintedPage": 48,
+          "bookPdfPage": 48,
+          "bookExercise": "Unit 4 · Time and Duration",
+          "q": [
+            [
+              "تنطلق حافلة الساعة ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "45"
+                ]
+              ],
+              " وتستغرق الرحلة ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " دقيقة. متى تصل؟"
+            ],
+            [
+              [
+                "12:45"
+              ],
+              [
+                "13:15"
+              ],
+              [
+                "11:15"
+              ],
+              [
+                "12:15"
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "11:45 + 30 = 12:15"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4204 @@
+{
+  "release": "eg-primary-2-levels-t1-v1",
+  "numerals": "western",
+  "language": "en",
+  "mode": "scored",
+  "note": "Term 1, 2026/2027 · Textbook-based questions, not official exams.",
+  "title": "Primary 2 Mathematics · Models by Level · Test",
+  "source": {
+    "title": "Ministry of Education and Technical Education · Primary 2 Mathematics, Term 1 (2026/2027)",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Math_EN_P2_T1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-primary-2-t1-levels-en-scored-l1-m1",
+      "level": 1,
+      "title": "Level 1 · Form 1",
+      "note": "Direct application · 10 questions",
+      "items": [
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m1-q01",
+          "skill": "data_read",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 4,
+          "bookPrintedPage": 4,
+          "bookPdfPage": 4,
+          "bookExercise": "Unit 1 · Graphs and Charts",
+          "q": [
+            [
+              "The picture graph shows Nour with how many?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Nour has ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m1-q02",
+          "skill": "add",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 16,
+          "bookPrintedPage": 16,
+          "bookPdfPage": 16,
+          "bookExercise": "Unit 2 · Vertical Addition",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "357 + 502 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "859"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "869"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "759"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "959"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "357 + 502 = 859"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m1-q03",
+          "skill": "sub",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 30,
+          "bookPrintedPage": 30,
+          "bookPdfPage": 30,
+          "bookExercise": "Unit 3 · Vertical Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "595 - 173 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "522"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "422"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "432"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "412"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "595 - 173 = 422"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m1-q04",
+          "skill": "time_end",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 48,
+          "bookPrintedPage": 48,
+          "bookPdfPage": 48,
+          "bookExercise": "Unit 4 · Time and Duration",
+          "q": [
+            [
+              "It is ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "00"
+                ]
+              ],
+              ". What time is it after ",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              " minutes?"
+            ],
+            [
+              [
+                "2:15"
+              ],
+              [
+                "1:00"
+              ],
+              [
+                "2:00"
+              ],
+              [
+                "3:00"
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "1:00 + 60 minutes = 2:00"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m1-q05",
+          "skill": "len_mm",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Unit 5 · Units of Length",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " cm and ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " mm is how many millimetres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "50"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "140"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 10 = 40"
+                ]
+              ],
+              " mm, then add ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              " mm."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m1-q06",
+          "skill": "place",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "579,"
+                ]
+              ],
+              " what is the digit in the tens place?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "579"
+                ]
+              ],
+              ": the tens digit is ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m1-q07",
+          "skill": "capacity",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 98,
+          "bookPrintedPage": 98,
+          "bookPdfPage": 98,
+          "bookExercise": "Unit 7 · Units of Capacity",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " litres and ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " decilitres is how many decilitres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "35"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "2 × 10 = 20"
+                ]
+              ],
+              ", then add ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "25"
+                ]
+              ],
+              " decilitres."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m1-q08",
+          "skill": "hundreds_regroup",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 104,
+          "bookPrintedPage": 104,
+          "bookPdfPage": 104,
+          "bookExercise": "Unit 8 · Vertical Addition and Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "214 + 632"
+                ]
+              ],
+              " = ? (the hundreds may need regrouping)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "746"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "856"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "846"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "946"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "214 + 632 = 846"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m1-q09",
+          "skill": "mental_ten",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 118,
+          "bookPrintedPage": 118,
+          "bookPdfPage": 118,
+          "bookExercise": "Unit 9 · Mental Math Strategies",
+          "q": [
+            [
+              "Which number completes ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              " to the next ten?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "17 + 3 = 20"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m1-q10",
+          "skill": "place",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "755,"
+                ]
+              ],
+              " what is the digit in the ones place?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "755"
+                ]
+              ],
+              ": the ones digit is ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-2-t1-levels-en-scored-l1-m2",
+      "level": 1,
+      "title": "Level 1 · Form 2",
+      "note": "Direct application · 10 questions",
+      "items": [
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m2-q01",
+          "skill": "len_mm",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Unit 5 · Units of Length",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " cm and ",
+              [
+                "ltr",
+                [
+                  "50"
+                ]
+              ],
+              " mm is how many millimetres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "35"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "135"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 10 = 30"
+                ]
+              ],
+              " mm, then add ",
+              [
+                "ltr",
+                [
+                  "50"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "35"
+                ]
+              ],
+              " mm."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m2-q02",
+          "skill": "place",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "636,"
+                ]
+              ],
+              " what is the digit in the ones place?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "636"
+                ]
+              ],
+              ": the ones digit is ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m2-q03",
+          "skill": "capacity",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 98,
+          "bookPrintedPage": 98,
+          "bookPdfPage": 98,
+          "bookExercise": "Unit 7 · Units of Capacity",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " litres and ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              " decilitres is how many decilitres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "50"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 10 = 40"
+                ]
+              ],
+              ", then add ",
+              [
+                "ltr",
+                [
+                  "0"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              " decilitres."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m2-q04",
+          "skill": "hundreds_regroup",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 104,
+          "bookPrintedPage": 104,
+          "bookPdfPage": 104,
+          "bookExercise": "Unit 8 · Vertical Addition and Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "543 - 466"
+                ]
+              ],
+              " = ? (regroup from the hundreds)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "177"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "87"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "88"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "77"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "543 - 466 = 77"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m2-q05",
+          "skill": "mental_ten",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 118,
+          "bookPrintedPage": 118,
+          "bookPdfPage": 118,
+          "bookExercise": "Unit 9 · Mental Math Strategies",
+          "q": [
+            [
+              "Which number completes ",
+              [
+                "ltr",
+                [
+                  "37"
+                ]
+              ],
+              " to the next ten?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "37 + 3 = 40"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m2-q06",
+          "skill": "place",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "673,"
+                ]
+              ],
+              " what is the digit in the tens place?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "673"
+                ]
+              ],
+              ": the tens digit is ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m2-q07",
+          "skill": "data_read",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 4,
+          "bookPrintedPage": 4,
+          "bookPdfPage": 4,
+          "bookExercise": "Unit 1 · Graphs and Charts",
+          "q": [
+            [
+              "The picture graph shows Sara with how many?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "19"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Sara has ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m2-q08",
+          "skill": "add",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 16,
+          "bookPrintedPage": 16,
+          "bookPdfPage": 16,
+          "bookExercise": "Unit 2 · Vertical Addition",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "210 + 224 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "444"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "334"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "534"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "434"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "210 + 224 = 434"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m2-q09",
+          "skill": "sub",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 30,
+          "bookPrintedPage": 30,
+          "bookPdfPage": 30,
+          "bookExercise": "Unit 3 · Vertical Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "393 - 272 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "121"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "131"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "111"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "221"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "393 - 272 = 121"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l1-m2-q10",
+          "skill": "time_end",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 48,
+          "bookPrintedPage": 48,
+          "bookPdfPage": 48,
+          "bookExercise": "Unit 4 · Time and Duration",
+          "q": [
+            [
+              "It is ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              ". What time is it after ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " minutes?"
+            ],
+            [
+              [
+                "1:45"
+              ],
+              [
+                "2:45"
+              ],
+              [
+                "3:45"
+              ],
+              [
+                "2:00"
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "2:15 + 30 minutes = 2:45"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-2-t1-levels-en-scored-l2-m1",
+      "level": 2,
+      "title": "Level 2 · Form 1",
+      "note": "Linking steps or representations · 10 questions",
+      "items": [
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m1-q01",
+          "skill": "data_compare",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 4,
+          "bookPrintedPage": 4,
+          "bookPdfPage": 4,
+          "bookExercise": "Unit 1 · Graphs and Charts",
+          "q": [
+            [
+              "Group A has ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " and group B has ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              ". How many more does the larger group have?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "23"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "6 - 17 = 11"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m1-q02",
+          "skill": "add_regroup",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 16,
+          "bookPrintedPage": 16,
+          "bookPdfPage": 16,
+          "bookExercise": "Unit 2 · Vertical Addition",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "411 + 544"
+                ]
+              ],
+              " = ? (regroup when the ones pass ten)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,055"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "955"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "965"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "945"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "411 + 544 = 955"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m1-q03",
+          "skill": "sub_regroup",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 30,
+          "bookPrintedPage": 30,
+          "bookPdfPage": 30,
+          "bookExercise": "Unit 3 · Vertical Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "572 - 376"
+                ]
+              ],
+              " = ? (regroup from the tens)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "186"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "296"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "196"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "206"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "572 - 376 = 196"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m1-q04",
+          "skill": "time_minutes",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 48,
+          "bookPrintedPage": 48,
+          "bookPdfPage": 48,
+          "bookExercise": "Unit 4 · Time and Duration",
+          "q": [
+            [
+              "How many minutes are in ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " hours and ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " minutes?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "210"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "165"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "150"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "2 × 60 = 120"
+                ]
+              ],
+              " minutes, then add ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "150"
+                ]
+              ],
+              " minutes."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m1-q05",
+          "skill": "len_add",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Unit 5 · Units of Length",
+          "q": [
+            [
+              "A ribbon is ",
+              [
+                "ltr",
+                [
+                  "56"
+                ]
+              ],
+              " cm and another is ",
+              [
+                "ltr",
+                [
+                  "79"
+                ]
+              ],
+              " cm. What is the total in centimetres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "135"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "145"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "125"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "235"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "56 + 79 = 135"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m1-q06",
+          "skill": "value",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "774,"
+                ]
+              ],
+              " the digit ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " is worth how much?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "700"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "70"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " is in the hundreds place, so it is worth ",
+              [
+                "ltr",
+                [
+                  "700"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m1-q07",
+          "skill": "capacity_ml",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 98,
+          "bookPrintedPage": 98,
+          "bookPdfPage": 98,
+          "bookExercise": "Unit 7 · Units of Capacity",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " litres is how many millilitres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "30,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "300"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 1,000 = 3,000"
+                ]
+              ],
+              " ml."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m1-q08",
+          "skill": "align",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 104,
+          "bookPrintedPage": 104,
+          "bookPdfPage": 104,
+          "bookExercise": "Unit 8 · Vertical Addition and Subtraction",
+          "q": [
+            [
+              "When adding ",
+              [
+                "ltr",
+                [
+                  "498"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "70"
+                ]
+              ],
+              " vertically, what do you do first?"
+            ],
+            [
+              [
+                "Line up the hundreds under the ones"
+              ],
+              [
+                "Put the smaller number on top"
+              ],
+              [
+                "Ignore the places"
+              ],
+              [
+                "Line up the ones under the ones"
+              ]
+            ],
+            3,
+            [
+              "Line up the ones under the ones, then the tens, then the hundreds: ",
+              [
+                "ltr",
+                [
+                  "498 + 70 = 568"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m1-q09",
+          "skill": "mental_split",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 118,
+          "bookPrintedPage": 118,
+          "bookPdfPage": 118,
+          "bookExercise": "Unit 9 · Mental Math Strategies",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "25 + 9"
+                ]
+              ],
+              " = ? (make ten first)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "34"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "35"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "33"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "44"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Split 9 to complete the ten: ",
+              [
+                "ltr",
+                [
+                  "25 + 9 = 34"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m1-q10",
+          "skill": "value",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "680,"
+                ]
+              ],
+              " the digit ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " is worth how much?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "91"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "80"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "800"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " is in the tens place, so it is worth ",
+              [
+                "ltr",
+                [
+                  "80"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-2-t1-levels-en-scored-l2-m2",
+      "level": 2,
+      "title": "Level 2 · Form 2",
+      "note": "Linking steps or representations · 10 questions",
+      "items": [
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m2-q01",
+          "skill": "len_add",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Unit 5 · Units of Length",
+          "q": [
+            [
+              "A ribbon is ",
+              [
+                "ltr",
+                [
+                  "73"
+                ]
+              ],
+              " cm and another is ",
+              [
+                "ltr",
+                [
+                  "44"
+                ]
+              ],
+              " cm. What is the total in centimetres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "217"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "117"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "127"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "107"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "73 + 44 = 117"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m2-q02",
+          "skill": "value",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "493,"
+                ]
+              ],
+              " the digit ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " is worth how much?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "900"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "101"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " is in the tens place, so it is worth ",
+              [
+                "ltr",
+                [
+                  "90"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m2-q03",
+          "skill": "capacity_ml",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 98,
+          "bookPrintedPage": 98,
+          "bookPdfPage": 98,
+          "bookExercise": "Unit 7 · Units of Capacity",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " litres is how many millilitres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "200"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,000"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "2 × 1,000 = 2,000"
+                ]
+              ],
+              " ml."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m2-q04",
+          "skill": "align",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 104,
+          "bookPrintedPage": 104,
+          "bookPdfPage": 104,
+          "bookExercise": "Unit 8 · Vertical Addition and Subtraction",
+          "q": [
+            [
+              "When adding ",
+              [
+                "ltr",
+                [
+                  "894"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "92"
+                ]
+              ],
+              " vertically, what do you do first?"
+            ],
+            [
+              [
+                "Line up the ones under the ones"
+              ],
+              [
+                "Line up the hundreds under the ones"
+              ],
+              [
+                "Put the smaller number on top"
+              ],
+              [
+                "Ignore the places"
+              ]
+            ],
+            0,
+            [
+              "Line up the ones under the ones, then the tens, then the hundreds: ",
+              [
+                "ltr",
+                [
+                  "894 + 92 = 986"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m2-q05",
+          "skill": "mental_split",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 118,
+          "bookPrintedPage": 118,
+          "bookPdfPage": 118,
+          "bookExercise": "Unit 9 · Mental Math Strategies",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "30 + 9"
+                ]
+              ],
+              " = ? (make ten first)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "49"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "39"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "38"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Split 9 to complete the ten: ",
+              [
+                "ltr",
+                [
+                  "30 + 9 = 39"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m2-q06",
+          "skill": "value",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "925,"
+                ]
+              ],
+              " the digit ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " is worth how much?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "900"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " is in the hundreds place, so it is worth ",
+              [
+                "ltr",
+                [
+                  "900"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m2-q07",
+          "skill": "data_compare",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 4,
+          "bookPrintedPage": 4,
+          "bookPdfPage": 4,
+          "bookExercise": "Unit 1 · Graphs and Charts",
+          "q": [
+            [
+              "Group A has ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " and group B has ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              ". How many more does the larger group have?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "27"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "18 - 9 = 9"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m2-q08",
+          "skill": "add_regroup",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 16,
+          "bookPrintedPage": 16,
+          "bookPdfPage": 16,
+          "bookExercise": "Unit 2 · Vertical Addition",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "442 + 223"
+                ]
+              ],
+              " = ? (regroup when the ones pass ten)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "665"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "675"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "655"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "765"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "442 + 223 = 665"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m2-q09",
+          "skill": "sub_regroup",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 30,
+          "bookPrintedPage": 30,
+          "bookPdfPage": 30,
+          "bookExercise": "Unit 3 · Vertical Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "770 - 247"
+                ]
+              ],
+              " = ? (regroup from the tens)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "623"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "523"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "533"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "513"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "770 - 247 = 523"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l2-m2-q10",
+          "skill": "time_minutes",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 48,
+          "bookPrintedPage": 48,
+          "bookPdfPage": 48,
+          "bookExercise": "Unit 4 · Time and Duration",
+          "q": [
+            [
+              "How many minutes are in ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " hours and ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " minutes?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "255"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "330"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "315"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "375"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 60 = 300"
+                ]
+              ],
+              " minutes, then add ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "315"
+                ]
+              ],
+              " minutes."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-2-t1-levels-en-scored-l3-m1",
+      "level": 3,
+      "title": "Level 3 · Form 1",
+      "note": "Reasoning and challenge · 10 questions",
+      "items": [
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m1-q01",
+          "skill": "data_most",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 4,
+          "bookPrintedPage": 4,
+          "bookPdfPage": 4,
+          "bookExercise": "Unit 1 · Graphs and Charts",
+          "q": [
+            [
+              "Who has the most: Ali ",
+              [
+                "ltr",
+                [
+                  "22,"
+                ]
+              ],
+              " Sara ",
+              [
+                "ltr",
+                [
+                  "19,"
+                ]
+              ],
+              " Omar ",
+              [
+                "ltr",
+                [
+                  "12,"
+                ]
+              ],
+              " Nour ",
+              [
+                "ltr",
+                [
+                  "29"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "Omar"
+              ],
+              [
+                "Nour"
+              ],
+              [
+                "Ali"
+              ],
+              [
+                "Sara"
+              ]
+            ],
+            1,
+            [
+              "The greatest value is ",
+              [
+                "ltr",
+                [
+                  "29"
+                ]
+              ],
+              ", so it is Nour."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m1-q02",
+          "skill": "add_order",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 16,
+          "bookPrintedPage": 16,
+          "bookPdfPage": 16,
+          "bookExercise": "Unit 2 · Vertical Addition",
+          "q": [
+            [
+              "Which expression gives the same total as ",
+              [
+                "ltr",
+                [
+                  "138 + 490"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "138 - 490"
+              ],
+              [
+                "138 × 490"
+              ],
+              [
+                "138 + 490"
+              ],
+              [
+                "490 + 138"
+              ]
+            ],
+            2,
+            [
+              "Adding in the other order gives the same total: ",
+              [
+                "ltr",
+                [
+                  "138 + 490 = 628"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m1-q03",
+          "skill": "sub_check",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 30,
+          "bookPrintedPage": 30,
+          "bookPdfPage": 30,
+          "bookExercise": "Unit 3 · Vertical Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "360 - 299"
+                ]
+              ],
+              " = ? Check your answer by adding."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "71"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "51"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "161"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "61"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "360 - 299 = 61"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "61 + 299 = 360"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m1-q04",
+          "skill": "time_noon",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 48,
+          "bookPrintedPage": 48,
+          "bookPdfPage": 48,
+          "bookExercise": "Unit 4 · Time and Duration",
+          "q": [
+            [
+              "A bus leaves at ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " and the trip takes ",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              " minutes. What time does it arrive?"
+            ],
+            [
+              [
+                "13:15"
+              ],
+              [
+                "13:45"
+              ],
+              [
+                "14:15"
+              ],
+              [
+                "12:15"
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "12:15 + 60 = 13:15"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m1-q05",
+          "skill": "len_ruler",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Unit 5 · Units of Length",
+          "q": [
+            [
+              "A pencil starts at ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " cm on the ruler and ends at ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " cm. How long is it in millimetres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "50"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "6 - 2 = 4"
+                ]
+              ],
+              " cm, and ",
+              [
+                "ltr",
+                [
+                  "4 × 10 = 40"
+                ]
+              ],
+              " mm."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m1-q06",
+          "skill": "compare3",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "Which is greater: ",
+              [
+                "ltr",
+                [
+                  "802"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "428"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "812"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "792"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "802"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "428"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Compare the hundreds first: ",
+              [
+                "ltr",
+                [
+                  "802"
+                ]
+              ],
+              " is greater."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m1-q07",
+          "skill": "capacity_compare",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 98,
+          "bookPrintedPage": 98,
+          "bookPdfPage": 98,
+          "bookExercise": "Unit 7 · Units of Capacity",
+          "q": [
+            [
+              "Which is more: ",
+              [
+                "ltr",
+                [
+                  "1 litres"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "10 decilitres"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "The decilitres"
+              ],
+              [
+                "They are equal"
+              ],
+              [
+                "Cannot tell"
+              ],
+              [
+                "The litres"
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "1 × 1,000 = 1000"
+                ]
+              ],
+              " ml and ",
+              [
+                "ltr",
+                [
+                  "10 × 100 = 10"
+                ]
+              ],
+              " ml."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m1-q08",
+          "skill": "hundreds_regroup",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 104,
+          "bookPrintedPage": 104,
+          "bookPdfPage": 104,
+          "bookExercise": "Unit 8 · Vertical Addition and Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "418 + 502"
+                ]
+              ],
+              " = ? (the hundreds may need regrouping)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "920"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,020"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "820"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "930"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "418 + 502 = 920"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m1-q09",
+          "skill": "mental_sub_split",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 118,
+          "bookPrintedPage": 118,
+          "bookPdfPage": 118,
+          "bookExercise": "Unit 9 · Mental Math Strategies",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "66 - 8"
+                ]
+              ],
+              " = ? (split the number you subtract)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "68"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "58"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "59"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "57"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Split 8 and subtract in two steps: ",
+              [
+                "ltr",
+                [
+                  "66 - 8 = 58"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m1-q10",
+          "skill": "compare3",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "Which is greater: ",
+              [
+                "ltr",
+                [
+                  "698"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "953"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "963"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "943"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "953"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "698"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Compare the hundreds first: ",
+              [
+                "ltr",
+                [
+                  "953"
+                ]
+              ],
+              " is greater."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-2-t1-levels-en-scored-l3-m2",
+      "level": 3,
+      "title": "Level 3 · Form 2",
+      "note": "Reasoning and challenge · 10 questions",
+      "items": [
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m2-q01",
+          "skill": "len_ruler",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 56,
+          "bookPrintedPage": 56,
+          "bookPdfPage": 56,
+          "bookExercise": "Unit 5 · Units of Length",
+          "q": [
+            [
+              "A pencil starts at ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " cm on the ruler and ends at ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              " cm. How long is it in millimetres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "80"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "14 - 5 = 9"
+                ]
+              ],
+              " cm, and ",
+              [
+                "ltr",
+                [
+                  "9 × 10 = 90"
+                ]
+              ],
+              " mm."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m2-q02",
+          "skill": "compare3",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "Which is greater: ",
+              [
+                "ltr",
+                [
+                  "781"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "960"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "781"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "970"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "950"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "960"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Compare the hundreds first: ",
+              [
+                "ltr",
+                [
+                  "960"
+                ]
+              ],
+              " is greater."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m2-q03",
+          "skill": "capacity_compare",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 98,
+          "bookPrintedPage": 98,
+          "bookPdfPage": 98,
+          "bookExercise": "Unit 7 · Units of Capacity",
+          "q": [
+            [
+              "Which is more: ",
+              [
+                "ltr",
+                [
+                  "1 litres"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "20 decilitres"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "The litres"
+              ],
+              [
+                "The decilitres"
+              ],
+              [
+                "They are equal"
+              ],
+              [
+                "Cannot tell"
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "1 × 1,000 = 1000"
+                ]
+              ],
+              " ml and ",
+              [
+                "ltr",
+                [
+                  "20 × 100 = 20"
+                ]
+              ],
+              " ml."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m2-q04",
+          "skill": "hundreds_regroup",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 104,
+          "bookPrintedPage": 104,
+          "bookPdfPage": 104,
+          "bookExercise": "Unit 8 · Vertical Addition and Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "620 - 445"
+                ]
+              ],
+              " = ? (regroup from the hundreds)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "185"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "175"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "275"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "75"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "620 - 445 = 175"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m2-q05",
+          "skill": "mental_sub_split",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 118,
+          "bookPrintedPage": 118,
+          "bookPdfPage": 118,
+          "bookExercise": "Unit 9 · Mental Math Strategies",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "72 - 9"
+                ]
+              ],
+              " = ? (split the number you subtract)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "62"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "73"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "63"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "64"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Split 9 and subtract in two steps: ",
+              [
+                "ltr",
+                [
+                  "72 - 9 = 63"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m2-q06",
+          "skill": "compare3",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 68,
+          "bookPrintedPage": 68,
+          "bookPdfPage": 68,
+          "bookExercise": "Unit 6 · Numbers Bigger than 100",
+          "q": [
+            [
+              "Which is greater: ",
+              [
+                "ltr",
+                [
+                  "673"
+                ]
+              ],
+              " or ",
+              [
+                "ltr",
+                [
+                  "925"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "673"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "935"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "915"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "925"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Compare the hundreds first: ",
+              [
+                "ltr",
+                [
+                  "925"
+                ]
+              ],
+              " is greater."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m2-q07",
+          "skill": "data_most",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 4,
+          "bookPrintedPage": 4,
+          "bookPdfPage": 4,
+          "bookExercise": "Unit 1 · Graphs and Charts",
+          "q": [
+            [
+              "Who has the most: Ali ",
+              [
+                "ltr",
+                [
+                  "27,"
+                ]
+              ],
+              " Sara ",
+              [
+                "ltr",
+                [
+                  "8,"
+                ]
+              ],
+              " Omar ",
+              [
+                "ltr",
+                [
+                  "27,"
+                ]
+              ],
+              " Nour ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "Ali"
+              ],
+              [
+                "Sara"
+              ],
+              [
+                "Omar"
+              ],
+              [
+                "Nour"
+              ]
+            ],
+            0,
+            [
+              "The greatest value is ",
+              [
+                "ltr",
+                [
+                  "27"
+                ]
+              ],
+              ", so it is Ali."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m2-q08",
+          "skill": "add_order",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 16,
+          "bookPrintedPage": 16,
+          "bookPdfPage": 16,
+          "bookExercise": "Unit 2 · Vertical Addition",
+          "q": [
+            [
+              "Which expression gives the same total as ",
+              [
+                "ltr",
+                [
+                  "255 + 286"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "255 × 286"
+              ],
+              [
+                "255 + 286"
+              ],
+              [
+                "286 + 255"
+              ],
+              [
+                "255 - 286"
+              ]
+            ],
+            1,
+            [
+              "Adding in the other order gives the same total: ",
+              [
+                "ltr",
+                [
+                  "255 + 286 = 541"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m2-q09",
+          "skill": "sub_check",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 30,
+          "bookPrintedPage": 30,
+          "bookPdfPage": 30,
+          "bookExercise": "Unit 3 · Vertical Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "773 - 233"
+                ]
+              ],
+              " = ? Check your answer by adding."
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "530"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "640"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "540"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "550"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "773 - 233 = 540"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "540 + 233 = 773"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-2-t1-levels-en-scored-l3-m2-q10",
+          "skill": "time_noon",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 48,
+          "bookPrintedPage": 48,
+          "bookPdfPage": 48,
+          "bookExercise": "Unit 4 · Time and Duration",
+          "q": [
+            [
+              "A bus leaves at ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "45"
+                ]
+              ],
+              " and the trip takes ",
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              " minutes. What time does it arrive?"
+            ],
+            [
+              [
+                "12:15"
+              ],
+              [
+                "13:45"
+              ],
+              [
+                "11:45"
+              ],
+              [
+                "12:45"
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "11:45 + 60 = 12:45"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
