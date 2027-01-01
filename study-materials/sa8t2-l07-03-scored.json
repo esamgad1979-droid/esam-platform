@@ -1,0 +1,6138 @@
+{
+ "title": "اختبار تفاعلي | الاحتمال النظري والاحتمال التجريبي",
+ "note": "٢١ سؤالًا. تظهر الدرجة وشرح الإجابات بعد التسليم.",
+ "numerals": "arabic-indic",
+ "lesson": "7-3",
+ "bookPages": [
+  75,
+  76,
+  77,
+  78,
+  79
+ ],
+ "models": [
+  {
+   "id": "sa8t2-l07-03-scored",
+   "title": "اختبار تفاعلي | الاحتمال النظري والاحتمال التجريبي",
+   "items": [
+    {
+     "skill": "الاحتمال النظري والاحتمال التجريبي",
+     "q": [
+      [
+       "استعمل الرسم البياني المجاور الذي يبيّن نتائج رمي مكعبَي أرقام ٥٨ مرة. واعتمادًا على الاحتمال التجريبي، ما المجموع الذي له فرصة كبيرة حدوث؟"
+      ],
+      [
+       "٨",
+       "٧",
+       "١٢",
+       "٢"
+      ],
+      0,
+      [
+       "العمود الأعلى في الرسم هو عمود المجموع ٨، فقد ظهر ١٣ مرة من ٥٨، فله أكبر احتمال تجريبي بين المجاميع."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 336 206",
+       "width": 336,
+       "height": 206,
+       "role": "img",
+       "aria-label": "رسم بياني بالأعمدة لتكرارات مجموع رمي مكعبَي أرقام من ٢ إلى ١٢ في ٥٨ تجربة",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 44,
+         "y": 26,
+         "width": 284,
+         "height": 136,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.1,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 40,
+         "y": 165.2,
+         "font-size": 9,
+         "text-anchor": "end",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٠"
+       ],
+       [
+        "line",
+        {
+         "x1": 44,
+         "y1": 145.0,
+         "x2": 328,
+         "y2": 145.0,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": 44,
+         "y1": 128.0,
+         "x2": 328,
+         "y2": 128.0,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 40,
+         "y": 131.2,
+         "font-size": 9,
+         "text-anchor": "end",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٤"
+       ],
+       [
+        "line",
+        {
+         "x1": 44,
+         "y1": 111.0,
+         "x2": 328,
+         "y2": 111.0,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": 44,
+         "y1": 94.0,
+         "x2": 328,
+         "y2": 94.0,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 40,
+         "y": 97.2,
+         "font-size": 9,
+         "text-anchor": "end",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٨"
+       ],
+       [
+        "line",
+        {
+         "x1": 44,
+         "y1": 77.0,
+         "x2": 328,
+         "y2": 77.0,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": 44,
+         "y1": 60.0,
+         "x2": 328,
+         "y2": 60.0,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 40,
+         "y": 63.2,
+         "font-size": 9,
+         "text-anchor": "end",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٢"
+       ],
+       [
+        "line",
+        {
+         "x1": 44,
+         "y1": 43.0,
+         "x2": 328,
+         "y2": 43.0,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": 44,
+         "y1": 26.0,
+         "x2": 328,
+         "y2": 26.0,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 40,
+         "y": 29.2,
+         "font-size": 9,
+         "text-anchor": "end",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٦"
+       ],
+       [
+        "rect",
+        {
+         "x": 47.2,
+         "y": 145.0,
+         "width": 19.418181818181814,
+         "height": 17.0,
+         "fill": "#f0938c",
+         "stroke": "#d4706a",
+         "stroke-width": 0.8
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 56.90909090909091,
+         "y": 173,
+         "font-size": 9.2,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢"
+       ],
+       [
+        "rect",
+        {
+         "x": 73.01818181818182,
+         "y": 145.0,
+         "width": 19.418181818181814,
+         "height": 17.0,
+         "fill": "#f0938c",
+         "stroke": "#d4706a",
+         "stroke-width": 0.8
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 82.72727272727272,
+         "y": 173,
+         "font-size": 9.2,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣"
+       ],
+       [
+        "rect",
+        {
+         "x": 98.83636363636363,
+         "y": 119.5,
+         "width": 19.418181818181814,
+         "height": 42.5,
+         "fill": "#f0938c",
+         "stroke": "#d4706a",
+         "stroke-width": 0.8
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 108.54545454545453,
+         "y": 173,
+         "font-size": 9.2,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٤"
+       ],
+       [
+        "rect",
+        {
+         "x": 124.65454545454546,
+         "y": 145.0,
+         "width": 19.418181818181814,
+         "height": 17.0,
+         "fill": "#f0938c",
+         "stroke": "#d4706a",
+         "stroke-width": 0.8
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 134.36363636363637,
+         "y": 173,
+         "font-size": 9.2,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 150.47272727272724,
+         "y": 77.0,
+         "width": 19.418181818181814,
+         "height": 85.0,
+         "fill": "#f0938c",
+         "stroke": "#d4706a",
+         "stroke-width": 0.8
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 160.18181818181816,
+         "y": 173,
+         "font-size": 9.2,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٦"
+       ],
+       [
+        "rect",
+        {
+         "x": 176.29090909090908,
+         "y": 60.0,
+         "width": 19.418181818181814,
+         "height": 102.0,
+         "fill": "#f0938c",
+         "stroke": "#d4706a",
+         "stroke-width": 0.8
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 186.0,
+         "y": 173,
+         "font-size": 9.2,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٧"
+       ],
+       [
+        "rect",
+        {
+         "x": 202.1090909090909,
+         "y": 51.5,
+         "width": 19.418181818181814,
+         "height": 110.5,
+         "fill": "#f0938c",
+         "stroke": "#d4706a",
+         "stroke-width": 0.8
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 211.8181818181818,
+         "y": 173,
+         "font-size": 9.2,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٨"
+       ],
+       [
+        "rect",
+        {
+         "x": 227.9272727272727,
+         "y": 102.5,
+         "width": 19.418181818181814,
+         "height": 59.5,
+         "fill": "#f0938c",
+         "stroke": "#d4706a",
+         "stroke-width": 0.8
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 237.63636363636363,
+         "y": 173,
+         "font-size": 9.2,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٩"
+       ],
+       [
+        "rect",
+        {
+         "x": 253.74545454545452,
+         "y": 145.0,
+         "width": 19.418181818181814,
+         "height": 17.0,
+         "fill": "#f0938c",
+         "stroke": "#d4706a",
+         "stroke-width": 0.8
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 263.45454545454544,
+         "y": 173,
+         "font-size": 9.2,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 279.56363636363636,
+         "y": 145.0,
+         "width": 19.418181818181814,
+         "height": 17.0,
+         "fill": "#f0938c",
+         "stroke": "#d4706a",
+         "stroke-width": 0.8
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 289.2727272727273,
+         "y": 173,
+         "font-size": 9.2,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١١"
+       ],
+       [
+        "rect",
+        {
+         "x": 305.3818181818182,
+         "y": 153.5,
+         "width": 19.418181818181814,
+         "height": 8.5,
+         "fill": "#f0938c",
+         "stroke": "#d4706a",
+         "stroke-width": 0.8
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 315.0909090909091,
+         "y": 173,
+         "font-size": 9.2,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٢"
+       ],
+       [
+        "text",
+        {
+         "x": 9,
+         "y": 94.0,
+         "font-size": 9.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "transform": "rotate(-90 9 94.0)"
+        },
+        null,
+        "عدد مرات التكرار"
+       ],
+       [
+        "text",
+        {
+         "x": 168.0,
+         "y": 15,
+         "font-size": 11,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "نتائج رمي مكعبَي أرقام"
+       ],
+       [
+        "text",
+        {
+         "x": 168.0,
+         "y": 201,
+         "font-size": 9.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "المجموع"
+       ]
+      ]
+     ]
+    },
+    {
+     "skill": "الاحتمال النظري والاحتمال التجريبي",
+     "q": [
+      [
+       "أُجريت دراسة على ٣٠٠ شخص للوقوف على طريقة معرفتهم للوقت، فكانت النتائج كما في الجدول المجاور. ما الاحتمال التجريبي لاستعمال ساعة اليد لمعرفة الوقت؟"
+      ],
+      [
+       "٥٧٪",
+       "٦٢٪",
+       "٥٨٪",
+       "١٩٪"
+      ],
+      3,
+      [
+       "عدد من يستعمل ساعة اليد ٥٧ من ٣٠٠، فالاحتمال التجريبي ٥٧/٣٠٠ = ٠٫١٩ = ١٩٪."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 266 136",
+       "width": 266,
+       "height": 136,
+       "role": "img",
+       "aria-label": "جدول طرائق معرفة الوقت وعدد الأشخاص الذين يستعملونها",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 0,
+         "y": 0,
+         "width": 266,
+         "height": 136,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.4,
+         "rx": 4
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 8,
+         "width": 150,
+         "height": 30,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 29.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "الطريقة"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 8,
+         "width": 100,
+         "height": 30,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 29.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "عدد الأشخاص"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 38,
+         "width": 150,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 59.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "هاتف نقّال"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 38,
+         "width": 100,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 59.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٨٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 68,
+         "width": 150,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 89.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ساعة حائط"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 68,
+         "width": 100,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 89.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥٨"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 98,
+         "width": 150,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 119.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ساعة يد"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 98,
+         "width": 100,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 119.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥٧"
+       ]
+      ]
+     ]
+    },
+    {
+     "skill": "استعمال الاحتمال في التنبؤ",
+     "q": [
+      [
+       "دراسة إحصائية: أُجريت دراسة حديثة على ١٥٠ شخصًا، فأجاب ١٨ شخصًا منهم بأنهم يستعملون اليد اليسرى، فإذا أُجريت هذه الدراسة على ٢٥٠٠ شخص، فكم تتوقع عدد الأشخاص الذين يستعملون اليد اليسرى منهم؟"
+      ],
+      [
+       "١٢٠",
+       "٤٥٠",
+       "٣٠٠",
+       "١٨٠"
+      ],
+      2,
+      [
+       "الاحتمال التجريبي ١٨/١٥٠ = ٣/٢٥، ومن ٢٥٠٠ شخص: ٣/٢٥ × ٢٥٠٠ = ٣٠٠ شخص."
+      ]
+     ]
+    },
+    {
+     "skill": "الاحتمال النظري والاحتمال التجريبي",
+     "q": [
+      [
+       "استعمل الجدول المجاور الذي يظهر نتائج إلقاء ثلاث قطع نقدية معًا ٥٠ مرة: ما الاحتمال النظري للحصول على شعارين فقط؟"
+      ],
+      [
+       "٣/٥٠",
+       "٣/٨",
+       "١/٢",
+       "١/٤"
+      ],
+      1,
+      [
+       "النتائج الممكنة ٨، والنتائج التي فيها شعاران فقط ٣ هي: ش ش ك، ش ك ش، ك ش ش، فالاحتمال النظري ٣/٨."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 292 156",
+       "width": 292,
+       "height": 156,
+       "role": "img",
+       "aria-label": "جدول نتائج إلقاء ثلاث قطع نقدية خمسين مرة",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 0,
+         "y": 0,
+         "width": 292,
+         "height": 156,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.4,
+         "rx": 4
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": 204,
+         "y": 8,
+         "width": 80,
+         "height": 28,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 244.0,
+         "y": 27.599999999999998,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "النتائج"
+       ],
+       [
+        "rect",
+        {
+         "x": 146,
+         "y": 8,
+         "width": 58,
+         "height": 28,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 175.0,
+         "y": 27.599999999999998,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "التكرار"
+       ],
+       [
+        "rect",
+        {
+         "x": 66,
+         "y": 8,
+         "width": 80,
+         "height": 28,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 106.0,
+         "y": 27.599999999999998,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "النتائج"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 8,
+         "width": 58,
+         "height": 28,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 37.0,
+         "y": 27.599999999999998,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "التكرار"
+       ],
+       [
+        "rect",
+        {
+         "x": 204,
+         "y": 36,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 244.0,
+         "y": 55.599999999999994,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ك ك ك"
+       ],
+       [
+        "rect",
+        {
+         "x": 146,
+         "y": 36,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 175.0,
+         "y": 55.599999999999994,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣"
+       ],
+       [
+        "rect",
+        {
+         "x": 66,
+         "y": 36,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 106.0,
+         "y": 55.599999999999994,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ش ش ش"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 36,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 37.0,
+         "y": 55.599999999999994,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٦"
+       ],
+       [
+        "rect",
+        {
+         "x": 204,
+         "y": 64,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 244.0,
+         "y": 83.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ك ك ش"
+       ],
+       [
+        "rect",
+        {
+         "x": 146,
+         "y": 64,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 175.0,
+         "y": 83.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٦"
+       ],
+       [
+        "rect",
+        {
+         "x": 66,
+         "y": 64,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 106.0,
+         "y": 83.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ش ش ك"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 64,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 37.0,
+         "y": 83.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 204,
+         "y": 92,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 244.0,
+         "y": 111.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ك ش ك"
+       ],
+       [
+        "rect",
+        {
+         "x": 146,
+         "y": 92,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 175.0,
+         "y": 111.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 66,
+         "y": 92,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 106.0,
+         "y": 111.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ش ك ش"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 92,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 37.0,
+         "y": 111.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 204,
+         "y": 120,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 244.0,
+         "y": 139.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ك ش ش"
+       ],
+       [
+        "rect",
+        {
+         "x": 146,
+         "y": 120,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 175.0,
+         "y": 139.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 66,
+         "y": 120,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 106.0,
+         "y": 139.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ش ك ك"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 120,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 37.0,
+         "y": 139.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥"
+       ]
+      ]
+     ]
+    },
+    {
+     "skill": "الاحتمال النظري والاحتمال التجريبي",
+     "q": [
+      [
+       "استعمل الجدول المجاور الذي يظهر نتائج إلقاء ثلاث قطع نقدية معًا ٥٠ مرة: أوجد الاحتمال التجريبي للحصول على شعارين فقط."
+      ],
+      [
+       "٥/٨",
+       "١/٤",
+       "١/٢",
+       "٣/٨"
+      ],
+      2,
+      [
+       "عدد مرات الحصول على شعارين فقط ٥ + ١٠ + ١٠ = ٢٥ من ٥٠، فالاحتمال التجريبي ٢٥/٥٠ = ١/٢."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 292 156",
+       "width": 292,
+       "height": 156,
+       "role": "img",
+       "aria-label": "جدول نتائج إلقاء ثلاث قطع نقدية خمسين مرة",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 0,
+         "y": 0,
+         "width": 292,
+         "height": 156,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.4,
+         "rx": 4
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": 204,
+         "y": 8,
+         "width": 80,
+         "height": 28,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 244.0,
+         "y": 27.599999999999998,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "النتائج"
+       ],
+       [
+        "rect",
+        {
+         "x": 146,
+         "y": 8,
+         "width": 58,
+         "height": 28,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 175.0,
+         "y": 27.599999999999998,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "التكرار"
+       ],
+       [
+        "rect",
+        {
+         "x": 66,
+         "y": 8,
+         "width": 80,
+         "height": 28,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 106.0,
+         "y": 27.599999999999998,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "النتائج"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 8,
+         "width": 58,
+         "height": 28,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 37.0,
+         "y": 27.599999999999998,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "التكرار"
+       ],
+       [
+        "rect",
+        {
+         "x": 204,
+         "y": 36,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 244.0,
+         "y": 55.599999999999994,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ك ك ك"
+       ],
+       [
+        "rect",
+        {
+         "x": 146,
+         "y": 36,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 175.0,
+         "y": 55.599999999999994,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣"
+       ],
+       [
+        "rect",
+        {
+         "x": 66,
+         "y": 36,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 106.0,
+         "y": 55.599999999999994,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ش ش ش"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 36,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 37.0,
+         "y": 55.599999999999994,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٦"
+       ],
+       [
+        "rect",
+        {
+         "x": 204,
+         "y": 64,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 244.0,
+         "y": 83.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ك ك ش"
+       ],
+       [
+        "rect",
+        {
+         "x": 146,
+         "y": 64,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 175.0,
+         "y": 83.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٦"
+       ],
+       [
+        "rect",
+        {
+         "x": 66,
+         "y": 64,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 106.0,
+         "y": 83.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ش ش ك"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 64,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 37.0,
+         "y": 83.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 204,
+         "y": 92,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 244.0,
+         "y": 111.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ك ش ك"
+       ],
+       [
+        "rect",
+        {
+         "x": 146,
+         "y": 92,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 175.0,
+         "y": 111.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 66,
+         "y": 92,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 106.0,
+         "y": 111.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ش ك ش"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 92,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 37.0,
+         "y": 111.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 204,
+         "y": 120,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 244.0,
+         "y": 139.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ك ش ش"
+       ],
+       [
+        "rect",
+        {
+         "x": 146,
+         "y": 120,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 175.0,
+         "y": 139.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 66,
+         "y": 120,
+         "width": 80,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 106.0,
+         "y": 139.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ش ك ك"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 120,
+         "width": 58,
+         "height": 28,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 37.0,
+         "y": 139.6,
+         "font-size": 12.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥"
+       ]
+      ]
+     ]
+    },
+    {
+     "skill": "الاحتمال النظري والاحتمال التجريبي",
+     "q": [
+      [
+       "استعمل المعلومات الواردة في الجدول المجاور، والذي يبيّن نتائج إحصائية عن الكتب المفضلة لدى الطلاب: ما احتمال أن يفضل الطلاب الكتب الدينية؟"
+      ],
+      [
+       "٣/٥",
+       "٢/٥",
+       "٢/٣",
+       "١/٢"
+      ],
+      1,
+      [
+       "عدد الطلاب ٤٨ + ٣٣ + ٢٨ + ١١ = ١٢٠، والذين يفضلون الكتب الدينية ٤٨، فالاحتمال ٤٨/١٢٠ = ٢/٥."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 266 166",
+       "width": 266,
+       "height": 166,
+       "role": "img",
+       "aria-label": "جدول الكتب المفضلة لدى الطلاب وأعدادهم",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 0,
+         "y": 0,
+         "width": 266,
+         "height": 166,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.4,
+         "rx": 4
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 8,
+         "width": 150,
+         "height": 30,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 29.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "الكتب"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 8,
+         "width": 100,
+         "height": 30,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 29.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "عدد الطلاب"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 38,
+         "width": 150,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 59.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "دينية"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 38,
+         "width": 100,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 59.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٤٨"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 68,
+         "width": 150,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 89.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "علمية"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 68,
+         "width": 100,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 89.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣٣"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 98,
+         "width": 150,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 119.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "أدبية"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 98,
+         "width": 100,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 119.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢٨"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 128,
+         "width": 150,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 149.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "عامة"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 128,
+         "width": 100,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 149.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١١"
+       ]
+      ]
+     ]
+    },
+    {
+     "skill": "استعمال الاحتمال في التنبؤ",
+     "q": [
+      [
+       "استعمل المعلومات الواردة في الجدول المجاور، والذي يبيّن نتائج إحصائية عن الكتب المفضلة لدى الطلاب: كم تتوقع أن يكون عدد الطلاب الذين يفضلون الكتب الأدبية من بين ٩٠ طالبًا آخرين؟"
+      ],
+      [
+       "٢٨",
+       "٣٠",
+       "١٨",
+       "٢١"
+      ],
+      3,
+      [
+       "احتمال تفضيل الكتب الأدبية ٢٨/١٢٠، ومن ٩٠ طالبًا: ٢٨/١٢٠ × ٩٠ = ٢١ طالبًا."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 266 166",
+       "width": 266,
+       "height": 166,
+       "role": "img",
+       "aria-label": "جدول الكتب المفضلة لدى الطلاب وأعدادهم",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 0,
+         "y": 0,
+         "width": 266,
+         "height": 166,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.4,
+         "rx": 4
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 8,
+         "width": 150,
+         "height": 30,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 29.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "الكتب"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 8,
+         "width": 100,
+         "height": 30,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 29.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "عدد الطلاب"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 38,
+         "width": 150,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 59.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "دينية"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 38,
+         "width": 100,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 59.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٤٨"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 68,
+         "width": 150,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 89.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "علمية"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 68,
+         "width": 100,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 89.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣٣"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 98,
+         "width": 150,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 119.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "أدبية"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 98,
+         "width": 100,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 119.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢٨"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 128,
+         "width": 150,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 149.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "عامة"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 128,
+         "width": 100,
+         "height": 30,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 149.0,
+         "font-size": 13.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١١"
+       ]
+      ]
+     ]
+    },
+    {
+     "skill": "الاحتمال النظري والاحتمال التجريبي",
+     "q": [
+      [
+       "رالي سيارات: استعمل المعلومات الآتية: فاز سعيد خلال الأيام الأربعة الأولى من سباق رالي السيارات بـ ٢٤ جولة من ٣٠ جولة. ما احتمال أن يفوز في الجولة القادمة؟"
+      ],
+      [
+       "٤/٥",
+       "٣/٤",
+       "٥/٦",
+       "٢/٣"
+      ],
+      0,
+      [
+       "الاحتمال التجريبي للفوز ٢٤/٣٠ = ٤/٥، فهو التوقع الأفضل للجولة القادمة."
+      ]
+     ]
+    },
+    {
+     "skill": "استعمال الاحتمال في التنبؤ",
+     "q": [
+      [
+       "رالي سيارات: استعمل المعلومات الآتية: فاز سعيد خلال الأيام الأربعة الأولى من سباق رالي السيارات بـ ٢٤ جولة من ٣٠ جولة. وإذا اشترك في ٥٠ سباقًا في هذا الموسم، فكم تتوقع أن يكون عدد مرات فوز سعيد؟"
+      ],
+      [
+       "٢٤",
+       "٣٦",
+       "٤٥",
+       "٤٠"
+      ],
+      3,
+      [
+       "احتمال الفوز ٤/٥، ومن ٥٠ سباقًا: ٤/٥ × ٥٠ = ٤٠ مرة."
+      ]
+     ]
+    },
+    {
+     "skill": "الاحتمال النظري والاحتمال التجريبي",
+     "q": [
+      [
+       "إحصائية: أظهرت دراسة إحصائية أن ١٢٠ شخصًا من بين ٢٠٠ يفضلون الأرز في وجبة الغداء، بناءً على هذه الدراسة، حدّد الاحتمال التجريبي لأن يفضل صديقك الأرز في وجبة غدائه."
+      ],
+      [
+       "١٢٠٪",
+       "٢٠٪",
+       "٦٠٪",
+       "٤٠٪"
+      ],
+      2,
+      [
+       "الاحتمال التجريبي ١٢٠/٢٠٠ = ٣/٥ = ٦٠٪."
+      ]
+     ]
+    },
+    {
+     "skill": "الاحتمال النظري والاحتمال التجريبي",
+     "q": [
+      [
+       "شبكة المعلومات: استعمل المعلومات الواردة في الجدول المجاور، والذي يبيّن المواقع الإلكترونية التي زارها الطلاب في غرفة مصادر التعلم: ما احتمال أن يزور الطلاب موقعًا علميًّا؟"
+      ],
+      [
+       "١/٤",
+       "١/٨",
+       "١/١٠",
+       "١/٥"
+      ],
+      1,
+      [
+       "عدد الطلاب ٣٢ + ١٣ + ١٠ + ٩ + ٧ + ٤ + ٣ + ٢ = ٨٠، والذين زاروا موقعًا علميًّا ١٠، فالاحتمال ١٠/٨٠ = ١/٨."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 276 250",
+       "width": 276,
+       "height": 250,
+       "role": "img",
+       "aria-label": "جدول المواقع الإلكترونية التي زارها الطلاب وأعدادهم",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 0,
+         "y": 0,
+         "width": 276,
+         "height": 250,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.4,
+         "rx": 4
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 8,
+         "width": 160,
+         "height": 26,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 26.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "المواقع"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 8,
+         "width": 100,
+         "height": 26,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 26.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "عدد الطلاب"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 34,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 52.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "بحث"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 34,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 52.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣٢"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 60,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 78.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "الألعاب"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 60,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 78.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٣"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 86,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 104.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "علمي"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 86,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 104.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 112,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 130.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "بريد إلكتروني"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 112,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 130.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٩"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 138,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 156.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "صحف"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 138,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 156.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٧"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 164,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 182.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "حكومية"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 164,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 182.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٤"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 190,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 208.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "منتديات"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 190,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 208.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 216,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 234.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "شرعية"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 216,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 234.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢"
+       ]
+      ]
+     ]
+    },
+    {
+     "skill": "استعمال الاحتمال في التنبؤ",
+     "q": [
+      [
+       "شبكة المعلومات: استعمل المعلومات الواردة في الجدول المجاور، والذي يبيّن المواقع الإلكترونية التي زارها الطلاب في غرفة مصادر التعلم: كم تتوقع عدد الطلاب الذين زاروا موقعًا حكوميًّا من بين ١٠٠ طالب؟"
+      ],
+      [
+       "٥",
+       "٤",
+       "٨",
+       "٢٠"
+      ],
+      0,
+      [
+       "احتمال زيارة موقع حكومي ٤/٨٠ = ١/٢٠، ومن ١٠٠ طالب: ١/٢٠ × ١٠٠ = ٥ طلاب."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 276 250",
+       "width": 276,
+       "height": 250,
+       "role": "img",
+       "aria-label": "جدول المواقع الإلكترونية التي زارها الطلاب وأعدادهم",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 0,
+         "y": 0,
+         "width": 276,
+         "height": 250,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.4,
+         "rx": 4
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 8,
+         "width": 160,
+         "height": 26,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 26.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "المواقع"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 8,
+         "width": 100,
+         "height": 26,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 26.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "عدد الطلاب"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 34,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 52.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "بحث"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 34,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 52.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣٢"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 60,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 78.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "الألعاب"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 60,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 78.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٣"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 86,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 104.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "علمي"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 86,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 104.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 112,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 130.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "بريد إلكتروني"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 112,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 130.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٩"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 138,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 156.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "صحف"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 138,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 156.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٧"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 164,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 182.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "حكومية"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 164,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 182.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٤"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 190,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 208.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "منتديات"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 190,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 208.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 216,
+         "width": 160,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 188.0,
+         "y": 234.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "شرعية"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 216,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 234.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢"
+       ]
+      ]
+     ]
+    },
+    {
+     "skill": "الاحتمال النظري والاحتمال التجريبي",
+     "q": [
+      [
+       "سيارات: باعت وكالة سيارات ٨٠ سيارة، منها ٣٥ سيارة صغيرة. فما الاحتمال التجريبي لأن تكون السيارات المبيعة صغيرة؟"
+      ],
+      [
+       "٥٦٫٢٥٪",
+       "٤٤٫٥٪",
+       "٤٣٫٧٥٪",
+       "٣٥٪"
+      ],
+      2,
+      [
+       "الاحتمال التجريبي ٣٥/٨٠ = ٧/١٦ = ٠٫٤٣٧٥ = ٤٣٫٧٥٪، أي نحو ٤٤٪."
+      ]
+     ]
+    },
+    {
+     "skill": "استعمال الاحتمال في التنبؤ",
+     "q": [
+      [
+       "رياضة: أُجريت دراسة إحصائية على ٩٠ طالبًا، ففضّل ٤٢ طالبًا منهم كرة القدم، في حين فضّل ٢٤ منهم السباحة، فإذا كان عدد طلاب المدرسة ٣٠٠ طالب، فكم تتوقع عدد الطلاب الذين يفضلون السباحة؟"
+      ],
+      [
+       "٢٤",
+       "٨٠",
+       "٤٥",
+       "١٤٠"
+      ],
+      1,
+      [
+       "احتمال تفضيل السباحة ٢٤/٩٠ = ٤/١٥، ومن ٣٠٠ طالب: ٤/١٥ × ٣٠٠ = ٨٠ طالبًا."
+      ]
+     ]
+    },
+    {
+     "skill": "الاحتمال النظري والاحتمال التجريبي",
+     "q": [
+      [
+       "استعمل الجدول المجاور الذي يظهر نتائج دوران مؤشر قرص مقسّم إلى ٨ أقسام متساوية مرقّمة من ١-٨: قارن بين الاحتمال النظري والاحتمال التجريبي لوقوف المؤشر على الرقم ٥."
+      ],
+      [
+       "النظري ١٢٫٥٪، والتجريبي ٢٠٪، فالتجريبي أكبر",
+       "النظري ٢٠٪، والتجريبي ١٢٫٥٪، فالنظري أكبر",
+       "النظري ١٢٫٥٪، والتجريبي ١٢٫٥٪، فهما متساويان",
+       "النظري ٢٠٪، والتجريبي ٢٠٪، فهما متساويان"
+      ],
+      0,
+      [
+       "القرص ٨ أقسام متساوية، فالنظري للرقم ٥ هو ١/٨ = ١٢٫٥٪، وتكراره ١٠ من ٥٠، فالتجريبي ١٠/٥٠ = ٢٠٪، والتجريبي أكبر من النظري."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 246 250",
+       "width": 246,
+       "height": 250,
+       "role": "img",
+       "aria-label": "جدول نتائج دوران قرص مقسم إلى ثمانية أقسام",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 0,
+         "y": 0,
+         "width": 246,
+         "height": 250,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.4,
+         "rx": 4
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 8,
+         "width": 130,
+         "height": 26,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 26.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "الرقم على القرص"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 8,
+         "width": 100,
+         "height": 26,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 26.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "التكرار"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 34,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 52.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 34,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 52.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٨"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 60,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 78.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 60,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 78.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 86,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 104.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 86,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 104.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٩"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 112,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 130.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٤"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 112,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 130.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٤"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 138,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 156.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 138,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 156.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 164,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 182.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٦"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 164,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 182.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٦"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 190,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 208.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٧"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 190,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 208.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 216,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 234.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٨"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 216,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 234.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣"
+       ]
+      ]
+     ]
+    },
+    {
+     "skill": "استعمال الاحتمال في التنبؤ",
+     "q": [
+      [
+       "استعمل الجدول المجاور الذي يظهر نتائج دوران مؤشر قرص مقسّم إلى ٨ أقسام متساوية مرقّمة من ١-٨: اعتمادًا على الاحتمال التجريبي، كم تتوقع عدد مرات وقوف المؤشر على الرقم ٣ إذا دار القرص ٢٠٠ مرة؟"
+      ],
+      [
+       "٩٠",
+       "١٨",
+       "٧٢",
+       "٣٦"
+      ],
+      3,
+      [
+       "الاحتمال التجريبي للرقم ٣ هو ٩/٥٠، ومن ٢٠٠ مرة: ٩/٥٠ × ٢٠٠ = ٣٦ مرة."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 246 250",
+       "width": 246,
+       "height": 250,
+       "role": "img",
+       "aria-label": "جدول نتائج دوران قرص مقسم إلى ثمانية أقسام",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 0,
+         "y": 0,
+         "width": 246,
+         "height": 250,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.4,
+         "rx": 4
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 8,
+         "width": 130,
+         "height": 26,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 26.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "الرقم على القرص"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 8,
+         "width": 100,
+         "height": 26,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 26.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "التكرار"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 34,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 52.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 34,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 52.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٨"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 60,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 78.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 60,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 78.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 86,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 104.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 86,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 104.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٩"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 112,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 130.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٤"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 112,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 130.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٤"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 138,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 156.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 138,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 156.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 164,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 182.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٦"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 164,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 182.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٦"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 190,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 208.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٧"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 190,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 208.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 216,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 173.0,
+         "y": 234.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٨"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 216,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 234.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣"
+       ]
+      ]
+     ]
+    },
+    {
+     "skill": "استعمال الاحتمال في التنبؤ",
+     "q": [
+      [
+       "طعام: قام مسؤول المقصف المدرسي بسؤال بعض الطلاب عن فطائرهم المفضلة؛ فكانت النتائج كما في الجدول المجاور، فإذا قدّم المقصف ٣٥٠ فطيرة، واختار كل طالب فطيرة واحدة منها، فكم تتوقع أن يكون عدد فطائر اللحم؟"
+      ],
+      [
+       "٧٠",
+       "٦٦٫٥",
+       "١٩",
+       "٦٣"
+      ],
+      1,
+      [
+       "عدد الطلاب ٢٢ + ١٩ + ٣٠ + ١٦ + ١٣ = ١٠٠، واحتمال فطائر اللحم ١٩/١٠٠، ومن ٣٥٠ فطيرة: ١٩/١٠٠ × ٣٥٠ = ٦٦٫٥، أي نحو ٦٧ فطيرة."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 266 172",
+       "width": 266,
+       "height": 172,
+       "role": "img",
+       "aria-label": "جدول أنواع الفطائر المفضلة وأعداد الطلاب",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 0,
+         "y": 0,
+         "width": 266,
+         "height": 172,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.4,
+         "rx": 4
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 8,
+         "width": 150,
+         "height": 26,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 26.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "نوع الفطيرة"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 8,
+         "width": 100,
+         "height": 26,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 26.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "عدد الطلاب"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 34,
+         "width": 150,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 52.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "فطائر الجبن"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 34,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 52.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢٢"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 60,
+         "width": 150,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 78.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "فطائر اللحم"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 60,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 78.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٩"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 86,
+         "width": 150,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 104.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "فطائر الدجاج"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 86,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 104.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 112,
+         "width": 150,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 130.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "فطائر البيض"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 112,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 130.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٦"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 138,
+         "width": 150,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 183.0,
+         "y": 156.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "فطائر اللبنة"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 138,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 156.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٣"
+       ]
+      ]
+     ]
+    },
+    {
+     "skill": "الاحتمال النظري والاحتمال التجريبي",
+     "q": [
+      [
+       "تحدٍّ: وجدت دراسة إحصائية أن ٧٥ طالبًا من أصل ٢٠٠ لديهم حذاء تزلّج، وأن ٢٨٠ طالبًا من أصل ٤٠٠ لديهم دراجة هوائية. فما احتمال أن يكون لدى الطالب حذاء تزلّج ودراجة هوائية معًا؟"
+      ],
+      [
+       "٧٠٪",
+       "٥٣٫٧٥٪",
+       "٢٦٫٢٥٪",
+       "٣٧٫٥٪"
+      ],
+      2,
+      [
+       "احتمال حذاء التزلّج ٧٥/٢٠٠ = ٣/٨، واحتمال الدراجة ٢٨٠/٤٠٠ = ٧/١٠، واحتمالهما معًا ٣/٨ × ٧/١٠ = ٢١/٨٠ = ٠٫٢٦٢٥ = ٢٦٫٢٥٪."
+      ]
+     ]
+    },
+    {
+     "skill": "الاحتمال النظري والاحتمال التجريبي",
+     "q": [
+      [
+       "اكتشف الخطأ: وضّح لماذا لا تستطيع أن تتوقع أن يكون الاحتمال النظري والاحتمال التجريبي لحادثة ما متساويين."
+      ],
+      [
+       "لأن الاحتمال التجريبي يعتمد على نتائج التجربة الفعلية، وقد تختلف من تجربة إلى أخرى",
+       "لأن الاحتمال النظري لا يُحسب إلا بعد إجراء التجربة",
+       "لأنهما يُحسبان دائمًا بقسمة العدد نفسه على عدد النتائج الممكنة",
+       "لأن الاحتمال التجريبي يكون دائمًا أكبر من الاحتمال النظري"
+      ],
+      0,
+      [
+       "الاحتمال النظري يُحسب من خصائص التجربة قبل إجرائها، أما التجريبي فيُحسب من نتائج التجربة الفعلية، وهذه النتائج تتغيّر من تجربة إلى أخرى، فلا يلزم أن يتساويا."
+      ]
+     ]
+    },
+    {
+     "skill": "الاحتمال النظري والاحتمال التجريبي",
+     "q": [
+      [
+       "تدريب على اختبار: في دراسة مسحية حول المادة الدراسية الأصعب من وجهة نظر طلاب مدرسة متوسطة، كانت النتائج كما في الجدول المجاور. وفقًا لهذه النتائج، ما الاحتمال التجريبي لأن تكون مادة لغتي هي الأصعب؟"
+      ],
+      [
+       "٨/٢٥",
+       "٩/٥٠",
+       "٤/٥٠",
+       "٤/٢٥"
+      ],
+      3,
+      [
+       "عدد الطلاب ٧٢ + ٣٨ + ٣٦ + ٣٢ + ٢٢ = ٢٠٠، والذين اختاروا لغتي ٣٢، فالاحتمال ٣٢/٢٠٠ = ٤/٢٥."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 286 172",
+       "width": 286,
+       "height": 172,
+       "role": "img",
+       "aria-label": "جدول المواد الدراسية الأصعب من وجهة نظر الطلاب وأعدادهم",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 0,
+         "y": 0,
+         "width": 286,
+         "height": 172,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.4,
+         "rx": 4
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 8,
+         "width": 170,
+         "height": 26,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 193.0,
+         "y": 26.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "المادة"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 8,
+         "width": 100,
+         "height": 26,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 26.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "عدد الطلاب"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 34,
+         "width": 170,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 193.0,
+         "y": 52.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "الرياضيات"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 34,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 52.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٧٢"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 60,
+         "width": 170,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 193.0,
+         "y": 78.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "العلوم"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 60,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 78.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣٨"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 86,
+         "width": 170,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 193.0,
+         "y": 104.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "اللغة الإنجليزية"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 86,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 104.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣٦"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 112,
+         "width": 170,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 193.0,
+         "y": 130.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "لغتي"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 112,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 130.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣٢"
+       ],
+       [
+        "rect",
+        {
+         "x": 108,
+         "y": 138,
+         "width": 170,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 193.0,
+         "y": 156.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "الدراسات الاجتماعية"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 138,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 58.0,
+         "y": 156.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢٢"
+       ]
+      ]
+     ]
+    },
+    {
+     "skill": "الاحتمال النظري والاحتمال التجريبي",
+     "q": [
+      [
+       "إجابة قصيرة: أدارت نورة مؤشر القرص المبيّن، وسجّلت النتائج كما في الجدول المجاور. ما الاحتمال التجريبي لوقوف المؤشر على الرقم ٥؟"
+      ],
+      [
+       "١/٥",
+       "١/٨",
+       "١/١٠",
+       "٨/٥٠"
+      ],
+      2,
+      [
+       "عدد الدورات ٢٠ + ١٠ + ٢ + ٤٠ + ٨ = ٨٠، ووقوف المؤشر على ٥ حدث ٨ مرات، فالاحتمال التجريبي ٨/٨٠ = ١/١٠."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 336 354.0",
+       "width": 336,
+       "height": 354.0,
+       "role": "img",
+       "aria-label": "قرص مقسم إلى خمسة أقسام متساوية مرقمة من ١ إلى ٥ ومؤشره، وجدول نتائج دورانه",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "path",
+        {
+         "d": "M 168.0 92.0 L 168.0 26.0 A 66 66 0 0 1 230.8 71.6 Z",
+         "fill": "#ffffff",
+         "stroke": "#1b1b1b",
+         "stroke-width": 1.2
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 192.052172523808,
+         "y": 63.89502459017715,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "١"
+       ],
+       [
+        "path",
+        {
+         "d": "M 168.0 92.0 L 230.8 71.6 A 66 66 0 0 1 206.8 145.4 Z",
+         "fill": "#ffffff",
+         "stroke": "#1b1b1b",
+         "stroke-width": 1.2
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 206.9172326467977,
+         "y": 109.64497540982285,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "٢"
+       ],
+       [
+        "path",
+        {
+         "d": "M 168.0 92.0 L 206.8 145.4 A 66 66 0 0 1 129.2 145.4 Z",
+         "fill": "#ffffff",
+         "stroke": "#1b1b1b",
+         "stroke-width": 1.2
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 168.0,
+         "y": 137.92000000000002,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "٣"
+       ],
+       [
+        "path",
+        {
+         "d": "M 168.0 92.0 L 129.2 145.4 A 66 66 0 0 1 105.2 71.6 Z",
+         "fill": "#ffffff",
+         "stroke": "#1b1b1b",
+         "stroke-width": 1.2
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 129.0827673532023,
+         "y": 109.64497540982285,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "٤"
+       ],
+       [
+        "path",
+        {
+         "d": "M 168.0 92.0 L 105.2 71.6 A 66 66 0 0 1 168.0 26.0 Z",
+         "fill": "#ffffff",
+         "stroke": "#1b1b1b",
+         "stroke-width": 1.2
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 143.947827476192,
+         "y": 63.89502459017715,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "٥"
+       ],
+       [
+        "circle",
+        {
+         "cx": 168.0,
+         "cy": 92,
+         "r": 3,
+         "fill": "#1b1b1b"
+        },
+        null,
+        null
+       ],
+       [
+        "path",
+        {
+         "d": "M 161.0 20 L 175.0 20 L 168.0 35 Z",
+         "fill": "#b3231f",
+         "stroke": "#7d1714",
+         "stroke-width": 0.8
+        },
+        null,
+        null
+       ],
+       [
+        "rect",
+        {
+         "x": 45.0,
+         "y": 178.0,
+         "width": 246,
+         "height": 172,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.4,
+         "rx": 4
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": 153.0,
+         "y": 186.0,
+         "width": 130,
+         "height": 26,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 218.0,
+         "y": 204.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "الرقم على القرص"
+       ],
+       [
+        "rect",
+        {
+         "x": 53.0,
+         "y": 186.0,
+         "width": 100,
+         "height": 26,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 103.0,
+         "y": 204.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "عدد مرات الظهور"
+       ],
+       [
+        "rect",
+        {
+         "x": 153.0,
+         "y": 212.0,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 218.0,
+         "y": 230.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١"
+       ],
+       [
+        "rect",
+        {
+         "x": 53.0,
+         "y": 212.0,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 103.0,
+         "y": 230.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 153.0,
+         "y": 238.0,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 218.0,
+         "y": 256.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢"
+       ],
+       [
+        "rect",
+        {
+         "x": 53.0,
+         "y": 238.0,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 103.0,
+         "y": 256.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 153.0,
+         "y": 264.0,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 218.0,
+         "y": 282.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣"
+       ],
+       [
+        "rect",
+        {
+         "x": 53.0,
+         "y": 264.0,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 103.0,
+         "y": 282.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢"
+       ],
+       [
+        "rect",
+        {
+         "x": 153.0,
+         "y": 290.0,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 218.0,
+         "y": 308.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٤"
+       ],
+       [
+        "rect",
+        {
+         "x": 53.0,
+         "y": 290.0,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 103.0,
+         "y": 308.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٤٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 153.0,
+         "y": 316.0,
+         "width": 130,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 218.0,
+         "y": 334.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 53.0,
+         "y": 316.0,
+         "width": 100,
+         "height": 26,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 103.0,
+         "y": 334.2,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٨"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
