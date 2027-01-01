@@ -630,7 +630,7 @@ async function gradeLanding(){
    return;
  }
  const [stageName,grades]=data;trail.push([stageName,gradeRoute({stage:st,term:t})]);
- if(!grades.includes(g)){frame(terms[t],stageName+' · اختر الصف.',trail.slice(0,-1));row('الصفوف',null,grades.map(grade=>pair(gradeLabels[grade],null,gradeRoute({stage:st,term:t,grade}))));return;}
+ if(!grades.includes(g)){frame(terms[t],stageName+' · اختر الصف.',trail.slice(0,-1));row('الصفوف',null,grades.map(grade=>pair(gradeLabels[grade],null,gradeRoute({stage:st,term:t,grade}))));if(st==='secondary'&&t===1)row('اختبارات 2027 - الترم الأول','اختبارات الصفوف الثانوية مجمّعة في مكان واحد.',[pair('اختبارات 2027 - الترم الأول','اختبارات تفاعلية وأوراق للطباعة بحسب الصف.',hub({track:'exams-2027-t1'}))]);return;}
  const standardGrade=st==='middle'&&g===8&&t===1;
  const term2Grade=st==='middle'&&g===8&&t===2;
  const gradeSection=Q.get('section');
@@ -2418,7 +2418,20 @@ async function modelsLanding(){
  root.append(bar,count,list);
  draw();
 }
+async function saExams2027(){
+ frame('اختبارات 2027 - الترم الأول','اختبارات الصفوف الثانوية للفصل الدراسي الأول، مجمّعة في مكان واحد.',[['المراحل الدراسية',gradeRoute()],['المرحلة الثانوية',gradeRoute({stage:'secondary',term:1})]]);
+ const tests=bank=>hub({track:'quiz',bank});
+ row('الثاني الثانوي',null,[
+  pair('مراجعة اختبار الصف الثاني الثانوي · اختبار تدريبي','25 سؤالًا · يظهر التصحيح والشرح بعد كل سؤال.',tests('sa11t1-u1-review-practice')),
+  pair('مراجعة اختبار الصف الثاني الثانوي · اختبار تفاعلي','25 سؤالًا · الدرجة من 22 · تظهر الدرجة والشرح بعد التسليم.',tests('sa11t1-u1-review-scored')),
+  pair('الاختبار التدريبي (PDF)','ورقة للطباعة · 34 سؤالًا.',mu+'sa11t1-u1-review-training-paper.pdf'),
+  pair('نموذج إجابة الاختبار التدريبي (PDF)','حل كل سؤال بالخطوات.',mu+'sa11t1-u1-review-training-key.pdf'),
+  pair('الاختبار التفاعلي (PDF)','ورقة للطباعة · 34 سؤالًا.',mu+'sa11t1-u1-review-interactive-paper.pdf'),
+  pair('نموذج إجابة الاختبار التفاعلي (PDF)','حل كل سؤال بالخطوات.',mu+'sa11t1-u1-review-interactive-key.pdf')
+ ]);
+}
 const views={azhar:azharLanding,models:modelsLanding,search:studySearch,'egypt-chapter-review':egChapterLanding,baccalaureate:ebLanding,'secondary-review':async()=> (await secondaryReviewLoad()).landing(Q.get('grade')),'grade8-review':async()=> (await grade8ReviewLoad()).landing(),grades:gradeLanding,egypt:egyptLanding,qudurat:qLanding,math:mathLanding,mawhiba:mawLanding,subjects,central,review,quiz,tahseeli};
+views['exams-2027-t1']=saExams2027;
 const requested=Q.get('track');
 const headingTones=['red','green','blue','purple','teal'];
 const headingTone=(label,fallback)=>{
