@@ -668,6 +668,8 @@ async function gradeLanding(){
   if(g===9)scored.push(pair('النماذج الوزارية ٢٠٢٧','١٠ نماذج · تصحيح فوري بعد كل سؤال.',tests('c9-ministry-2027-practice')));
   if(g===8)scored.push(pair('محاكاة الاختبارات المركزية ٢٠٢٧','نماذج ١ إلى ٣ · ٤٠ سؤالًا لكل نموذج · تصحيح فوري بعد كل سؤال.',tests('sim-central-2027-practice')));
   if([3,4,5,6,9,10].includes(g))for(const [a,title] of [['notes','مذكرة مراجعة'],['a','النموذج الورقي الأول'],['b','النموذج الورقي الثاني']])library.push(pair(title,'ملف الطالب (PDF).',mu+`g${g}-${a}.pdf`));
+  if(g===10)library.push(pair('أسئلة من كتاب الطالب','4 صفحات · 66 سؤالًا مع مرجع كل سؤال في الكتاب (PDF).',mu+'g10-book-questions.pdf'));
+  if(g===10)library.push(pair('اختبار 1-1 · النموذج الأول','9 صفحات · 46 سؤالًا · 90 دقيقة (أسئلة فقط).',mu+'g10-model-1.pdf'));
   if(g===11&&t===1)library.push(pair('مراجعة نهائية · الأسئلة وحلولها','١٠ صفحات · أسئلة محلولة على وحدات الفصل الأول بخطوات الحل.',mu+'g11-final-review.pdf'));
   if(g===7){scored.push(pair('اختبارات تفاعلية من المراجعة العامة','١٠ نماذج بأرقام جديدة · تظهر الدرجة والتصحيح بعد التسليم.',tests('sa7-review-t1-scored')));practice.push(pair('تدريبات من المراجعة العامة','١٠ نماذج بأسئلة مختلفة · تحقق من إجابتك بعد كل محاولة.',tests('sa7-review-t1-practice')));}
   if(g===7){
