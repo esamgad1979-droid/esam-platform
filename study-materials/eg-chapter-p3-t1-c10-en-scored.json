@@ -1,0 +1,4133 @@
+{
+  "title": "Chapter 10: Vertical Multiplication (Part 1) · Test",
+  "source": {
+    "title": "Ministry of Education and Technical Education · Primary 3 Mathematics, Term 1 (2026/2027)",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/Math_EN_P3_T1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-chapter-p3-t1-c10-en-scored-1",
+      "title": "Test A",
+      "items": [
+        {
+          "id": "p3-c10-en-scored-1-01",
+          "bookUnit": 10,
+          "bookPage": 107,
+          "bookPrintedPage": 107,
+          "bookPdfPage": 107,
+          "bookExercise": "Practice (2), cost of items priced in tens",
+          "lesson": "10-1",
+          "skill": "mul-tens-word",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " notebooks cost ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              " pounds each. What is the total cost in pounds?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "360"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "280"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "320"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 40 = 320"
+                ]
+              ],
+              " pounds."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-02",
+          "bookUnit": 10,
+          "bookPage": 107,
+          "bookPrintedPage": 107,
+          "bookPdfPage": 107,
+          "bookExercise": "Practice (3), cost of items priced in hundreds",
+          "lesson": "10-1",
+          "skill": "mul-hundreds-word",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " medals cost ",
+              [
+                "ltr",
+                [
+                  "600"
+                ]
+              ],
+              " pounds each. What is the total cost in pounds?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5,400"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4,800"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5,411"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "9 × 600 = 5,400"
+                ]
+              ],
+              " pounds."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-03",
+          "bookUnit": 10,
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Notice, multiplying by 100 adds two zeros",
+          "lesson": "10-1",
+          "skill": "zero-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Multiplying ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " by ",
+              [
+                "ltr",
+                [
+                  "300"
+                ]
+              ],
+              " puts how many zeros at the right end of the product?"
+            ],
+            [
+              [
+                "No zeros"
+              ],
+              [
+                "Two zeros"
+              ],
+              [
+                "One zero"
+              ],
+              [
+                "Three zeros"
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 300 = 2,400"
+                ]
+              ],
+              ", which ends in two zeros."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-04",
+          "bookUnit": 10,
+          "bookPage": 108,
+          "bookPrintedPage": 108,
+          "bookPdfPage": 108,
+          "bookExercise": "Let us try (1), 2-digit by 1-digit, no carry",
+          "lesson": "10-2",
+          "skill": "vert2",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "44 × 2"
+                ]
+              ],
+              " = ? (use the vertical method)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "86"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "98"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "88"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 2 = 8"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "4 × 2 = 8"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "44 × 2 = 88"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-05",
+          "bookUnit": 10,
+          "bookPage": 108,
+          "bookPrintedPage": 108,
+          "bookPdfPage": 108,
+          "bookExercise": "Let us try (2), 2-digit by 1-digit with carrying",
+          "lesson": "10-2",
+          "skill": "vert2-carry",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "15 × 3"
+                ]
+              ],
+              " = ? (use the vertical method)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "42"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "55"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 3 = 15"
+                ]
+              ],
+              " , carry 1, then ",
+              [
+                "ltr",
+                [
+                  "1 × 3 = 3"
+                ]
+              ],
+              ", add the carry, so ",
+              [
+                "ltr",
+                [
+                  "15 × 3 = 45"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-06",
+          "bookUnit": 10,
+          "bookPage": 108,
+          "bookPrintedPage": 108,
+          "bookPdfPage": 108,
+          "bookExercise": "Notice (1), which number is written on top",
+          "lesson": "10-2",
+          "skill": "vert2-top",
+          "questionType": "mcq",
+          "q": [
+            [
+              "When multiplying ",
+              [
+                "ltr",
+                [
+                  "63"
+                ]
+              ],
+              " by ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " vertically, which number is written on top?"
+            ],
+            [
+              [
+                "The number with more digits"
+              ],
+              [
+                "The number with fewer digits"
+              ],
+              [
+                "Either number"
+              ],
+              [
+                "The larger digit"
+              ]
+            ],
+            0,
+            [
+              "Write the number with more digits on top, then line up the places."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-07",
+          "bookUnit": 10,
+          "bookPage": 108,
+          "bookPrintedPage": 108,
+          "bookPdfPage": 108,
+          "bookExercise": "Notice (2), start from the ones place",
+          "lesson": "10-2",
+          "skill": "vert2-start",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "398 × 6,"
+                ]
+              ],
+              " from which place do you start multiplying?"
+            ],
+            [
+              [
+                "From the left"
+              ],
+              [
+                "From the ones place"
+              ],
+              [
+                "From the tens place"
+              ],
+              [
+                "From the hundreds place"
+              ]
+            ],
+            1,
+            [
+              "Start from the ones place and move left, carrying when needed."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-08",
+          "bookUnit": 10,
+          "bookPage": 108,
+          "bookPrintedPage": 108,
+          "bookPdfPage": 108,
+          "bookExercise": "Let us try, the ones step of the vertical method",
+          "lesson": "10-2",
+          "skill": "vert2-step",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In the vertical work for ",
+              [
+                "ltr",
+                [
+                  "79 × 2,"
+                ]
+              ],
+              " what is the first step, ",
+              [
+                "ltr",
+                [
+                  "9 × 2"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "19"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "We start with the ones: ",
+              [
+                "ltr",
+                [
+                  "9 × 2 = 18"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-09",
+          "bookUnit": 10,
+          "bookPage": 109,
+          "bookPrintedPage": 109,
+          "bookPdfPage": 109,
+          "bookExercise": "Try, word problem with 2-digit by 1-digit",
+          "lesson": "10-2",
+          "skill": "vert2-word",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A baker packs ",
+              [
+                "ltr",
+                [
+                  "66"
+                ]
+              ],
+              " loaves in each box. How many loaves are in ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " boxes?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "402"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "330"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "406"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "396"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "66 × 6 = 396"
+                ]
+              ],
+              " loaves."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-10",
+          "bookUnit": 10,
+          "bookPage": 109,
+          "bookPrintedPage": 109,
+          "bookPdfPage": 109,
+          "bookExercise": "Try, find the missing factor",
+          "lesson": "10-2",
+          "skill": "vert2-missing",
+          "questionType": "mcq",
+          "q": [
+            [
+              "? × ",
+              [
+                "ltr",
+                [
+                  "6 = 318"
+                ]
+              ],
+              ". What is the missing factor?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "53"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "54"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "52"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "530"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "318 ÷ 6 = 53"
+                ]
+              ],
+              ", so the missing factor is ",
+              [
+                "ltr",
+                [
+                  "53"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-11",
+          "bookUnit": 10,
+          "bookPage": 110,
+          "bookPrintedPage": 110,
+          "bookPdfPage": 110,
+          "bookExercise": "Let us try (1), 3-digit by 1-digit",
+          "lesson": "10-3",
+          "skill": "vert3",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "722 × 3"
+                ]
+              ],
+              " = ? (use the vertical method)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2,266"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,166"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,169"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,163"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "2 × 3 = 6"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "2 × 3 = 6"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "7 × 3 = 21"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "722 × 3 = 2,166"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-12",
+          "bookUnit": 10,
+          "bookPage": 110,
+          "bookPrintedPage": 110,
+          "bookPdfPage": 110,
+          "bookExercise": "Let us try (2), 3-digit by 1-digit with carrying",
+          "lesson": "10-3",
+          "skill": "vert3-carry",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "184 × 4"
+                ]
+              ],
+              " = ? (use the vertical method)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "732"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "836"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "736"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "740"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 4 = 16"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "8 × 4 = 32"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "1 × 4 = 4"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "184 × 4 = 736"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-13",
+          "bookUnit": 10,
+          "bookPage": 110,
+          "bookPrintedPage": 110,
+          "bookPdfPage": 110,
+          "bookExercise": "Notice, multiply the hundreds next",
+          "lesson": "10-3",
+          "skill": "vert3-next",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "398 × 2,"
+                ]
+              ],
+              " after multiplying the ones and the tens, which digit is multiplied next?"
+            ],
+            [
+              [
+                "The ones digit again"
+              ],
+              [
+                "The thousands digit"
+              ],
+              [
+                "The tens digit again"
+              ],
+              [
+                "The hundreds digit"
+              ]
+            ],
+            3,
+            [
+              "We move left place by place, so the hundreds digit comes next."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-14",
+          "bookUnit": 10,
+          "bookPage": 111,
+          "bookPrintedPage": 111,
+          "bookPdfPage": 111,
+          "bookExercise": "Practice, word problem with 3-digit by 1-digit",
+          "lesson": "10-3",
+          "skill": "vert3-word",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A shop sells ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " bicycles a day. How many bicycles does it sell in ",
+              [
+                "ltr",
+                [
+                  "311"
+                ]
+              ],
+              " days?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "933"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "936"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "622"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,033"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "311 × 3 = 933"
+                ]
+              ],
+              " bicycles."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-15",
+          "bookUnit": 10,
+          "bookPage": 111,
+          "bookPrintedPage": 111,
+          "bookPdfPage": 111,
+          "bookExercise": "Practice, compare two products",
+          "lesson": "10-3",
+          "skill": "vert3-compare",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which is greater: the product ",
+              [
+                "ltr",
+                [
+                  "433"
+                ]
+              ],
+              " × ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " or the number ",
+              [
+                "ltr",
+                [
+                  "1,712"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "Cannot tell"
+              ],
+              [
+                "The product"
+              ],
+              [
+                "The number"
+              ],
+              [
+                "They are equal"
+              ]
+            ],
+            1,
+            [
+              "Work out ",
+              [
+                "ltr",
+                [
+                  "433 × 4 = 1,732"
+                ]
+              ],
+              ", then compare it with the number given."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-16",
+          "bookUnit": 10,
+          "bookPage": 111,
+          "bookPrintedPage": 111,
+          "bookPdfPage": 111,
+          "bookExercise": "Practice, a digit in the product",
+          "lesson": "10-3",
+          "skill": "vert3-place",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "192 × 7"
+                ]
+              ],
+              " = ? What is the digit in the Tens place of the product?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "192 × 7 = 1,344"
+                ]
+              ],
+              ", so the Tens digit is ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-17",
+          "bookUnit": 10,
+          "bookPage": 112,
+          "bookPrintedPage": 112,
+          "bookPdfPage": 112,
+          "bookExercise": "Let us try, multiply the first two or the last two",
+          "lesson": "10-4",
+          "skill": "assoc-order",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which expression gives the same result as ",
+              [
+                "ltr",
+                [
+                  "5 × 3 × 3"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "5 + (3 × 3)"
+              ],
+              [
+                "(5 × 3) + 3"
+              ],
+              [
+                "5 × 3 × 3 + 5"
+              ],
+              [
+                "5 × (3 × 3)"
+              ]
+            ],
+            3,
+            [
+              "Changing the grouping does not change the product: ",
+              [
+                "ltr",
+                [
+                  "(5 × 3) × 3 = 5 × (3 × 3) = 45"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-18",
+          "bookUnit": 10,
+          "bookPage": 112,
+          "bookPrintedPage": 112,
+          "bookPdfPage": 112,
+          "bookExercise": "Point!, multiply the two easiest numbers first",
+          "lesson": "10-4",
+          "skill": "assoc-easy",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "3 × 7 × 4,"
+                ]
+              ],
+              " which two numbers would you multiply first to make the work easier?"
+            ],
+            [
+              [
+                "7 × 4"
+              ],
+              [
+                "3 × 4"
+              ],
+              [
+                "3 × 7"
+              ],
+              [
+                "3 + 7"
+              ]
+            ],
+            0,
+            [
+              "Multiply 7 × 4 first, then ",
+              [
+                "ltr",
+                [
+                  "3 × 28 = 84"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-19",
+          "bookUnit": 10,
+          "bookPage": 112,
+          "bookPrintedPage": 112,
+          "bookPdfPage": 112,
+          "bookExercise": "Try (1), multiply three numbers",
+          "lesson": "10-4",
+          "skill": "assoc-compute",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "7 × 5 × 7 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "490"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "245"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "252"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "238"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 7 = 35"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "7 × 35 = 245"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-20",
+          "bookUnit": 10,
+          "bookPage": 112,
+          "bookPrintedPage": 112,
+          "bookPdfPage": 112,
+          "bookExercise": "Try (2), three factors with hundreds",
+          "lesson": "10-4",
+          "skill": "assoc-hundreds",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "300 × 3 × 2 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,700"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,800"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,100"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "300 × 3 = 900"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "900 × 2 = 1,800"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-21",
+          "bookUnit": 10,
+          "bookPage": 112,
+          "bookPrintedPage": 112,
+          "bookPdfPage": 112,
+          "bookExercise": "Notice, the product stays the same",
+          "lesson": "10-4",
+          "skill": "assoc-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "When multiplying ",
+              [
+                "ltr",
+                [
+                  "5,"
+                ]
+              ],
+              " ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "2,"
+                ]
+              ],
+              " if you change which two you multiply first, what happens to the product?"
+            ],
+            [
+              [
+                "The product doubles"
+              ],
+              [
+                "The product gets smaller"
+              ],
+              [
+                "The product becomes zero"
+              ],
+              [
+                "The product stays the same"
+              ]
+            ],
+            3,
+            [
+              "The product stays the same: ",
+              [
+                "ltr",
+                [
+                  "(5 × 3) × 2 = 5 × (3 × 2) = 30"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-22",
+          "bookUnit": 10,
+          "bookPage": 113,
+          "bookPrintedPage": 113,
+          "bookPdfPage": 113,
+          "bookExercise": "Practice, word problem with three factors",
+          "lesson": "10-4",
+          "skill": "assoc-word",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Each bag has ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " packs, and each pack has ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " pens. How many pens are in ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " bags?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "26"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 2 × 3 = 24"
+                ]
+              ],
+              " pens."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-23",
+          "bookUnit": 10,
+          "bookPage": 114,
+          "bookPrintedPage": 114,
+          "bookPdfPage": 114,
+          "bookExercise": "Let us try (1), how many people in the buses",
+          "lesson": "10-5",
+          "skill": "word-bus",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " buses each carry ",
+              [
+                "ltr",
+                [
+                  "47"
+                ]
+              ],
+              " people. How many people can ride in them?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "245"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "235"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "240"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "188"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 47 = 235"
+                ]
+              ],
+              " people."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-24",
+          "bookUnit": 10,
+          "bookPage": 114,
+          "bookPrintedPage": 114,
+          "bookPdfPage": 114,
+          "bookExercise": "Let us try (2), two boxes of coins",
+          "lesson": "10-5",
+          "skill": "word-two-step",
+          "questionType": "mcq",
+          "q": [
+            [
+              "There are ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " boxes of coins, each box has ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " bags, and each bag has ",
+              [
+                "ltr",
+                [
+                  "158"
+                ]
+              ],
+              " coins. How many coins are there?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "946"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,106"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "948"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "951"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 2 × 158 = 948"
+                ]
+              ],
+              " coins."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-25",
+          "bookUnit": 10,
+          "bookPage": 115,
+          "bookPrintedPage": 115,
+          "bookPdfPage": 115,
+          "bookExercise": "Practice, total cost",
+          "lesson": "10-5",
+          "skill": "word-money",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A shop buys ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " shelves, each costing ",
+              [
+                "ltr",
+                [
+                  "211"
+                ]
+              ],
+              " pounds. What is the total cost in pounds?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,477"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,055"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,110"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,266"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "6 × 211 = 1,266"
+                ]
+              ],
+              " pounds."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-26",
+          "bookUnit": 10,
+          "bookPage": 114,
+          "bookPrintedPage": 114,
+          "bookPdfPage": 114,
+          "bookExercise": "Notice, write the calculation and the answer",
+          "lesson": "10-5",
+          "skill": "word-method",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Each row has ",
+              [
+                "ltr",
+                [
+                  "35"
+                ]
+              ],
+              " seats. Which calculation gives the number of seats in ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " rows?"
+            ],
+            [
+              [
+                "8 × 35"
+              ],
+              [
+                "8 + 35"
+              ],
+              [
+                "35 ÷ 8"
+              ],
+              [
+                "35 - 8"
+              ]
+            ],
+            0,
+            [
+              "We multiply the number of rows by the seats in a row: ",
+              [
+                "ltr",
+                [
+                  "8 × 35 = 280"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-27",
+          "bookUnit": 10,
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Let us try (1), multiply by a whole number of tens",
+          "lesson": "10-1",
+          "skill": "mul-tens",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "3 × 30 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "80"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "900"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 3 = 9"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "3 × 30 = 90"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-28",
+          "bookUnit": 10,
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Let us try (1), multiply by a whole number of hundreds",
+          "lesson": "10-1",
+          "skill": "mul-hundreds",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "8 × 500 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4,100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,900"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40,000"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 5 = 40"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "8 × 500 = 4,000"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-29",
+          "bookUnit": 10,
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Notice, the product becomes ten times",
+          "lesson": "10-1",
+          "skill": "ten-times",
+          "questionType": "mcq",
+          "q": [
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "6 × 3 = 18,"
+                ]
+              ],
+              " what is ",
+              [
+                "ltr",
+                [
+                  "6 × 30"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,800"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "190"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "180"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The second factor is ten times bigger, so the product is ten times bigger: ",
+              [
+                "ltr",
+                [
+                  "6 × 30 = 180"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-1-30",
+          "bookUnit": 10,
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Notice, the product becomes one hundred times",
+          "lesson": "10-1",
+          "skill": "hundred-times",
+          "questionType": "mcq",
+          "q": [
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "9 × 5 = 45,"
+                ]
+              ],
+              " what is ",
+              [
+                "ltr",
+                [
+                  "9 × 500"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4,500"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "450"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4,600"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The second factor is one hundred times bigger, so the product is one hundred times bigger: ",
+              [
+                "ltr",
+                [
+                  "9 × 500 = 4,500"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-chapter-p3-t1-c10-en-scored-2",
+      "title": "Test B",
+      "items": [
+        {
+          "id": "p3-c10-en-scored-2-01",
+          "bookUnit": 10,
+          "bookPage": 108,
+          "bookPrintedPage": 108,
+          "bookPdfPage": 108,
+          "bookExercise": "Notice (2), start from the ones place",
+          "lesson": "10-2",
+          "skill": "vert2-start",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "138 × 5,"
+                ]
+              ],
+              " from which place do you start multiplying?"
+            ],
+            [
+              [
+                "From the ones place"
+              ],
+              [
+                "From the tens place"
+              ],
+              [
+                "From the hundreds place"
+              ],
+              [
+                "From the left"
+              ]
+            ],
+            0,
+            [
+              "Start from the ones place and move left, carrying when needed."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-02",
+          "bookUnit": 10,
+          "bookPage": 108,
+          "bookPrintedPage": 108,
+          "bookPdfPage": 108,
+          "bookExercise": "Notice (1), which number is written on top",
+          "lesson": "10-2",
+          "skill": "vert2-top",
+          "questionType": "mcq",
+          "q": [
+            [
+              "When multiplying ",
+              [
+                "ltr",
+                [
+                  "41"
+                ]
+              ],
+              " by ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " vertically, which number is written on top?"
+            ],
+            [
+              [
+                "The larger digit"
+              ],
+              [
+                "The number with more digits"
+              ],
+              [
+                "The number with fewer digits"
+              ],
+              [
+                "Either number"
+              ]
+            ],
+            1,
+            [
+              "Write the number with more digits on top, then line up the places."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-03",
+          "bookUnit": 10,
+          "bookPage": 108,
+          "bookPrintedPage": 108,
+          "bookPdfPage": 108,
+          "bookExercise": "Let us try (2), 2-digit by 1-digit with carrying",
+          "lesson": "10-2",
+          "skill": "vert2-carry",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "28 × 2"
+                ]
+              ],
+              " = ? (use the vertical method)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "54"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "66"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "56"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "58"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 2 = 16"
+                ]
+              ],
+              " , carry 1, then ",
+              [
+                "ltr",
+                [
+                  "2 × 2 = 4"
+                ]
+              ],
+              ", add the carry, so ",
+              [
+                "ltr",
+                [
+                  "28 × 2 = 56"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-04",
+          "bookUnit": 10,
+          "bookPage": 108,
+          "bookPrintedPage": 108,
+          "bookPdfPage": 108,
+          "bookExercise": "Let us try (1), 2-digit by 1-digit, no carry",
+          "lesson": "10-2",
+          "skill": "vert2",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "32 × 2"
+                ]
+              ],
+              " = ? (use the vertical method)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "66"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "62"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "74"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "64"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "2 × 2 = 4"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "3 × 2 = 6"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "32 × 2 = 64"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-05",
+          "bookUnit": 10,
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Notice, multiplying by 100 adds two zeros",
+          "lesson": "10-1",
+          "skill": "zero-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Multiplying ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " by ",
+              [
+                "ltr",
+                [
+                  "500"
+                ]
+              ],
+              " puts how many zeros at the right end of the product?"
+            ],
+            [
+              [
+                "Two zeros"
+              ],
+              [
+                "One zero"
+              ],
+              [
+                "Three zeros"
+              ],
+              [
+                "No zeros"
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 500 = 4,000"
+                ]
+              ],
+              ", which ends in two zeros."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-06",
+          "bookUnit": 10,
+          "bookPage": 107,
+          "bookPrintedPage": 107,
+          "bookPdfPage": 107,
+          "bookExercise": "Practice (3), cost of items priced in hundreds",
+          "lesson": "10-1",
+          "skill": "mul-hundreds-word",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " medals cost ",
+              [
+                "ltr",
+                [
+                  "600"
+                ]
+              ],
+              " pounds each. What is the total cost in pounds?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,600"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,400"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 600 = 3,000"
+                ]
+              ],
+              " pounds."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-07",
+          "bookUnit": 10,
+          "bookPage": 107,
+          "bookPrintedPage": 107,
+          "bookPdfPage": 107,
+          "bookExercise": "Practice (2), cost of items priced in tens",
+          "lesson": "10-1",
+          "skill": "mul-tens-word",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " notebooks cost ",
+              [
+                "ltr",
+                [
+                  "70"
+                ]
+              ],
+              " pounds each. What is the total cost in pounds?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "140"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "210"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "280"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 70 = 210"
+                ]
+              ],
+              " pounds."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-08",
+          "bookUnit": 10,
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Notice, the product becomes one hundred times",
+          "lesson": "10-1",
+          "skill": "hundred-times",
+          "questionType": "mcq",
+          "q": [
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "5 × 3 = 15,"
+                ]
+              ],
+              " what is ",
+              [
+                "ltr",
+                [
+                  "5 × 300"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "150"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,600"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,500"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "The second factor is one hundred times bigger, so the product is one hundred times bigger: ",
+              [
+                "ltr",
+                [
+                  "5 × 300 = 1,500"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-09",
+          "bookUnit": 10,
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Notice, the product becomes ten times",
+          "lesson": "10-1",
+          "skill": "ten-times",
+          "questionType": "mcq",
+          "q": [
+            [
+              "If ",
+              [
+                "ltr",
+                [
+                  "6 × 6 = 36,"
+                ]
+              ],
+              " what is ",
+              [
+                "ltr",
+                [
+                  "6 × 60"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "360"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3,600"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "370"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "36"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "The second factor is ten times bigger, so the product is ten times bigger: ",
+              [
+                "ltr",
+                [
+                  "6 × 60 = 360"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-10",
+          "bookUnit": 10,
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Let us try (1), multiply by a whole number of hundreds",
+          "lesson": "10-1",
+          "skill": "mul-hundreds",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "6 × 400 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2,300"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,400"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,500"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "6 × 4 = 24"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "6 × 400 = 2,400"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-11",
+          "bookUnit": 10,
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Let us try (1), multiply by a whole number of tens",
+          "lesson": "10-1",
+          "skill": "mul-tens",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "3 × 90 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "280"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "260"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "270"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,700"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 9 = 27"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "3 × 90 = 270"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-12",
+          "bookUnit": 10,
+          "bookPage": 114,
+          "bookPrintedPage": 114,
+          "bookPdfPage": 114,
+          "bookExercise": "Notice, write the calculation and the answer",
+          "lesson": "10-5",
+          "skill": "word-method",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Each row has ",
+              [
+                "ltr",
+                [
+                  "34"
+                ]
+              ],
+              " seats. Which calculation gives the number of seats in ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " rows?"
+            ],
+            [
+              [
+                "7 + 34"
+              ],
+              [
+                "34 ÷ 7"
+              ],
+              [
+                "34 - 7"
+              ],
+              [
+                "7 × 34"
+              ]
+            ],
+            3,
+            [
+              "We multiply the number of rows by the seats in a row: ",
+              [
+                "ltr",
+                [
+                  "7 × 34 = 238"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-13",
+          "bookUnit": 10,
+          "bookPage": 115,
+          "bookPrintedPage": 115,
+          "bookPdfPage": 115,
+          "bookExercise": "Practice, total cost",
+          "lesson": "10-5",
+          "skill": "word-money",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A shop buys ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " shelves, each costing ",
+              [
+                "ltr",
+                [
+                  "129"
+                ]
+              ],
+              " pounds. What is the total cost in pounds?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,032"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,161"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "903"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,290"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 129 = 1,032"
+                ]
+              ],
+              " pounds."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-14",
+          "bookUnit": 10,
+          "bookPage": 114,
+          "bookPrintedPage": 114,
+          "bookPdfPage": 114,
+          "bookExercise": "Let us try (2), two boxes of coins",
+          "lesson": "10-5",
+          "skill": "word-two-step",
+          "questionType": "mcq",
+          "q": [
+            [
+              "There are ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " boxes of coins, each box has ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " bags, and each bag has ",
+              [
+                "ltr",
+                [
+                  "108"
+                ]
+              ],
+              " coins. How many coins are there?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "756"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "648"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "650"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "645"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "2 × 3 × 108 = 648"
+                ]
+              ],
+              " coins."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-15",
+          "bookUnit": 10,
+          "bookPage": 114,
+          "bookPrintedPage": 114,
+          "bookPdfPage": 114,
+          "bookExercise": "Let us try (1), how many people in the buses",
+          "lesson": "10-5",
+          "skill": "word-bus",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " buses each carry ",
+              [
+                "ltr",
+                [
+                  "41"
+                ]
+              ],
+              " people. How many people can ride in them?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "246"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "297"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "287"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "294"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "7 × 41 = 287"
+                ]
+              ],
+              " people."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-16",
+          "bookUnit": 10,
+          "bookPage": 113,
+          "bookPrintedPage": 113,
+          "bookPdfPage": 113,
+          "bookExercise": "Practice, word problem with three factors",
+          "lesson": "10-4",
+          "skill": "assoc-word",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Each bag has ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " packs, and each pack has ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " pens. How many pens are in ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " bags?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "95"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "84"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "93"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 5 × 6 = 90"
+                ]
+              ],
+              " pens."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-17",
+          "bookUnit": 10,
+          "bookPage": 112,
+          "bookPrintedPage": 112,
+          "bookPdfPage": 112,
+          "bookExercise": "Notice, the product stays the same",
+          "lesson": "10-4",
+          "skill": "assoc-rule",
+          "questionType": "mcq",
+          "q": [
+            [
+              "When multiplying ",
+              [
+                "ltr",
+                [
+                  "4,"
+                ]
+              ],
+              " ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "2,"
+                ]
+              ],
+              " if you change which two you multiply first, what happens to the product?"
+            ],
+            [
+              [
+                "The product stays the same"
+              ],
+              [
+                "The product doubles"
+              ],
+              [
+                "The product gets smaller"
+              ],
+              [
+                "The product becomes zero"
+              ]
+            ],
+            0,
+            [
+              "The product stays the same: ",
+              [
+                "ltr",
+                [
+                  "(4 × 3) × 2 = 4 × (3 × 2) = 24"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-18",
+          "bookUnit": 10,
+          "bookPage": 112,
+          "bookPrintedPage": 112,
+          "bookPdfPage": 112,
+          "bookExercise": "Try (2), three factors with hundreds",
+          "lesson": "10-4",
+          "skill": "assoc-hundreds",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "400 × 3 × 2 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "24,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,400"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,800"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2,300"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "400 × 3 = 1,200"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "1,200 × 2 = 2,400"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-19",
+          "bookUnit": 10,
+          "bookPage": 112,
+          "bookPrintedPage": 112,
+          "bookPdfPage": 112,
+          "bookExercise": "Try (1), multiply three numbers",
+          "lesson": "10-4",
+          "skill": "assoc-compute",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "5 × 4 × 5 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "95"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "200"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "105"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 5 = 20"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "5 × 20 = 100"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-20",
+          "bookUnit": 10,
+          "bookPage": 112,
+          "bookPrintedPage": 112,
+          "bookPdfPage": 112,
+          "bookExercise": "Point!, multiply the two easiest numbers first",
+          "lesson": "10-4",
+          "skill": "assoc-easy",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "5 × 3 × 2,"
+                ]
+              ],
+              " which two numbers would you multiply first to make the work easier?"
+            ],
+            [
+              [
+                "5 × 2"
+              ],
+              [
+                "5 × 3"
+              ],
+              [
+                "5 + 3"
+              ],
+              [
+                "3 × 2"
+              ]
+            ],
+            3,
+            [
+              "Multiply 3 × 2 first, then ",
+              [
+                "ltr",
+                [
+                  "5 × 6 = 30"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-21",
+          "bookUnit": 10,
+          "bookPage": 112,
+          "bookPrintedPage": 112,
+          "bookPdfPage": 112,
+          "bookExercise": "Let us try, multiply the first two or the last two",
+          "lesson": "10-4",
+          "skill": "assoc-order",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which expression gives the same result as ",
+              [
+                "ltr",
+                [
+                  "3 × 2 × 2"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "3 × (2 × 2)"
+              ],
+              [
+                "3 + (2 × 2)"
+              ],
+              [
+                "(3 × 2) + 2"
+              ],
+              [
+                "3 × 2 × 2 + 3"
+              ]
+            ],
+            0,
+            [
+              "Changing the grouping does not change the product: ",
+              [
+                "ltr",
+                [
+                  "(3 × 2) × 2 = 3 × (2 × 2) = 12"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-22",
+          "bookUnit": 10,
+          "bookPage": 111,
+          "bookPrintedPage": 111,
+          "bookPdfPage": 111,
+          "bookExercise": "Practice, a digit in the product",
+          "lesson": "10-3",
+          "skill": "vert3-place",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "723 × 2"
+                ]
+              ],
+              " = ? What is the digit in the Thousands place of the product?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "723 × 2 = 1,446"
+                ]
+              ],
+              ", so the Thousands digit is ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-23",
+          "bookUnit": 10,
+          "bookPage": 111,
+          "bookPrintedPage": 111,
+          "bookPdfPage": 111,
+          "bookExercise": "Practice, compare two products",
+          "lesson": "10-3",
+          "skill": "vert3-compare",
+          "questionType": "mcq",
+          "q": [
+            [
+              "Which is greater: the product ",
+              [
+                "ltr",
+                [
+                  "211"
+                ]
+              ],
+              " × ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " or the number ",
+              [
+                "ltr",
+                [
+                  "1,286"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "They are equal"
+              ],
+              [
+                "Cannot tell"
+              ],
+              [
+                "The number"
+              ],
+              [
+                "The product"
+              ]
+            ],
+            2,
+            [
+              "Work out ",
+              [
+                "ltr",
+                [
+                  "211 × 6 = 1,266"
+                ]
+              ],
+              ", then compare it with the number given."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-24",
+          "bookUnit": 10,
+          "bookPage": 111,
+          "bookPrintedPage": 111,
+          "bookPdfPage": 111,
+          "bookExercise": "Practice, word problem with 3-digit by 1-digit",
+          "lesson": "10-3",
+          "skill": "vert3-word",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A shop sells ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " bicycles a day. How many bicycles does it sell in ",
+              [
+                "ltr",
+                [
+                  "222"
+                ]
+              ],
+              " days?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "446"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "222"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "544"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "444"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "222 × 2 = 444"
+                ]
+              ],
+              " bicycles."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-25",
+          "bookUnit": 10,
+          "bookPage": 110,
+          "bookPrintedPage": 110,
+          "bookPdfPage": 110,
+          "bookExercise": "Notice, multiply the hundreds next",
+          "lesson": "10-3",
+          "skill": "vert3-next",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "380 × 2,"
+                ]
+              ],
+              " after multiplying the ones and the tens, which digit is multiplied next?"
+            ],
+            [
+              [
+                "The hundreds digit"
+              ],
+              [
+                "The ones digit again"
+              ],
+              [
+                "The thousands digit"
+              ],
+              [
+                "The tens digit again"
+              ]
+            ],
+            0,
+            [
+              "We move left place by place, so the hundreds digit comes next."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-26",
+          "bookUnit": 10,
+          "bookPage": 110,
+          "bookPrintedPage": 110,
+          "bookPdfPage": 110,
+          "bookExercise": "Let us try (2), 3-digit by 1-digit with carrying",
+          "lesson": "10-3",
+          "skill": "vert3-carry",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "165 × 4"
+                ]
+              ],
+              " = ? (use the vertical method)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "760"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "660"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "664"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "656"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 4 = 20"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "6 × 4 = 24"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "1 × 4 = 4"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "165 × 4 = 660"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-27",
+          "bookUnit": 10,
+          "bookPage": 110,
+          "bookPrintedPage": 110,
+          "bookPdfPage": 110,
+          "bookExercise": "Let us try (1), 3-digit by 1-digit",
+          "lesson": "10-3",
+          "skill": "vert3",
+          "questionType": "mcq",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "721 × 2"
+                ]
+              ],
+              " = ? (use the vertical method)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,440"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,542"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,442"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,444"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "1 × 2 = 2"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "2 × 2 = 4"
+                ]
+              ],
+              ", ",
+              [
+                "ltr",
+                [
+                  "7 × 2 = 14"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "721 × 2 = 1,442"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-28",
+          "bookUnit": 10,
+          "bookPage": 109,
+          "bookPrintedPage": 109,
+          "bookPdfPage": 109,
+          "bookExercise": "Try, find the missing factor",
+          "lesson": "10-2",
+          "skill": "vert2-missing",
+          "questionType": "mcq",
+          "q": [
+            [
+              "? × ",
+              [
+                "ltr",
+                [
+                  "4 = 192"
+                ]
+              ],
+              ". What is the missing factor?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "49"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "47"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "480"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "192 ÷ 4 = 48"
+                ]
+              ],
+              ", so the missing factor is ",
+              [
+                "ltr",
+                [
+                  "48"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-29",
+          "bookUnit": 10,
+          "bookPage": 109,
+          "bookPrintedPage": 109,
+          "bookPdfPage": 109,
+          "bookExercise": "Try, word problem with 2-digit by 1-digit",
+          "lesson": "10-2",
+          "skill": "vert2-word",
+          "questionType": "mcq",
+          "q": [
+            [
+              "A baker packs ",
+              [
+                "ltr",
+                [
+                  "90"
+                ]
+              ],
+              " loaves in each box. How many loaves are in ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " boxes?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "720"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "728"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "630"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "730"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "90 × 8 = 720"
+                ]
+              ],
+              " loaves."
+            ]
+          ]
+        },
+        {
+          "id": "p3-c10-en-scored-2-30",
+          "bookUnit": 10,
+          "bookPage": 108,
+          "bookPrintedPage": 108,
+          "bookPdfPage": 108,
+          "bookExercise": "Let us try, the ones step of the vertical method",
+          "lesson": "10-2",
+          "skill": "vert2-step",
+          "questionType": "mcq",
+          "q": [
+            [
+              "In the vertical work for ",
+              [
+                "ltr",
+                [
+                  "51 × 3,"
+                ]
+              ],
+              " what is the first step, ",
+              [
+                "ltr",
+                [
+                  "1 × 3"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "We start with the ones: ",
+              [
+                "ltr",
+                [
+                  "1 × 3 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
