@@ -682,7 +682,8 @@ async function gradeLanding(){
  const isFolderView=Object.hasOwn(gradeFolderSpecs,Q.get('section'));
  if(!isFolderView){
   const kinds=[];
-  const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+  const westernNums=Number(Q.get('grade'))>=10;
+  const ar=n=>westernNums?String(n):String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
   const cnt=n=>n===1?'بطاقة واحدة':n===2?'بطاقتان':ar(n)+' بطاقات';
   const addKind=(title,desc,count,href,label)=>{if(count<1)return;const t=title+' · '+(label||cnt(count));kinds.push(href?pair(t,desc,href):card(t,desc));};
   addKind('اختبارات تفاعلية','تظهر الدرجة والشرح بعد التسليم.',scored.length,folder('interactive'),term2Grade?'الدروس والوحدات':null);
