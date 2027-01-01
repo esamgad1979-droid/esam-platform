@@ -42,6 +42,22 @@
 }
 </style>
 <style>.daily-card .path-details{margin-left:4px}.daily-card .path-image{max-width:56px;height:auto}</style>
+<style>
+/* الرئيسية · المسارات الأربعة وخط أوضح وأنور (٢ يناير ٢٠٢٧) */
+#headline span{font-family:var(--display);font-weight:800;line-height:1.28}
+#headline span:nth-child(1){color:#123a7a}
+#headline span:nth-child(2){background:linear-gradient(96deg,#a9700c 0%,#e0a92e 42%,#b8801a 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#a9700c;filter:drop-shadow(0 2px 10px rgba(224,169,46,.28))}
+#headline span:nth-child(3){color:#0b6f63;font-size:.84em;font-weight:700}
+.paths .center-title{font-family:var(--display);font-weight:820;font-size:clamp(27px,min(2.5vw,4svh),38px);color:#0f2a5e;letter-spacing:0;text-shadow:0 1px 0 #fff,0 12px 26px rgba(15,42,94,.10)}
+.path-card{border:1px solid #e6ecf7;box-shadow:0 14px 34px rgba(18,42,90,.09)}
+.path-details h3{font-family:var(--display);font-size:clamp(23px,1.9vw,29px);font-weight:820;color:#0d2450;letter-spacing:-.2px}
+.path-details p{font-size:clamp(13.5px,1.05vw,15.5px);color:#3f5473;font-weight:500}
+.path-card:hover{box-shadow:0 20px 44px rgba(18,42,90,.16);transform:translateY(-2px)}
+@media (max-width:700px){
+  .paths .center-title{font-size:26px}
+  .path-details h3{font-size:22px}
+}
+</style>
 </head>
 <body>
 <header class="site-head">
@@ -116,23 +132,6 @@
     </div>
   </section>
 
-  <section class="share-band" aria-labelledby="shareTitle"><div class="shell share-band-inner">
-  <div class="share-copy">
-    <p class="share-eyebrow">شارك الخير</p>
-    <h2 class="share-title" id="shareTitle">عجبتك المنصة؟ شاركها</h2>
-    <p class="share-sub">دقيقة واحدة منك قد تفتح لطالب طريقًا كاملًا.</p>
-  </div>
-  <div class="share-actions">
-    <a class="share-btn share-btn-main" href="https://wa.me/?text=%D9%85%D9%86%D8%B5%D8%A9%20%D8%A7%D9%84%D8%B4%D9%87%D8%AF%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9%20%E2%80%94%20%D8%B4%D8%B1%D8%AD%20%D9%88%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA%20%D9%88%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9.%0A%D8%AC%D8%B1%D9%91%D8%A8%D9%87%D8%A7%20%D9%88%D8%B4%D8%A7%D8%B1%D9%83%D9%87%D8%A7%20%D9%85%D8%B9%20%D9%85%D9%86%20%D8%AA%D8%AD%D8%A8%3A%0Ahttps%3A%2F%2Fesamgad1979-droid.github.io%2Fesam-platform%2F" target="_blank" rel="noopener noreferrer" aria-label="مشاركة المنصة على واتساب">
-      <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2.5c-5.23 0-9.48 4.24-9.48 9.47 0 1.67.44 3.3 1.27 4.74L2.5 21.5l4.94-1.29a9.46 9.46 0 0 0 4.6 1.18h.01c5.23 0 9.47-4.25 9.47-9.48 0-2.53-.98-4.9-2.77-6.69a9.4 9.4 0 0 0-6.71-2.72zm0 17.3h-.01a7.86 7.86 0 0 1-4-1.1l-.29-.17-2.93.77.78-2.86-.19-.3a7.85 7.85 0 0 1-1.2-4.17c0-4.34 3.53-7.87 7.88-7.87 2.1 0 4.07.82 5.56 2.31a7.82 7.82 0 0 1 2.3 5.57c0 4.34-3.53 7.87-7.9 7.87zm4.32-5.9c-.24-.12-1.4-.69-1.62-.77-.22-.08-.38-.12-.54.12-.16.24-.62.77-.76.93-.14.16-.28.18-.52.06-.24-.12-1-.37-1.9-1.17-.7-.62-1.17-1.39-1.31-1.63-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.29-.74-1.77-.19-.46-.39-.4-.54-.4h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2 0 1.18.86 2.32.98 2.48.12.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.58.18 1.1.16 1.52.1.46-.07 1.4-.57 1.6-1.13.2-.55.2-1.03.14-1.13-.06-.1-.22-.16-.46-.28z"/></svg>
-      واتساب
-    </a>
-    <button class="share-btn share-btn-copy" type="button" data-share-copy>
-      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H6.5A3.5 3.5 0 0 0 3 6.5v6A2.5 2.5 0 0 0 5.5 15"/></svg>
-      نسخ الرابط
-    </button>
-  </div>
-</div></section>
 
   <section class="paths shell" id="paths" aria-labelledby="paths-title">
     <h2 class="center-title" id="paths-title">
@@ -147,10 +146,6 @@
         <div class="path-details"><h3>القدرات</h3><p>كمي ولفظي</p><span class="round-link"><img src="icons/ArrowLeft.svg" alt="" width="16" height="16" aria-hidden="true"></span></div>
         <img class="path-image" src="art/aptitude.webp" width="172" height="172" alt="">
       </a>
-      <a class="path-card track-tone exam daily-card" href="study.html?track=quiz&bank=daily">
-        <div class="path-details"><h3>تحدي اليوم</h3><p>خمسة أسئلة</p><span class="round-link"><img src="icons/ArrowLeft.svg" alt="" width="16" height="16" aria-hidden="true"></span></div>
-        <img class="path-image" src="art/daily-challenge.svg" width="172" height="172" alt="">
-      </a>
       <a class="path-card track-tone exam" href="study.html?track=tahseeli">
         <div class="path-details"><h3>التحصيلي</h3><p>رياضيات الثانوي</p><span class="round-link"><img src="icons/ArrowLeft.svg" alt="" width="16" height="16" aria-hidden="true"></span></div>
         <img class="path-image" src="art/exam.webp" width="172" height="172" alt="">
@@ -162,83 +157,8 @@
     </div>
   </section>
 
-  <section class="study-hub" aria-label="مكتبة التعلّم">
-    <div class="shell hub-grid">
-      <div class="library-shortcut">
-        <div class="shortcut-heading">
-          <img loading="lazy" alt="" src="art/discover.webp" width="140" height="124">
-          <div><h2>مكتبة التعلّم</h2><p>الاختبارات والتدريبات وفيديوهات الشرح والموارد الإضافية.</p></div>
-        </div>
-        <nav class="pills category-links" aria-label="أقسام المكتبة">
-          <a class="on" href="study.html?track=math">الكل</a>
-          <a href="study.html?track=grades&amp;section=saudi">السعودي</a>
-          <a href="study.html?track=egypt">المصري</a>
-          <a href="study.html?track=qudurat">قدرات</a>
-          <a href="study.html?track=tahseeli">تحصيلي</a>
-          <a href="study.html?track=mawhiba">موهبة</a>
-        </nav>
-      </div>
-      <section class="first-lesson" aria-label="ابدأ الآن">
-        <div>
-          <h2>جاهز تبدأ؟</h2>
-          <p>افتح المكتبة واختار <strong>اختبارك</strong> الأول.</p>
-          <a class="btn btn-blue" href="study.html?track=math">افتح المكتبة
-            <img src="icons/ArrowLeft.svg" alt="" width="19" height="19" aria-hidden="true"></a>
-        </div>
-        <img loading="lazy" src="art/gift.webp" width="215" height="228" alt="">
-      </section>
-    </div>
-  </section>
 
-  <section class="shell" aria-labelledby="latest-title">
-    <h2 class="center-title" id="latest-title">
-      <img src="icons/Sparkles.svg" alt="" width="20" height="20" aria-hidden="true">أحدث ما أُضيف
-    </h2>
-    <div class="lesson-grid">
-      <a class="lesson-card" href="study.html?track=quiz&amp;bank=c9-ministry-2027-practice">
-        <div class="lesson-cover track-tone math"><img class="cover-art" src="art/math.webp" alt="" width="172" height="172"><span class="cover-time">الثالث المتوسط</span></div>
-        <div class="lesson-caption">
-          <span class="lesson-meta">رياضيات · ١٠ نماذج</span>
-          <h3>النماذج الوزارية ٢٠٢٧</h3>
-          <p>عشرة نماذج، ٤٠ سؤالًا لكل نموذج، بأرقام عربية وشرح لكل اختيار.</p>
-          <div class="card-foot"><span>ورقة · مفتاح · تفاعلي</span><span class="round-link"><img src="icons/ArrowLeft.svg" alt="" width="16" height="16" aria-hidden="true"></span></div>
-        </div>
-      </a>
-      <a class="lesson-card" href="study.html?track=grades&amp;stage=middle&amp;term=1&amp;grade=8">
-        <div class="lesson-cover track-tone aptitude"><img class="cover-art" src="art/aptitude.webp" alt="" width="172" height="172"><span class="cover-time">الثاني المتوسط</span></div>
-        <div class="lesson-caption">
-          <span class="lesson-meta">رياضيات · ٣ اختبارات</span>
-          <h3>الاختبارات المعيارية ٣ و٤ و٥</h3>
-          <p>خمسون سؤالًا لكل اختبار، والخيارات الأربعة في صف واحد كما في الورقة.</p>
-          <div class="card-foot"><span>ورقة · مفتاح · تفاعلي</span><span class="round-link"><img src="icons/ArrowLeft.svg" alt="" width="16" height="16" aria-hidden="true"></span></div>
-        </div>
-      </a>
-      <a class="lesson-card" href="study.html?track=quiz&amp;bank=sim-central-2027-practice">
-        <div class="lesson-cover track-tone talent"><img class="cover-art" src="art/talent.webp" alt="" width="172" height="172"><span class="cover-time">٦ نماذج</span></div>
-        <div class="lesson-caption">
-          <span class="lesson-meta">رياضيات · ٤٠ سؤالًا</span>
-          <h3>محاكاة الاختبارات المركزية ٢٠٢٧</h3>
-          <p>ستة نماذج كاملة بتصحيح فوري وشرح بعد كل إجابة.</p>
-          <div class="card-foot"><span>تفاعلي فقط</span><span class="round-link"><img src="icons/ArrowLeft.svg" alt="" width="16" height="16" aria-hidden="true"></span></div>
-        </div>
-      </a>
-    </div>
-  </section>
 
-  <section class="about shell" id="about" aria-labelledby="teacher-heading">
-    <div class="office-shot">
-      <img loading="lazy" src="art/office.webp" alt="أ. عصام جاد في مكتبه" width="840" height="1050">
-    </div>
-    <div class="about-details">
-      <p class="section-tag">عن الأستاذ</p>
-      <h2 id="teacher-heading">أستاذ عصام جاد</h2>
-      <p class="teacher-bio">معلم محترف أول رياضيات معتمد من البورد البريطاني واتحاد المعلمين العرب، ومدرب معتمد في الأكاديمية. يشرح رياضيات المنهجين السعودي والمصري، ويقدّم تدريبات القدرات والتحصيلي وموهبة.</p>
-      <div class="about-actions">
-        <a class="btn btn-blue" href="about.html">اعرف أكتر</a>
-        <a class="btn btn-whatsapp" href="https://wa.me/966567146937" target="_blank" rel="noopener noreferrer">تواصل مع الأستاذ</a>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer class="site-footer">

@@ -373,6 +373,7 @@ async function qLanding(){
  if(!Object.hasOwn(qSections,section)){
   document.title='القدرات · منصة الشهد';
   frame('القدرات','اختر الكمي أو اللفظي، ثم افتح الشرح أو النماذج التي تحتاجها.',trail);
+  row('سؤال التحدي',null,[pair('تحدي اليوم','خمسة أسئلة قصيرة · تظهر الإجابة والشرح بعد كل سؤال.',hub({track:'quiz',bank:'daily'}))]);
   root.append(E('div','q-area-deck',qAreaPanel(qQuantFolder),qAreaPanel(qVerbalFolder)));
   root.append(E('details','q-start-path',E('summary',null,'ابدأ من هنا · مسار القدرات'),E('div','sgrid',qPathCards())));
   row('نماذج مشتركة ومصادر إضافية',null,[pair(qDec26Title,qDec26Note,qDec26Route()),pair('نماذج كمي ولفظي معًا','نماذج تجمع النوعين في الاختبار نفسه.',qRoute(qMixed)),...['videos','booklets'].map(k=>pair(qSections[k],null,qRoute(k)))]);return;
@@ -468,6 +469,7 @@ function subjects(){frame('المواد','اختر المادة أولًا، ث�
 async function mathLanding(){const country=Q.get('country')==='eg'?'eg':'sa',st=Q.get('stage'),g=Number(Q.get('grade')),T=Q.get('term')==='1';const math=hub({track:'math'}),path=[['المواد',main()],['الرياضيات',math]];
  const names=country==='eg'?{1:'أول إعدادي مصري',2:'ثاني إعدادي مصري',3:'ثالث إعدادي مصري'}:gradeLabels; const avail=country==='eg'?(st==='middle'?[1,2,3]:[]):stages[st]?.[1]||[];const route=(next)=>hub({track:'math',country,...next});
  frame(T&&avail.includes(g)?names[g]+' · '+term:'الرياضيات','اختر المنهج، ثم الفصل الدراسي، ثم المرحلة، ثم الصف.',path);
+ row('أحدث ما أُضيف',null,[pair('النماذج الوزارية ٢٠٢٧','الثالث المتوسط · ١٠ نماذج · ٤٠ سؤالًا لكل نموذج.',hub({track:'quiz',bank:'c9-ministry-2027-practice'})),pair('الاختبارات المعيارية ٣ و٤ و٥','الثاني المتوسط · ٥٠ سؤالًا لكل اختبار.',hub({track:'grades',stage:'middle',term:1,grade:8})),pair('محاكاة الاختبارات المركزية ٢٠٢٧','٦ نماذج · ٤٠ سؤالًا · تصحيح فوري بعد كل سؤال.',hub({track:'quiz',bank:'sim-central-2027-practice'}))]);
  root.append(E('div','schips',A('المنهج السعودي',hub({track:'math',country:'sa'}),country==='sa'?'sbtn primary':'sbtn'),A('المنهج المصري',hub({track:'math',country:'eg'}),country==='eg'?'sbtn primary':'sbtn')));
  if(!Q.has('country'))return;
  if(country==='eg'&&!st&&!g){
