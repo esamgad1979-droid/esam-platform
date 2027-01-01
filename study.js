@@ -650,6 +650,7 @@ async function gradeLanding(){
   return;
  }
  frame(gradeLabels[g],stageName+' · '+terms[t],trail);
+ if((g===10||g===11)&&t===1)root.append(E('div','sgrid sfolders',[pair('اختبارات 2027','اختبارات الفصل الدراسي الأول 2027 لهذا الصف: اختبارات تفاعلية وملفات للطباعة.',hub({track:'exams-2027-t1',grade:g}))]));
  if(standardGrade&&!Object.hasOwn(gradeFolderSpecs,gradeSection))root.append(E('div','sgrid sfolders',[pair(standard26Title,'النموذج الأول التفاعلي، والنموذج الثاني التدريبي، والنموذج الثالث التفاعلي، والنموذجان الرابع والخامس التفاعليان، وفيديوهات الشرح.',standard26Route())]));
  const scored=[],practice=[],videos=[],library=[],pastScored=[],pastPractice=[];
  if(term2Grade){practice.push(pair('تدريبات الدروس والوحدات','أسئلة الكتاب نفسها · تحقّق من إجابتك بعد كل محاولة.',grade8T2Folder('practice')));scored.push(pair('اختبارات الدروس والوحدات','كل درس، ثم ثلاثة اختبارات لكل وحدة · تظهر الدرجة والشرح بعد التسليم.',grade8T2Folder('interactive')));}
@@ -2425,13 +2426,14 @@ async function modelsLanding(){
 async function saExams2027(){
  frame('اختبارات 2027 - الترم الأول','اختبارات الصفوف الثانوية للفصل الدراسي الأول، مجمّعة في مكان واحد.',[['المراحل الدراسية',gradeRoute()],['المرحلة الثانوية',gradeRoute({stage:'secondary',term:1})]]);
  const tests=bank=>hub({track:'quiz',bank});
- row('الأول الثانوي',null,[
+ const eg2027Grade=Number(Q.get('grade'))||null;
+ if(!eg2027Grade||eg2027Grade===10)row('الأول الثانوي',null,[
   pair('أسئلة من كتاب الطالب · الرياضيات 1-1','4 صفحات · 66 سؤالًا مع مراجع صفحات الكتاب وتمارينه · ملف المراجعة.',mu+'g10-book-questions.pdf'),
   pair('اختبار 1-1 · النموذج الأول (PDF)','9 صفحات · 46 سؤالًا · 90 دقيقة · أسئلة فقط.',mu+'g10-model-1.pdf'),
   pair('النموذج الورقي الأول (PDF)','تدريب أصلي · 20 سؤالًا.',mu+'g10-a.pdf'),
   pair('النموذج الورقي الثاني (PDF)','تدريب أصلي · 20 سؤالًا.',mu+'g10-b.pdf')
  ]);
- row('الثاني الثانوي',null,[
+ if(!eg2027Grade||eg2027Grade===11)row('الثاني الثانوي',null,[
   pair('مراجعة اختبار الصف الثاني الثانوي · اختبار تدريبي','25 سؤالًا · يظهر التصحيح والشرح بعد كل سؤال.',tests('sa11t1-u1-review-practice')),
   pair('مراجعة اختبار الصف الثاني الثانوي · اختبار تفاعلي','25 سؤالًا · الدرجة من 22 · تظهر الدرجة والشرح بعد التسليم.',tests('sa11t1-u1-review-scored')),
   pair('الاختبار التدريبي (PDF)','ورقة للطباعة · 34 سؤالًا.',mu+'sa11t1-u1-review-training-paper.pdf'),
