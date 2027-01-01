@@ -1,0 +1,4147 @@
+{
+  "release": "eg-primary-1-levels-t1-v1",
+  "numerals": "western",
+  "language": "ar",
+  "mode": "practice",
+  "note": "الفصل الدراسي الأول 2026/2027 · أسئلة مبنية على كتاب الوزارة، وليست امتحانات رسمية.",
+  "title": "رياضيات الصف الأول الابتدائي · نماذج المستويات · Practice",
+  "source": {
+    "title": "وزارة التربية والتعليم · رياضيات الصف الأول الابتدائي، الفصل الدراسي الأول 2026/2027",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Math_Ar_prim1_t1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-primary-1-t1-levels-ar-practice-l1-m1",
+      "level": 1,
+      "title": "المستوى الأول · نموذج 1",
+      "note": "تطبيق مباشر · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m1-q01",
+          "skill": "count_after",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 6,
+          "bookPrintedPage": 6,
+          "bookPdfPage": 7,
+          "bookExercise": "Unit 1 · Numbers up to 10",
+          "q": [
+            [
+              "ما العدد الذي يأتي بعد ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " مباشرةً؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "العدد التالي هو ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m1-q02",
+          "skill": "pos_front",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 33,
+          "bookExercise": "Unit 2 · What's the Position?",
+          "q": [
+            [
+              "في الصف ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " أطفال. أي طفل يقف في المقدمة؟"
+            ],
+            [
+              [
+                "الطفل الأول"
+              ],
+              [
+                "الطفل الثاني"
+              ],
+              [
+                "الطفل الأخير"
+              ],
+              [
+                "الطفل الأوسط"
+              ]
+            ],
+            0,
+            [
+              "نعدّ من المقدمة، فالطفل الأول هو الذي في المقدمة."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m1-q03",
+          "skill": "add_basic",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 36,
+          "bookPrintedPage": 36,
+          "bookPdfPage": 37,
+          "bookExercise": "Unit 3 · Addition",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "1 + 4 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "1 + 4 = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m1-q04",
+          "skill": "sub_basic",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 44,
+          "bookPrintedPage": 44,
+          "bookPdfPage": 45,
+          "bookExercise": "Unit 4 · Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "6 - 3 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "6 - 3 = 3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m1-q05",
+          "skill": "len_longer",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 55,
+          "bookExercise": "Unit 5 · Comparing Lengths",
+          "q": [
+            [
+              "قلم طوله ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " سم وقلم شمع طوله ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " سم. أيهما أطول؟"
+            ],
+            [
+              [
+                "15 سم"
+              ],
+              [
+                "4 سم"
+              ],
+              [
+                "5 سم"
+              ],
+              [
+                "18 سم"
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " سم أطول من ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " سم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m1-q06",
+          "skill": "data_count",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 60,
+          "bookPrintedPage": 60,
+          "bookPdfPage": 61,
+          "bookExercise": "Unit 6 · Representing Data",
+          "q": [
+            [
+              "جدول يبيّن الفواكه في سلة: الفراولة ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              "، البطيخ ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "، البرتقال ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              "، العنب ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ". كم عدد العنب؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " من العنب."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m1-q07",
+          "skill": "teen_build",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 72,
+          "bookPrintedPage": 72,
+          "bookPdfPage": 73,
+          "bookExercise": "Unit 7 · Numbers Greater than 10",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " يساويان كم؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "10 + 1 = 11"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m1-q08",
+          "skill": "clock_hour",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 87,
+          "bookExercise": "Unit 8 · Reading the Clock",
+          "q": [
+            [
+              "العقرب الصغير على ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " والعقرب الكبير على ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              ". كم الساعة؟"
+            ],
+            [
+              [
+                "5 o'clock"
+              ],
+              [
+                "7 o'clock"
+              ],
+              [
+                "6 o'clock"
+              ],
+              [
+                "half past 6"
+              ]
+            ],
+            2,
+            [
+              "العقرب الكبير على 12 يعني ساعة تمامًا: ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " تمامًا."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m1-q09",
+          "skill": "three_add",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 89,
+          "bookExercise": "Unit 9 · Operations with 3 Numbers",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "2 + 1 + 1 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "أولًا ",
+              [
+                "ltr",
+                [
+                  "2 + 1 = 3"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "3 + 1 = 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m1-q10",
+          "skill": "teen_build",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 72,
+          "bookPrintedPage": 72,
+          "bookPdfPage": 73,
+          "bookExercise": "Unit 7 · Numbers Greater than 10",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " يساويان كم؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "19"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "10 + 8 = 18"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-1-t1-levels-ar-practice-l1-m2",
+      "level": 1,
+      "title": "المستوى الأول · نموذج 2",
+      "note": "تطبيق مباشر · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m2-q01",
+          "skill": "len_longer",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 55,
+          "bookExercise": "Unit 5 · Comparing Lengths",
+          "q": [
+            [
+              "قلم طوله ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " سم وقلم شمع طوله ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " سم. أيهما أطول؟"
+            ],
+            [
+              [
+                "10 سم"
+              ],
+              [
+                "7 سم"
+              ],
+              [
+                "4 سم"
+              ],
+              [
+                "5 سم"
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " سم أطول من ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " سم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m2-q02",
+          "skill": "data_count",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 60,
+          "bookPrintedPage": 60,
+          "bookPdfPage": 61,
+          "bookExercise": "Unit 6 · Representing Data",
+          "q": [
+            [
+              "جدول يبيّن الفواكه في سلة: الفراولة ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              "، البطيخ ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "، البرتقال ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "، العنب ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ". كم عدد البرتقال؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " من البرتقال."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m2-q03",
+          "skill": "teen_build",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 72,
+          "bookPrintedPage": 72,
+          "bookPdfPage": 73,
+          "bookExercise": "Unit 7 · Numbers Greater than 10",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " يساويان كم؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "10 + 5 = 15"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m2-q04",
+          "skill": "clock_hour",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 87,
+          "bookExercise": "Unit 8 · Reading the Clock",
+          "q": [
+            [
+              "العقرب الصغير على ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " والعقرب الكبير على ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              ". كم الساعة؟"
+            ],
+            [
+              [
+                "half past 11"
+              ],
+              [
+                "10 o'clock"
+              ],
+              [
+                "12 o'clock"
+              ],
+              [
+                "11 o'clock"
+              ]
+            ],
+            3,
+            [
+              "العقرب الكبير على 12 يعني ساعة تمامًا: ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " تمامًا."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m2-q05",
+          "skill": "three_add",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 89,
+          "bookExercise": "Unit 9 · Operations with 3 Numbers",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "1 + 1 + 4 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "أولًا ",
+              [
+                "ltr",
+                [
+                  "1 + 1 = 2"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "2 + 4 = 6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m2-q06",
+          "skill": "teen_build",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 72,
+          "bookPrintedPage": 72,
+          "bookPdfPage": 73,
+          "bookExercise": "Unit 7 · Numbers Greater than 10",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " يساويان كم؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "10 + 6 = 16"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m2-q07",
+          "skill": "count_after",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 6,
+          "bookPrintedPage": 6,
+          "bookPdfPage": 7,
+          "bookExercise": "Unit 1 · Numbers up to 10",
+          "q": [
+            [
+              "ما العدد الذي يأتي بعد ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " مباشرةً؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "العدد التالي هو ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m2-q08",
+          "skill": "pos_front",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 33,
+          "bookExercise": "Unit 2 · What's the Position?",
+          "q": [
+            [
+              "في الصف ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " أطفال. أي طفل يقف في المقدمة؟"
+            ],
+            [
+              [
+                "الطفل الثاني"
+              ],
+              [
+                "الطفل الأخير"
+              ],
+              [
+                "الطفل الأوسط"
+              ],
+              [
+                "الطفل الأول"
+              ]
+            ],
+            3,
+            [
+              "نعدّ من المقدمة، فالطفل الأول هو الذي في المقدمة."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m2-q09",
+          "skill": "add_basic",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 36,
+          "bookPrintedPage": 36,
+          "bookPdfPage": 37,
+          "bookExercise": "Unit 3 · Addition",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "6 + 3 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "6 + 3 = 9"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l1-m2-q10",
+          "skill": "sub_basic",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 44,
+          "bookPrintedPage": 44,
+          "bookPdfPage": 45,
+          "bookExercise": "Unit 4 · Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "9 - 7 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "9 - 7 = 2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-1-t1-levels-ar-practice-l2-m1",
+      "level": 2,
+      "title": "المستوى الثاني · نموذج 1",
+      "note": "ربط خطوات أو تمثيلات · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m1-q01",
+          "skill": "count_more",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 6,
+          "bookPrintedPage": 6,
+          "bookPdfPage": 7,
+          "bookExercise": "Unit 1 · Numbers up to 10",
+          "q": [
+            [
+              "لدى أحمد ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " أقلام ولدى سارة ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " أقلام. من لديه أكثر؟"
+            ],
+            [
+              [
+                "أحمد"
+              ],
+              [
+                "سارة"
+              ],
+              [
+                "عمر"
+              ],
+              [
+                "نور"
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "، إذن هو أحمد."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m1-q02",
+          "skill": "pos_behind",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 33,
+          "bookExercise": "Unit 2 · What's the Position?",
+          "q": [
+            [
+              "سارة هي السادس من المقدمة في صف فيه ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " أطفال. كم طفلًا خلفها؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "0"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "7 - 6 = 1"
+                ]
+              ],
+              " طفلًا خلفها."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m1-q03",
+          "skill": "add_sentence",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 36,
+          "bookPrintedPage": 36,
+          "bookPdfPage": 37,
+          "bookExercise": "Unit 3 · Addition",
+          "q": [
+            [
+              "أي جملة جمع تبيّن ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " معًا؟"
+            ],
+            [
+              [
+                "4 - 3 = 7"
+              ],
+              [
+                "3 + 4 = 8"
+              ],
+              [
+                "3 + 4 = 7"
+              ],
+              [
+                "3 - 4 = 7"
+              ]
+            ],
+            2,
+            [
+              "جمع ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " معًا يعطي ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m1-q04",
+          "skill": "sub_sentence",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 44,
+          "bookPrintedPage": 44,
+          "bookPdfPage": 45,
+          "bookExercise": "Unit 4 · Subtraction",
+          "q": [
+            [
+              "أي جملة طرح تبيّن أخذ ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " من ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                "3 - 4 = 1"
+              ],
+              [
+                "4 + 3 = 1"
+              ],
+              [
+                "4 - 3 = 2"
+              ],
+              [
+                "4 - 3 = 1"
+              ]
+            ],
+            3,
+            [
+              "أخذ ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " من ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " يترك ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m1-q05",
+          "skill": "len_diff",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 55,
+          "bookExercise": "Unit 5 · Comparing Lengths",
+          "q": [
+            [
+              "شريط طوله ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " سم وآخر طوله ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " سم. بكم يزيد طول الشريط الأول؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "10 - 8 = 2"
+                ]
+              ],
+              " سم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m1-q06",
+          "skill": "data_most",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 60,
+          "bookPrintedPage": 60,
+          "bookPdfPage": 61,
+          "bookExercise": "Unit 6 · Representing Data",
+          "q": [
+            [
+              "جدول يبيّن: الفراولة ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "، البطيخ ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "، البرتقال ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              "، العنب ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              ". أي فاكهة أكثرها؟"
+            ],
+            [
+              [
+                "العنب"
+              ],
+              [
+                "البرتقال"
+              ],
+              [
+                "الفراولة"
+              ],
+              [
+                "البطيخ"
+              ]
+            ],
+            1,
+            [
+              "أكبر عدد ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              "، إذن هي البرتقال."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m1-q07",
+          "skill": "teen_split",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 72,
+          "bookPrintedPage": 72,
+          "bookPdfPage": 73,
+          "bookExercise": "Unit 7 · Numbers Greater than 10",
+          "q": [
+            [
+              "في العدد ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              "، كم عشرة وكم آحاد؟"
+            ],
+            [
+              [
+                "8 عشرات و8 آحاد"
+              ],
+              [
+                "2 عشرات و8 آحاد"
+              ],
+              [
+                "عشرة واحدة و8 آحاد"
+              ],
+              [
+                "8 عشرات و1 واحد"
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " هو ",
+              [
+                "ltr",
+                [
+                  "10 + 8"
+                ]
+              ],
+              "، إذن عشرة واحدة و8 آحاد."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m1-q08",
+          "skill": "clock_half",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 87,
+          "bookExercise": "Unit 8 · Reading the Clock",
+          "q": [
+            [
+              "العقرب الصغير بين ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " والعقرب الكبير على ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ". كم الساعة؟"
+            ],
+            [
+              [
+                "11 o'clock"
+              ],
+              [
+                "half past 12"
+              ],
+              [
+                "12 o'clock"
+              ],
+              [
+                "half past 11"
+              ]
+            ],
+            3,
+            [
+              "العقرب الكبير على 6 يعني والنصف، ونقرأ العدد الأصغر: ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " والنصف."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m1-q09",
+          "skill": "three_make_ten",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 89,
+          "bookExercise": "Unit 9 · Operations with 3 Numbers",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "3 + 2 + 5 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "3 + 2 = 5"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "5 + 5 = 10"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m1-q10",
+          "skill": "teen_split",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 72,
+          "bookPrintedPage": 72,
+          "bookPdfPage": 73,
+          "bookExercise": "Unit 7 · Numbers Greater than 10",
+          "q": [
+            [
+              "في العدد ",
+              [
+                "ltr",
+                [
+                  "19"
+                ]
+              ],
+              "، كم عشرة وكم آحاد؟"
+            ],
+            [
+              [
+                "2 عشرات و9 آحاد"
+              ],
+              [
+                "عشرة واحدة و9 آحاد"
+              ],
+              [
+                "9 عشرات و1 واحد"
+              ],
+              [
+                "9 عشرات و9 آحاد"
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "19"
+                ]
+              ],
+              " هو ",
+              [
+                "ltr",
+                [
+                  "10 + 9"
+                ]
+              ],
+              "، إذن عشرة واحدة و9 آحاد."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-1-t1-levels-ar-practice-l2-m2",
+      "level": 2,
+      "title": "المستوى الثاني · نموذج 2",
+      "note": "ربط خطوات أو تمثيلات · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m2-q01",
+          "skill": "len_diff",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 55,
+          "bookExercise": "Unit 5 · Comparing Lengths",
+          "q": [
+            [
+              "شريط طوله ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " سم وآخر طوله ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " سم. بكم يزيد طول الشريط الأول؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "11 - 6 = 5"
+                ]
+              ],
+              " سم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m2-q02",
+          "skill": "data_most",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 60,
+          "bookPrintedPage": 60,
+          "bookPdfPage": 61,
+          "bookExercise": "Unit 6 · Representing Data",
+          "q": [
+            [
+              "جدول يبيّن: الفراولة ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              "، البطيخ ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              "، البرتقال ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "، العنب ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ". أي فاكهة أكثرها؟"
+            ],
+            [
+              [
+                "البرتقال"
+              ],
+              [
+                "العنب"
+              ],
+              [
+                "البطيخ"
+              ],
+              [
+                "الفراولة"
+              ]
+            ],
+            2,
+            [
+              "أكبر عدد ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              "، إذن هي البطيخ."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m2-q03",
+          "skill": "teen_split",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 72,
+          "bookPrintedPage": 72,
+          "bookPdfPage": 73,
+          "bookExercise": "Unit 7 · Numbers Greater than 10",
+          "q": [
+            [
+              "في العدد ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              "، كم عشرة وكم آحاد؟"
+            ],
+            [
+              [
+                "4 عشرات و1 واحد"
+              ],
+              [
+                "4 عشرات و4 آحاد"
+              ],
+              [
+                "2 عشرات و4 آحاد"
+              ],
+              [
+                "عشرة واحدة و4 آحاد"
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              " هو ",
+              [
+                "ltr",
+                [
+                  "10 + 4"
+                ]
+              ],
+              "، إذن عشرة واحدة و4 آحاد."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m2-q04",
+          "skill": "clock_half",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 87,
+          "bookExercise": "Unit 8 · Reading the Clock",
+          "q": [
+            [
+              "العقرب الصغير بين ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " والعقرب الكبير على ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ". كم الساعة؟"
+            ],
+            [
+              [
+                "half past 6"
+              ],
+              [
+                "6 o'clock"
+              ],
+              [
+                "half past 7"
+              ],
+              [
+                "7 o'clock"
+              ]
+            ],
+            0,
+            [
+              "العقرب الكبير على 6 يعني والنصف، ونقرأ العدد الأصغر: ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " والنصف."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m2-q05",
+          "skill": "three_make_ten",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 89,
+          "bookExercise": "Unit 9 · Operations with 3 Numbers",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "2 + 1 + 7 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "2 + 1 = 3"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "3 + 7 = 10"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m2-q06",
+          "skill": "teen_split",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 72,
+          "bookPrintedPage": 72,
+          "bookPdfPage": 73,
+          "bookExercise": "Unit 7 · Numbers Greater than 10",
+          "q": [
+            [
+              "في العدد ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              "، كم عشرة وكم آحاد؟"
+            ],
+            [
+              [
+                "2 عشرات و2 آحاد"
+              ],
+              [
+                "3 عشرات و2 آحاد"
+              ],
+              [
+                "عشرة واحدة و2 آحاد"
+              ],
+              [
+                "2 عشرات و1 واحد"
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " هو ",
+              [
+                "ltr",
+                [
+                  "10 + 2"
+                ]
+              ],
+              "، إذن عشرة واحدة و2 آحاد."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m2-q07",
+          "skill": "count_more",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 6,
+          "bookPrintedPage": 6,
+          "bookPdfPage": 7,
+          "bookExercise": "Unit 1 · Numbers up to 10",
+          "q": [
+            [
+              "لدى أحمد ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " أقلام ولدى سارة ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " أقلام. من لديه أكثر؟"
+            ],
+            [
+              [
+                "سارة"
+              ],
+              [
+                "عمر"
+              ],
+              [
+                "نور"
+              ],
+              [
+                "أحمد"
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "، إذن هو أحمد."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m2-q08",
+          "skill": "pos_behind",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 33,
+          "bookExercise": "Unit 2 · What's the Position?",
+          "q": [
+            [
+              "سارة هي الخامس من المقدمة في صف فيه ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " أطفال. كم طفلًا خلفها؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "10 - 5 = 5"
+                ]
+              ],
+              " طفلًا خلفها."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m2-q09",
+          "skill": "add_sentence",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 36,
+          "bookPrintedPage": 36,
+          "bookPdfPage": 37,
+          "bookExercise": "Unit 3 · Addition",
+          "q": [
+            [
+              "أي جملة جمع تبيّن ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " معًا؟"
+            ],
+            [
+              [
+                "1 + 6 = 8"
+              ],
+              [
+                "1 + 6 = 7"
+              ],
+              [
+                "1 - 6 = 7"
+              ],
+              [
+                "6 - 1 = 7"
+              ]
+            ],
+            1,
+            [
+              "جمع ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " معًا يعطي ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l2-m2-q10",
+          "skill": "sub_sentence",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 44,
+          "bookPrintedPage": 44,
+          "bookPdfPage": 45,
+          "bookExercise": "Unit 4 · Subtraction",
+          "q": [
+            [
+              "أي جملة طرح تبيّن أخذ ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " من ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                "10 + 6 = 4"
+              ],
+              [
+                "10 - 6 = 5"
+              ],
+              [
+                "10 - 6 = 4"
+              ],
+              [
+                "6 - 10 = 4"
+              ]
+            ],
+            2,
+            [
+              "أخذ ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " من ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " يترك ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-1-t1-levels-ar-practice-l3-m1",
+      "level": 3,
+      "title": "المستوى الثالث · نموذج 1",
+      "note": "استدلال وتحدٍّ · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m1-q01",
+          "skill": "count_between",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 6,
+          "bookPrintedPage": 6,
+          "bookPdfPage": 7,
+          "bookExercise": "Unit 1 · Numbers up to 10",
+          "q": [
+            [
+              "ما العدد الذي يقع بين ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " يأتي بعد ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " وقبل ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m1-q02",
+          "skill": "pos_from_back",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 33,
+          "bookExercise": "Unit 2 · What's the Position?",
+          "q": [
+            [
+              "علي هو الخامس من الخلف في صف فيه ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " أطفال. ما موقعه من المقدمة؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "8 - 5 = 3"
+                ]
+              ],
+              " طفلًا خلفه، إذن هو الرابع من المقدمة."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m1-q03",
+          "skill": "add_order",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 36,
+          "bookPrintedPage": 36,
+          "bookPdfPage": 37,
+          "bookExercise": "Unit 3 · Addition",
+          "q": [
+            [
+              "أي جملة تعطي المجموع نفسه لـ ",
+              [
+                "ltr",
+                [
+                  "4 + 3"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                "3 - 4 = 7"
+              ],
+              [
+                "4 + 3 = 8"
+              ],
+              [
+                "4 - 3 = 7"
+              ],
+              [
+                "3 + 4 = 7"
+              ]
+            ],
+            3,
+            [
+              "الجمع بالترتيب الآخر يعطي المجموع نفسه: ",
+              [
+                "ltr",
+                [
+                  "3 + 4 = 7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m1-q04",
+          "skill": "sub_missing",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 44,
+          "bookPrintedPage": 44,
+          "bookPdfPage": 45,
+          "bookExercise": "Unit 4 · Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " - ؟ = ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              ". ما العدد الناقص؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "10 - 3 = 7"
+                ]
+              ],
+              "، إذن العدد الناقص ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m1-q05",
+          "skill": "len_order",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 55,
+          "bookExercise": "Unit 5 · Comparing Lengths",
+          "q": [
+            [
+              "أيها أقصر: ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " سم أم ",
+              [
+                "ltr",
+                [
+                  "13"
+                ]
+              ],
+              " سم أم ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              " سم أم ",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " سم؟"
+            ],
+            [
+              [
+                "18 سم"
+              ],
+              [
+                "11 سم"
+              ],
+              [
+                "13 سم"
+              ],
+              [
+                "14 سم"
+              ]
+            ],
+            1,
+            [
+              "أقصر طول هو ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " سم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m1-q06",
+          "skill": "data_more",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 60,
+          "bookPrintedPage": 60,
+          "bookPdfPage": 61,
+          "bookExercise": "Unit 6 · Representing Data",
+          "q": [
+            [
+              "جدول يبيّن: الفراولة ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "، البطيخ ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "، البرتقال ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "، العنب ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". بكم يزيد عدد العنب عن الفراولة؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "5 - 3 = 2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m1-q07",
+          "skill": "teen_compare",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 72,
+          "bookPrintedPage": 72,
+          "bookPdfPage": 73,
+          "bookExercise": "Unit 7 · Numbers Greater than 10",
+          "q": [
+            [
+              "أي العددين أكبر: ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              " أم ",
+              [
+                "ltr",
+                [
+                  "13"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "13"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m1-q08",
+          "skill": "clock_next",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 87,
+          "bookExercise": "Unit 8 · Reading the Clock",
+          "q": [
+            [
+              "الساعة الآن ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " تمامًا. كم ستكون بعد ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " ساعات؟"
+            ],
+            [
+              [
+                "8 o'clock"
+              ],
+              [
+                "5 o'clock"
+              ],
+              [
+                "9 o'clock"
+              ],
+              [
+                "10 o'clock"
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "5 + 3 = 8"
+                ]
+              ],
+              "، إذن ستكون ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " تمامًا."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m1-q09",
+          "skill": "three_missing",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 89,
+          "bookExercise": "Unit 9 · Operations with 3 Numbers",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " + ؟ + ",
+              [
+                "ltr",
+                [
+                  "1 = 6"
+                ]
+              ],
+              ". ما العدد الناقص؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "3 + 1 = 4"
+                ]
+              ],
+              "، و",
+              [
+                "ltr",
+                [
+                  "6 - 4 = 2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m1-q10",
+          "skill": "teen_compare",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 72,
+          "bookPrintedPage": 72,
+          "bookPdfPage": 73,
+          "bookExercise": "Unit 7 · Numbers Greater than 10",
+          "q": [
+            [
+              "أي العددين أكبر: ",
+              [
+                "ltr",
+                [
+                  "16"
+                ]
+              ],
+              " أم ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "16"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-1-t1-levels-ar-practice-l3-m2",
+      "level": 3,
+      "title": "المستوى الثالث · نموذج 2",
+      "note": "استدلال وتحدٍّ · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m2-q01",
+          "skill": "len_order",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 54,
+          "bookPrintedPage": 54,
+          "bookPdfPage": 55,
+          "bookExercise": "Unit 5 · Comparing Lengths",
+          "q": [
+            [
+              "أيها أقصر: ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " سم أم ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " سم أم ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " سم أم ",
+              [
+                "ltr",
+                [
+                  "13"
+                ]
+              ],
+              " سم؟"
+            ],
+            [
+              [
+                "12 سم"
+              ],
+              [
+                "13 سم"
+              ],
+              [
+                "9 سم"
+              ],
+              [
+                "11 سم"
+              ]
+            ],
+            2,
+            [
+              "أقصر طول هو ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " سم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m2-q02",
+          "skill": "data_more",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 60,
+          "bookPrintedPage": 60,
+          "bookPdfPage": 61,
+          "bookExercise": "Unit 6 · Representing Data",
+          "q": [
+            [
+              "جدول يبيّن: الفراولة ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "، البطيخ ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "، البرتقال ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "، العنب ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              ". بكم يزيد عدد العنب عن الفراولة؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "8 - 6 = 2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m2-q03",
+          "skill": "teen_compare",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 72,
+          "bookPrintedPage": 72,
+          "bookPdfPage": 73,
+          "bookExercise": "Unit 7 · Numbers Greater than 10",
+          "q": [
+            [
+              "أي العددين أكبر: ",
+              [
+                "ltr",
+                [
+                  "16"
+                ]
+              ],
+              " أم ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "27"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "16"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m2-q04",
+          "skill": "clock_next",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 86,
+          "bookPrintedPage": 86,
+          "bookPdfPage": 87,
+          "bookExercise": "Unit 8 · Reading the Clock",
+          "q": [
+            [
+              "الساعة الآن ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " تمامًا. كم ستكون بعد ساعتين؟"
+            ],
+            [
+              [
+                "10 o'clock"
+              ],
+              [
+                "8 o'clock"
+              ],
+              [
+                "6 o'clock"
+              ],
+              [
+                "9 o'clock"
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "6 + 2 = 8"
+                ]
+              ],
+              "، إذن ستكون ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " تمامًا."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m2-q05",
+          "skill": "three_missing",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 88,
+          "bookPrintedPage": 88,
+          "bookPdfPage": 89,
+          "bookExercise": "Unit 9 · Operations with 3 Numbers",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " + ؟ + ",
+              [
+                "ltr",
+                [
+                  "4 = 9"
+                ]
+              ],
+              ". ما العدد الناقص؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "4 + 4 = 8"
+                ]
+              ],
+              "، و",
+              [
+                "ltr",
+                [
+                  "9 - 8 = 1"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m2-q06",
+          "skill": "teen_compare",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 72,
+          "bookPrintedPage": 72,
+          "bookPdfPage": 73,
+          "bookExercise": "Unit 7 · Numbers Greater than 10",
+          "q": [
+            [
+              "أي العددين أكبر: ",
+              [
+                "ltr",
+                [
+                  "19"
+                ]
+              ],
+              " أم ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "19"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "19"
+                ]
+              ],
+              " أكبر من ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m2-q07",
+          "skill": "count_between",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 6,
+          "bookPrintedPage": 6,
+          "bookPdfPage": 7,
+          "bookExercise": "Unit 1 · Numbers up to 10",
+          "q": [
+            [
+              "ما العدد الذي يقع بين ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " يأتي بعد ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " وقبل ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m2-q08",
+          "skill": "pos_from_back",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 32,
+          "bookPrintedPage": 32,
+          "bookPdfPage": 33,
+          "bookExercise": "Unit 2 · What's the Position?",
+          "q": [
+            [
+              "علي هو الأول من الخلف في صف فيه ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " أطفال. ما موقعه من المقدمة؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "8 - 1 = 7"
+                ]
+              ],
+              " طفلًا خلفه، إذن هو الثامن من المقدمة."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m2-q09",
+          "skill": "add_order",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 36,
+          "bookPrintedPage": 36,
+          "bookPdfPage": 37,
+          "bookExercise": "Unit 3 · Addition",
+          "q": [
+            [
+              "أي جملة تعطي المجموع نفسه لـ ",
+              [
+                "ltr",
+                [
+                  "2 + 4"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                "2 + 4 = 7"
+              ],
+              [
+                "2 - 4 = 6"
+              ],
+              [
+                "4 + 2 = 6"
+              ],
+              [
+                "4 - 2 = 6"
+              ]
+            ],
+            2,
+            [
+              "الجمع بالترتيب الآخر يعطي المجموع نفسه: ",
+              [
+                "ltr",
+                [
+                  "4 + 2 = 6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-1-t1-levels-ar-practice-l3-m2-q10",
+          "skill": "sub_missing",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 44,
+          "bookPrintedPage": 44,
+          "bookPdfPage": 45,
+          "bookExercise": "Unit 4 · Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " - ؟ = ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ". ما العدد الناقص؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "4 - 1 = 3"
+                ]
+              ],
+              "، إذن العدد الناقص ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
