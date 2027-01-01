@@ -1,0 +1,4207 @@
+{
+  "release": "eg-primary-3-levels-t1-v1",
+  "numerals": "western",
+  "language": "ar",
+  "mode": "practice",
+  "title": "رياضيات الصف الثالث الابتدائي · نماذج المستويات · Practice",
+  "note": "الفصل الدراسي الأول 2026/2027 · أسئلة مبنية على كتاب الوزارة، وليست امتحانات رسمية.",
+  "source": {
+    "title": "وزارة التربية والتعليم · رياضيات الصف الثالث الابتدائي، الفصل الدراسي الأول 2026/2027",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/Math_Ar_prim3_t1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-primary-3-t1-levels-ar-practice-l1-m1",
+      "level": 1,
+      "title": "المستوى الأول · نموذج 1",
+      "note": "تطبيق مباشر · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m1-q01",
+          "skill": "mul_zero",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 12,
+          "bookPrintedPage": 12,
+          "bookPdfPage": 12,
+          "bookExercise": "Chapter 1 · Rules of Multiplication",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "23 × 3 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "72"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "66"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "690"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "69"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب ",
+              [
+                "ltr",
+                [
+                  "23 × 3 = 69"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m1-q02",
+          "skill": "time_convert",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 17,
+          "bookPrintedPage": 17,
+          "bookPdfPage": 17,
+          "bookExercise": "Chapter 2 · Time and Duration",
+          "q": [
+            [
+              "كم دقيقة في ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " ساعات؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "180"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "240"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "120"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "210"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "3 × 60 = 180"
+                ]
+              ],
+              " دقيقة، إذن ",
+              [
+                "ltr",
+                [
+                  "180"
+                ]
+              ],
+              " دقيقة."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m1-q03",
+          "skill": "div_share",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Chapter 3 · Division",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "55 ÷ 5 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "110"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "5 × 11 = 55"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "55 ÷ 5 = 11"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m1-q04",
+          "skill": "add",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 45,
+          "bookPrintedPage": 45,
+          "bookPdfPage": 45,
+          "bookExercise": "Chapter 4 · Addition and Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "767 + 162 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "829"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,029"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "929"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "939"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "767 + 162 = 929"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m1-q05",
+          "skill": "len",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 53,
+          "bookPrintedPage": 53,
+          "bookPdfPage": 53,
+          "bookExercise": "Chapter 5 · Length",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              " مترًا كم سنتيمترًا؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "910"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "800"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,000"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "900"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "9 × 100 = 900"
+                ]
+              ],
+              " سنتيمترًا."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m1-q06",
+          "skill": "data_read",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 63,
+          "bookPrintedPage": 63,
+          "bookPdfPage": 63,
+          "bookExercise": "Chapter 6 · Organizing Data",
+          "q": [
+            [
+              "الجدول يبيّن عدد الكتب التي قرأها علي. كم كتابًا قرأ علي؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "32"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نقرأ صف علي: ",
+              [
+                "ltr",
+                [
+                  "25"
+                ]
+              ],
+              " كتابًا."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m1-q07",
+          "skill": "mental",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 76,
+          "bookPrintedPage": 76,
+          "bookPdfPage": 76,
+          "bookExercise": "Chapter 7 · Mental Math",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "62 + 45"
+                ]
+              ],
+              " = ؟ (بطريقة ذهنية)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "207"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "107"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "117"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "97"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نجعل أحد العددين عددًا تامًا: ",
+              [
+                "ltr",
+                [
+                  "62 + 45 = 107"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m1-q08",
+          "skill": "div_rem",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Chapter 8 · Division with Remainders",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "97 ÷ 7"
+                ]
+              ],
+              " كم يتبقى؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "7 × 13 = 91"
+                ]
+              ],
+              "، و",
+              [
+                "ltr",
+                [
+                  "97 - 91 = 6"
+                ]
+              ],
+              "، إذن الباقي ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m1-q09",
+          "skill": "big_place",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Chapter 9 · Numbers Bigger than 10,000",
+          "q": [
+            [
+              "في العدد ",
+              [
+                "ltr",
+                [
+                  "377,594"
+                ]
+              ],
+              "، ما الرقم في خانة عشرات الآلاف؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "377,594"
+                ]
+              ],
+              ": رقم خانة عشرات الآلاف هو ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m1-q10",
+          "skill": "vert_mul",
+          "bookUnit": 10,
+          "bookLesson": "10.1",
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Chapter 10 · Vertical Multiplication (Part 1)",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "92 × 4 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "368"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "372"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "364"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "378"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "92 × 4 = 368"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-3-t1-levels-ar-practice-l1-m2",
+      "level": 1,
+      "title": "المستوى الأول · نموذج 2",
+      "note": "تطبيق مباشر · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m2-q01",
+          "skill": "data_read",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 63,
+          "bookPrintedPage": 63,
+          "bookPdfPage": 63,
+          "bookExercise": "Chapter 6 · Organizing Data",
+          "q": [
+            [
+              "الجدول يبيّن عدد الكتب التي قرأها نور. كم كتابًا قرأ نور؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "47"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "22"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نقرأ صف نور: ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              " كتابًا."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m2-q02",
+          "skill": "mental",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 76,
+          "bookPrintedPage": 76,
+          "bookPdfPage": 76,
+          "bookExercise": "Chapter 7 · Mental Math",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "98 + 96"
+                ]
+              ],
+              " = ؟ (بطريقة ذهنية)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "294"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "194"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "204"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "184"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نجعل أحد العددين عددًا تامًا: ",
+              [
+                "ltr",
+                [
+                  "98 + 96 = 194"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m2-q03",
+          "skill": "div_rem",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Chapter 8 · Division with Remainders",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "115 ÷ 8"
+                ]
+              ],
+              " كم يتبقى؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "8 × 14 = 112"
+                ]
+              ],
+              "، و",
+              [
+                "ltr",
+                [
+                  "115 - 112 = 3"
+                ]
+              ],
+              "، إذن الباقي ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m2-q04",
+          "skill": "big_place",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Chapter 9 · Numbers Bigger than 10,000",
+          "q": [
+            [
+              "في العدد ",
+              [
+                "ltr",
+                [
+                  "924,384"
+                ]
+              ],
+              "، ما الرقم في خانة المئات؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "924,384"
+                ]
+              ],
+              ": رقم خانة المئات هو ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m2-q05",
+          "skill": "vert_mul",
+          "bookUnit": 10,
+          "bookLesson": "10.1",
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Chapter 10 · Vertical Multiplication (Part 1)",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "23 × 7 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "161"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "168"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "154"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "171"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "23 × 7 = 161"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m2-q06",
+          "skill": "mul_zero",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 12,
+          "bookPrintedPage": 12,
+          "bookPdfPage": 12,
+          "bookExercise": "Chapter 1 · Rules of Multiplication",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "9 × 9 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "810"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "81"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "72"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب ",
+              [
+                "ltr",
+                [
+                  "9 × 9 = 81"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m2-q07",
+          "skill": "time_convert",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 17,
+          "bookPrintedPage": 17,
+          "bookPdfPage": 17,
+          "bookExercise": "Chapter 2 · Time and Duration",
+          "q": [
+            [
+              "كم دقيقة في ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " ساعات و",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " دقيقة؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "150"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "240"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "210"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "270"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "3 × 60 = 180"
+                ]
+              ],
+              " دقيقة و30، إذن ",
+              [
+                "ltr",
+                [
+                  "210"
+                ]
+              ],
+              " دقيقة."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m2-q08",
+          "skill": "div_share",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Chapter 3 · Division",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "56 ÷ 4 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "140"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "14"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "4 × 14 = 56"
+                ]
+              ],
+              "، إذن ",
+              [
+                "ltr",
+                [
+                  "56 ÷ 4 = 14"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m2-q09",
+          "skill": "add",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 45,
+          "bookPrintedPage": 45,
+          "bookPdfPage": 45,
+          "bookExercise": "Chapter 4 · Addition and Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "483 + 642 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,125"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,135"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,025"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,225"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "483 + 642 = 1,125"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l1-m2-q10",
+          "skill": "len",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 53,
+          "bookPrintedPage": 53,
+          "bookPdfPage": 53,
+          "bookExercise": "Chapter 5 · Length",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " مترًا كم سنتيمترًا؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "800"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "700"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "710"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "600"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "7 × 100 = 700"
+                ]
+              ],
+              " سنتيمترًا."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-3-t1-levels-ar-practice-l2-m1",
+      "level": 2,
+      "title": "المستوى الثاني · نموذج 1",
+      "note": "ربط خطوات أو تمثيلات · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m1-q01",
+          "skill": "mul_missing",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 12,
+          "bookPrintedPage": 12,
+          "bookPdfPage": 12,
+          "bookExercise": "Chapter 1 · Rules of Multiplication",
+          "q": [
+            [
+              "؟ × ",
+              [
+                "ltr",
+                [
+                  "9 = 36"
+                ]
+              ],
+              ". ما العامل الناقص؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "40"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "36 ÷ 9 = 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m1-q02",
+          "skill": "time_between",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 17,
+          "bookPrintedPage": 17,
+          "bookPdfPage": 17,
+          "bookExercise": "Chapter 2 · Time and Duration",
+          "q": [
+            [
+              "يبدأ فيلم الساعة ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " وينتهي ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              ". كم دقيقة مدته؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "75"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "2:15 - 1:15 = 60 دقيقة"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m1-q03",
+          "skill": "div_two_step",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Chapter 3 · Division",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              " حلوى تُوزَّع بالتساوي في كيسين، ثم يُوزَّع كل كيس بالتساوي على ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " أطفال. كم حلوى لكل طفل؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "60 ÷ 2 = 30"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "30 ÷ 6 = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m1-q04",
+          "skill": "add_word",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 45,
+          "bookPrintedPage": 45,
+          "bookPdfPage": 45,
+          "bookExercise": "Chapter 4 · Addition and Subtraction",
+          "q": [
+            [
+              "باع متجر ",
+              [
+                "ltr",
+                [
+                  "577"
+                ]
+              ],
+              " كتابًا يوم السبت و",
+              [
+                "ltr",
+                [
+                  "622"
+                ]
+              ],
+              " يوم الأحد. كم كتابًا في المجموع؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,299"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,099"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,209"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,199"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "577 + 622 = 1,199"
+                ]
+              ],
+              " كتابًا."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m1-q05",
+          "skill": "len_add",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 53,
+          "bookPrintedPage": 53,
+          "bookPdfPage": 53,
+          "bookExercise": "Chapter 5 · Length",
+          "q": [
+            [
+              "حبل طوله ",
+              [
+                "ltr",
+                [
+                  "248"
+                ]
+              ],
+              " سم وآخر ",
+              [
+                "ltr",
+                [
+                  "396"
+                ]
+              ],
+              " سم. ما طولهما معًا بالسنتيمتر؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "644"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "654"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "544"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "744"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "248 + 396 = 644"
+                ]
+              ],
+              " سم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m1-q06",
+          "skill": "data_total",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 63,
+          "bookPrintedPage": 63,
+          "bookPdfPage": 63,
+          "bookExercise": "Chapter 6 · Organizing Data",
+          "q": [
+            [
+              "ثلاثة أرفف تحمل ",
+              [
+                "ltr",
+                [
+                  "34"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "31"
+                ]
+              ],
+              " كتابًا. كم كتابًا في المجموع؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "99"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "79"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "89"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "74"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "34 + 14 + 31 = 79"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m1-q07",
+          "skill": "mental_sub",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 76,
+          "bookPrintedPage": 76,
+          "bookPdfPage": 76,
+          "bookExercise": "Chapter 7 · Mental Math",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "539 - 78"
+                ]
+              ],
+              " = ؟ (بطريقة ذهنية)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "451"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "561"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "461"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "471"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نقرّب ثم نعدّل: ",
+              [
+                "ltr",
+                [
+                  "539 - 78 = 461"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m1-q08",
+          "skill": "div_rem_word",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Chapter 8 · Division with Remainders",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "25"
+                ]
+              ],
+              " تفاحة تُعبَّأ في صناديق، كل صندوق ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " تفاحات… كم تفاحة تبقى دون صندوق؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "25 ÷ 4 = 6"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m1-q09",
+          "skill": "big_add",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Chapter 9 · Numbers Bigger than 10,000",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "83,370 + 8,341 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "91,711"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "92,711"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90,711"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "101,711"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "83,370 + 8,341 = 91,711"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m1-q10",
+          "skill": "vert_mul_carry",
+          "bookUnit": 10,
+          "bookLesson": "10.1",
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Chapter 10 · Vertical Multiplication (Part 1)",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "56 × 6"
+                ]
+              ],
+              " = ؟ (بالطريقة الرأسية مع النقل)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "346"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "336"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "342"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "330"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "56 × 6 = 336"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-3-t1-levels-ar-practice-l2-m2",
+      "level": 2,
+      "title": "المستوى الثاني · نموذج 2",
+      "note": "ربط خطوات أو تمثيلات · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m2-q01",
+          "skill": "data_total",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 63,
+          "bookPrintedPage": 63,
+          "bookPdfPage": 63,
+          "bookExercise": "Chapter 6 · Organizing Data",
+          "q": [
+            [
+              "ثلاثة أرفف تحمل ",
+              [
+                "ltr",
+                [
+                  "17"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "18"
+                ]
+              ],
+              " و",
+              [
+                "ltr",
+                [
+                  "32"
+                ]
+              ],
+              " كتابًا. كم كتابًا في المجموع؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "87"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "67"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "77"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "62"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "17 + 18 + 32 = 67"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m2-q02",
+          "skill": "mental_sub",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 76,
+          "bookPrintedPage": 76,
+          "bookPdfPage": 76,
+          "bookExercise": "Chapter 7 · Mental Math",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "336 - 57"
+                ]
+              ],
+              " = ؟ (بطريقة ذهنية)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "269"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "379"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "279"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "289"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نقرّب ثم نعدّل: ",
+              [
+                "ltr",
+                [
+                  "336 - 57 = 279"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m2-q03",
+          "skill": "div_rem_word",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Chapter 8 · Division with Remainders",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "26"
+                ]
+              ],
+              " تفاحة تُعبَّأ في صناديق، كل صندوق ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " تفاحات… كم تفاحة تبقى دون صندوق؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "26 ÷ 3 = 8"
+                ]
+              ],
+              " والباقي ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m2-q04",
+          "skill": "big_add",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Chapter 9 · Numbers Bigger than 10,000",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "44,582 + 7,554 = ؟"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "52,136"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "53,136"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "51,136"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "62,136"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "44,582 + 7,554 = 52,136"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m2-q05",
+          "skill": "vert_mul_carry",
+          "bookUnit": 10,
+          "bookLesson": "10.1",
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Chapter 10 · Vertical Multiplication (Part 1)",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "72 × 7"
+                ]
+              ],
+              " = ؟ (بالطريقة الرأسية مع النقل)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "514"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "504"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "511"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "497"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "72 × 7 = 504"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m2-q06",
+          "skill": "mul_missing",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 12,
+          "bookPrintedPage": 12,
+          "bookPdfPage": 12,
+          "bookExercise": "Chapter 1 · Rules of Multiplication",
+          "q": [
+            [
+              "؟ × ",
+              [
+                "ltr",
+                [
+                  "8 = 48"
+                ]
+              ],
+              ". ما العامل الناقص؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "48 ÷ 8 = 6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m2-q07",
+          "skill": "time_between",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 17,
+          "bookPrintedPage": 17,
+          "bookPdfPage": 17,
+          "bookExercise": "Chapter 2 · Time and Duration",
+          "q": [
+            [
+              "يبدأ فيلم الساعة ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " وينتهي ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "00"
+                ]
+              ],
+              ". كم دقيقة مدته؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "105"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "75"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "120"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "5:00 - 3:30 = 90 دقيقة"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m2-q08",
+          "skill": "div_two_step",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Chapter 3 · Division",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "96"
+                ]
+              ],
+              " حلوى تُوزَّع بالتساوي في كيسين، ثم يُوزَّع كل كيس بالتساوي على ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " أطفال. كم حلوى لكل طفل؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "48"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "96 ÷ 2 = 48"
+                ]
+              ],
+              "، ثم ",
+              [
+                "ltr",
+                [
+                  "48 ÷ 6 = 8"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m2-q09",
+          "skill": "add_word",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 45,
+          "bookPrintedPage": 45,
+          "bookPdfPage": 45,
+          "bookExercise": "Chapter 4 · Addition and Subtraction",
+          "q": [
+            [
+              "باع متجر ",
+              [
+                "ltr",
+                [
+                  "719"
+                ]
+              ],
+              " كتابًا يوم السبت و",
+              [
+                "ltr",
+                [
+                  "522"
+                ]
+              ],
+              " يوم الأحد. كم كتابًا في المجموع؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,251"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,241"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,341"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,141"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "719 + 522 = 1,241"
+                ]
+              ],
+              " كتابًا."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l2-m2-q10",
+          "skill": "len_add",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 53,
+          "bookPrintedPage": 53,
+          "bookPdfPage": 53,
+          "bookExercise": "Chapter 5 · Length",
+          "q": [
+            [
+              "حبل طوله ",
+              [
+                "ltr",
+                [
+                  "268"
+                ]
+              ],
+              " سم وآخر ",
+              [
+                "ltr",
+                [
+                  "206"
+                ]
+              ],
+              " سم. ما طولهما معًا بالسنتيمتر؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "374"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "574"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "474"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "484"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "268 + 206 = 474"
+                ]
+              ],
+              " سم."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-3-t1-levels-ar-practice-l3-m1",
+      "level": 3,
+      "title": "المستوى الثالث · نموذج 1",
+      "note": "استدلال وتحدٍّ · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m1-q01",
+          "skill": "mul_two_step",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 12,
+          "bookPrintedPage": 12,
+          "bookPdfPage": 12,
+          "bookExercise": "Chapter 1 · Rules of Multiplication",
+          "q": [
+            [
+              "في كل صندوق ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " عبوات، وفي كل عبوة قلمان. كم قلمًا في ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " صناديق؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "35"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "33"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "28"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "5 × 3 × 2 = 30"
+                ]
+              ],
+              " قلمًا."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m1-q02",
+          "skill": "time_plan",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 17,
+          "bookPrintedPage": 17,
+          "bookPdfPage": 17,
+          "bookExercise": "Chapter 2 · Time and Duration",
+          "q": [
+            [
+              "يخرج طالب من المنزل الساعة ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "00"
+                ]
+              ],
+              "، ويسير ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " دقيقة، ودرسه ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              " دقيقة. متى ينتهي الدرس؟"
+            ],
+            [
+              [
+                "8:50"
+              ],
+              [
+                "7:20"
+              ],
+              [
+                "7:50"
+              ],
+              [
+                "7:05"
+              ]
+            ],
+            2,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "10 + 40 = 50"
+                ]
+              ],
+              " دقيقة، و",
+              [
+                "ltr",
+                [
+                  "7:00 + 50 دقيقة = 7:50"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m1-q03",
+          "skill": "div_error",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Chapter 3 · Division",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "20 ÷ 5"
+                ]
+              ],
+              ": أي خارج صحيح؟"
+            ],
+            [
+              [
+                "5"
+              ],
+              [
+                "3"
+              ],
+              [
+                "6"
+              ],
+              [
+                "4"
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "5 × 4 = 20"
+                ]
+              ],
+              "، إذن الخارج ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m1-q04",
+          "skill": "add_estimate",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 45,
+          "bookPrintedPage": 45,
+          "bookPdfPage": 45,
+          "bookExercise": "Chapter 4 · Addition and Subtraction",
+          "q": [
+            [
+              "قدّر ",
+              [
+                "ltr",
+                [
+                  "596 + 830"
+                ]
+              ],
+              " بتقريب كل عدد إلى أقرب مئة."
+            ],
+            [
+              [
+                "1400"
+              ],
+              [
+                "1500"
+              ],
+              [
+                "1300"
+              ],
+              [
+                "1600"
+              ]
+            ],
+            0,
+            [
+              "596 تُقرَّب إلى 600 و830 تُقرَّب إلى 800، إذن التقدير ",
+              [
+                "ltr",
+                [
+                  "1400"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m1-q05",
+          "skill": "length_chain",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 53,
+          "bookPrintedPage": 53,
+          "bookPdfPage": 53,
+          "bookExercise": "Chapter 5 · Length",
+          "q": [
+            [
+              "لوح طوله ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " م ",
+              [
+                "ltr",
+                [
+                  "50"
+                ]
+              ],
+              " سم. إذا قُطع منه متر واحد، كم سنتيمترًا يبقى؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "460"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "450"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "550"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "400"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "5 م 50 سم = 550 سم"
+                ]
+              ],
+              "، و",
+              [
+                "ltr",
+                [
+                  "550 - 100 = 450"
+                ]
+              ],
+              " سم."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m1-q06",
+          "skill": "data_reason",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 63,
+          "bookPrintedPage": 63,
+          "bookPdfPage": 63,
+          "bookExercise": "Chapter 6 · Organizing Data",
+          "q": [
+            [
+              "قرأ علي ",
+              [
+                "ltr",
+                [
+                  "27"
+                ]
+              ],
+              " كتابًا وسارة ",
+              [
+                "ltr",
+                [
+                  "19"
+                ]
+              ],
+              " وعمر ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              ". من قرأ أكثر؟"
+            ],
+            [
+              [
+                "عمر"
+              ],
+              [
+                "نور"
+              ],
+              [
+                "علي"
+              ],
+              [
+                "سارة"
+              ]
+            ],
+            2,
+            [
+              "أكبر عدد هو ",
+              [
+                "ltr",
+                [
+                  "27"
+                ]
+              ],
+              "، إذن هو علي."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m1-q07",
+          "skill": "mental_choose",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 76,
+          "bookPrintedPage": 76,
+          "bookPdfPage": 76,
+          "bookExercise": "Chapter 7 · Mental Math",
+          "q": [
+            [
+              "لحساب ",
+              [
+                "ltr",
+                [
+                  "14"
+                ]
+              ],
+              " + ",
+              [
+                "ltr",
+                [
+                  "58"
+                ]
+              ],
+              "، أي طريقة ذهنية أسهل؟"
+            ],
+            [
+              [
+                "نضرب ثم نجمع"
+              ],
+              [
+                "نقسم ثم نطرح"
+              ],
+              [
+                "نستخدم المسطرة"
+              ],
+              [
+                "نجمع العشرات ثم الآحاد"
+              ]
+            ],
+            3,
+            [
+              "نجمع العشرات أولًا ثم الآحاد: ",
+              [
+                "ltr",
+                [
+                  "14 + 58 = 72"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m1-q08",
+          "skill": "div_rem_reason",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Chapter 8 · Division with Remainders",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "23"
+                ]
+              ],
+              " برتقالة تملأ ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " صناديق سعة كل منها ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " ويتبقى بعضها. هل يكفي الباقي لصندوق كامل آخر؟"
+            ],
+            [
+              [
+                "لا، نحتاج صندوقًا آخر"
+              ],
+              [
+                "نعم، بالضبط"
+              ],
+              [
+                "صندوقان آخران"
+              ],
+              [
+                "لا يمكن المعرفة"
+              ]
+            ],
+            0,
+            [
+              "الباقي ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " والصندوق يحتاج ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              "، إذن نحتاج صندوقًا آخر."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m1-q09",
+          "skill": "big_order",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Chapter 9 · Numbers Bigger than 10,000",
+          "q": [
+            [
+              "أي هذه الأعداد هو الأصغر: ",
+              [
+                "ltr",
+                [
+                  "475,319"
+                ]
+              ],
+              "، ",
+              [
+                "ltr",
+                [
+                  "153,094"
+                ]
+              ],
+              "، ",
+              [
+                "ltr",
+                [
+                  "426,625"
+                ]
+              ],
+              "، ",
+              [
+                "ltr",
+                [
+                  "688,615"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                "475,319"
+              ],
+              [
+                "153,094"
+              ],
+              [
+                "688,615"
+              ],
+              [
+                "426,625"
+              ]
+            ],
+            1,
+            [
+              "بالمقارنة من اليسار، الأصغر هو ",
+              [
+                "ltr",
+                [
+                  "153,094"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m1-q10",
+          "skill": "vert_greater",
+          "bookUnit": 10,
+          "bookLesson": "10.1",
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Chapter 10 · Vertical Multiplication (Part 1)",
+          "q": [
+            [
+              "أي القيمتين أكبر: ناتج ",
+              [
+                "ltr",
+                [
+                  "360"
+                ]
+              ],
+              " × ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " أم العدد ",
+              [
+                "ltr",
+                [
+                  "1,820"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                "متساويان"
+              ],
+              [
+                "لا يمكن المعرفة"
+              ],
+              [
+                "العدد"
+              ],
+              [
+                "الناتج"
+              ]
+            ],
+            2,
+            [
+              "نحسب ",
+              [
+                "ltr",
+                [
+                  "360 × 5 = 1,800"
+                ]
+              ],
+              "، ثم نقارن الناتج بالعدد المعطى."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-3-t1-levels-ar-practice-l3-m2",
+      "level": 3,
+      "title": "المستوى الثالث · نموذج 2",
+      "note": "استدلال وتحدٍّ · 10 أسئلة",
+      "items": [
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m2-q01",
+          "skill": "data_reason",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 63,
+          "bookPrintedPage": 63,
+          "bookPdfPage": 63,
+          "bookExercise": "Chapter 6 · Organizing Data",
+          "q": [
+            [
+              "قرأ علي ",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " كتابًا وسارة ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              " وعمر ",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              ". من قرأ أكثر؟"
+            ],
+            [
+              [
+                "سارة"
+              ],
+              [
+                "نور"
+              ],
+              [
+                "عمر"
+              ],
+              [
+                "علي"
+              ]
+            ],
+            2,
+            [
+              "أكبر عدد هو ",
+              [
+                "ltr",
+                [
+                  "36"
+                ]
+              ],
+              "، إذن هو عمر."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m2-q02",
+          "skill": "mental_choose",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 76,
+          "bookPrintedPage": 76,
+          "bookPdfPage": 76,
+          "bookExercise": "Chapter 7 · Mental Math",
+          "q": [
+            [
+              "لحساب ",
+              [
+                "ltr",
+                [
+                  "44"
+                ]
+              ],
+              " + ",
+              [
+                "ltr",
+                [
+                  "21"
+                ]
+              ],
+              "، أي طريقة ذهنية أسهل؟"
+            ],
+            [
+              [
+                "نضرب ثم نجمع"
+              ],
+              [
+                "نقسم ثم نطرح"
+              ],
+              [
+                "نستخدم المسطرة"
+              ],
+              [
+                "نجمع العشرات ثم الآحاد"
+              ]
+            ],
+            3,
+            [
+              "نجمع العشرات أولًا ثم الآحاد: ",
+              [
+                "ltr",
+                [
+                  "44 + 21 = 65"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m2-q03",
+          "skill": "div_rem_reason",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Chapter 8 · Division with Remainders",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "45"
+                ]
+              ],
+              " برتقالة تملأ ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " صناديق سعة كل منها ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " ويتبقى بعضها. هل يكفي الباقي لصندوق كامل آخر؟"
+            ],
+            [
+              [
+                "لا، نحتاج صندوقًا آخر"
+              ],
+              [
+                "نعم، بالضبط"
+              ],
+              [
+                "صندوقان آخران"
+              ],
+              [
+                "لا يمكن المعرفة"
+              ]
+            ],
+            0,
+            [
+              "الباقي ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " والصندوق يحتاج ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              "، إذن نحتاج صندوقًا آخر."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m2-q04",
+          "skill": "big_order",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Chapter 9 · Numbers Bigger than 10,000",
+          "q": [
+            [
+              "أي هذه الأعداد هو الأصغر: ",
+              [
+                "ltr",
+                [
+                  "528,460"
+                ]
+              ],
+              "، ",
+              [
+                "ltr",
+                [
+                  "334,686"
+                ]
+              ],
+              "، ",
+              [
+                "ltr",
+                [
+                  "694,978"
+                ]
+              ],
+              "، ",
+              [
+                "ltr",
+                [
+                  "742,544"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                "694,978"
+              ],
+              [
+                "334,686"
+              ],
+              [
+                "742,544"
+              ],
+              [
+                "528,460"
+              ]
+            ],
+            1,
+            [
+              "بالمقارنة من اليسار، الأصغر هو ",
+              [
+                "ltr",
+                [
+                  "334,686"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m2-q05",
+          "skill": "vert_greater",
+          "bookUnit": 10,
+          "bookLesson": "10.1",
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Chapter 10 · Vertical Multiplication (Part 1)",
+          "q": [
+            [
+              "أي القيمتين أكبر: ناتج ",
+              [
+                "ltr",
+                [
+                  "685"
+                ]
+              ],
+              " × ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " أم العدد ",
+              [
+                "ltr",
+                [
+                  "2,760"
+                ]
+              ],
+              "؟"
+            ],
+            [
+              [
+                "متساويان"
+              ],
+              [
+                "لا يمكن المعرفة"
+              ],
+              [
+                "العدد"
+              ],
+              [
+                "الناتج"
+              ]
+            ],
+            2,
+            [
+              "نحسب ",
+              [
+                "ltr",
+                [
+                  "685 × 4 = 2,740"
+                ]
+              ],
+              "، ثم نقارن الناتج بالعدد المعطى."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m2-q06",
+          "skill": "mul_two_step",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 12,
+          "bookPrintedPage": 12,
+          "bookPdfPage": 12,
+          "bookExercise": "Chapter 1 · Rules of Multiplication",
+          "q": [
+            [
+              "في كل صندوق ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " عبوات، وفي كل عبوة قلمان. كم قلمًا في ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " صناديق؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "63"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "54"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "56"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "4 × 7 × 2 = 56"
+                ]
+              ],
+              " قلمًا."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m2-q07",
+          "skill": "time_plan",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 17,
+          "bookPrintedPage": 17,
+          "bookPdfPage": 17,
+          "bookExercise": "Chapter 2 · Time and Duration",
+          "q": [
+            [
+              "يخرج طالب من المنزل الساعة ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "00"
+                ]
+              ],
+              "، ويسير ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " دقيقة، ودرسه ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              " دقيقة. متى ينتهي الدرس؟"
+            ],
+            [
+              [
+                "6:50"
+              ],
+              [
+                "6:05"
+              ],
+              [
+                "7:50"
+              ],
+              [
+                "6:20"
+              ]
+            ],
+            0,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "10 + 40 = 50"
+                ]
+              ],
+              " دقيقة، و",
+              [
+                "ltr",
+                [
+                  "6:00 + 50 دقيقة = 6:50"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m2-q08",
+          "skill": "div_error",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Chapter 3 · Division",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "28 ÷ 7"
+                ]
+              ],
+              ": أي خارج صحيح؟"
+            ],
+            [
+              [
+                "6"
+              ],
+              [
+                "4"
+              ],
+              [
+                "5"
+              ],
+              [
+                "3"
+              ]
+            ],
+            1,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "7 × 4 = 28"
+                ]
+              ],
+              "، إذن الخارج ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m2-q09",
+          "skill": "add_estimate",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 45,
+          "bookPrintedPage": 45,
+          "bookPdfPage": 45,
+          "bookExercise": "Chapter 4 · Addition and Subtraction",
+          "q": [
+            [
+              "قدّر ",
+              [
+                "ltr",
+                [
+                  "483 + 637"
+                ]
+              ],
+              " بتقريب كل عدد إلى أقرب مئة."
+            ],
+            [
+              [
+                "1000"
+              ],
+              [
+                "1300"
+              ],
+              [
+                "1100"
+              ],
+              [
+                "1200"
+              ]
+            ],
+            2,
+            [
+              "483 تُقرَّب إلى 500 و637 تُقرَّب إلى 600، إذن التقدير ",
+              [
+                "ltr",
+                [
+                  "1100"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-ar-practice-l3-m2-q10",
+          "skill": "length_chain",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 53,
+          "bookPrintedPage": 53,
+          "bookPdfPage": 53,
+          "bookExercise": "Chapter 5 · Length",
+          "q": [
+            [
+              "لوح طوله ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " م ",
+              [
+                "ltr",
+                [
+                  "50"
+                ]
+              ],
+              " سم. إذا قُطع منه متر واحد، كم سنتيمترًا يبقى؟"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "250"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "160"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "150"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "نحسب: ",
+              [
+                "ltr",
+                [
+                  "2 م 50 سم = 250 سم"
+                ]
+              ],
+              "، و",
+              [
+                "ltr",
+                [
+                  "250 - 100 = 150"
+                ]
+              ],
+              " سم."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

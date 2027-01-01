@@ -1,0 +1,4209 @@
+{
+  "release": "eg-primary-3-levels-t1-v1",
+  "numerals": "western",
+  "language": "en",
+  "mode": "scored",
+  "title": "Primary 3 Mathematics · Models by Level · Test",
+  "note": "Term 1, 2026/2027 · Textbook-based questions, not official exams.",
+  "source": {
+    "title": "Ministry of Education and Technical Education · Primary 3 Mathematics, Term 1 (2026/2027)",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/Math_EN_P3_T1.pdf"
+  },
+  "models": [
+    {
+      "id": "eg-primary-3-t1-levels-en-scored-l1-m1",
+      "level": 1,
+      "title": "Level 1 · Form 1",
+      "note": "Direct application · 10 questions",
+      "items": [
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m1-q01",
+          "skill": "mul_zero",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 12,
+          "bookPrintedPage": 12,
+          "bookPdfPage": 12,
+          "bookExercise": "Chapter 1 · Rules of Multiplication",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "16 × 4 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "68"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "640"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "64"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              "Work out ",
+              [
+                "ltr",
+                [
+                  "16 × 4 = 64"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m1-q02",
+          "skill": "time_convert",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 17,
+          "bookPrintedPage": 17,
+          "bookPdfPage": 17,
+          "bookExercise": "Chapter 2 · Time and Duration",
+          "q": [
+            [
+              "How many minutes are in ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " hours?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "300"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "360"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "240"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "330"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "5 × 60 = 300"
+                ]
+              ],
+              " minutes, so ",
+              [
+                "ltr",
+                [
+                  "300"
+                ]
+              ],
+              " minutes."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m1-q03",
+          "skill": "div_share",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Chapter 3 · Division",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "108 ÷ 9 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "120"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "9 × 12 = 108"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "108 ÷ 9 = 12"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m1-q04",
+          "skill": "add",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 45,
+          "bookPrintedPage": 45,
+          "bookPdfPage": 45,
+          "bookExercise": "Chapter 4 · Addition and Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "812 + 571 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,283"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,483"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,383"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,393"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "812 + 571 = 1,383"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m1-q05",
+          "skill": "len",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 53,
+          "bookPrintedPage": 53,
+          "bookPdfPage": 53,
+          "bookExercise": "Chapter 5 · Length",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " metres is how many centimetres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "810"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "700"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "900"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "800"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 100 = 800"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m1-q06",
+          "skill": "data_read",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 63,
+          "bookPrintedPage": 63,
+          "bookPdfPage": 63,
+          "bookExercise": "Chapter 6 · Organizing Data",
+          "q": [
+            [
+              "The table shows books read by Omar. How many books did Omar read?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "41"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Read the row for Omar: ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " books."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m1-q07",
+          "skill": "mental",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 76,
+          "bookPrintedPage": 76,
+          "bookPdfPage": 76,
+          "bookExercise": "Chapter 7 · Mental Math",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "98 + 26"
+                ]
+              ],
+              " = ? (use a mental method)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "224"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "124"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "134"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "114"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Make a round number: ",
+              [
+                "ltr",
+                [
+                  "98 + 26 = 124"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m1-q08",
+          "skill": "div_rem",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Chapter 8 · Division with Remainders",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "130 ÷ 8"
+                ]
+              ],
+              " leaves what remainder?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 16 = 128"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "130 - 128 = 2"
+                ]
+              ],
+              ", so the remainder is ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m1-q09",
+          "skill": "big_place",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Chapter 9 · Numbers Bigger than 10,000",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "429,916,"
+                ]
+              ],
+              " what is the digit in the Ones place?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "429,916"
+                ]
+              ],
+              ": the Ones digit is ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m1-q10",
+          "skill": "vert_mul",
+          "bookUnit": 10,
+          "bookLesson": "10.1",
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Chapter 10 · Vertical Multiplication (Part 1)",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "98 × 9 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "882"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "891"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "873"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "892"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "98 × 9 = 882"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-3-t1-levels-en-scored-l1-m2",
+      "level": 1,
+      "title": "Level 1 · Form 2",
+      "note": "Direct application · 10 questions",
+      "items": [
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m2-q01",
+          "skill": "data_read",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 63,
+          "bookPrintedPage": 63,
+          "bookPdfPage": 63,
+          "bookExercise": "Chapter 6 · Organizing Data",
+          "q": [
+            [
+              "The table shows books read by Ali. How many books did Ali read?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "22"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "26"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "27"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              "Read the row for Ali: ",
+              [
+                "ltr",
+                [
+                  "22"
+                ]
+              ],
+              " books."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m2-q02",
+          "skill": "mental",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 76,
+          "bookPrintedPage": 76,
+          "bookPdfPage": 76,
+          "bookExercise": "Chapter 7 · Mental Math",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "68 + 53"
+                ]
+              ],
+              " = ? (use a mental method)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "221"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "121"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "131"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "111"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Make a round number: ",
+              [
+                "ltr",
+                [
+                  "68 + 53 = 121"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m2-q03",
+          "skill": "div_rem",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Chapter 8 · Division with Remainders",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "131 ÷ 8"
+                ]
+              ],
+              " leaves what remainder?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "8 × 16 = 128"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "131 - 128 = 3"
+                ]
+              ],
+              ", so the remainder is ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m2-q04",
+          "skill": "big_place",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Chapter 9 · Numbers Bigger than 10,000",
+          "q": [
+            [
+              "In ",
+              [
+                "ltr",
+                [
+                  "903,219,"
+                ]
+              ],
+              " what is the digit in the Ones place?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "903,219"
+                ]
+              ],
+              ": the Ones digit is ",
+              [
+                "ltr",
+                [
+                  "9"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m2-q05",
+          "skill": "vert_mul",
+          "bookUnit": 10,
+          "bookLesson": "10.1",
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Chapter 10 · Vertical Multiplication (Part 1)",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "64 × 9 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "576"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "585"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "567"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "586"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "64 × 9 = 576"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m2-q06",
+          "skill": "mul_zero",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 12,
+          "bookPrintedPage": 12,
+          "bookPdfPage": 12,
+          "bookExercise": "Chapter 1 · Rules of Multiplication",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "14 × 8 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,120"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "112"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "120"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "104"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              "Work out ",
+              [
+                "ltr",
+                [
+                  "14 × 8 = 112"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m2-q07",
+          "skill": "time_convert",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 17,
+          "bookPrintedPage": 17,
+          "bookPdfPage": 17,
+          "bookExercise": "Chapter 2 · Time and Duration",
+          "q": [
+            [
+              "How many minutes are in ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " hours and ",
+              [
+                "ltr",
+                [
+                  "45"
+                ]
+              ],
+              " minutes?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "345"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "435"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "405"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "465"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "6 × 60 = 360"
+                ]
+              ],
+              " minutes and 45 more, so ",
+              [
+                "ltr",
+                [
+                  "405"
+                ]
+              ],
+              " minutes."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m2-q08",
+          "skill": "div_share",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Chapter 3 · Division",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "162 ÷ 9 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "19"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "180"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "9 × 18 = 162"
+                ]
+              ],
+              ", so ",
+              [
+                "ltr",
+                [
+                  "162 ÷ 9 = 18"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m2-q09",
+          "skill": "add",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 45,
+          "bookPrintedPage": 45,
+          "bookPdfPage": 45,
+          "bookExercise": "Chapter 4 · Addition and Subtraction",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "379 + 312 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "691"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "701"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "591"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "791"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "379 + 312 = 691"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l1-m2-q10",
+          "skill": "len",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 53,
+          "bookPrintedPage": 53,
+          "bookPdfPage": 53,
+          "bookExercise": "Chapter 5 · Length",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " metres is how many centimetres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "300"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "200"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "210"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "100"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "2 × 100 = 200"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-3-t1-levels-en-scored-l2-m1",
+      "level": 2,
+      "title": "Level 2 · Form 1",
+      "note": "Linking steps or representations · 10 questions",
+      "items": [
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m1-q01",
+          "skill": "mul_missing",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 12,
+          "bookPrintedPage": 12,
+          "bookPdfPage": 12,
+          "bookExercise": "Chapter 1 · Rules of Multiplication",
+          "q": [
+            [
+              "? × ",
+              [
+                "ltr",
+                [
+                  "9 = 45"
+                ]
+              ],
+              ". What is the missing factor?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "50"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "45 ÷ 9 = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m1-q02",
+          "skill": "time_between",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 17,
+          "bookPrintedPage": 17,
+          "bookPdfPage": 17,
+          "bookExercise": "Chapter 2 · Time and Duration",
+          "q": [
+            [
+              "A film starts at ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " and ends at ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              ". How many minutes is that?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "75"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "45"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "4:15 - 3:15 = 60 minutes"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m1-q03",
+          "skill": "div_two_step",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Chapter 3 · Division",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "48"
+                ]
+              ],
+              " sweets are shared equally into ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " bags, then each bag is shared equally among ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " children. How many sweets does each child get?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "48 ÷ 2 = 24"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "24 ÷ 6 = 4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m1-q04",
+          "skill": "add_word",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 45,
+          "bookPrintedPage": 45,
+          "bookPdfPage": 45,
+          "bookExercise": "Chapter 4 · Addition and Subtraction",
+          "q": [
+            [
+              "A shop sold ",
+              [
+                "ltr",
+                [
+                  "363"
+                ]
+              ],
+              " books on Saturday and ",
+              [
+                "ltr",
+                [
+                  "756"
+                ]
+              ],
+              " on Sunday. How many books in all?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "1,219"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,019"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,129"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "1,119"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "363 + 756 = 1,119"
+                ]
+              ],
+              " books."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m1-q05",
+          "skill": "len_add",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 53,
+          "bookPrintedPage": 53,
+          "bookPdfPage": 53,
+          "bookExercise": "Chapter 5 · Length",
+          "q": [
+            [
+              "A rope is ",
+              [
+                "ltr",
+                [
+                  "143"
+                ]
+              ],
+              " cm and another is ",
+              [
+                "ltr",
+                [
+                  "259"
+                ]
+              ],
+              " cm. What is their total length in centimetres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "402"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "412"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "302"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "502"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "143 + 259 = 402"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m1-q06",
+          "skill": "data_total",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 63,
+          "bookPrintedPage": 63,
+          "bookPdfPage": 63,
+          "bookExercise": "Chapter 6 · Organizing Data",
+          "q": [
+            [
+              "Three shelves hold ",
+              [
+                "ltr",
+                [
+                  "31,"
+                ]
+              ],
+              " ",
+              [
+                "ltr",
+                [
+                  "12"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "25"
+                ]
+              ],
+              " books. How many books in all?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "88"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "68"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "78"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "63"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "31 + 12 + 25 = 68"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m1-q07",
+          "skill": "mental_sub",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 76,
+          "bookPrintedPage": 76,
+          "bookPdfPage": 76,
+          "bookExercise": "Chapter 7 · Mental Math",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "644 - 50"
+                ]
+              ],
+              " = ? (use a mental method)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "584"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "694"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "594"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "604"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Round and adjust: ",
+              [
+                "ltr",
+                [
+                  "644 - 50 = 594"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m1-q08",
+          "skill": "div_rem_word",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Chapter 8 · Division with Remainders",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "29"
+                ]
+              ],
+              " apples are packed ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " to a box. How many apples are left over?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "29 ÷ 8 = 3"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m1-q09",
+          "skill": "big_add",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Chapter 9 · Numbers Bigger than 10,000",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "70,227 + 7,587 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "77,814"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "78,814"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "76,814"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "87,814"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "70,227 + 7,587 = 77,814"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m1-q10",
+          "skill": "vert_mul_carry",
+          "bookUnit": 10,
+          "bookLesson": "10.1",
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Chapter 10 · Vertical Multiplication (Part 1)",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "91 × 9"
+                ]
+              ],
+              " = ? (vertical method, with carrying)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "829"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "819"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "828"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "810"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "91 × 9 = 819"
+                ]
+              ],
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-3-t1-levels-en-scored-l2-m2",
+      "level": 2,
+      "title": "Level 2 · Form 2",
+      "note": "Linking steps or representations · 10 questions",
+      "items": [
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m2-q01",
+          "skill": "data_total",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 63,
+          "bookPrintedPage": 63,
+          "bookPdfPage": 63,
+          "bookExercise": "Chapter 6 · Organizing Data",
+          "q": [
+            [
+              "Three shelves hold ",
+              [
+                "ltr",
+                [
+                  "6,"
+                ]
+              ],
+              " ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " and ",
+              [
+                "ltr",
+                [
+                  "19"
+                ]
+              ],
+              " books. How many books in all?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "51"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "31"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "41"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "26"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "6 + 6 + 19 = 31"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m2-q02",
+          "skill": "mental_sub",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 76,
+          "bookPrintedPage": 76,
+          "bookPdfPage": 76,
+          "bookExercise": "Chapter 7 · Mental Math",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "315 - 22"
+                ]
+              ],
+              " = ? (use a mental method)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "283"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "393"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "293"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "303"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              "Round and adjust: ",
+              [
+                "ltr",
+                [
+                  "315 - 22 = 293"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m2-q03",
+          "skill": "div_rem_word",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Chapter 8 · Division with Remainders",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "37"
+                ]
+              ],
+              " apples are packed ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " to a box. How many apples are left over?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "37 ÷ 5 = 7"
+                ]
+              ],
+              " remainder ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m2-q04",
+          "skill": "big_add",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Chapter 9 · Numbers Bigger than 10,000",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "56,226 + 6,537 = ?"
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "62,763"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "63,763"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "61,763"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "72,763"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "56,226 + 6,537 = 62,763"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m2-q05",
+          "skill": "vert_mul_carry",
+          "bookUnit": 10,
+          "bookLesson": "10.1",
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Chapter 10 · Vertical Multiplication (Part 1)",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "40 × 4"
+                ]
+              ],
+              " = ? (vertical method, with carrying)"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "170"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "160"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "164"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "156"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "40 × 4 = 160"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m2-q06",
+          "skill": "mul_missing",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 12,
+          "bookPrintedPage": 12,
+          "bookPdfPage": 12,
+          "bookExercise": "Chapter 1 · Rules of Multiplication",
+          "q": [
+            [
+              "? × ",
+              [
+                "ltr",
+                [
+                  "8 = 48"
+                ]
+              ],
+              ". What is the missing factor?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "48 ÷ 8 = 6"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m2-q07",
+          "skill": "time_between",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 17,
+          "bookPrintedPage": 17,
+          "bookPdfPage": 17,
+          "bookExercise": "Chapter 2 · Time and Duration",
+          "q": [
+            [
+              "A film starts at ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "30"
+                ]
+              ],
+              " and ends at ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "45"
+                ]
+              ],
+              ". How many minutes is that?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "90"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "105"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "75"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "3:45 - 2:30 = 75 minutes"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m2-q08",
+          "skill": "div_two_step",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Chapter 3 · Division",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "60"
+                ]
+              ],
+              " sweets are shared equally into ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " bags, then each bag is shared equally among ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              " children. How many sweets does each child get?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "30"
+                  ]
+                ]
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "60 ÷ 2 = 30"
+                ]
+              ],
+              ", then ",
+              [
+                "ltr",
+                [
+                  "30 ÷ 6 = 5"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m2-q09",
+          "skill": "add_word",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 45,
+          "bookPrintedPage": 45,
+          "bookPdfPage": 45,
+          "bookExercise": "Chapter 4 · Addition and Subtraction",
+          "q": [
+            [
+              "A shop sold ",
+              [
+                "ltr",
+                [
+                  "237"
+                ]
+              ],
+              " books on Saturday and ",
+              [
+                "ltr",
+                [
+                  "641"
+                ]
+              ],
+              " on Sunday. How many books in all?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "888"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "878"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "978"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "778"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "237 + 641 = 878"
+                ]
+              ],
+              " books."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l2-m2-q10",
+          "skill": "len_add",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 53,
+          "bookPrintedPage": 53,
+          "bookPdfPage": 53,
+          "bookExercise": "Chapter 5 · Length",
+          "q": [
+            [
+              "A rope is ",
+              [
+                "ltr",
+                [
+                  "346"
+                ]
+              ],
+              " cm and another is ",
+              [
+                "ltr",
+                [
+                  "174"
+                ]
+              ],
+              " cm. What is their total length in centimetres?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "420"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "620"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "520"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "530"
+                  ]
+                ]
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "346 + 174 = 520"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-3-t1-levels-en-scored-l3-m1",
+      "level": 3,
+      "title": "Level 3 · Form 1",
+      "note": "Reasoning and challenge · 10 questions",
+      "items": [
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m1-q01",
+          "skill": "mul_two_step",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 12,
+          "bookPrintedPage": 12,
+          "bookPdfPage": 12,
+          "bookExercise": "Chapter 1 · Rules of Multiplication",
+          "q": [
+            [
+              "Each box has ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " packs and each pack has ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " pencils. How many pencils are in ",
+              [
+                "ltr",
+                [
+                  "2"
+                ]
+              ],
+              " boxes?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "22"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "2 × 5 × 2 = 20"
+                ]
+              ],
+              " pencils."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m1-q02",
+          "skill": "time_plan",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 17,
+          "bookPrintedPage": 17,
+          "bookPdfPage": 17,
+          "bookExercise": "Chapter 2 · Time and Duration",
+          "q": [
+            [
+              "A boy leaves home at ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "00,"
+                ]
+              ],
+              " walks ",
+              [
+                "ltr",
+                [
+                  "15"
+                ]
+              ],
+              " minutes and has a ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              "-minute lesson. When does the lesson end?"
+            ],
+            [
+              [
+                "8:55"
+              ],
+              [
+                "7:25"
+              ],
+              [
+                "7:55"
+              ],
+              [
+                "7:10"
+              ]
+            ],
+            2,
+            [
+              [
+                "ltr",
+                [
+                  "15 + 40 = 55"
+                ]
+              ],
+              " minutes, and ",
+              [
+                "ltr",
+                [
+                  "7:00 + 55 minutes = 7:55"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m1-q03",
+          "skill": "div_error",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Chapter 3 · Division",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "24 ÷ 6"
+                ]
+              ],
+              ": which quotient is correct?"
+            ],
+            [
+              [
+                "5"
+              ],
+              [
+                "3"
+              ],
+              [
+                "6"
+              ],
+              [
+                "4"
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "6 × 4 = 24"
+                ]
+              ],
+              ", so the quotient is ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m1-q04",
+          "skill": "add_estimate",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 45,
+          "bookPrintedPage": 45,
+          "bookPdfPage": 45,
+          "bookExercise": "Chapter 4 · Addition and Subtraction",
+          "q": [
+            [
+              "Estimate ",
+              [
+                "ltr",
+                [
+                  "725 + 409"
+                ]
+              ],
+              " by rounding each number to the nearest hundred."
+            ],
+            [
+              [
+                "1100"
+              ],
+              [
+                "1200"
+              ],
+              [
+                "1000"
+              ],
+              [
+                "1300"
+              ]
+            ],
+            0,
+            [
+              "725 rounds to 700 and 409 rounds to 400, so the estimate is ",
+              [
+                "ltr",
+                [
+                  "1100"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m1-q05",
+          "skill": "length_chain",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 53,
+          "bookPrintedPage": 53,
+          "bookPdfPage": 53,
+          "bookExercise": "Chapter 5 · Length",
+          "q": [
+            [
+              "A board is ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " m ",
+              [
+                "ltr",
+                [
+                  "50"
+                ]
+              ],
+              " cm long. If ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " m is cut off, how many centimetres remain?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "360"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "350"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "450"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "300"
+                  ]
+                ]
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "4 m 50 cm = 450 cm"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "450 - 100 = 350"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m1-q06",
+          "skill": "data_reason",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 63,
+          "bookPrintedPage": 63,
+          "bookPdfPage": 63,
+          "bookExercise": "Chapter 6 · Organizing Data",
+          "q": [
+            [
+              "Ali read ",
+              [
+                "ltr",
+                [
+                  "24"
+                ]
+              ],
+              " books, Sara ",
+              [
+                "ltr",
+                [
+                  "32"
+                ]
+              ],
+              " and Omar ",
+              [
+                "ltr",
+                [
+                  "25"
+                ]
+              ],
+              ". Who read the most?"
+            ],
+            [
+              [
+                "Omar"
+              ],
+              [
+                "Nour"
+              ],
+              [
+                "Sara"
+              ],
+              [
+                "Ali"
+              ]
+            ],
+            2,
+            [
+              "The greatest number is ",
+              [
+                "ltr",
+                [
+                  "32"
+                ]
+              ],
+              ", so it is Sara."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m1-q07",
+          "skill": "mental_choose",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 76,
+          "bookPrintedPage": 76,
+          "bookPdfPage": 76,
+          "bookExercise": "Chapter 7 · Mental Math",
+          "q": [
+            [
+              "For ",
+              [
+                "ltr",
+                [
+                  "49"
+                ]
+              ],
+              " + ",
+              [
+                "ltr",
+                [
+                  "52"
+                ]
+              ],
+              ", which mental method is easiest?"
+            ],
+            [
+              [
+                "Multiply, then add"
+              ],
+              [
+                "Divide, then subtract"
+              ],
+              [
+                "Use a ruler"
+              ],
+              [
+                "Add the tens, then the ones"
+              ]
+            ],
+            3,
+            [
+              "Add the tens first, then the ones: ",
+              [
+                "ltr",
+                [
+                  "49 + 52 = 101"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m1-q08",
+          "skill": "div_rem_reason",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Chapter 8 · Division with Remainders",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "57"
+                ]
+              ],
+              " oranges fill ",
+              [
+                "ltr",
+                [
+                  "8"
+                ]
+              ],
+              " boxes of ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " with some left over. Can the leftovers fill one more full box?"
+            ],
+            [
+              [
+                "No, one more box is needed"
+              ],
+              [
+                "Yes, exactly"
+              ],
+              [
+                "Two more boxes"
+              ],
+              [
+                "Cannot tell"
+              ]
+            ],
+            0,
+            [
+              "The remainder is ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " and a full box needs ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              ", so one more box is needed."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m1-q09",
+          "skill": "big_order",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Chapter 9 · Numbers Bigger than 10,000",
+          "q": [
+            [
+              "Which of these numbers is the smallest: ",
+              [
+                "ltr",
+                [
+                  "587,040,"
+                ]
+              ],
+              " ",
+              [
+                "ltr",
+                [
+                  "549,486,"
+                ]
+              ],
+              " ",
+              [
+                "ltr",
+                [
+                  "138,034,"
+                ]
+              ],
+              " ",
+              [
+                "ltr",
+                [
+                  "245,607"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "549,486"
+              ],
+              [
+                "138,034"
+              ],
+              [
+                "587,040"
+              ],
+              [
+                "245,607"
+              ]
+            ],
+            1,
+            [
+              "Comparing from the left, the smallest is ",
+              [
+                "ltr",
+                [
+                  "138,034"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m1-q10",
+          "skill": "vert_greater",
+          "bookUnit": 10,
+          "bookLesson": "10.1",
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Chapter 10 · Vertical Multiplication (Part 1)",
+          "q": [
+            [
+              "Which is greater: the product ",
+              [
+                "ltr",
+                [
+                  "120"
+                ]
+              ],
+              " × ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " or the number ",
+              [
+                "ltr",
+                [
+                  "470"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "They are equal"
+              ],
+              [
+                "Cannot tell"
+              ],
+              [
+                "The product"
+              ],
+              [
+                "The number"
+              ]
+            ],
+            2,
+            [
+              "Work out ",
+              [
+                "ltr",
+                [
+                  "120 × 4 = 480"
+                ]
+              ],
+              ", then compare it with the number given."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eg-primary-3-t1-levels-en-scored-l3-m2",
+      "level": 3,
+      "title": "Level 3 · Form 2",
+      "note": "Reasoning and challenge · 10 questions",
+      "items": [
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m2-q01",
+          "skill": "data_reason",
+          "bookUnit": 6,
+          "bookLesson": "6.1",
+          "bookPage": 63,
+          "bookPrintedPage": 63,
+          "bookPdfPage": 63,
+          "bookExercise": "Chapter 6 · Organizing Data",
+          "q": [
+            [
+              "Ali read ",
+              [
+                "ltr",
+                [
+                  "25"
+                ]
+              ],
+              " books, Sara ",
+              [
+                "ltr",
+                [
+                  "39"
+                ]
+              ],
+              " and Omar ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              ". Who read the most?"
+            ],
+            [
+              [
+                "Omar"
+              ],
+              [
+                "Nour"
+              ],
+              [
+                "Sara"
+              ],
+              [
+                "Ali"
+              ]
+            ],
+            2,
+            [
+              "The greatest number is ",
+              [
+                "ltr",
+                [
+                  "39"
+                ]
+              ],
+              ", so it is Sara."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m2-q02",
+          "skill": "mental_choose",
+          "bookUnit": 7,
+          "bookLesson": "7.1",
+          "bookPage": 76,
+          "bookPrintedPage": 76,
+          "bookPdfPage": 76,
+          "bookExercise": "Chapter 7 · Mental Math",
+          "q": [
+            [
+              "For ",
+              [
+                "ltr",
+                [
+                  "16"
+                ]
+              ],
+              " + ",
+              [
+                "ltr",
+                [
+                  "11"
+                ]
+              ],
+              ", which mental method is easiest?"
+            ],
+            [
+              [
+                "Multiply, then add"
+              ],
+              [
+                "Divide, then subtract"
+              ],
+              [
+                "Use a ruler"
+              ],
+              [
+                "Add the tens, then the ones"
+              ]
+            ],
+            3,
+            [
+              "Add the tens first, then the ones: ",
+              [
+                "ltr",
+                [
+                  "16 + 11 = 27"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m2-q03",
+          "skill": "div_rem_reason",
+          "bookUnit": 8,
+          "bookLesson": "8.1",
+          "bookPage": 85,
+          "bookPrintedPage": 85,
+          "bookPdfPage": 85,
+          "bookExercise": "Chapter 8 · Division with Remainders",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "39"
+                ]
+              ],
+              " oranges fill ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " boxes of ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              " with some left over. Can the leftovers fill one more full box?"
+            ],
+            [
+              [
+                "No, one more box is needed"
+              ],
+              [
+                "Yes, exactly"
+              ],
+              [
+                "Two more boxes"
+              ],
+              [
+                "Cannot tell"
+              ]
+            ],
+            0,
+            [
+              "The remainder is ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " and a full box needs ",
+              [
+                "ltr",
+                [
+                  "5"
+                ]
+              ],
+              ", so one more box is needed."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m2-q04",
+          "skill": "big_order",
+          "bookUnit": 9,
+          "bookLesson": "9.1",
+          "bookPage": 92,
+          "bookPrintedPage": 92,
+          "bookPdfPage": 92,
+          "bookExercise": "Chapter 9 · Numbers Bigger than 10,000",
+          "q": [
+            [
+              "Which of these numbers is the smallest: ",
+              [
+                "ltr",
+                [
+                  "250,290,"
+                ]
+              ],
+              " ",
+              [
+                "ltr",
+                [
+                  "953,392,"
+                ]
+              ],
+              " ",
+              [
+                "ltr",
+                [
+                  "996,681,"
+                ]
+              ],
+              " ",
+              [
+                "ltr",
+                [
+                  "387,593"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "953,392"
+              ],
+              [
+                "250,290"
+              ],
+              [
+                "996,681"
+              ],
+              [
+                "387,593"
+              ]
+            ],
+            1,
+            [
+              "Comparing from the left, the smallest is ",
+              [
+                "ltr",
+                [
+                  "250,290"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m2-q05",
+          "skill": "vert_greater",
+          "bookUnit": 10,
+          "bookLesson": "10.1",
+          "bookPage": 106,
+          "bookPrintedPage": 106,
+          "bookPdfPage": 106,
+          "bookExercise": "Chapter 10 · Vertical Multiplication (Part 1)",
+          "q": [
+            [
+              "Which is greater: the product ",
+              [
+                "ltr",
+                [
+                  "866"
+                ]
+              ],
+              " × ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              " or the number ",
+              [
+                "ltr",
+                [
+                  "2,588"
+                ]
+              ],
+              "?"
+            ],
+            [
+              [
+                "They are equal"
+              ],
+              [
+                "Cannot tell"
+              ],
+              [
+                "The product"
+              ],
+              [
+                "The number"
+              ]
+            ],
+            2,
+            [
+              "Work out ",
+              [
+                "ltr",
+                [
+                  "866 × 3 = 2,598"
+                ]
+              ],
+              ", then compare it with the number given."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m2-q06",
+          "skill": "mul_two_step",
+          "bookUnit": 1,
+          "bookLesson": "1.1",
+          "bookPage": 12,
+          "bookPrintedPage": 12,
+          "bookPdfPage": 12,
+          "bookExercise": "Chapter 1 · Rules of Multiplication",
+          "q": [
+            [
+              "Each box has ",
+              [
+                "ltr",
+                [
+                  "7"
+                ]
+              ],
+              " packs and each pack has ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " pencils. How many pencils are in ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " boxes?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "119"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "108"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "116"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "112"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "4 × 7 × 4 = 112"
+                ]
+              ],
+              " pencils."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m2-q07",
+          "skill": "time_plan",
+          "bookUnit": 2,
+          "bookLesson": "2.1",
+          "bookPage": 17,
+          "bookPrintedPage": 17,
+          "bookPdfPage": 17,
+          "bookExercise": "Chapter 2 · Time and Duration",
+          "q": [
+            [
+              "A boy leaves home at ",
+              [
+                "ltr",
+                [
+                  "6"
+                ]
+              ],
+              ":",
+              [
+                "ltr",
+                [
+                  "00,"
+                ]
+              ],
+              " walks ",
+              [
+                "ltr",
+                [
+                  "10"
+                ]
+              ],
+              " minutes and has a ",
+              [
+                "ltr",
+                [
+                  "40"
+                ]
+              ],
+              "-minute lesson. When does the lesson end?"
+            ],
+            [
+              [
+                "6:50"
+              ],
+              [
+                "6:05"
+              ],
+              [
+                "7:50"
+              ],
+              [
+                "6:20"
+              ]
+            ],
+            0,
+            [
+              [
+                "ltr",
+                [
+                  "10 + 40 = 50"
+                ]
+              ],
+              " minutes, and ",
+              [
+                "ltr",
+                [
+                  "6:00 + 50 minutes = 6:50"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m2-q08",
+          "skill": "div_error",
+          "bookUnit": 3,
+          "bookLesson": "3.1",
+          "bookPage": 33,
+          "bookPrintedPage": 33,
+          "bookPdfPage": 33,
+          "bookExercise": "Chapter 3 · Division",
+          "q": [
+            [
+              [
+                "ltr",
+                [
+                  "9 ÷ 3"
+                ]
+              ],
+              ": which quotient is correct?"
+            ],
+            [
+              [
+                "5"
+              ],
+              [
+                "3"
+              ],
+              [
+                "4"
+              ],
+              [
+                "2"
+              ]
+            ],
+            1,
+            [
+              [
+                "ltr",
+                [
+                  "3 × 3 = 9"
+                ]
+              ],
+              ", so the quotient is ",
+              [
+                "ltr",
+                [
+                  "3"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m2-q09",
+          "skill": "add_estimate",
+          "bookUnit": 4,
+          "bookLesson": "4.1",
+          "bookPage": 45,
+          "bookPrintedPage": 45,
+          "bookPdfPage": 45,
+          "bookExercise": "Chapter 4 · Addition and Subtraction",
+          "q": [
+            [
+              "Estimate ",
+              [
+                "ltr",
+                [
+                  "392 + 165"
+                ]
+              ],
+              " by rounding each number to the nearest hundred."
+            ],
+            [
+              [
+                "500"
+              ],
+              [
+                "800"
+              ],
+              [
+                "600"
+              ],
+              [
+                "700"
+              ]
+            ],
+            2,
+            [
+              "392 rounds to 400 and 165 rounds to 200, so the estimate is ",
+              [
+                "ltr",
+                [
+                  "600"
+                ]
+              ],
+              "."
+            ]
+          ]
+        },
+        {
+          "id": "eg-primary-3-t1-levels-en-scored-l3-m2-q10",
+          "skill": "length_chain",
+          "bookUnit": 5,
+          "bookLesson": "5.1",
+          "bookPage": 53,
+          "bookPrintedPage": 53,
+          "bookPdfPage": 53,
+          "bookExercise": "Chapter 5 · Length",
+          "q": [
+            [
+              "A board is ",
+              [
+                "ltr",
+                [
+                  "4"
+                ]
+              ],
+              " m ",
+              [
+                "ltr",
+                [
+                  "25"
+                ]
+              ],
+              " cm long. If ",
+              [
+                "ltr",
+                [
+                  "1"
+                ]
+              ],
+              " m is cut off, how many centimetres remain?"
+            ],
+            [
+              [
+                [
+                  "ltr",
+                  [
+                    "425"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "275"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "335"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "ltr",
+                  [
+                    "325"
+                  ]
+                ]
+              ]
+            ],
+            3,
+            [
+              [
+                "ltr",
+                [
+                  "4 m 25 cm = 425 cm"
+                ]
+              ],
+              ", and ",
+              [
+                "ltr",
+                [
+                  "425 - 100 = 325"
+                ]
+              ],
+              " cm."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
