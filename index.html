@@ -209,12 +209,12 @@
   });
 })();</script>
 
-/* phone in desktop mode: force the mobile layout so text is readable */
+<script>/* phone in desktop mode: force the mobile layout so text is readable */
 (function(){try{
   var coarse=(window.matchMedia&&window.matchMedia('(pointer: coarse)').matches)||('ontouchstart' in window);
   var sw=Math.min(screen.width||0,screen.height||0);
   if(coarse&&sw>0&&sw<720&&window.innerWidth>720){document.documentElement.classList.add('force-mobile');}
-}catch(e){}})();
+}catch(e){}})();</script>
 
 </body>
 </html>
