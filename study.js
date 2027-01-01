@@ -617,7 +617,7 @@ async function gradeLanding(){
  const secParam=saudiSection?{section:'saudi'}:{};
  if(!valid){
    frame(saudiSection?'المنهج السعودي':'المراحل الدراسية','اختر الفصل الدراسي، ثم المرحلة.',trail);
-   row('الفصل الدراسي',null,[1,2].map(term=>pair(terms[term],term===activeSchoolTerm?null:'قريباً',gradeRoute(Object.assign({term},secParam,st&&data?{stage:st}:{})))));
+   row('الفصل الدراسي',null,[1,2].map(term=>pair(terms[term],(term===activeSchoolTerm||(term===2&&grade8T2Order.length>0))?null:'قريباً',gradeRoute(Object.assign({term},secParam,st&&data?{stage:st}:{})))));
    return;
  }
  trail.push([terms[t],gradeRoute(Object.assign({term:t},secParam,st&&data?{stage:st}:{}))]);

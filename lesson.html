@@ -1,6 +1,6 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <script>window.__SV='69';(function(){try{var ok=function(t){var v=(t||'').trim();if(v&&v!==window.__SV){var u=new URL(location.href);if(u.searchParams.get('v')!==v){u.searchParams.set('v',v);location.replace(u.toString());}}};if(window.fetch){fetch('version.json?cb='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(ok).catch(function(){});}}catch(e){}})();</script>
-<title>التناسب العكسي · منصة الشهد</title><style>
+<title>الدرس · منصة الشهد التعليمية</title><style>
   :root{
     --cream:#F7FBFF; --cream2:#F7FBFF; --mint:#E9F5EE; --olive:#2258EB;
     --olive-d:#132649; --orange:#2258EB; --ink:#132649; --grey:#5B6E8B;
@@ -563,7 +563,7 @@ body.home .hero .peek{display:none}
 (function(){
   var C = {"كورس النسب والتناسب": ["القدرات", "النسب والتناسب", "شرح من الصفر مع أمثلة محلولة، وتمارين على كل جزء من الدرس.", null], "كورس الكسور المتكافئة": ["الرياضيات", "الكسور المتكافئة", "من الفكرة إلى التطبيق، مع تدريب على مسائل الامتحان.", null], "كورس التناسب العكسي": ["القدرات", "التناسب العكسي", "في التناسب الطردي الاتنين بيزيدوا مع بعض. في العكسي، لما واحد يزيد التاني بيقل بنفس النسبة. مثال بسيط: كل ما عدد العمال يزيد، الوقت اللي بيخلصوا فيه الشغل بيقل.", "TIP"], "كورس الموهبة والذكاء": ["موهبة", "الموهبة والذكاء", "أنماط أسئلة موهبة مع حلول مشروحة خطوة بخطوة.", null], "كورس مراجعة الوحدة": ["القدرات", "مراجعة الوحدة", "مراجعة سريعة لكل أفكار الوحدة قبل الاختبار.", null]};
   var q = new URLSearchParams(location.search).get('course') || '';
-  var c = C[q] || C['كورس التناسب العكسي'];
+  var c = C[q];
   if(!c) return;
   document.title = c[1] + ' · منصة الشهد';
   var kick = document.querySelector('.shero .kick');
