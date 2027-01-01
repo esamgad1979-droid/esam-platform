@@ -58,6 +58,24 @@ const load=async(n,version='')=>{if(copyUpdatedBanks.has(n))version=(version?ver
 function frame(title,desc,parts=[]){try{window.scrollTo({top:0,left:0,behavior:'auto'});}catch(e){try{window.scrollTo(0,0);}catch(_){}}const trail=[['الرئيسية','./'],...parts];const back=parts.length?E('div','sbackwrap',A('‹ رجوع',parts[parts.length-1][1]||'./','sback')):null;root.replaceChildren(...(back?[back]:[]),E('nav','sbread',trail.map(([t,u],i)=>[i?'‹ ':null,A(t,u,'sprint')])),proseNumberGap(E('h1',null,title)),desc&&P(desc,'snote'));}
 function row(title,txt,items){root.append(proseNumberGap(E('h2',null,title)),...(txt?[P(txt,'snote')]:[]),E('div','sgrid',items));}
 function card(title,desc,action){return E('article','scell',proseNumberGap(E('h3',null,title)),desc&&P(desc),action);}
+function exam2027Card(grade){
+ const node=el('article',{class:'scell sfeature'});
+ node.style.cssText='position:relative;overflow:hidden;padding:1.45rem 1.2rem 1.3rem;border:2px solid #0E6B5E;border-radius:18px;background:linear-gradient(155deg,#EAF7F2 0%,#FFF8E4 62%,#FDF1D6 100%);box-shadow:0 14px 28px rgba(14,107,94,.18)';
+ const bar=el('span',{'aria-hidden':'true'});
+ bar.style.cssText='position:absolute;top:0;left:0;right:0;height:7px;background:linear-gradient(90deg,#0E6B5E,#C8A03C,#0E6B5E)';
+ const title=el('h3',{class:'sfeature-title'});
+ title.style.cssText='font-size:1.95rem;line-height:1.32;font-weight:800;color:#0B4F45;margin:.2rem 0 .6rem';
+ const year=el('span',{class:'sfeature-year'},'2027');
+ year.style.cssText='color:#B3261E;font-weight:800;letter-spacing:.02em;font-size:1.08em';
+ title.append(document.createTextNode('اختبارات '),year);
+ const desc=P('اختبارات الفصل الدراسي الأول 2027 لهذا الصف: اختبارات تفاعلية وملفات للطباعة.');
+ desc.style.cssText='font-size:1.16rem;line-height:2;color:#3B2F20;margin-bottom:.9rem';
+ const go=el('a',{href:hub({track:'exams-2027-t1',grade}),class:'sbtn','aria-label':'افتح اختبارات 2027'},'افتح');
+ go.style.cssText='display:inline-block;font-size:1.12rem;font-weight:800;padding:.8rem 1.9rem;border:0;border-radius:13px;background:linear-gradient(135deg,#0E6B5E,#12897A);color:#fff;box-shadow:0 7px 16px rgba(14,107,94,.3)';
+ node.append(bar,title,desc,go);
+ return node;
+}
+
 function pair(title,desc,url){return card(title,desc,el('a',{href:url,class:'sbtn','aria-label':'افتح '+title},Q.get('track')==='qudurat'?'افتح '+title:'افتح'));}
 function chip(label,url){return A(label,url,'sbtn primary');}
 function external(label,url){const u=new URL(url);if(!['https:','http:'].includes(u.protocol))throw Error('link');return el('a',{href:u.href,class:'sbtn',target:'_blank',rel:'noopener noreferrer'},label);}
@@ -468,7 +486,7 @@ async function mathLanding(){const country=Q.get('country')==='eg'?'eg':'sa',st=
  if(!avail.includes(g)){root.append(E('h2',null,'الصف'),E('div','schips',avail.map(v=>A(names[v],route({stage:st,grade:v,term:1}),'sbtn'))));return;}
  if(!T){root.append(E('h2',null,'الفصل الدراسي'),E('div','schips',A(term,route({stage:st,grade:g,term:1}),'sbtn')));return;};
  if(country==='eg'){const lessons=await load('egypt-books');const book=lessons[g-1]; const entries=book?.sourceUrl?[card('كتاب الرياضيات · نسخة الطالب',null,external('افتح الكتاب',book.sourceUrl))]:[];if(verifiedEgyptPrepT1.includes(g)){entries.push(pair('نماذج الرياضيات للفصل الأول','10 تفاعلية و10 تدريبية · 30 سؤالًا في كل نموذج.',egRoute({stage:'middle',term:1,grade:g})));entries.push(pair('النماذج الشاملة السابقة','3 نماذج · 40 سؤالًا في كل نموذج.',tests('eg'+g)));}else entries.push(pair('اختبارات رياضيات تفاعلية','نماذج تدريبية مع تصحيح بعد التسليم.',tests('eg'+g)));if(g===3)entries.push(pair('نماذج استرشادية في الرياضيات','10 نماذج في 40 صفحة · نسخة الطالب',mu+'egypt-prep3-term1-math-practice-models.pdf'));row('ملفات المنهج المصري',null,entries);return;}
- if(T&&((st==='secondary'&&(g===10||g===11))||(st==='middle'&&g===9)))root.append(E('div','sgrid sfolders',[pair('اختبارات 2027','اختبارات الفصل الدراسي الأول 2027 لهذا الصف: اختبارات تفاعلية وملفات للطباعة.',hub({track:'exams-2027-t1',grade:g}))]));
+ if(T&&((st==='secondary'&&(g===10||g===11))||(st==='middle'&&g===9)))root.append(E('div','sgrid sfolders',[exam2027Card(g)]));
  const rows=[];if(verifiedSaudiSecondaryT1.includes(g)){rows.push(pair('نماذج الرياضيات للفصل الأول',(g===12?'10 تفاعلية و10 تدريبية · 29 أو 30 سؤالًا حسب النموذج.':'10 تفاعلية و10 تدريبية · 30 سؤالًا في كل نموذج.'),gradeRoute({stage:'secondary',term:1,grade:g})));if(g===10)rows.push(pair('النماذج المشتركة السابقة','10 نماذج سابقة · 29 أو 30 سؤالًا حسب النموذج.',tests('sa10')));}else if([8,9].includes(g)){rows.push(pair('نماذج الرياضيات للفصل الأول','١٠ تفاعلية و١٠ تدريبية · ٣٠ سؤالًا في كل نموذج.',gradeRoute({stage:'middle',term:1,grade:g})));rows.push(pair('النماذج المشتركة السابقة','٢٠ نموذجًا سابقًا · ٤٠ سؤالًا لكل نموذج.',tests('sa'+g)));}else if(verifiedSaudiPrimaryT1.includes(g)){rows.push(pair('نماذج الرياضيات للفصل الأول',(g===6?'١٠ تفاعلية و١٠ تدريبية · ٢٩ أو ٣٠ سؤالًا حسب النموذج.':'١٠ تفاعلية و١٠ تدريبية · ٣٠ سؤالًا في كل نموذج.'),gradeRoute({stage:'primary',term:1,grade:g})));rows.push(pair('النماذج المشتركة السابقة',(g===4?'٢٠ نموذجًا أصليًا · من ٣٨ إلى ٤٠ سؤالًا لكل نموذج.':g===5?'٢٠ نموذجًا أصليًا · ٤٠ سؤالًا لكل نموذج.':'١٠ نماذج أصلية · ٣٠ سؤالًا لكل نموذج.'),tests('sa'+g)));}else if(g<=10)rows.push(pair('نماذج الرياضيات التفاعلية','اختبارات تدريبية مع تصحيح بعد التسليم.',tests('sa'+g)));
  if([3,4,5,6,7,8,9].includes(g))rows.push(pair('الوحدات · الاختبارات المركزية ١٤٤٧','نماذج تدريبية أصلية وروابط التجميع حسب الصف.',hub({track:'central',grade:g})));
  if([3,4,5,6,9,10].includes(g)){for(const [a,t] of [['notes','مذكرة مراجعة'],['a','النموذج الورقي الأول'],['b','النموذج الورقي الثاني']])rows.push(pair(t,'ملف الطالب (PDF).',mu+`g${g}-${a}.pdf`));}
@@ -651,7 +669,7 @@ async function gradeLanding(){
   return;
  }
  frame(gradeLabels[g],stageName+' · '+terms[t],trail);
- if(((g===10||g===11)||(st==='middle'&&g===9))&&t===1)root.append(E('div','sgrid sfolders',[pair('اختبارات 2027','اختبارات الفصل الدراسي الأول 2027 لهذا الصف: اختبارات تفاعلية وملفات للطباعة.',hub({track:'exams-2027-t1',grade:g}))]));
+ if(((g===10||g===11)||(st==='middle'&&g===9))&&t===1)root.append(E('div','sgrid sfolders',[exam2027Card(g)]));
  if(standardGrade&&!Object.hasOwn(gradeFolderSpecs,gradeSection))root.append(E('div','sgrid sfolders',[pair(standard26Title,'النموذج الأول التفاعلي، والنموذج الثاني التدريبي، والنموذج الثالث التفاعلي، والنموذجان الرابع والخامس التفاعليان، وفيديوهات الشرح.',standard26Route())]));
  const scored=[],practice=[],videos=[],library=[],pastScored=[],pastPractice=[];
  if(term2Grade){practice.push(pair('تدريبات الدروس والوحدات','أسئلة الكتاب نفسها · تحقّق من إجابتك بعد كل محاولة.',grade8T2Folder('practice')));scored.push(pair('اختبارات الدروس والوحدات','كل درس، ثم ثلاثة اختبارات لكل وحدة · تظهر الدرجة والشرح بعد التسليم.',grade8T2Folder('interactive')));}
