@@ -1,0 +1,1218 @@
+{
+ "title": "تدريب | مقاييس النزعة المركزية والمدى",
+ "note": "أجب ثم تحقّق من إجابتك. يظهر الشرح بعد المحاولة.",
+ "numerals": "arabic-indic",
+ "lesson": "6-4",
+ "bookPages": [
+  33,
+  34
+ ],
+ "models": [
+  {
+   "id": "sa8t2-l06-04-practice",
+   "title": "تدريب | مقاييس النزعة المركزية والمدى",
+   "items": [
+    {
+     "skill": "المتوسط الحسابي",
+     "q": [
+      [
+       "القائمة الآتية تمثل قيمة مشتريات أسرة عماد اليومية خلال أسبوع (بالريال) من متجر الحي: ٤٦، ٢٢، ١٨، ١٧، ١٨، ٢١، ١٩. أوجد المتوسط الحسابي مقرّبًا إلى أقرب عُشر."
+      ],
+      [
+       "٢٣",
+       "٢١٫٥",
+       "٢٤",
+       "١٩"
+      ],
+      0,
+      [
+       "مجموع القيم ٤٦ + ٢٢ + ١٨ + ١٧ + ١٨ + ٢١ + ١٩ = ١٦١، وعددها ٧، فالمتوسط ",
+       [
+        "frac",
+        [
+         [
+          "top",
+          "١٦١"
+         ],
+         [
+          "bot",
+          "٧"
+         ]
+        ]
+       ],
+       " = ٢٣."
+      ]
+     ]
+    },
+    {
+     "skill": "الوسيط",
+     "q": [
+      [
+       "القائمة الآتية تمثل قيمة مشتريات أسرة عماد اليومية خلال أسبوع (بالريال) من متجر الحي: ٤٦، ٢٢، ١٨، ١٧، ١٨، ٢١، ١٩. أوجد الوسيط."
+      ],
+      [
+       "٢١",
+       "١٩",
+       "١٨",
+       "٢٢"
+      ],
+      1,
+      [
+       "نرتّب تصاعديًّا: ١٧، ١٨، ١٨، ١٩، ٢١، ٢٢، ٤٦. القيمة الوسطى هي ١٩."
+      ]
+     ]
+    },
+    {
+     "skill": "المدى",
+     "q": [
+      [
+       "المسافات التي يقطعها عمال مصنع يوميًّا للوصول إلى مكان عملهم بالكيلومترات هي: ١٥، ١٢، ٦، ٨، ١، ١٧، ٣، ١٠. أوجد المدى."
+      ],
+      [
+       "١٤",
+       "١٦",
+       "١٧",
+       "٩"
+      ],
+      1,
+      [
+       "المدى = أكبر قيمة − أصغر قيمة = ١٧ − ١ = ١٦."
+      ]
+     ]
+    },
+    {
+     "skill": "المتوسط الحسابي",
+     "q": [
+      [
+       "المسافات التي يقطعها عمال مصنع يوميًّا للوصول إلى مكان عملهم بالكيلومترات هي: ١٥، ١٢، ٦، ٨، ١، ١٧، ٣، ١٠. أوجد المتوسط الحسابي."
+      ],
+      [
+       "٨",
+       "٩",
+       "١٠",
+       "١٢"
+      ],
+      1,
+      [
+       "مجموع القيم ٧٢، وعددها ٨، فالمتوسط ",
+       [
+        "frac",
+        [
+         [
+          "top",
+          "٧٢"
+         ],
+         [
+          "bot",
+          "٨"
+         ]
+        ]
+       ],
+       " = ٩."
+      ]
+     ]
+    },
+    {
+     "skill": "الوسيط",
+     "q": [
+      [
+       "درجات خمسة طلاب في مادة الرياضيات هي: ٢٠، ٨، ١٥، ٨، ٩. أوجد الوسيط."
+      ],
+      [
+       "٨",
+       "٩",
+       "١٢",
+       "١٥"
+      ],
+      1,
+      [
+       "نرتّب تصاعديًّا: ٨، ٨، ٩، ١٥، ٢٠. القيمة الوسطى ٩."
+      ]
+     ]
+    },
+    {
+     "skill": "المنوال",
+     "q": [
+      [
+       "درجات خمسة طلاب في مادة الرياضيات هي: ٢٠، ٨، ١٥، ٨، ٩. أوجد المنوال."
+      ],
+      [
+       "٩",
+       "١٥",
+       "٨",
+       "لا يوجد منوال"
+      ],
+      2,
+      [
+       "القيمة ٨ تكرّرت مرتين، وهي الأكثر تكرارًا، فالمنوال ٨."
+      ]
+     ]
+    },
+    {
+     "skill": "المتوسط الحسابي",
+     "q": [
+      [
+       "أعمار إخوة خالد بالسنوات هي: ١٤، ٦، ٥، ١٦، ٢٣. أوجد المتوسط الحسابي."
+      ],
+      [
+       "١٢٫٨",
+       "١٤",
+       "١٦",
+       "١٢"
+      ],
+      0,
+      [
+       "مجموع الأعمار ٦٤، وعددهم ٥، فالمتوسط ",
+       [
+        "frac",
+        [
+         [
+          "top",
+          "٦٤"
+         ],
+         [
+          "bot",
+          "٥"
+         ]
+        ]
+       ],
+       " = ١٢٫٨."
+      ]
+     ]
+    },
+    {
+     "skill": "المدى",
+     "q": [
+      [
+       "أعمار إخوة خالد بالسنوات هي: ١٤، ٦، ٥، ١٦، ٢٣. أوجد المدى."
+      ],
+      [
+       "١٧",
+       "١٨",
+       "١٦",
+       "٢٣"
+      ],
+      1,
+      [
+       "المدى = ٢٣ − ٥ = ١٨."
+      ]
+     ]
+    },
+    {
+     "skill": "المنوال",
+     "q": [
+      [
+       "أسعار أقراص مدمجة لألعاب بالريال: ٣٥، ٣٤، ٣٠، ٣٢، ٣٤، ٣٣، ٣٨، ٣٦. أوجد المنوال."
+      ],
+      [
+       "٣٤",
+       "٣٥",
+       "٣٣",
+       "لا يوجد منوال"
+      ],
+      0,
+      [
+       "القيمة ٣٤ تكرّرت مرتين، وباقي القيم مرة واحدة، فالمنوال ٣٤."
+      ]
+     ]
+    },
+    {
+     "skill": "المدى",
+     "q": [
+      [
+       "أسعار أقراص مدمجة لألعاب بالريال: ٣٥، ٣٤، ٣٠، ٣٢، ٣٤، ٣٣، ٣٨، ٣٦. أوجد المدى."
+      ],
+      [
+       "٦",
+       "٨",
+       "٩",
+       "٣٤"
+      ],
+      1,
+      [
+       "المدى = ٣٨ − ٣٠ = ٨."
+      ]
+     ]
+    },
+    {
+     "skill": "المتوسط الحسابي",
+     "q": [
+      [
+       "أعداد المراجعين لمركز صحي خلال ثمانية أيام هي: ٧٩، ٨٤، ٨١، ٨٤، ٧٣، ٧٥، ٨٠، ٧٨. أوجد المتوسط الحسابي."
+      ],
+      [
+       "٧٩٫٢٥",
+       "٧٩٫٥",
+       "٨٠",
+       "٧٨٫٥"
+      ],
+      0,
+      [
+       "مجموع الأعداد ٦٣٤، وعددها ٨، فالمتوسط ",
+       [
+        "frac",
+        [
+         [
+          "top",
+          "٦٣٤"
+         ],
+         [
+          "bot",
+          "٨"
+         ]
+        ]
+       ],
+       " = ٧٩٫٢٥."
+      ]
+     ]
+    },
+    {
+     "skill": "الوسيط",
+     "q": [
+      [
+       "أعداد المراجعين لمركز صحي خلال ثمانية أيام هي: ٧٩، ٨٤، ٨١، ٨٤، ٧٣، ٧٥، ٨٠، ٧٨. أوجد الوسيط."
+      ],
+      [
+       "٧٩",
+       "٧٩٫٥",
+       "٨٠",
+       "٨١"
+      ],
+      1,
+      [
+       "نرتّب تصاعديًّا: ٧٣، ٧٥، ٧٨، ٧٩، ٨٠، ٨١، ٨٤، ٨٤. الوسيط هو متوسط العددين الأوسطين ",
+       [
+        "frac",
+        [
+         [
+          "top",
+          "٧٩ + ٨٠"
+         ],
+         [
+          "bot",
+          "٢"
+         ]
+        ]
+       ],
+       " = ٧٩٫٥."
+      ]
+     ]
+    },
+    {
+     "skill": "أثر تغيير قيمة على المقاييس",
+     "q": [
+      [
+       "كان عدد ساعات دراسة رغد خلال أربعة أيام متتالية على النحو الآتي: ساعة واحدة، ٣ ساعات، ساعتان، ساعتان. فإذا درست ساعتين بدلًا من ساعة واحدة في اليوم الأول؛ فأيُّ القيم الآتية ستقل؟"
+      ],
+      [
+       "المتوسط",
+       "الوسيط",
+       "المنوال",
+       "المدى"
+      ],
+      3,
+      [
+       "البيانات قبل التغيير: ١، ٢، ٢، ٣، والمدى ٣ − ١ = ٢. وبعده: ٢، ٢، ٢، ٣، والمدى ٣ − ٢ = ١. فالمدى وحده ينقص، أما المتوسط فيزداد والوسيط والمنوال لا يتغيران."
+      ]
+     ]
+    },
+    {
+     "skill": "أي المقاييس يُظهر القيم أكبر",
+     "q": [
+      [
+       "كانت سرعات عدد من السيارات في شارع مزدحم بالكيلومتر/ساعة على النحو الآتي: ٣٨، ٤٢، ٤٤، ٣٨، ٥٠، ٣٥. فأيُّ المقاييس الآتية ستُظهر أن السيارات تسير أسرع؟"
+      ],
+      [
+       "المتوسط",
+       "الوسيط",
+       "المنوال",
+       "المدى"
+      ],
+      0,
+      [
+       "المتوسط ≈ ٤١٫٢، والوسيط ٤٠، والمنوال ٣٨، والمدى ١٥. أعلى هذه القيم هو المتوسط، فهو الذي يُظهر السرعة الأكبر."
+      ]
+     ]
+    },
+    {
+     "skill": "المتوسط الحسابي",
+     "figure": [
+      "svg",
+      {
+       "xmlns": "http://www.w3.org/2000/svg",
+       "viewBox": "0 0 341 240",
+       "width": 341,
+       "height": 240,
+       "role": "img",
+       "aria-label": "جدول سعة بعض ملاعب كرة القدم",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 0,
+         "y": 0,
+         "width": 341,
+         "height": 240,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.4,
+         "rx": 4
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": 118,
+         "y": 8,
+         "width": 215,
+         "height": 32,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 225.5,
+         "y": 30.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "الملعب"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 8,
+         "width": 110,
+         "height": 32,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 63.0,
+         "y": 30.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "السعة بآلاف المتفرجين"
+       ],
+       [
+        "rect",
+        {
+         "x": 118,
+         "y": 40,
+         "width": 215,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 225.5,
+         "y": 62.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ملعب الملك فهد"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 40,
+         "width": 110,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 63.0,
+         "y": 62.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٧٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 118,
+         "y": 72,
+         "width": 215,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 225.5,
+         "y": 94.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ملعب الأمير فيصل بن فهد"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 72,
+         "width": 110,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 63.0,
+         "y": 94.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 118,
+         "y": 104,
+         "width": 215,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 225.5,
+         "y": 126.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ملعب الأمير عبد الله الفيصل"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 104,
+         "width": 110,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 63.0,
+         "y": 126.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 118,
+         "y": 136,
+         "width": 215,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 225.5,
+         "y": 158.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ملعب الأمير محمد بن فهد"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 136,
+         "width": 110,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 63.0,
+         "y": 158.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 118,
+         "y": 168,
+         "width": 215,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 225.5,
+         "y": 190.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "مدينة الأمير عبد العزيز بن مساعد"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 168,
+         "width": 110,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 63.0,
+         "y": 190.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 118,
+         "y": 200,
+         "width": 215,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 225.5,
+         "y": 222.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ملعب الأمير محمد بن عبد العزيز"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 200,
+         "width": 110,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 63.0,
+         "y": 222.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢٠"
+       ]
+      ]
+     ],
+     "q": [
+      "يبيِّن الجدول المجاور سعة بعض ملاعب كرة القدم في المملكة العربية السعودية. أوجد المتوسط الحسابي لسعات هذه الملاعب.",
+      [
+       "٣٦٫٧",
+       "٣٥",
+       "٣٠",
+       "٤٠"
+      ],
+      0,
+      [
+       "مجموع السعات ٧٥ + ٣٥ + ٣٥ + ٣٥ + ٢٠ + ٢٠ = ٢٢٠، وعددها ٦، فالمتوسط ≈ ٣٦٫٧ ألف متفرج."
+      ]
+     ]
+    },
+    {
+     "skill": "أثر القيم المتطرفة",
+     "figure": [
+      "svg",
+      {
+       "xmlns": "http://www.w3.org/2000/svg",
+       "viewBox": "0 0 341 240",
+       "width": 341,
+       "height": 240,
+       "role": "img",
+       "aria-label": "جدول سعة بعض ملاعب كرة القدم",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 0,
+         "y": 0,
+         "width": 341,
+         "height": 240,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.4,
+         "rx": 4
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": 118,
+         "y": 8,
+         "width": 215,
+         "height": 32,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 225.5,
+         "y": 30.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "الملعب"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 8,
+         "width": 110,
+         "height": 32,
+         "fill": "#e8f2d8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 63.0,
+         "y": 30.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "السعة بآلاف المتفرجين"
+       ],
+       [
+        "rect",
+        {
+         "x": 118,
+         "y": 40,
+         "width": 215,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 225.5,
+         "y": 62.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ملعب الملك فهد"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 40,
+         "width": 110,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 63.0,
+         "y": 62.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٧٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 118,
+         "y": 72,
+         "width": 215,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 225.5,
+         "y": 94.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ملعب الأمير فيصل بن فهد"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 72,
+         "width": 110,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 63.0,
+         "y": 94.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 118,
+         "y": 104,
+         "width": 215,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 225.5,
+         "y": 126.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ملعب الأمير عبد الله الفيصل"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 104,
+         "width": 110,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 63.0,
+         "y": 126.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 118,
+         "y": 136,
+         "width": 215,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 225.5,
+         "y": 158.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ملعب الأمير محمد بن فهد"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 136,
+         "width": 110,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 63.0,
+         "y": 158.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٣٥"
+       ],
+       [
+        "rect",
+        {
+         "x": 118,
+         "y": 168,
+         "width": 215,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 225.5,
+         "y": 190.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "مدينة الأمير عبد العزيز بن مساعد"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 168,
+         "width": 110,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 63.0,
+         "y": 190.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 118,
+         "y": 200,
+         "width": 215,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 225.5,
+         "y": 222.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "ملعب الأمير محمد بن عبد العزيز"
+       ],
+       [
+        "rect",
+        {
+         "x": 8,
+         "y": 200,
+         "width": 110,
+         "height": 32,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.0,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 63.0,
+         "y": 222.4,
+         "font-size": 12,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢٠"
+       ]
+      ]
+     ],
+     "q": [
+      "يبيِّن الجدول المجاور سعة بعض ملاعب كرة القدم. هل ستتأثر قيم المتوسط والوسيط والمنوال والمدى إذا استثنينا ملعب الملك فهد؟",
+      [
+       "نعم، المتوسط والمدى يتأثران",
+       "لا، لا تتأثر أي قيمة",
+       "نعم، الوسيط والمنوال يتأثران فقط",
+       "نعم، المنوال وحده يتأثر"
+      ],
+      0,
+      [
+       "بدون ملعب الملك فهد تصبح السعات ٣٥، ٣٥، ٣٥، ٢٠، ٢٠: المتوسط ٢٩ والمدى ١٥، فقد تأثرا. أما الوسيط فبقي ٣٥ والمنوال بقي ٣٥."
+      ]
+     ]
+    },
+    {
+     "skill": "اكتشف الخطأ",
+     "q": [
+      [
+       "أوجد محمد ورامي الوسيط لمجموعة البيانات الآتية: ٦٢، ٦٤، ٦٣، ٦٠، ٦٥، ٦٥، ٧٠. فقال محمد: الوسيط هو ٦٤، وقال رامي: الوسيط هو ٦٠. فأيُّهما إجابته صحيحة؟"
+      ],
+      [
+       "محمد، لأن الوسيط ٦٤",
+       "رامي، لأن الوسيط ٦٠",
+       "كلاهما صحيح",
+       "لا أحد منهما"
+      ],
+      0,
+      [
+       "لا بد من ترتيب البيانات أولًا: ٦٠، ٦٢، ٦٣، ٦٤، ٦٥، ٦٥، ٧٠. القيمة الوسطى ٦٤، فإجابة محمد هي الصحيحة، ورامي أخذ الوسط دون ترتيب."
+      ]
+     ]
+    },
+    {
+     "skill": "التبرير",
+     "q": [
+      [
+       "حدِّد ما إذا كانت العبارة الآتية صحيحة دائمًا أو أحيانًا أو ليست صحيحة أبدًا، وفسّر سبب إجابتك: «كل مقاييس النزعة المركزية تكون من القيم»."
+      ],
+      [
+       "أحيانًا",
+       "دائمًا",
+       "ليست صحيحة أبدًا",
+       "لا يمكن الحكم"
+      ],
+      0,
+      [
+       "الوسيط والمنوال من قيم البيانات، أما المتوسط الحسابي فقد لا يكون من القيم؛ فمتوسط ١، ٢، ٣، ٤ هو ٢٫٥ وليس من القيم. فالعبارة صحيحة أحيانًا."
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
