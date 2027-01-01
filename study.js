@@ -373,7 +373,6 @@ async function qLanding(){
  if(!Object.hasOwn(qSections,section)){
   document.title='القدرات · منصة الشهد';
   frame('القدرات','اختر الكمي أو اللفظي، ثم افتح الشرح أو النماذج التي تحتاجها.',trail);
-  row('سؤال التحدي',null,[pair('تحدي اليوم','خمسة أسئلة قصيرة · تظهر الإجابة والشرح بعد كل سؤال.',hub({track:'quiz',bank:'daily'}))]);
   root.append(E('div','q-area-deck',qAreaPanel(qQuantFolder),qAreaPanel(qVerbalFolder)));
   root.append(E('details','q-start-path',E('summary',null,'ابدأ من هنا · مسار القدرات'),E('div','sgrid',qPathCards())));
   row('نماذج مشتركة ومصادر إضافية',null,[pair(qDec26Title,qDec26Note,qDec26Route()),pair('نماذج كمي ولفظي معًا','نماذج تجمع النوعين في الاختبار نفسه.',qRoute(qMixed)),...['videos','booklets'].map(k=>pair(qSections[k],null,qRoute(k)))]);return;
@@ -469,7 +468,6 @@ function subjects(){frame('المواد','اختر المادة أولًا، ث�
 async function mathLanding(){const country=Q.get('country')==='eg'?'eg':'sa',st=Q.get('stage'),g=Number(Q.get('grade')),T=Q.get('term')==='1';const math=hub({track:'math'}),path=[['المواد',main()],['الرياضيات',math]];
  const names=country==='eg'?{1:'أول إعدادي مصري',2:'ثاني إعدادي مصري',3:'ثالث إعدادي مصري'}:gradeLabels; const avail=country==='eg'?(st==='middle'?[1,2,3]:[]):stages[st]?.[1]||[];const route=(next)=>hub({track:'math',country,...next});
  frame(T&&avail.includes(g)?names[g]+' · '+term:'الرياضيات','اختر المنهج، ثم الفصل الدراسي، ثم المرحلة، ثم الصف.',path);
- row('أحدث ما أُضيف',null,[pair('النماذج الوزارية ٢٠٢٧','الثالث المتوسط · ١٠ نماذج · ٤٠ سؤالًا لكل نموذج.',hub({track:'quiz',bank:'c9-ministry-2027-practice'})),pair('الاختبارات المعيارية ٣ و٤ و٥','الثاني المتوسط · ٥٠ سؤالًا لكل اختبار.',hub({track:'grades',stage:'middle',term:1,grade:8})),pair('محاكاة الاختبارات المركزية ٢٠٢٧','٦ نماذج · ٤٠ سؤالًا · تصحيح فوري بعد كل سؤال.',hub({track:'quiz',bank:'sim-central-2027-practice'}))]);
  root.append(E('div','schips',A('المنهج السعودي',hub({track:'math',country:'sa'}),country==='sa'?'sbtn primary':'sbtn'),A('المنهج المصري',hub({track:'math',country:'eg'}),country==='eg'?'sbtn primary':'sbtn')));
  if(!Q.has('country'))return;
  if(country==='eg'&&!st&&!g){
@@ -2266,7 +2264,7 @@ async function quiz(){const k=Q.get('bank')||'',dec26=qDec26Bank(k),tahBook=tahB
  const tick=()=>{if(!timer||submitted)return;const sec=Math.max(0,Math.ceil((deadline-Date.now())/1000));timer.querySelector('bdi').textContent=quizNum(Math.floor(sec/60))+':'+quizNum(String(sec%60).padStart(2,'0'));expire();};const total=model.items.length,graded=i=>!model.items[i].solutionOnly,possible=model.items.reduce((s,q)=>s+(q.solutionOnly?0:q.points),0);const numericMark=i=>same({...model.items[i],which:kinds[i]},reps[i]);const answerForm=i=>saFractionForm(k,model.items[i]);const formMark=i=>saFractionFormOkay(answerForm(i),reps[i]);const marks=i=>numericMark(i)&&formMark(i);const answered=(i)=>reps[i]!=null&&String(reps[i]).trim()!==''&&(!model.items[i].size||!!kinds[i]);
  function move(i){if(expire())return;at=i;confirm=false;feedback=(!!d.instant&&answered(i))||revealed.has(i)||checked.has(i);draw(true);}function choose(v){if(submitted||expire()||d.guided&&checked.has(at))return;reps[at]=v;confirm=false;checked.delete(at);revealed.delete(at);feedback=!!(d.auto||d.instant);draw(false);if(qInstant)area.querySelector('#sq-feedback')?.focus();else if(d.instant||d.reveal)area.querySelectorAll('.sopts button')[v]?.focus({preventScroll:true});}function submit(){if(submitted||expire())return;if(!confirm&&model.items.some((_,i)=>graded(i)&&!answered(i))){confirm=true;draw(false);return;}complete();}
  function complete(){submitted=true;confirm=false;at=0;stopClock();if(egChapter)root.querySelector('p.snote').textContent=tr('تم تسليم الاختبار. راجع إجاباتك.','Test submitted. Review your answers.');resumeAddress(null);draw(false);const reward=window.alShahdAward;
-  const entry={id:attemptId,title:model.title||d.title,score:model.items.reduce((sum,q,i)=>sum+(marks(i)?q.points:0),0),total:possible,correct:model.items.filter((_,i)=>marks(i)).length,questionCount:model.items.length,at:Date.now(),english:reviewEn,western};
+  const entry={id:attemptId,title:model.title||d.title,score:Math.min(model.items.reduce((sum,q,i)=>sum+(marks(i)?q.points:0),0),possible),total:possible,correct:model.items.filter((_,i)=>marks(i)).length,questionCount:model.items.length,at:Date.now(),english:reviewEn,western};
   const stored=progress?progress.complete(entry,draftKey(model)):{award:reward?.record(),saved:false};
   const earned=reward?.render({...entry,award:stored.award});
   const resultLink=stored.saved?A(tr('عرض النتائج والشهادات المحفوظة','View saved results and certificates'),'result.html','as-progress-open'):P(tr('تعذّر حفظ النتيجة في هذا المتصفح.','This browser could not save the result.'),'snote');
