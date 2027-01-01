@@ -89,7 +89,7 @@ const qVerbalBlendScored='qud-verbal-blend-scored',qVerbalBlendPractice='qud-ver
 const qVerbalBlendBank=k=>k===qVerbalBlendScored||k===qVerbalBlendPractice;
 const qQuantBlendScored='qud-quant-blend-scored',qQuantBlendPractice='qud-quant-blend-practice';
 const qQuantBlendBank=k=>k===qQuantBlendScored||k===qQuantBlendPractice;
-const qDec26Title='تسريبات ديسمبر 2026',qDec26Note='أسئلة مختارة من أحدث إضافات كتابَي اللفظي والكمي',qDec26Section='december-2026-editions';
+const qDec26Title='تسريبات ديسمبر ٢٠٢٦',qDec26Note='أسئلة مختارة من أحدث إضافات كتابَي اللفظي والكمي',qDec26Section='december-2026-editions';
 const qDec26Bank=k=>/^qud-dec26-(verbal|quant)-(scored|practice)$/.exec(k);
 const qDec26Route=()=>qRoute(qDec26Section);
 const qDec26Quiz=(kind,practice=false,model)=>hub({track:'quiz',bank:`qud-dec26-${kind}-${practice?'practice':'scored'}`,...(model?{model}:{})});
@@ -524,11 +524,12 @@ function gradeFolders(view,makeRoute,back,trail,gradeTitle,data,onlyFilled=false
  for(const [title,items] of groups)if(items.length)row(title,null,items);
  return true;
 }
-const stageMapSteps=[['١','افهم الشرح','فيديو قصير يوضّح الفكرة'],['٢','تدرّب','أسئلة بتصحيح بعد كل محاولة'],['٣','اختبر نفسك','اختبار يقيس مستواك ودرجتك']];
+const stageMapSteps=[['١','1','افهم الشرح','فيديو قصير يوضّح الفكرة'],['٢','2','تدرّب','أسئلة بتصحيح بعد كل محاولة'],['٣','3','اختبر نفسك','اختبار يقيس مستواك ودرجتك']];
 const stageMap=()=>{
  const wrap=E('div','sstage-map'),list=E('ol','sstage-list');
  wrap.append(E('p','sstage-title','مسارك في هذا الصف'));
- for(const [n,t,d] of stageMapSteps){const li=E('li','sstage-step');li.append(E('span','sstage-num',n),E('strong','sstage-name',t),E('span','sstage-desc',d));list.append(li);}
+ const western=Number(Q.get('grade'))>=10;
+ for(const [an,wn,t,d] of stageMapSteps){const li=E('li','sstage-step');li.append(E('span','sstage-num',western?wn:an),E('strong','sstage-name',t),E('span','sstage-desc',d));list.append(li);}
  wrap.append(list);return wrap;
 };
 const grade7Lessons={

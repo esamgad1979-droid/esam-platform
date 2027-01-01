@@ -382,6 +382,7 @@ body{color:#214d84}
   var feedback = document.getElementById('practice-feedback'), hint = document.getElementById('quiz-hint'), modeLabel = document.getElementById('quiz-mode-label'),
       modeSwitch = document.getElementById('quiz-mode-switch');
   if (!qh || !optsBox || !nextBtn || !skipBtn || !hint || !qeq || !QS.length) return;
+  var arDig = function (v) { return String(v).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
   var ready = document.getElementById('exam-ready'), timer = document.getElementById('exam-clock'),
       steps = document.querySelectorAll('#quiz-section > .rv'), deadline = 0, timerId, done = false;
   var progress = window.alShahdProgress, key = 'legacy:exam', attemptId, version, saved;
@@ -505,7 +506,7 @@ body{color:#214d84}
   function tick() {
     if (done || !deadline || expire()) return;
     var seconds = Math.ceil((deadline - Date.now()) / 1000);
-    timer.querySelector('bdi').textContent = Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0');
+    timer.querySelector('bdi').textContent = arDig(Math.floor(seconds / 60)) + ':' + arDig(String(seconds % 60).padStart(2, '0'));
   }
 
   function finish(expired) {
@@ -556,7 +557,7 @@ body{color:#214d84}
   var minutes = Math.max(5, 5 * Math.ceil(QS.length * 2 / 5));
   steps.forEach(function (x) { x.hidden = true; });
   var instructions = document.createElement('p'), start = document.createElement('button');
-  instructions.textContent = 'المدة: ' + minutes + ' دقيقة. يبدأ المؤقت عند الضغط على «ابدأ الاختبار». تُسلَّم الإجابات تلقائيًا عند انتهاء الوقت. يمكن استئناف المحاولة في هذا المتصفح، ولا يتوقف المؤقت عند الخروج.';
+  instructions.textContent = 'المدة: ' + arDig(minutes) + ' دقيقة. يبدأ المؤقت عند الضغط على «ابدأ الاختبار». تُسلَّم الإجابات تلقائيًا عند انتهاء الوقت. يمكن استئناف المحاولة في هذا المتصفح، ولا يتوقف المؤقت عند الخروج.';
   start.textContent = saved ? 'استئناف المحاولة' : 'ابدأ الاختبار'; start.type = 'button';
   ready.replaceChildren(instructions, start); ready.hidden = false;
   function startExam() {
