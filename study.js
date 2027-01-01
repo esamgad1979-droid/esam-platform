@@ -650,7 +650,7 @@ async function gradeLanding(){
   return;
  }
  frame(gradeLabels[g],stageName+' · '+terms[t],trail);
- if((g===10||g===11)&&t===1)root.append(E('div','sgrid sfolders',[pair('اختبارات 2027','اختبارات الفصل الدراسي الأول 2027 لهذا الصف: اختبارات تفاعلية وملفات للطباعة.',hub({track:'exams-2027-t1',grade:g}))]));
+ if(((g===10||g===11)||(st==='middle'&&g===9))&&t===1)root.append(E('div','sgrid sfolders',[pair('اختبارات 2027','اختبارات الفصل الدراسي الأول 2027 لهذا الصف: اختبارات تفاعلية وملفات للطباعة.',hub({track:'exams-2027-t1',grade:g}))]));
  if(standardGrade&&!Object.hasOwn(gradeFolderSpecs,gradeSection))root.append(E('div','sgrid sfolders',[pair(standard26Title,'النموذج الأول التفاعلي، والنموذج الثاني التدريبي، والنموذج الثالث التفاعلي، والنموذجان الرابع والخامس التفاعليان، وفيديوهات الشرح.',standard26Route())]));
  const scored=[],practice=[],videos=[],library=[],pastScored=[],pastPractice=[];
  if(term2Grade){practice.push(pair('تدريبات الدروس والوحدات','أسئلة الكتاب نفسها · تحقّق من إجابتك بعد كل محاولة.',grade8T2Folder('practice')));scored.push(pair('اختبارات الدروس والوحدات','كل درس، ثم ثلاثة اختبارات لكل وحدة · تظهر الدرجة والشرح بعد التسليم.',grade8T2Folder('interactive')));}
@@ -2425,9 +2425,14 @@ async function modelsLanding(){
  draw();
 }
 async function saExams2027(){
- frame('اختبارات 2027 - الترم الأول','اختبارات الصفوف الثانوية للفصل الدراسي الأول، مجمّعة في مكان واحد.',[['المراحل الدراسية',gradeRoute()],['المرحلة الثانوية',gradeRoute({stage:'secondary',term:1})]]);
- const tests=bank=>hub({track:'quiz',bank});
  const eg2027Grade=Number(Q.get('grade'))||null;
+ const g9row=eg2027Grade===9;
+ frame('اختبارات 2027 - الترم الأول','اختبارات الصفوف الثانوية والمتوسطة للفصل الدراسي الأول، مجمّعة في مكان واحد.',g9row?[['المراحل الدراسية',gradeRoute()],['المرحلة المتوسطة',gradeRoute({stage:'middle',term:1})]]:[['المراحل الدراسية',gradeRoute()],['المرحلة الثانوية',gradeRoute({stage:'secondary',term:1})]]);
+ const tests=bank=>hub({track:'quiz',bank});
+ if(!eg2027Grade||eg2027Grade===9)row('ثالث متوسط',null,[
+  pair('مذكرة مراجعة الرياضيات · الفصل الدراسي الأول (PDF)','20 صفحة · أسئلة فقط · للطباعة.',mu+'g9-review-booklet.pdf'),
+  pair('نموذج إجابة مذكرة المراجعة (PDF)','20 صفحة · حل كل سؤال بالخطوات · راجعه بعد الحل.',mu+'g9-review-key.pdf')
+ ]);
  if(!eg2027Grade||eg2027Grade===10)row('الأول الثانوي',null,[
   pair('اختبار 1-1 · النموذج الأول · تدريبي','46 سؤالًا · الدرجة من 29 · تصحيح وشرح بعد كل سؤال.',tests('sa-secondary-1-t1-exam-a-practice')),
   pair('اختبار 1-1 · النموذج الأول · تفاعلي','46 سؤالًا · الدرجة من 29 · تظهر الدرجة والشرح بعد التسليم.',tests('sa-secondary-1-t1-exam-a-scored')),
