@@ -50,6 +50,20 @@
     const clean = raw.replace(/^(?:تدريب|اختبار\s+تفاعلي|اختبار)\s*[|·-]\s*/u, '').trim();
     return clean || raw || fallback;
   }
+
+  const SEAL_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"><defs><path id="arcTop" d="M 62,200 A 138,138 0 0 1 338,200"/><path id="arcBot" d="M 62,200 A 138,138 0 0 0 338,200"/></defs><circle cx="200" cy="200" r="181" fill="none" stroke="#0E6B5E" stroke-width="6.5"/><circle cx="200" cy="200" r="170" fill="none" stroke="#C8A03C" stroke-width="1.4"/><circle cx="200" cy="200" r="122" fill="none" stroke="#0E6B5E" stroke-width="1.6"/><circle cx="200" cy="200" r="116" fill="none" stroke="#C8A03C" stroke-width="0.9"/><g font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-weight="700" fill="#0E6B5E" direction="rtl"><text font-size="31"><textPath href="#arcTop" startOffset="50%" text-anchor="middle">منصة الشهد التعليمية</textPath></text></g><g font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-weight="700" fill="#B8933A" direction="rtl"><text font-size="28"><textPath href="#arcBot" startOffset="50%" text-anchor="middle">عصام جاد</textPath></text></g><g fill="#C8A03C"><rect x="56" y="196" width="8" height="8" transform="rotate(45 60 200)"/><rect x="336" y="196" width="8" height="8" transform="rotate(45 340 200)"/></g><g transform="translate(200,200)"><polygon points="0,-52 45,-26 45,26 0,52 -45,26 -45,-26" fill="none" stroke="#C8A03C" stroke-width="1.7"/><polygon points="0,-44 38,-22 38,22 0,44 -38,22 -38,-22" fill="none" stroke="#0E6B5E" stroke-width="0.9"/><text x="0" y="8" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-weight="700" font-size="31" fill="#0E6B5E">الشهد</text><text x="0" y="82" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-weight="400" font-size="14" fill="#B8933A">مسؤول المنصة</text></g></svg>';
+  let sealSeq = 0;
+  function sealNode() {
+    const wrap = node('span', 'as-award-seal');
+    wrap.setAttribute('aria-hidden', 'true');
+    wrap.style.cssText = 'display:inline-block;width:132px;height:132px;flex:0 0 auto';
+    const id = ++sealSeq;
+    wrap.innerHTML = SEAL_SVG.replace(/arcTop/g, 'arcTop' + id).replace(/arcBot/g, 'arcBot' + id);
+    const svg = wrap.firstElementChild;
+    if (svg) { svg.setAttribute('width', '132'); svg.setAttribute('height', '132'); svg.style.width = '100%'; svg.style.height = '100%'; }
+    return wrap;
+  }
+
   function clearPrint() {
     printCard?.remove();
     printCard = null;
@@ -107,7 +121,10 @@
     giver.dir = 'rtl';
     giver.lang = 'ar';
     signature.append(giver, document.createTextNode(w.role));
-    cert.append(node('p', 'as-award-brand', w.brand), node('h3', '', w.title), body, ...(facts ? [facts] : []), signature, node('p', 'as-award-note', w.note));
+    const signRow = node('div', 'as-award-signrow');
+    signRow.style.cssText = 'display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:.55rem 0 .2rem';
+    signRow.append(signature, sealNode());
+    cert.append(node('p', 'as-award-brand', w.brand), node('h3', '', w.title), body, ...(facts ? [facts] : []), signRow, node('p', 'as-award-note', w.note));
     const print = node('button', 'as-award-print-button', w.print);
     print.type = 'button';
     print.addEventListener('click', () => printCertificate(cert));
