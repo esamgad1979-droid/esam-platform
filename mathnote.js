@@ -23,7 +23,7 @@
  * and ٪ percentages.
  */
 (function () {
-  if (window.MN && window.MN.version === 'mn-12') return;
+  if (window.MN && window.MN.version === 'mn-13') return;
 
   var AR = /[\u0660-\u0669\u06F0-\u06F9]/;
   var AR_LETTER = /[\u0621-\u064A]/;
@@ -389,8 +389,10 @@
         var b3 = prev();
         // the exponent is written in the same numerals as the base: an Arabic-Indic
         // base takes an Arabic-Indic exponent, a Latin base keeps Latin digits
-        var baseTxt = b3 && b3.textContent ? b3.textContent : '';
-        if (/[\u0660-\u0669]/.test(baseTxt) && !/[0-9]/.test(baseTxt)) {
+        // prev() is a plain string for a letter run, an element otherwise
+        var baseTxt = b3 == null ? '' : (typeof b3 === 'string' ? b3 : (b3.textContent || ''));
+        var arabicBase = /[\u0621-\u064A\u0660-\u0669]/.test(baseTxt) && !/[A-Za-z0-9]/.test(baseTxt);
+        if (arabicBase) {
           expTxt = expTxt.replace(/[0-9]/g, function (d) { return String.fromCharCode(0x0660 + (+d)); });
         }
         if (b3) setPrev(power(b3, num(expTxt), dir));
@@ -605,7 +607,7 @@
     return [];
   }
 
-  window.MN = { version: 'mn-12', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
+  window.MN = { version: 'mn-13', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
 })();
 
 /* ---------- hook: make the site's math renderers use this one ---------- */
