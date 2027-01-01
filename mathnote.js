@@ -23,7 +23,7 @@
  * and ٪ percentages.
  */
 (function () {
-  if (window.MN && window.MN.version === 'mn-13') return;
+  if (window.MN && window.MN.version === 'mn-14') return;
 
   var AR = /[\u0660-\u0669\u06F0-\u06F9]/;
   var AR_LETTER = /[\u0621-\u064A]/;
@@ -541,6 +541,15 @@
       if (ch === '(' || ch === '[') {
         // a bracket group counts as math only when a formula starts inside it
         mathish = /[0-9\u0660-\u0669\u221A\u221B\u221C\u2212+-]/.test(s[i + 1] || '');
+        // ...or when the group is Arabic words and an exponent follows the closing
+        // bracket: (نصف القطر)² and (س)²⁰١٦ are bases. Prose parentheses never have
+        // an exponent after them, so they stay prose.
+        if (!mathish) {
+          var cb0 = matchBracket(s, i);
+          var inner0 = cb0 > 0 ? s.slice(i + 1, cb0) : '';
+          if (cb0 > 0 && /[\u0621-\u064A]/.test(inner0) && !/[A-Za-z0-9]/.test(inner0) &&
+              /^\s*(?:\^|[\u2070\u00B9\u00B2\u00B3\u2074-\u2079\u207A\u207B]|<sup>)/u.test(s.slice(cb0 + 1))) mathish = true;
+        }
       }
       if (!mathish) {
         var j0 = i + 1;
@@ -607,7 +616,7 @@
     return [];
   }
 
-  window.MN = { version: 'mn-13', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
+  window.MN = { version: 'mn-14', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
 })();
 
 /* ---------- hook: make the site's math renderers use this one ---------- */
