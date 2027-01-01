@@ -23,7 +23,7 @@
  * and ٪ percentages.
  */
 (function () {
-  if (window.MN && window.MN.version === 'mn-11') return;
+  if (window.MN && window.MN.version === 'mn-12') return;
 
   var AR = /[\u0660-\u0669\u06F0-\u06F9]/;
   var AR_LETTER = /[\u0621-\u064A]/;
@@ -454,6 +454,11 @@
           setPrev(frac([b5], [ml5[0]], dir));
           i += 1 + ml5[0].length; continue;
         }
+        // a root as the denominator: 1/√3 stacks instead of printing a bare slash
+        if (b5 && /[\u221A\u221B\u221C]/.test(s[i + 1] || '')) {
+          var rr5 = readRoot(s, i + 1, dir);
+          if (rr5 && rr5.node) { setPrev(frac([b5], [rr5.node], dir)); i = rr5.end; continue; }
+        }
       }
 
       // Arabic word fraction: "٤ على ٧"
@@ -515,7 +520,7 @@
     // "=" or "+" lands at the start of the next line beside the previous
     // equation's comma. A no-break space on both sides keeps the equation whole.
     s = s.replace(BINOP_GLUE, '\u00A0$1\u00A0');
-    if (!/[0-9\u0660-\u0669\u06F0-\u06F9\u221A\u221B\u221C<]/.test(s)) return [s];
+    if (!/[0-9\u0660-\u0669\u06F0-\u06F9\u221A\u221B\u221C<\u2070\u00B9\u00B2\u00B3\u2074-\u2079\u207A\u207B]/.test(s)) return [s];
     // A string with no Arabic letters is one formula: Latin letters mean LTR flow.
     if (!AR_LETTER.test(s)) {
       var bare = s.replace(/<\/?(?:sup|sub)>/g, '');
@@ -600,7 +605,7 @@
     return [];
   }
 
-  window.MN = { version: 'mn-11', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
+  window.MN = { version: 'mn-12', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
 })();
 
 /* ---------- hook: make the site's math renderers use this one ---------- */
