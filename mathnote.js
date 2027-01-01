@@ -23,7 +23,7 @@
  * and ٪ percentages.
  */
 (function () {
-  if (window.MN && window.MN.version === 'mn-10') return;
+  if (window.MN && window.MN.version === 'mn-11') return;
 
   var AR = /[\u0660-\u0669\u06F0-\u06F9]/;
   var AR_LETTER = /[\u0621-\u064A]/;
@@ -528,6 +528,9 @@
     while (i < s.length) {
       var ch = s[i];
       var mathish = MATH_CH.test(ch) || RAISED.indexOf(ch) >= 0 || s.startsWith('<sup>', i);
+      // a letter that is the base of a power or a fraction starts the formula:
+      // "س^٣" and "س/٢" are one run, not a word followed by a stray caret
+      if (!mathish && /[\u0621-\u064A]/.test(ch) && /[\^\/\u2070\u00B9\u00B2\u00B3\u2074-\u2079\u207A\u207B]/.test(s[i + 1] || '')) mathish = true;
       if (ch === '(' || ch === '[') {
         // a bracket group counts as math only when a formula starts inside it
         mathish = /[0-9\u0660-\u0669\u221A\u221B\u221C\u2212+-]/.test(s[i + 1] || '');
@@ -537,6 +540,8 @@
         while (j0 < s.length) {
           var c0 = s[j0];
           if (MATH_CH.test(c0) || RAISED.indexOf(c0) >= 0 || s.startsWith('<sup>', j0)) break;
+          // a letter that starts a power or a fraction belongs to the formula
+          if (/[\u0621-\u064A]/.test(c0) && /[\^\/\u2070\u00B9\u00B2\u00B3\u2074-\u2079\u207A\u207B]/.test(s[j0 + 1] || '')) break;
           j0++;
         }
         out.push(s.slice(i, j0));
@@ -547,11 +552,13 @@
         var c = s[j];
         if (c === '(' || c === '[') depth++;
         if (c === ')' || c === ']') depth = Math.max(0, depth - 1);
-        var ok = MATH_CH.test(c) || RAISED.indexOf(c) >= 0 || (depth > 0 && c === ' ');
+        var ok = MATH_CH.test(c) || RAISED.indexOf(c) >= 0 || (depth > 0 && (c === ' ' || c === '\u00A0')) || (depth > 0 && /[\u0621-\u064A]/.test(c));
+        // the first character of a run may be the Arabic letter base of "س^٣" or "س/٢"
+        if (!ok && run === '' && /[\u0621-\u064A]/.test(c) && /[\^\/\u2070\u00B9\u00B2\u00B3\u2074-\u2079\u207A\u207B]/.test(s[j + 1] || '')) ok = true;
         // a letter directly after / or ^ belongs to the formula (denominator, exponent)
         if (!ok && /[\/^]\s*$/.test(run) && /[\u0621-\u064A]/.test(c)) ok = true;
         // a space inside a non-Arabic formula run does not end the run
-        if (!ok && c === ' ' && !/[\u0621-\u064A]/.test(run)) {
+        if (!ok && (c === ' ' || c === '\u00A0') && !/[\u0621-\u064A]/.test(run)) {
           var k9 = j;
           while (k9 < s.length && s[k9] === ' ') k9++;
           if (k9 < s.length && (MATH_CH.test(s[k9]) || RAISED.indexOf(s[k9]) >= 0)) ok = true;
@@ -593,7 +600,7 @@
     return [];
   }
 
-  window.MN = { version: 'mn-10', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
+  window.MN = { version: 'mn-11', render: render, text: text, parseMath: parseMath, root: root, power: power, frac: frac };
 })();
 
 /* ---------- hook: make the site's math renderers use this one ---------- */
