@@ -303,11 +303,11 @@ html.force-mobile .radsign,html.force-mobile .sradicand{border-top-width:4px}
 html.force-mobile .sactions button{color:#132649 !important;font-weight:800 !important}
 html.force-mobile .sopts button{color:#111 !important}
 #rg-note{margin:12px 0 0;font-size:12px;line-height:1.7;color:#41536e;font-weight:600}
-#rg-x{position:absolute;top:8px;inset-inline-start:10px;inline-size:34px;block-size:34px;margin:0;padding:0;border:0;border-radius:50%;background:#eef3fb;color:#132649;font:800 22px/1 'Readex Pro',sans-serif;cursor:pointer}
-#rg-x:hover{background:#dde8f7}
-#rg-skip{margin-block-start:4px !important;inline-size:100% !important;background:transparent !important;color:#1b3a6b !important;font:700 15px/1.4 'Readex Pro',sans-serif !important;padding:10px 8px !important;border:0 !important;border-radius:10px !important;text-decoration:underline;cursor:pointer}
-html.force-mobile #rg-x{inline-size:52px;block-size:52px;font-size:32px}
-html.force-mobile #rg-skip{font-size:26px !important}
+#rg-card #rg-x{position:absolute;top:8px;inset-inline-start:10px;inline-size:34px;block-size:34px;margin:0;padding:0;border:0;border-radius:50%;background:#eef3fb;color:#132649;font:800 22px/1 'Readex Pro',sans-serif;cursor:pointer;line-height:34px;text-align:center}
+#rg-card #rg-x:hover{background:#dde8f7}
+#rg-card #rg-skip{margin-block-start:4px !important;inline-size:100% !important;background:transparent !important;color:#1b3a6b !important;font:700 15px/1.4 'Readex Pro',sans-serif !important;padding:10px 8px !important;border:0 !important;border-radius:10px !important;text-decoration:underline;cursor:pointer}
+html.force-mobile #rg-card #rg-x{inline-size:52px;block-size:52px;line-height:52px;font-size:32px}
+html.force-mobile #rg-card #rg-skip{font-size:26px !important}
 html.force-mobile #rg-note{font-size:19px}
 </style>
 <script id="reg-gate-v1">
@@ -332,10 +332,10 @@ html.force-mobile #rg-note{font-size:19px}
       fetch(EP,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8'},body:b.toString()});
     }catch(e){}
   }
-  var onDone=null, dismissed=false;
-  function dismissGate(){ dismissed=true; var ov=document.getElementById('rg-ov'); if(ov) ov.remove(); var cb=onDone; onDone=null; if(cb){ try{ cb(); }catch(e){} } }
-  function openModal(after){
-    onDone=after||null;
+  var onDone=null, onDoneStart=false, dismissed=false;
+  function dismissGate(){ dismissed=true; var ov=document.getElementById('rg-ov'); if(ov) ov.remove(); var cb=onDone, run=onDoneStart; onDone=null; onDoneStart=false; if(cb&&run){ try{ cb(); }catch(e){} } }
+  function openModal(after,isStart){
+    onDone=after||null; onDoneStart=!!isStart;
     if(document.getElementById('rg-ov')) return;
     var ov=document.createElement('div'); ov.id='rg-ov';
     var card=document.createElement('div'); card.id='rg-card';
@@ -366,7 +366,7 @@ html.force-mobile #rg-note{font-size:19px}
   }
   function gateStart(el){
     if(stored()) return false;
-    openModal(function(){ try{ el.click(); }catch(e){} });
+    openModal(function(){ try{ el.click(); }catch(e){} },true);
     return true;
   }
   document.addEventListener('click',function(ev){
