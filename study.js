@@ -472,6 +472,7 @@ async function mathLanding(){const country=Q.get('country')==='eg'?'eg':'sa',st=
  if([3,4,5,6,7,8,9].includes(g))rows.push(pair('الوحدات · الاختبارات المركزية ١٤٤٧','نماذج تدريبية أصلية وروابط التجميع حسب الصف.',hub({track:'central',grade:g})));
  if([3,4,5,6,9,10].includes(g)){for(const [a,t] of [['notes','مذكرة مراجعة'],['a','النموذج الورقي الأول'],['b','النموذج الورقي الثاني']])rows.push(pair(t,'ملف الطالب (PDF).',mu+`g${g}-${a}.pdf`));}
  if(g===10)rows.push(pair('أسئلة من كتاب الطالب','4 صفحات · 66 سؤالًا مع مرجع كل سؤال في الكتاب (PDF).',mu+'g10-book-questions.pdf'));
+ if(g===10)rows.push(pair('اختبار 1-1 · النموذج الأول','9 صفحات · 46 سؤالًا · 90 دقيقة (أسئلة فقط).',mu+'g10-model-1.pdf'));
  if(g===11)rows.push(pair('مراجعة نهائية · الأسئلة وحلولها','١٠ صفحات · أسئلة محلولة على وحدات الفصل الأول بخطوات الحل.',mu+'g11-final-review.pdf'));
  if(g===7)rows.push(pair('مراجعة عامة للكتاب','١٢ صفحة و١١٧ سؤالًا · نسخة الطالب.',hub({track:'review'})));
  if(g===8){rows.push(card('مراجعة الصف الثاني المتوسط','القائمة المرتبة لفيديوهات الشرح.',external('افتح قائمة يوتيوب',chapterUrl)));rows.push(card('مذكرة المراجعة الشاملة','كتاب الطالب.',external('افتح المذكرة','https://drive.google.com/file/d/1_28G5v_DbazITPmu097wLw_CxG1mDa2h/view?usp=sharing')));}
@@ -2424,6 +2425,7 @@ async function saExams2027(){
  const tests=bank=>hub({track:'quiz',bank});
  row('الأول الثانوي',null,[
   pair('أسئلة من كتاب الطالب · الرياضيات 1-1','4 صفحات · 66 سؤالًا مع مراجع صفحات الكتاب وتمارينه · ملف المراجعة.',mu+'g10-book-questions.pdf'),
+  pair('اختبار 1-1 · النموذج الأول (PDF)','9 صفحات · 46 سؤالًا · 90 دقيقة · أسئلة فقط.',mu+'g10-model-1.pdf'),
   pair('النموذج الورقي الأول (PDF)','تدريب أصلي · 20 سؤالًا.',mu+'g10-a.pdf'),
   pair('النموذج الورقي الثاني (PDF)','تدريب أصلي · 20 سؤالًا.',mu+'g10-b.pdf')
  ]);
