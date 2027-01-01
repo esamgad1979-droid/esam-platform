@@ -1,0 +1,5615 @@
+{
+ "numerals": "western",
+ "title": "النموذج الأول — اختبار الرياضيات 1-1 · الأول الثانوي",
+ "note": "إعداد الأستاذ عصام جاد · منصة الشهد التعليمية · موبايل 0567146937 · 46 سؤالًا: 23 اختيارًا من متعدد و6 صواب وخطأ و17 مسألة.",
+ "mode": "scored",
+ "models": [
+  {
+   "id": "sa10t1-exam-a-interactive",
+   "title": "النموذج الأول · اختبار تفاعلي",
+   "note": "إعداد الأستاذ عصام جاد · منصة الشهد التعليمية · موبايل 0567146937 · الدرجة من 29 · تظهر الدرجة والشرح بعد التسليم، والمسائل المقالية تُقارن بالحل المشروح.",
+   "items": [
+    {
+     "id": "A01",
+     "chapter": 1,
+     "skill": "التبرير الاستقرائي والتخمين",
+     "questionType": "mcq",
+     "q": [
+      [
+       "ناتج جمع عددين فرديين هو دائمًا:"
+      ],
+      [
+       [
+        "عدد فردي"
+       ],
+       [
+        "عدد زوجي"
+       ],
+       [
+        "عدد أولي"
+       ],
+       [
+        "يعتمد على العددين"
+       ]
+      ],
+      1,
+      [
+       "مجموع عددين فرديين عدد زوجي دائمًا؛ فمثلًا 3 + 5 = 8، و 7 + 9 = 16."
+      ]
+     ]
+    },
+    {
+     "id": "A02",
+     "chapter": 1,
+     "skill": "التبرير الاستقرائي والتخمين",
+     "questionType": "mcq",
+     "q": [
+      [
+       "الحد التالي في المتتابعة ",
+       [
+        "frmath",
+        [
+         "10, 4, −2, −8, …"
+        ],
+        "10, 4, −2, −8, …"
+       ],
+       " هو:"
+      ],
+      [
+       [
+        "−14"
+       ],
+       [
+        "−12"
+       ],
+       [
+        "−16"
+       ],
+       [
+        "2"
+       ]
+      ],
+      0,
+      [
+       "الفرق بين كل حدين متتاليين ثابت ويساوي −6؛ فالحد التالي = −8 − 6 = −14."
+      ]
+     ]
+    },
+    {
+     "id": "A03",
+     "chapter": 1,
+     "skill": "المنطق",
+     "questionType": "mcq",
+     "q": [
+      [
+       "إذا كانت ",
+       [
+        "frmath",
+        [
+         "p"
+        ],
+        "p"
+       ],
+       ": «3 عدد أولي»، و ",
+       [
+        "frmath",
+        [
+         "q"
+        ],
+        "q"
+       ],
+       ": «4 عدد فردي»، فإن قيمة الصواب للعبارة ",
+       [
+        "frmath",
+        [
+         "p أو q"
+        ],
+        "p أو q"
+       ],
+       " هي:"
+      ],
+      [
+       [
+        "صائبة"
+       ],
+       [
+        "خاطئة"
+       ],
+       [
+        "لا يمكن تحديدها"
+       ],
+       [
+        "صائبة وخاطئة معًا"
+       ]
+      ],
+      0,
+      [
+       "العبارة p صائبة، والعبارة q خاطئة، والعبارة «أو» تكون صائبة إذا كانت إحدى العبارتين صائبة على الأقل، فهي صائبة."
+      ]
+     ]
+    },
+    {
+     "id": "A04",
+     "chapter": 1,
+     "skill": "العبارات الشرطية",
+     "questionType": "mcq",
+     "q": [
+      [
+       "العكس للعبارة «إذا كان الشكل مربعًا فإنه مستطيل» هو:"
+      ],
+      [
+       [
+        "إذا كان الشكل مستطيلًا فإنه مربع"
+       ],
+       [
+        "إذا لم يكن مربعًا فإنه ليس مستطيلًا"
+       ],
+       [
+        "إذا لم يكن مستطيلًا فإنه ليس مربعًا"
+       ],
+       [
+        "كل مستطيل مربع"
+       ]
+      ],
+      0,
+      [
+       "العكس هو تبديل الفرض والنتيجة: الفرض «مستطيل» والنتيجة «مربع»، أي: إذا كان الشكل مستطيلًا فإنه مربع."
+      ]
+     ]
+    },
+    {
+     "id": "A05",
+     "chapter": 1,
+     "skill": "التبرير الاستنتاجي",
+     "questionType": "mcq",
+     "q": [
+      [
+       "المعطيات: إذا لم يكن في السيارة وقود فإنها لن تعمل. لا يوجد وقود في سيارة عبدالله. النتيجة الصحيحة هي:"
+      ],
+      [
+       [
+        "السيارة لن تعمل"
+       ],
+       [
+        "السيارة تعمل"
+       ],
+       [
+        "لا توجد نتيجة"
+       ],
+       [
+        "السيارة تحتاج صيانة"
+       ]
+      ],
+      0,
+      [
+       "بتطبيق قانون الفصل المنطقي: تحقق الفرض (لا يوجد وقود) فيلزم تحقق النتيجة، أي أن السيارة لن تعمل."
+      ]
+     ]
+    },
+    {
+     "id": "A06",
+     "chapter": 1,
+     "skill": "البرهان الجبري",
+     "questionType": "mcq",
+     "q": [
+      [
+       "الخاصية التي تبرر الانتقال من ",
+       [
+        "frmath",
+        [
+         "−5(x + 4) = 70"
+        ],
+        "−5(x + 4) = 70"
+       ],
+       " إلى ",
+       [
+        "frmath",
+        [
+         "−5x − 20 = 70"
+        ],
+        "−5x − 20 = 70"
+       ],
+       " هي:"
+      ],
+      [
+       [
+        "خاصية التوزيع"
+       ],
+       [
+        "خاصية الجمع للمساواة"
+       ],
+       [
+        "خاصية الضرب للمساواة"
+       ],
+       [
+        "خاصية الطرح للمساواة"
+       ]
+      ],
+      0,
+      [
+       "ضربنا −5 في كل حد داخل القوسين: −5·x + (−5)·4 = −5x − 20، وهذه خاصية التوزيع."
+      ]
+     ]
+    },
+    {
+     "id": "A07",
+     "chapter": 1,
+     "skill": "البرهان الجبري",
+     "questionType": "mcq",
+     "q": [
+      [
+       "الخاصية التي تبرر الانتقال من ",
+       [
+        "frmath",
+        [
+         "2x − 13 = −5"
+        ],
+        "2x − 13 = −5"
+       ],
+       " إلى ",
+       [
+        "frmath",
+        [
+         "2x = 8"
+        ],
+        "2x = 8"
+       ],
+       " هي:"
+      ],
+      [
+       [
+        "خاصية الجمع للمساواة"
+       ],
+       [
+        "خاصية التوزيع"
+       ],
+       [
+        "خاصية القسمة للمساواة"
+       ],
+       [
+        "خاصية التماثل"
+       ]
+      ],
+      0,
+      [
+       "أضفنا 13 إلى الطرفين: 2x − 13 + 13 = −5 + 13، فحصلنا على 2x = 8، وهذه خاصية الجمع للمساواة."
+      ]
+     ]
+    },
+    {
+     "id": "A08",
+     "chapter": 1,
+     "skill": "إثبات علاقات بين القطع المستقيمة",
+     "questionType": "mcq",
+     "q": [
+      [
+       "إذا كانت النقطة ",
+       [
+        "frmath",
+        [
+         "B"
+        ],
+        "B"
+       ],
+       " بين ",
+       [
+        "frmath",
+        [
+         "A"
+        ],
+        "A"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "C"
+        ],
+        "C"
+       ],
+       "، و ",
+       [
+        "frmath",
+        [
+         "AB = 2x + 3"
+        ],
+        "AB = 2x + 3"
+       ],
+       "، و ",
+       [
+        "frmath",
+        [
+         "BC = 4x + 1"
+        ],
+        "BC = 4x + 1"
+       ],
+       "، و ",
+       [
+        "frmath",
+        [
+         "AC = 28"
+        ],
+        "AC = 28"
+       ],
+       "، فإن ",
+       [
+        "frmath",
+        [
+         "AB ="
+        ],
+        "AB ="
+       ]
+      ],
+      [
+       [
+        "11"
+       ],
+       [
+        "17"
+       ],
+       [
+        "14"
+       ],
+       [
+        "7"
+       ]
+      ],
+      0,
+      [
+       "بجمع القطع: AB + BC = AC، أي 2x + 3 + 4x + 1 = 28، ومنه 6x + 4 = 28، إذن x = 4، و AB = 2(4) + 3 = 11."
+      ]
+     ]
+    },
+    {
+     "id": "A09",
+     "chapter": 1,
+     "skill": "إثبات علاقات بين الزوايا",
+     "questionType": "mcq",
+     "q": [
+      [
+       "زاويتان متجاورتان على مستقيم قياساهما ",
+       [
+        "frmath",
+        [
+         "3x"
+        ],
+        "3x"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "2x + 20"
+        ],
+        "2x + 20"
+       ],
+       ". قيمة ",
+       [
+        "frmath",
+        [
+         "x"
+        ],
+        "x"
+       ],
+       " هي:"
+      ],
+      [
+       [
+        "32"
+       ],
+       [
+        "36"
+       ],
+       [
+        "28"
+       ],
+       [
+        "30"
+       ]
+      ],
+      0,
+      [
+       "الزاويتان متكاملتان لأنهما متجاورتان على مستقيم: 3x + 2x + 20 = 180، أي 5x = 160، إذن x = 32."
+      ]
+     ]
+    },
+    {
+     "id": "A10",
+     "chapter": 2,
+     "skill": "الزوايا والمستقيمات المتوازية",
+     "questionType": "mcq",
+     "q": [
+      [
+       "بالاستعانة بالشكل المجاور، أي مما يأتي يمثل زوجًا من الزاويتين المتبادلتين داخليًا؟"
+      ],
+      [
+       [
+        "∠3 و ∠6"
+       ],
+       [
+        "∠1 و ∠5"
+       ],
+       [
+        "∠4 و ∠6"
+       ],
+       [
+        "∠1 و ∠8"
+       ]
+      ],
+      0,
+      [
+       "الزاويتان المتبادلتان داخليًا هما زاويتان داخليتان تقعان على جانبين مختلفين من القاطع؛ والزاويتان ∠3 و ∠6 تحققان ذلك."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 320 190",
+       "aria-label": "مستقيمان a و b يقطعهما القاطع t، والزوايا 1 و2 و3 و4 عند التقاطع العلوي و5 و6 و7 و8 عند التقاطع السفلي"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 2,
+         "y": 2,
+         "width": 316,
+         "height": 186,
+         "rx": 8,
+         "fill": "#f4f7ff",
+         "stroke": "#8f9fbb"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 34,
+         "y1": 60,
+         "x2": 292,
+         "y2": 60,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 34,
+         "y1": 140,
+         "x2": 292,
+         "y2": 140,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 60,
+         "y1": 12,
+         "x2": 270,
+         "y2": 182,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 24,
+         "y": 56,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "a"
+       ],
+       [
+        "text",
+        {
+         "x": 24,
+         "y": 136,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "b"
+       ],
+       [
+        "text",
+        {
+         "x": 64,
+         "y": 30,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "t"
+       ],
+       [
+        "text",
+        {
+         "x": 85.5,
+         "y": 54,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "1"
+       ],
+       [
+        "text",
+        {
+         "x": 129,
+         "y": 32,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "2"
+       ],
+       [
+        "text",
+        {
+         "x": 109,
+         "y": 88,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "3"
+       ],
+       [
+        "text",
+        {
+         "x": 152.5,
+         "y": 66,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "4"
+       ],
+       [
+        "text",
+        {
+         "x": 184.5,
+         "y": 134,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "5"
+       ],
+       [
+        "text",
+        {
+         "x": 229,
+         "y": 112,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "6"
+       ],
+       [
+        "text",
+        {
+         "x": 207,
+         "y": 168,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "7"
+       ],
+       [
+        "text",
+        {
+         "x": 251.5,
+         "y": 146,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "8"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "A11",
+     "chapter": 2,
+     "skill": "الزوايا والمستقيمات المتوازية",
+     "questionType": "mcq",
+     "q": [
+      [
+       "بالاستعانة بالشكل المجاور، أي مما يأتي يمثل زوجًا من الزاويتين المتبادلتين خارجيًا؟"
+      ],
+      [
+       [
+        "∠1 و ∠8"
+       ],
+       [
+        "∠3 و ∠5"
+       ],
+       [
+        "∠2 و ∠6"
+       ],
+       [
+        "∠4 و ∠5"
+       ]
+      ],
+      0,
+      [
+       "الزاويتان المتبادلتان خارجيًا هما زاويتان خارجيتان على جانبين مختلفين من القاطع؛ والزاويتان ∠1 و ∠8 تحققان ذلك."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 320 190",
+       "aria-label": "مستقيمان a و b يقطعهما القاطع t، والزوايا 1 و2 و3 و4 عند التقاطع العلوي و5 و6 و7 و8 عند التقاطع السفلي"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 2,
+         "y": 2,
+         "width": 316,
+         "height": 186,
+         "rx": 8,
+         "fill": "#f4f7ff",
+         "stroke": "#8f9fbb"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 34,
+         "y1": 60,
+         "x2": 292,
+         "y2": 60,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 34,
+         "y1": 140,
+         "x2": 292,
+         "y2": 140,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 60,
+         "y1": 12,
+         "x2": 270,
+         "y2": 182,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 24,
+         "y": 56,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "a"
+       ],
+       [
+        "text",
+        {
+         "x": 24,
+         "y": 136,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "b"
+       ],
+       [
+        "text",
+        {
+         "x": 64,
+         "y": 30,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "t"
+       ],
+       [
+        "text",
+        {
+         "x": 85.5,
+         "y": 54,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "1"
+       ],
+       [
+        "text",
+        {
+         "x": 129,
+         "y": 32,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "2"
+       ],
+       [
+        "text",
+        {
+         "x": 109,
+         "y": 88,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "3"
+       ],
+       [
+        "text",
+        {
+         "x": 152.5,
+         "y": 66,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "4"
+       ],
+       [
+        "text",
+        {
+         "x": 184.5,
+         "y": 134,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "5"
+       ],
+       [
+        "text",
+        {
+         "x": 229,
+         "y": 112,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "6"
+       ],
+       [
+        "text",
+        {
+         "x": 207,
+         "y": 168,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "7"
+       ],
+       [
+        "text",
+        {
+         "x": 251.5,
+         "y": 146,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "8"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "A12",
+     "chapter": 2,
+     "skill": "الزوايا والمستقيمات المتوازية",
+     "questionType": "mcq",
+     "q": [
+      [
+       "بالاستعانة بالشكل المجاور، أي مما يأتي يمثل زوجًا من الزاويتين المتحالفتين؟"
+      ],
+      [
+       [
+        "∠4 و ∠6"
+       ],
+       [
+        "∠1 و ∠8"
+       ],
+       [
+        "∠3 و ∠6"
+       ],
+       [
+        "∠1 و ∠5"
+       ]
+      ],
+      0,
+      [
+       "الزاويتان المتحالفتان هما زاويتان داخليتان على الجانب نفسه من القاطع؛ والزاويتان ∠4 و ∠6 تحققان ذلك."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 320 190",
+       "aria-label": "مستقيمان a و b يقطعهما القاطع t، والزوايا 1 و2 و3 و4 عند التقاطع العلوي و5 و6 و7 و8 عند التقاطع السفلي"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 2,
+         "y": 2,
+         "width": 316,
+         "height": 186,
+         "rx": 8,
+         "fill": "#f4f7ff",
+         "stroke": "#8f9fbb"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 34,
+         "y1": 60,
+         "x2": 292,
+         "y2": 60,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 34,
+         "y1": 140,
+         "x2": 292,
+         "y2": 140,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 60,
+         "y1": 12,
+         "x2": 270,
+         "y2": 182,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 24,
+         "y": 56,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "a"
+       ],
+       [
+        "text",
+        {
+         "x": 24,
+         "y": 136,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "b"
+       ],
+       [
+        "text",
+        {
+         "x": 64,
+         "y": 30,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "t"
+       ],
+       [
+        "text",
+        {
+         "x": 85.5,
+         "y": 54,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "1"
+       ],
+       [
+        "text",
+        {
+         "x": 129,
+         "y": 32,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "2"
+       ],
+       [
+        "text",
+        {
+         "x": 109,
+         "y": 88,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "3"
+       ],
+       [
+        "text",
+        {
+         "x": 152.5,
+         "y": 66,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "4"
+       ],
+       [
+        "text",
+        {
+         "x": 184.5,
+         "y": 134,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "5"
+       ],
+       [
+        "text",
+        {
+         "x": 229,
+         "y": 112,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "6"
+       ],
+       [
+        "text",
+        {
+         "x": 207,
+         "y": 168,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "7"
+       ],
+       [
+        "text",
+        {
+         "x": 251.5,
+         "y": 146,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "8"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "A13",
+     "chapter": 2,
+     "skill": "الزوايا والمستقيمات المتوازية",
+     "questionType": "mcq",
+     "q": [
+      [
+       "المستقيمان ",
+       [
+        "frmath",
+        [
+         "a"
+        ],
+        "a"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "b"
+        ],
+        "b"
+       ],
+       " متوازيان، و ",
+       [
+        "frmath",
+        [
+         "t"
+        ],
+        "t"
+       ],
+       " قاطع لهما، و ",
+       [
+        "frmath",
+        [
+         "m∠1 = 115°"
+        ],
+        "m∠1 = 115°"
+       ],
+       ". إذا كانت ",
+       [
+        "frmath",
+        [
+         "∠1"
+        ],
+        "∠1"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "∠2"
+        ],
+        "∠2"
+       ],
+       " متجاورتين على مستقيم، فإن ",
+       [
+        "frmath",
+        [
+         "m∠2 ="
+        ],
+        "m∠2 ="
+       ]
+      ],
+      [
+       [
+        "65°"
+       ],
+       [
+        "115°"
+       ],
+       [
+        "90°"
+       ],
+       [
+        "25°"
+       ]
+      ],
+      0,
+      [
+       "الزاويتان المتجاورتان على مستقيم متكاملتان: m∠2 = 180° − 115° = 65°."
+      ]
+     ]
+    },
+    {
+     "id": "A14",
+     "chapter": 2,
+     "skill": "ميل المستقيم",
+     "questionType": "mcq",
+     "q": [
+      [
+       "ميل المستقيم المار بالنقطتين ",
+       [
+        "frmath",
+        [
+         "(−1, −2)"
+        ],
+        "(−1, −2)"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "(3, 3)"
+        ],
+        "(3, 3)"
+       ],
+       " هو:"
+      ],
+      [
+       [
+        [
+         "frmath",
+         [
+          [
+           "fraction",
+           [
+            "5"
+           ],
+           [
+            "4"
+           ]
+          ]
+         ],
+         "5/4"
+        ]
+       ],
+       [
+        [
+         "frmath",
+         [
+          [
+           "fraction",
+           [
+            "4"
+           ],
+           [
+            "5"
+           ]
+          ]
+         ],
+         "4/5"
+        ]
+       ],
+       [
+        [
+         "frmath",
+         [
+          [
+           "fraction",
+           [
+            "−5"
+           ],
+           [
+            "4"
+           ]
+          ]
+         ],
+         "−5/4"
+        ]
+       ],
+       [
+        [
+         "frmath",
+         [
+          [
+           "fraction",
+           [
+            "1"
+           ],
+           [
+            "4"
+           ]
+          ]
+         ],
+         "1/4"
+        ]
+       ]
+      ],
+      0,
+      [
+       "الميل = (3 − (−2)) ÷ (3 − (−1)) = 5 ÷ 4 = 5/4."
+      ]
+     ]
+    },
+    {
+     "id": "A15",
+     "chapter": 2,
+     "skill": "ميل المستقيم",
+     "questionType": "mcq",
+     "q": [
+      [
+       "ميل المستقيم المار بالنقطتين ",
+       [
+        "frmath",
+        [
+         "(2, 1)"
+        ],
+        "(2, 1)"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "(2, −4)"
+        ],
+        "(2, −4)"
+       ],
+       " هو:"
+      ],
+      [
+       [
+        "0"
+       ],
+       [
+        "غير معرف"
+       ],
+       [
+        "5"
+       ],
+       [
+        "−5"
+       ]
+      ],
+      1,
+      [
+       "سالبا الإحداثيين x متساويان (2 = 2)، فالمقام صفر والمستقيم رأسي، وميله غير معرف."
+      ]
+     ]
+    },
+    {
+     "id": "A16",
+     "chapter": 2,
+     "skill": "معادلات المستقيمات",
+     "questionType": "mcq",
+     "q": [
+      [
+       "معادلة المستقيم الذي ميله ",
+       [
+        "frmath",
+        [
+         "3"
+        ],
+        "3"
+       ],
+       " ومقطع المحور ",
+       [
+        "frmath",
+        [
+         "y"
+        ],
+        "y"
+       ],
+       " له ",
+       [
+        "frmath",
+        [
+         "−2"
+        ],
+        "−2"
+       ],
+       " هي:"
+      ],
+      [
+       [
+        [
+         "frmath",
+         [
+          "y = 3x − 2"
+         ],
+         "y = 3x − 2"
+        ]
+       ],
+       [
+        [
+         "frmath",
+         [
+          "y = −2x + 3"
+         ],
+         "y = −2x + 3"
+        ]
+       ],
+       [
+        [
+         "frmath",
+         [
+          "y = 3x + 2"
+         ],
+         "y = 3x + 2"
+        ]
+       ],
+       [
+        [
+         "frmath",
+         [
+          "y = −3x + 2"
+         ],
+         "y = −3x + 2"
+        ]
+       ]
+      ],
+      0,
+      [
+       "صيغة الميل والمقطع: y = mx + b، والميل m = 3 والمقطع b = −2، إذن y = 3x − 2."
+      ]
+     ]
+    },
+    {
+     "id": "A17",
+     "chapter": 3,
+     "skill": "تصنيف المثلثات",
+     "questionType": "mcq",
+     "q": [
+      [
+       "المثلث الذي قياسا زاويتين فيه ",
+       [
+        "frmath",
+        [
+         "30°"
+        ],
+        "30°"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "70°"
+        ],
+        "70°"
+       ],
+       " يُصنَّف وفقًا لزواياه بأنه:"
+      ],
+      [
+       [
+        "حاد الزوايا"
+       ],
+       [
+        "قائم الزاوية"
+       ],
+       [
+        "منفرج الزاوية"
+       ],
+       [
+        "متطابق الأضلاع"
+       ]
+      ],
+      0,
+      [
+       "الزاوية الثالثة = 180° − (30° + 70°) = 80°، وكل الزوايا حادة، فالمثلث حاد الزوايا."
+      ]
+     ]
+    },
+    {
+     "id": "A18",
+     "chapter": 3,
+     "skill": "تصنيف المثلثات",
+     "questionType": "mcq",
+     "q": [
+      [
+       "في ",
+       [
+        "frmath",
+        [
+         "△ABC"
+        ],
+        "△ABC"
+       ],
+       " إذا كان ",
+       [
+        "frmath",
+        [
+         "m∠BAC = 20°"
+        ],
+        "m∠BAC = 20°"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "m∠ACB = 78°"
+        ],
+        "m∠ACB = 78°"
+       ],
+       " فإن ",
+       [
+        "frmath",
+        [
+         "m∠ABC ="
+        ],
+        "m∠ABC ="
+       ]
+      ],
+      [
+       [
+        "82°"
+       ],
+       [
+        "98°"
+       ],
+       [
+        "78°"
+       ],
+       [
+        "102°"
+       ]
+      ],
+      0,
+      [
+       "مجموع زوايا المثلث 180°: m∠ABC = 180° − (20° + 78°) = 82°."
+      ]
+     ]
+    },
+    {
+     "id": "A19",
+     "chapter": 3,
+     "skill": "تطابق المثلثات",
+     "questionType": "mcq",
+     "q": [
+      [
+       "بالاستعانة بالتمثيل البياني للمثلثين ",
+       [
+        "frmath",
+        [
+         "ABC"
+        ],
+        "ABC"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "EFG"
+        ],
+        "EFG"
+       ],
+       ":"
+      ],
+      [
+       [
+        "متطابقان بمسلمة SSS"
+       ],
+       [
+        "غير متطابقين"
+       ],
+       [
+        "متطابقان بمسلمة SAS"
+       ],
+       [
+        "لا يمكن الحكم"
+       ]
+      ],
+      1,
+      [
+       "أطوال أضلاع △ABC هي √5 و √8 و √17، وأطوال أضلاع △EFG هي √5 و √17 و √18؛ وبما أن الأضلاع المتناظرة غير متساوية فالمثلثان غير متطابقين."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 300 300",
+       "aria-label": "مستوى إحداثي عليه المثلث ABC والمثلث EFG"
+      },
+      [
+       [
+        "line",
+        {
+         "x1": 30,
+         "y1": 30,
+         "x2": 30,
+         "y2": 270,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 30,
+         "y1": 30,
+         "x2": 270,
+         "y2": 30,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 54,
+         "y1": 30,
+         "x2": 54,
+         "y2": 270,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 30,
+         "y1": 54,
+         "x2": 270,
+         "y2": 54,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 78,
+         "y1": 30,
+         "x2": 78,
+         "y2": 270,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 30,
+         "y1": 78,
+         "x2": 270,
+         "y2": 78,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 102,
+         "y1": 30,
+         "x2": 102,
+         "y2": 270,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 30,
+         "y1": 102,
+         "x2": 270,
+         "y2": 102,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 126,
+         "y1": 30,
+         "x2": 126,
+         "y2": 270,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 30,
+         "y1": 126,
+         "x2": 270,
+         "y2": 126,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 174,
+         "y1": 30,
+         "x2": 174,
+         "y2": 270,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 30,
+         "y1": 174,
+         "x2": 270,
+         "y2": 174,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 198,
+         "y1": 30,
+         "x2": 198,
+         "y2": 270,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 30,
+         "y1": 198,
+         "x2": 270,
+         "y2": 198,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 222,
+         "y1": 30,
+         "x2": 222,
+         "y2": 270,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 30,
+         "y1": 222,
+         "x2": 270,
+         "y2": 222,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 246,
+         "y1": 30,
+         "x2": 246,
+         "y2": 270,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 30,
+         "y1": 246,
+         "x2": 270,
+         "y2": 246,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 270,
+         "y1": 30,
+         "x2": 270,
+         "y2": 270,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 30,
+         "y1": 270,
+         "x2": 270,
+         "y2": 270,
+         "stroke": "#d5dbe7",
+         "stroke-width": 1,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 24,
+         "y1": 150,
+         "x2": 282,
+         "y2": 150,
+         "stroke": "#333c4a",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 150,
+         "y1": 278,
+         "x2": 150,
+         "y2": 20,
+         "stroke": "#333c4a",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 288,
+         "y": 155,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "x"
+       ],
+       [
+        "text",
+        {
+         "x": 156,
+         "y": 18,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "y"
+       ],
+       [
+        "text",
+        {
+         "x": 141,
+         "y": 164,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "O"
+       ],
+       [
+        "polygon",
+        {
+         "points": "174,126 150,78 198,30",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "174,174 198,270 246,246",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 185,
+         "y": 142,
+         "fill": "#0f2b46",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "A"
+       ],
+       [
+        "text",
+        {
+         "x": 135,
+         "y": 81,
+         "fill": "#0f2b46",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "B"
+       ],
+       [
+        "text",
+        {
+         "x": 209,
+         "y": 27,
+         "fill": "#0f2b46",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "C"
+       ],
+       [
+        "text",
+        {
+         "x": 185,
+         "y": 165,
+         "fill": "#0f2b46",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "E"
+       ],
+       [
+        "text",
+        {
+         "x": 186,
+         "y": 275,
+         "fill": "#0f2b46",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "F"
+       ],
+       [
+        "text",
+        {
+         "x": 258,
+         "y": 252,
+         "fill": "#0f2b46",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "G"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "A20",
+     "chapter": 4,
+     "skill": "العمود المنصف",
+     "questionType": "mcq",
+     "q": [
+      [
+       "إذا كان ",
+       [
+        "frmath",
+        [
+         "CA"
+        ],
+        "CA"
+       ],
+       " عمودًا منصفًا للقطعة ",
+       [
+        "frmath",
+        [
+         "BD"
+        ],
+        "BD"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "AD = 4.1"
+        ],
+        "AD = 4.1"
+       ],
+       " فإن طول ",
+       [
+        "frmath",
+        [
+         "AB"
+        ],
+        "AB"
+       ],
+       " يساوي:"
+      ],
+      [
+       [
+        "4.1"
+       ],
+       [
+        "2.05"
+       ],
+       [
+        "8.2"
+       ],
+       [
+        "لا يمكن إيجاده"
+       ]
+      ],
+      0,
+      [
+       "كل نقطة على العمود المنصف لقطعة تكون على بعدين متساويين من طرفيها؛ فبما أن A على العمود المنصف لـ BD فإن AB = AD = 4.1."
+      ]
+     ]
+    },
+    {
+     "id": "A21",
+     "chapter": 3,
+     "skill": "تطابق المثلثات",
+     "questionType": "mcq",
+     "q": [
+      [
+       "بالاستعانة بالشكل المجاور، أي مسلمة أو نظرية تبرر تطابق المثلثين في اللوحة (3)؟"
+      ],
+      [
+       [
+        "SSS"
+       ],
+       [
+        "SAS"
+       ],
+       [
+        "ASA"
+       ],
+       [
+        "AAS"
+       ]
+      ],
+      0,
+      [
+       "في اللوحة (3) عُلِّمت الأضلاع الثلاثة في المثلثين بعلامات متطابقة، فيتطابق المثلثان بمسلمة SSS."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 390 232",
+       "aria-label": "أربع لوحات، في كل لوحة مثلثان ABC و DFE عليهما علامات التطابق"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 2,
+         "y": 2,
+         "width": 188,
+         "height": 108,
+         "rx": 8,
+         "fill": "#ffffff",
+         "stroke": "#c9d3e2"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "24,94 84,94 54,42",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "114,94 174,94 144,42",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 20,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "A"
+       ],
+       [
+        "text",
+        {
+         "x": 88,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "B"
+       ],
+       [
+        "text",
+        {
+         "x": 54,
+         "y": 36,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "C"
+       ],
+       [
+        "text",
+        {
+         "x": 110,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "D"
+       ],
+       [
+        "text",
+        {
+         "x": 178,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "E"
+       ],
+       [
+        "text",
+        {
+         "x": 144,
+         "y": 36,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "F"
+       ],
+       [
+        "text",
+        {
+         "x": 14,
+         "y": 22,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "start",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "(1)"
+       ],
+       [
+        "line",
+        {
+         "x1": 37.6,
+         "y1": 65.1,
+         "x2": 45.2,
+         "y2": 62.6,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 127.6,
+         "y1": 65.1,
+         "x2": 135.2,
+         "y2": 62.6,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 54.0,
+         "y1": 89.5,
+         "x2": 54.0,
+         "y2": 98.5,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 144.0,
+         "y1": 89.5,
+         "x2": 144.0,
+         "y2": 98.5,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 39.0 94.0 A 15 15 0 0 0 31.5 81.0",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 129.0 94.0 A 15 15 0 0 0 121.5 81.0",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "rect",
+        {
+         "x": 194,
+         "y": 2,
+         "width": 188,
+         "height": 108,
+         "rx": 8,
+         "fill": "#ffffff",
+         "stroke": "#c9d3e2"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "216,94 276,94 246,42",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "306,94 366,94 336,42",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 212,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "A"
+       ],
+       [
+        "text",
+        {
+         "x": 280,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "B"
+       ],
+       [
+        "text",
+        {
+         "x": 246,
+         "y": 36,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "C"
+       ],
+       [
+        "text",
+        {
+         "x": 302,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "D"
+       ],
+       [
+        "text",
+        {
+         "x": 370,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "E"
+       ],
+       [
+        "text",
+        {
+         "x": 336,
+         "y": 36,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "F"
+       ],
+       [
+        "text",
+        {
+         "x": 206,
+         "y": 22,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "start",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "(2)"
+       ],
+       [
+        "line",
+        {
+         "x1": 246.0,
+         "y1": 89.5,
+         "x2": 246.0,
+         "y2": 98.5,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 336.0,
+         "y1": 89.5,
+         "x2": 336.0,
+         "y2": 98.5,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 231.0 94.0 A 15 15 0 0 0 223.5 81.0",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 321.0 94.0 A 15 15 0 0 0 313.5 81.0",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 264.0 94.0 A 12 12 0 0 1 270.0 83.6",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 258.0 94.0 A 18 18 0 0 1 267.0 78.4",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 354.0 94.0 A 12 12 0 0 1 360.0 83.6",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 348.0 94.0 A 18 18 0 0 1 357.0 78.4",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "rect",
+        {
+         "x": 2,
+         "y": 114,
+         "width": 188,
+         "height": 108,
+         "rx": 8,
+         "fill": "#ffffff",
+         "stroke": "#c9d3e2"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "24,206 84,206 54,154",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "114,206 174,206 144,154",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 20,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "A"
+       ],
+       [
+        "text",
+        {
+         "x": 88,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "B"
+       ],
+       [
+        "text",
+        {
+         "x": 54,
+         "y": 148,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "C"
+       ],
+       [
+        "text",
+        {
+         "x": 110,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "D"
+       ],
+       [
+        "text",
+        {
+         "x": 178,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "E"
+       ],
+       [
+        "text",
+        {
+         "x": 144,
+         "y": 148,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "F"
+       ],
+       [
+        "text",
+        {
+         "x": 14,
+         "y": 134,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "start",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "(3)"
+       ],
+       [
+        "line",
+        {
+         "x1": 37.6,
+         "y1": 177.1,
+         "x2": 45.2,
+         "y2": 174.6,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 127.6,
+         "y1": 177.1,
+         "x2": 135.2,
+         "y2": 174.6,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 72.3,
+         "y1": 191.0,
+         "x2": 73.9,
+         "y2": 183.2,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 68.9,
+         "y1": 185.1,
+         "x2": 70.5,
+         "y2": 177.3,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 162.3,
+         "y1": 191.0,
+         "x2": 163.9,
+         "y2": 183.2,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 158.9,
+         "y1": 185.1,
+         "x2": 160.5,
+         "y2": 177.3,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 54.0,
+         "y1": 201.5,
+         "x2": 54.0,
+         "y2": 210.5,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 144.0,
+         "y1": 201.5,
+         "x2": 144.0,
+         "y2": 210.5,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "rect",
+        {
+         "x": 194,
+         "y": 114,
+         "width": 188,
+         "height": 108,
+         "rx": 8,
+         "fill": "#ffffff",
+         "stroke": "#c9d3e2"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "216,206 276,206 246,154",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "306,206 366,206 336,154",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 212,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "A"
+       ],
+       [
+        "text",
+        {
+         "x": 280,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "B"
+       ],
+       [
+        "text",
+        {
+         "x": 246,
+         "y": 148,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "C"
+       ],
+       [
+        "text",
+        {
+         "x": 302,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "D"
+       ],
+       [
+        "text",
+        {
+         "x": 370,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "E"
+       ],
+       [
+        "text",
+        {
+         "x": 336,
+         "y": 148,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "F"
+       ],
+       [
+        "text",
+        {
+         "x": 206,
+         "y": 134,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "start",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "(4)"
+       ],
+       [
+        "line",
+        {
+         "x1": 262.6,
+         "y1": 188.1,
+         "x2": 264.2,
+         "y2": 180.2,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 352.6,
+         "y1": 188.1,
+         "x2": 354.2,
+         "y2": 180.2,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 231.0 206.0 A 15 15 0 0 0 223.5 193.0",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 321.0 206.0 A 15 15 0 0 0 313.5 193.0",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 264.0 206.0 A 12 12 0 0 1 270.0 195.6",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 258.0 206.0 A 18 18 0 0 1 267.0 190.4",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 354.0 206.0 A 12 12 0 0 1 360.0 195.6",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 348.0 206.0 A 18 18 0 0 1 357.0 190.4",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "A22",
+     "chapter": 1,
+     "skill": "المسلمات والبراهين الحرة",
+     "questionType": "mcq",
+     "q": [
+      [
+       "أي العبارات الآتية تنص على المسلمة: «إذا تقاطع مستقيمان فإنهما يتقاطعان في نقطة واحدة فقط»؟"
+      ],
+      [
+       [
+        "إذا تقاطع مستقيمان فإن تقاطعهما نقطة واحدة فقط"
+       ],
+       [
+        "إذا تقاطع مستويان فإن تقاطعهما مستقيم"
+       ],
+       [
+        "أي نقطتين يمر بهما مستقيم واحد فقط"
+       ],
+       [
+        "كل مستقيم يحوي نقطتين على الأقل"
+       ]
+      ],
+      0,
+      [
+       "العبارة المطابقة للمسلمة هي الأولى، وهي تنص على أن تقاطع المستقيمين نقطة واحدة فقط."
+      ]
+     ]
+    },
+    {
+     "id": "A23",
+     "chapter": 1,
+     "skill": "المسلمات والبراهين الحرة",
+     "questionType": "mcq",
+     "q": [
+      [
+       "كم مستقيمًا يمر بالنقطة ",
+       [
+        "frmath",
+        [
+         "P"
+        ],
+        "P"
+       ],
+       " ويوازي المستقيم ",
+       [
+        "frmath",
+        [
+         "n"
+        ],
+        "n"
+       ],
+       " إذا كانت ",
+       [
+        "frmath",
+        [
+         "P"
+        ],
+        "P"
+       ],
+       " لا تقع على ",
+       [
+        "frmath",
+        [
+         "n"
+        ],
+        "n"
+       ],
+       "؟"
+      ],
+      [
+       [
+        "مستقيم واحد فقط"
+       ],
+       [
+        "مستقيمان"
+       ],
+       [
+        "ثلاثة مستقيمات"
+       ],
+       [
+        "عدد لا نهائي من المستقيمات"
+       ]
+      ],
+      0,
+      [
+       "من المسلمة: من نقطة لا تقع على مستقيم يمر مستقيم واحد فقط يوازي ذلك المستقيم."
+      ]
+     ]
+    },
+    {
+     "id": "A24",
+     "chapter": 1,
+     "skill": "التبرير الاستقرائي والتخمين",
+     "questionType": "true-false",
+     "q": [
+      [
+       "الاستدلال الاستقرائي يعتمد على أمثلة محددة للوصول إلى تخمين."
+      ],
+      [
+       [
+        "صواب"
+       ],
+       [
+        "خطأ"
+       ]
+      ],
+      0,
+      [
+       "هذا هو تعريف الاستدلال الاستقرائي: ملاحظة أمثلة محددة ثم تعميمها في صورة تخمين."
+      ]
+     ]
+    },
+    {
+     "id": "A25",
+     "chapter": 1,
+     "skill": "العبارات الشرطية",
+     "questionType": "true-false",
+     "q": [
+      [
+       "العكس والمعكوس لعبارة شرطية متكافئان منطقيًا."
+      ],
+      [
+       [
+        "صواب"
+       ],
+       [
+        "خطأ"
+       ]
+      ],
+      0,
+      [
+       "العكس هو تبديل الفرض والنتيجة، والمعكوس هو نفي الفرض والنتيجة، وهما متكافئان منطقيًا (أما العبارة والعكس الإيجابي فهما المتكافئان)."
+      ]
+     ]
+    },
+    {
+     "id": "A26",
+     "chapter": 2,
+     "skill": "الزوايا والمستقيمات المتوازية",
+     "questionType": "true-false",
+     "q": [
+      [
+       "إذا قطع قاطع مستقيمين متوازيين فإن كل زاويتين متبادلتين داخليًا متطابقتان."
+      ],
+      [
+       [
+        "صواب"
+       ],
+       [
+        "خطأ"
+       ]
+      ],
+      0,
+      [
+       "هذه نظرية الزاويتين المتبادلتين داخليًا: عند توازي المستقيمين تكون الزاويتان المتبادلتان داخليًا متطابقتين."
+      ]
+     ]
+    },
+    {
+     "id": "A27",
+     "chapter": 2,
+     "skill": "ميل المستقيم",
+     "questionType": "true-false",
+     "q": [
+      [
+       "ميل المستقيم الأفقي يساوي صفرًا."
+      ],
+      [
+       [
+        "صواب"
+       ],
+       [
+        "خطأ"
+       ]
+      ],
+      0,
+      [
+       "المستقيم الأفقي لا يرتفع ولا ينخفض، فالتغير في y يساوي صفرًا، ومن ثم الميل = 0."
+      ]
+     ]
+    },
+    {
+     "id": "A28",
+     "chapter": 3,
+     "skill": "تصنيف المثلثات",
+     "questionType": "true-false",
+     "q": [
+      [
+       "مجموع قياسات زوايا أي مثلث يساوي ",
+       [
+        "frmath",
+        [
+         "180°"
+        ],
+        "180°"
+       ],
+       "."
+      ],
+      [
+       [
+        "صواب"
+       ],
+       [
+        "خطأ"
+       ]
+      ],
+      0,
+      [
+       "هذه نظرية مجموع قياسات زوايا المثلث: مجموعها 180°."
+      ]
+     ]
+    },
+    {
+     "id": "A29",
+     "chapter": 4,
+     "skill": "التباين في المثلث",
+     "questionType": "true-false",
+     "q": [
+      [
+       "يمكن أن تكون أطوال ",
+       [
+        "frmath",
+        [
+         "3 cm"
+        ],
+        "3 cm"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "7 cm"
+        ],
+        "7 cm"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "10 cm"
+        ],
+        "10 cm"
+       ],
+       " أضلاع مثلث."
+      ],
+      [
+       [
+        "صواب"
+       ],
+       [
+        "خطأ"
+       ]
+      ],
+      1,
+      [
+       "لأن 3 + 7 = 10 وليس أكبر من 10، فلا تحقق المتباينة المثلثية، فهي لا تكوّن مثلثًا."
+      ]
+     ]
+    },
+    {
+     "id": "A30",
+     "chapter": 1,
+     "skill": "إثبات علاقات بين القطع المستقيمة",
+     "questionType": "written",
+     "q": [
+      [
+       "اكتب برهانًا حرًا: معطى أن ",
+       [
+        "frmath",
+        [
+         "B"
+        ],
+        "B"
+       ],
+       " منتصف ",
+       [
+        "frmath",
+        [
+         "AC"
+        ],
+        "AC"
+       ],
+       "، و ",
+       [
+        "frmath",
+        [
+         "C"
+        ],
+        "C"
+       ],
+       " منتصف ",
+       [
+        "frmath",
+        [
+         "BD"
+        ],
+        "BD"
+       ],
+       ". المطلوب: ",
+       [
+        "frmath",
+        [
+         "AB ≅ CD"
+        ],
+        "AB ≅ CD"
+       ],
+       "."
+      ],
+      [],
+      null,
+      "بما أن B منتصف AC فإن AB = BC (تعريف منتصف قطعة).\nوبما أن C منتصف BD فإن BC = CD (تعريف منتصف قطعة).\nإذن AB = CD بخاصية التعدي للمساواة، ومنه AB ≅ CD بتعريف تطابق القطع المستقيمة."
+     ],
+     "solutionOnly": true
+    },
+    {
+     "id": "A31",
+     "chapter": 1,
+     "skill": "البرهان الجبري",
+     "questionType": "written",
+     "q": [
+      [
+       "أثبت أنه إذا كان ",
+       [
+        "frmath",
+        [
+         "−5(x + 4) = 70"
+        ],
+        "−5(x + 4) = 70"
+       ],
+       " فإن ",
+       [
+        "frmath",
+        [
+         "x = −18"
+        ],
+        "x = −18"
+       ],
+       "، مع كتابة تبرير لكل خطوة."
+      ],
+      [],
+      null,
+      "الخطوة 1: −5x − 20 = 70 بخاصية التوزيع.\nالخطوة 2: −5x = 90 بخاصية الجمع للمساواة (أضف 20 إلى الطرفين).\nالخطوة 3: x = −18 بخاصية القسمة للمساواة (اقسم الطرفين على −5)."
+     ],
+     "solutionOnly": true
+    },
+    {
+     "id": "A32",
+     "chapter": 1,
+     "skill": "إثبات علاقات بين القطع المستقيمة",
+     "questionType": "written",
+     "q": [
+      [
+       "أثبت أنه إذا كان ",
+       [
+        "frmath",
+        [
+         "CE ≅ FE"
+        ],
+        "CE ≅ FE"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "ED ≅ EG"
+        ],
+        "ED ≅ EG"
+       ],
+       " فإن ",
+       [
+        "frmath",
+        [
+         "CD ≅ FG"
+        ],
+        "CD ≅ FG"
+       ],
+       "."
+      ],
+      [],
+      null,
+      "CD = CE + ED (جمع القطع المستقيمة).\nFG = FE + EG (جمع القطع المستقيمة).\nبالتعويض عن CE بـ FE وعن ED بـ EG: CD = FE + EG = FG.\nإذن CD ≅ FG بتعريف تطابق القطع."
+     ],
+     "solutionOnly": true
+    },
+    {
+     "id": "A33",
+     "chapter": 1,
+     "skill": "إثبات علاقات بين الزوايا",
+     "questionType": "written",
+     "q": [
+      [
+       "استعمل نظرية الزاويتين المتكاملتين لإيجاد قيمة ",
+       [
+        "frmath",
+        [
+         "x"
+        ],
+        "x"
+       ],
+       " ثم قياس كل زاوية: زاويتان متجاورتان على مستقيم قياساهما ",
+       [
+        "frmath",
+        [
+         "3x"
+        ],
+        "3x"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "2x + 20"
+        ],
+        "2x + 20"
+       ],
+       "."
+      ],
+      [],
+      null,
+      "الزاويتان متجاورتان على مستقيم، فمجموعهما 180°: 3x + 2x + 20 = 180.\n5x + 20 = 180، إذن 5x = 160 و x = 32.\nالزاويتان: 3(32) = 96°، و 2(32) + 20 = 84°.\nالتحقق: 96° + 84° = 180°."
+     ],
+     "solutionOnly": true
+    },
+    {
+     "id": "A34",
+     "chapter": 2,
+     "skill": "الزوايا والمستقيمات المتوازية",
+     "questionType": "written",
+     "q": [
+      [
+       "معطى: ",
+       [
+        "frmath",
+        [
+         "m∠2 + m∠3 = 180°"
+        ],
+        "m∠2 + m∠3 = 180°"
+       ],
+       ". المطلوب: ",
+       [
+        "frmath",
+        [
+         "p ∥ q"
+        ],
+        "p ∥ q"
+       ],
+       "."
+      ],
+      [],
+      null,
+      "الزاويتان ∠2 و ∠3 داخليتان على الجانب نفسه من القاطع (متحالفتان).\nوبما أن مجموعهما 180° فإنهما متكاملتان.\nوبعكس نظرية الزاويتين المتحالفتين: إذا كانت زاويتان داخليتان على الجانب نفسه متكاملتين فإن المستقيمين متوازيان، إذن p ∥ q."
+     ],
+     "solutionOnly": true,
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 320 190",
+       "aria-label": "مستقيمان p و q يقطعهما القاطع t، والزاويتان 2 و3 داخليتان على الجانب نفسه من القاطع"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 2,
+         "y": 2,
+         "width": 316,
+         "height": 186,
+         "rx": 8,
+         "fill": "#f4f7ff",
+         "stroke": "#8f9fbb"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 34,
+         "y1": 64,
+         "x2": 292,
+         "y2": 64,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 34,
+         "y1": 140,
+         "x2": 292,
+         "y2": 140,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 70,
+         "y1": 14,
+         "x2": 250,
+         "y2": 190,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 104.2 64.0 A 17 17 0 0 0 133.4 75.9",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 181.9 140.0 A 17 17 0 0 1 186.7 128.1",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 24,
+         "y": 60,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "p"
+       ],
+       [
+        "text",
+        {
+         "x": 24,
+         "y": 136,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "q"
+       ],
+       [
+        "text",
+        {
+         "x": 56,
+         "y": 26,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "t"
+       ],
+       [
+        "text",
+        {
+         "x": 111.4,
+         "y": 88.1,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "2"
+       ],
+       [
+        "text",
+        {
+         "x": 174.8,
+         "y": 130.2,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "3"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "A35",
+     "chapter": 2,
+     "skill": "ميل المستقيم",
+     "questionType": "written",
+     "q": [
+      [
+       "أوجد ميل كل مستقيم مما يأتي: ",
+       [
+        "frmath",
+        [
+         "(2, 1), (2, −4)"
+        ],
+        "(2, 1), (2, −4)"
+       ],
+       " · ",
+       [
+        "frmath",
+        [
+         "(−4, −3), (3, −3)"
+        ],
+        "(−4, −3), (3, −3)"
+       ],
+       " · ",
+       [
+        "frmath",
+        [
+         "(−2, 3), (1, −3)"
+        ],
+        "(−2, 3), (1, −3)"
+       ],
+       " · ",
+       [
+        "frmath",
+        [
+         "(−1, −2), (3, 3)"
+        ],
+        "(−1, −2), (3, 3)"
+       ],
+       "."
+      ],
+      [],
+      null,
+      "المستقيم المار بـ (2, 1) و (2, −4): المقام = 2 − 2 = 0، فالميل غير معرف (مستقيم رأسي).\nالمستقيم المار بـ (−4, −3) و (3, −3): الميل = (−3 − (−3)) ÷ (3 − (−4)) = 0 ÷ 7 = 0 (مستقيم أفقي).\nالمستقيم المار بـ (−2, 3) و (1, −3): الميل = (−3 − 3) ÷ (1 − (−2)) = −6 ÷ 3 = −2.\nالمستقيم المار بـ (−1, −2) و (3, 3): الميل = (3 − (−2)) ÷ (3 − (−1)) = 5 ÷ 4 = 5/4."
+     ],
+     "solutionOnly": true
+    },
+    {
+     "id": "A36",
+     "chapter": 2,
+     "skill": "المسافة بين نقطة ومستقيم",
+     "questionType": "written",
+     "q": [
+      [
+       "المستقيم ℓ يمر بالنقطتين ",
+       [
+        "frmath",
+        [
+         "(−5, 3)"
+        ],
+        "(−5, 3)"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "(4, −6)"
+        ],
+        "(4, −6)"
+       ],
+       ". أوجد البعد بين المستقيم ℓ والنقطة ",
+       [
+        "frmath",
+        [
+         "P(2, 4)"
+        ],
+        "P(2, 4)"
+       ],
+       "."
+      ],
+      [],
+      null,
+      "ميل ℓ = (−6 − 3) ÷ (4 − (−5)) = −9 ÷ 9 = −1.\nمعادلة ℓ بصيغة الميل ونقطة: y − 3 = −1(x + 5)، ومنها y = −x − 2، أي x + y + 2 = 0.\nالبعد = |2 + 4 + 2| ÷ √(1² + 1²) = 8 ÷ √2 = 4√2 ≈ 5.7 وحدات."
+     ],
+     "solutionOnly": true
+    },
+    {
+     "id": "A37",
+     "chapter": 4,
+     "skill": "إثبات علاقات بين الزوايا",
+     "questionType": "written",
+     "q": [
+      [
+       "اللياقة البدنية: ",
+       [
+        "frmath",
+        [
+         "m∠LMK = 50°"
+        ],
+        "m∠LMK = 50°"
+       ],
+       "، ",
+       [
+        "frmath",
+        [
+         "m∠KLM = x°"
+        ],
+        "m∠KLM = x°"
+       ],
+       "، ",
+       [
+        "frmath",
+        [
+         "m∠JKL = (2x − 15)°"
+        ],
+        "m∠JKL = (2x − 15)°"
+       ],
+       ". أوجد ",
+       [
+        "frmath",
+        [
+         "m∠JKL"
+        ],
+        "m∠JKL"
+       ],
+       "."
+      ],
+      [],
+      null,
+      "∠JKL زاوية خارجية للمثلث KLM عند الرأس K، وتساوي مجموع الزاويتين الداخليتين البعيدتين: ∠JKL = ∠KLM + ∠LMK.\nإذن 2x − 15 = x + 50، ومنه x = 65.\nm∠JKL = 2(65) − 15 = 115°."
+     ],
+     "solutionOnly": true,
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 320 200",
+       "aria-label": "المثلث KLM وامتداد LK إلى J، الزاوية الخارجية JKL وقياسا الزاويتين KLM و LMK"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 2,
+         "y": 2,
+         "width": 316,
+         "height": 196,
+         "rx": 8,
+         "fill": "#f4f7ff",
+         "stroke": "#8f9fbb"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "60,72 232,58 178,180",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 232,
+         "y1": 58,
+         "x2": 292,
+         "y2": 56,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 48,
+         "y": 68,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "L"
+       ],
+       [
+        "text",
+        {
+         "x": 238,
+         "y": 50,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "K"
+       ],
+       [
+        "text",
+        {
+         "x": 182,
+         "y": 196,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "M"
+       ],
+       [
+        "text",
+        {
+         "x": 298,
+         "y": 50,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "J"
+       ],
+       [
+        "text",
+        {
+         "x": 163,
+         "y": 150,
+         "fill": "#0f2b46",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "50°"
+       ],
+       [
+        "text",
+        {
+         "x": 90,
+         "y": 84,
+         "fill": "#0f2b46",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "x°"
+       ],
+       [
+        "text",
+        {
+         "x": 258,
+         "y": 92,
+         "fill": "#0f2b46",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "(2x − 15)°"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "A38",
+     "chapter": 3,
+     "skill": "تطابق المثلثات",
+     "questionType": "written",
+     "q": [
+      [
+       "إذا كان ",
+       [
+        "frmath",
+        [
+         "△ABC ≅ △DFE"
+        ],
+        "△ABC ≅ △DFE"
+       ],
+       "، و ",
+       [
+        "frmath",
+        [
+         "m∠B = 99°"
+        ],
+        "m∠B = 99°"
+       ],
+       "، و ",
+       [
+        "frmath",
+        [
+         "m∠F = 8y − 5"
+        ],
+        "m∠F = 8y − 5"
+       ],
+       "، فأوجد قيمة ",
+       [
+        "frmath",
+        [
+         "y"
+        ],
+        "y"
+       ],
+       "، واذكر العناصر المتناظرة."
+      ],
+      [],
+      null,
+      "في التطابق △ABC ≅ △DFE يتناظر B مع F، إذن m∠B = m∠F:\n8y − 5 = 99، ومنه 8y = 104 و y = 13.\nالعناصر المتناظرة: ∠A ↔ ∠D، ∠B ↔ ∠F، ∠C ↔ ∠E، والقطع AB ↔ DF، BC ↔ FE، AC ↔ DE."
+     ],
+     "solutionOnly": true
+    },
+    {
+     "id": "A39",
+     "chapter": 4,
+     "skill": "المثلثات المتطابقة الضلعين",
+     "questionType": "written",
+     "q": [
+      [
+       "معطى: ",
+       [
+        "frmath",
+        [
+         "LM ≅ LP"
+        ],
+        "LM ≅ LP"
+       ],
+       " في ",
+       [
+        "frmath",
+        [
+         "△LMP"
+        ],
+        "△LMP"
+       ],
+       ". المطلوب: ",
+       [
+        "frmath",
+        [
+         "∠M ≅ ∠P"
+        ],
+        "∠M ≅ ∠P"
+       ],
+       "."
+      ],
+      [],
+      null,
+      "نرسم القطعة LX منصفة للزاوية L لتقطع MP في النقطة X.\nفي △LMX و △LPX: LM ≅ LP (معطى)، و ∠MLX ≅ ∠PLX (لأن LX منصف)، و LX ≅ LX (خاصية الانعكاس).\nإذن △LMX ≅ △LPX بمسلمة SAS، ومنه ∠M ≅ ∠P بالعناصر المتناظرة."
+     ],
+     "solutionOnly": true,
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 230 176",
+       "aria-label": "المثلث LMP وفيه LM ≅ LP"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 2,
+         "y": 2,
+         "width": 226,
+         "height": 172,
+         "rx": 8,
+         "fill": "#f4f7ff",
+         "stroke": "#8f9fbb"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "110,34 34,148 186,148",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 75.9,
+         "y1": 90.0,
+         "x2": 68.1,
+         "y2": 92.0,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 148.6,
+         "y1": 87.0,
+         "x2": 147.4,
+         "y2": 95.0,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 110,
+         "y": 26,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "L"
+       ],
+       [
+        "text",
+        {
+         "x": 22,
+         "y": 162,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "M"
+       ],
+       [
+        "text",
+        {
+         "x": 198,
+         "y": 162,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "P"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "A40",
+     "chapter": 3,
+     "skill": "المثلثات المتطابقة الضلعين",
+     "questionType": "written",
+     "q": [
+      [
+       "أوجد الإحداثيات المجهولة في المثلث ",
+       [
+        "frmath",
+        [
+         "OMP"
+        ],
+        "OMP"
+       ],
+       " المتطابق الضلعين."
+      ],
+      [],
+      null,
+      "النقطة P تقع على المحور x، فإحداثيها الصادي صفر، إذن P(b, 0).\nالرأس الثالث للمثلث يقع عند نقطة الأصل، فإحداثياه (0, 0).\nوبما أن المثلث متطابق الضلعين وساقاه OM و OP فإن b = a."
+     ],
+     "solutionOnly": true,
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 250 196",
+       "aria-label": "مثلث قائم في النقطة O، رأسه M(0, a) والنقطة P(b, ?) على المحور x"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 2,
+         "y": 2,
+         "width": 246,
+         "height": 192,
+         "rx": 8,
+         "fill": "#f4f7ff",
+         "stroke": "#8f9fbb"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 20,
+         "y1": 160,
+         "x2": 236,
+         "y2": 160,
+         "stroke": "#333c4a",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 70,
+         "y1": 186,
+         "x2": 70,
+         "y2": 26,
+         "stroke": "#333c4a",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round",
+         "marker-end": "arrow"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "70,160 70,54 206,160",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 83,
+         "y1": 160,
+         "x2": 83,
+         "y2": 147,
+         "stroke": "#0f2b46",
+         "stroke-width": 1.4,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 83,
+         "y1": 147,
+         "x2": 70,
+         "y2": 147,
+         "stroke": "#0f2b46",
+         "stroke-width": 1.4,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 80,
+         "y": 46,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "start",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "M (0, a)"
+       ],
+       [
+        "text",
+        {
+         "x": 208,
+         "y": 148,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "P (b, ?)"
+       ],
+       [
+        "text",
+        {
+         "x": 58,
+         "y": 176,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "O"
+       ],
+       [
+        "text",
+        {
+         "x": 238,
+         "y": 165,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "x"
+       ],
+       [
+        "text",
+        {
+         "x": 76,
+         "y": 24,
+         "fill": "#152641",
+         "font-size": 12,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "y"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "A41",
+     "chapter": 4,
+     "skill": "مركز المثلث",
+     "questionType": "written",
+     "q": [
+      [
+       "في ",
+       [
+        "frmath",
+        [
+         "△JKL"
+        ],
+        "△JKL"
+       ],
+       " إذا كان ",
+       [
+        "frmath",
+        [
+         "PT = 2"
+        ],
+        "PT = 2"
+       ],
+       " فأوجد ",
+       [
+        "frmath",
+        [
+         "KP"
+        ],
+        "KP"
+       ],
+       "."
+      ],
+      [],
+      null,
+      "النقطة P مركز المثلث (ملتقى متوسطاته)، وهي تقسم كل وسيط بنسبة 2 : 1 من جهة الرأس.\nعلى الوسيط KT: KP = 2 × PT و KT = 3 × PT.\nإذن KP = 2 × 2 = 4."
+     ],
+     "solutionOnly": true,
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 270 200",
+       "aria-label": "المثلث JKL ووسطاؤه المتقاطعة في النقطة P، والوسيط KT"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 2,
+         "y": 2,
+         "width": 266,
+         "height": 196,
+         "rx": 8,
+         "fill": "#f4f7ff",
+         "stroke": "#8f9fbb"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "34,168 128,32 232,168",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 128,
+         "y1": 32,
+         "x2": 133.0,
+         "y2": 168.0,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 34,
+         "y1": 168,
+         "x2": 180.0,
+         "y2": 100.0,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 232,
+         "y1": 168,
+         "x2": 81.0,
+         "y2": 100.0,
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 83.5,
+         "y1": 163.5,
+         "x2": 83.5,
+         "y2": 172.5,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 182.5,
+         "y1": 163.5,
+         "x2": 182.5,
+         "y2": 172.5,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 24,
+         "y": 184,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "J"
+       ],
+       [
+        "text",
+        {
+         "x": 128,
+         "y": 22,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "K"
+       ],
+       [
+        "text",
+        {
+         "x": 242,
+         "y": 184,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "L"
+       ],
+       [
+        "text",
+        {
+         "x": 133.0,
+         "y": 186.0,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "T"
+       ],
+       [
+        "text",
+        {
+         "x": 129.3,
+         "y": 114.7,
+         "fill": "#152641",
+         "font-size": 13,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "P"
+       ],
+       [
+        "text",
+        {
+         "x": 138,
+         "y": 142,
+         "fill": "#0f2b46",
+         "font-size": 12,
+         "text-anchor": "start",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "PT = 2"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "A42",
+     "chapter": 4,
+     "skill": "التباين في المثلث",
+     "questionType": "written",
+     "q": [
+      [
+       "في ",
+       [
+        "frmath",
+        [
+         "△ABC"
+        ],
+        "△ABC"
+       ],
+       ": ",
+       [
+        "frmath",
+        [
+         "AB = 7"
+        ],
+        "AB = 7"
+       ],
+       "، ",
+       [
+        "frmath",
+        [
+         "BC = 5"
+        ],
+        "BC = 5"
+       ],
+       "، ",
+       [
+        "frmath",
+        [
+         "AC = 9"
+        ],
+        "AC = 9"
+       ],
+       ". رتّب زوايا المثلث من الأصغر إلى الأكبر."
+      ],
+      [],
+      null,
+      "الضلع الأصغر هو BC = 5 والمقابلة له ∠A، ثم AB = 7 والمقابلة لها ∠C، ثم AC = 9 والمقابلة لها ∠B.\nإذن الترتيب: m∠A < m∠C < m∠B."
+     ],
+     "solutionOnly": true
+    },
+    {
+     "id": "A43",
+     "chapter": 4,
+     "skill": "التباين في المثلث",
+     "questionType": "written",
+     "q": [
+      [
+       "إذا كان طولا ضلعين في مثلث هما ",
+       [
+        "frmath",
+        [
+         "3 cm"
+        ],
+        "3 cm"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "7 cm"
+        ],
+        "7 cm"
+       ],
+       "، فما أصغر عدد طبيعي يمكن أن يمثل طول الضلع الثالث؟"
+      ],
+      [],
+      null,
+      "بالمتباينة المثلثية: الفرق بين الضلعين < الضلع الثالث < مجموعهما.\n7 − 3 < x < 7 + 3، أي 4 < x < 10.\nأصغر عدد طبيعي يحقق ذلك هو 5 cm."
+     ],
+     "solutionOnly": true
+    },
+    {
+     "id": "A44",
+     "chapter": 3,
+     "skill": "تطابق المثلثات",
+     "questionType": "written",
+     "q": [
+      [
+       "بالاستعانة بالأشكال الأربعة أدناه، اكتب حالة التطابق المناسبة تحت كل شكل (SSS, SAS, ASA, AAS)."
+      ],
+      [],
+      null,
+      "اللوحة (1): زاويتان وضلع غير محصور بينهما ← AAS.\nاللوحة (2): الأضلاع الثلاثة ← SSS.\nاللوحة (3): زاويتان والضلع المحصور بينهما ← ASA.\nاللوحة (4): ضلعان والزاوية المحصورة بينهما ← SAS."
+     ],
+     "solutionOnly": true,
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 390 232",
+       "aria-label": "أربع لوحات، في كل لوحة مثلثان ABC و DFE عليهما علامات التطابق"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 2,
+         "y": 2,
+         "width": 188,
+         "height": 108,
+         "rx": 8,
+         "fill": "#ffffff",
+         "stroke": "#c9d3e2"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "24,94 84,94 54,42",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "114,94 174,94 144,42",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 20,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "A"
+       ],
+       [
+        "text",
+        {
+         "x": 88,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "B"
+       ],
+       [
+        "text",
+        {
+         "x": 54,
+         "y": 36,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "C"
+       ],
+       [
+        "text",
+        {
+         "x": 110,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "D"
+       ],
+       [
+        "text",
+        {
+         "x": 178,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "E"
+       ],
+       [
+        "text",
+        {
+         "x": 144,
+         "y": 36,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "F"
+       ],
+       [
+        "text",
+        {
+         "x": 14,
+         "y": 22,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "start",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "(1)"
+       ],
+       [
+        "line",
+        {
+         "x1": 70.6,
+         "y1": 76.1,
+         "x2": 72.2,
+         "y2": 68.2,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 160.6,
+         "y1": 76.1,
+         "x2": 162.2,
+         "y2": 68.2,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 39.0 94.0 A 15 15 0 0 0 31.5 81.0",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 129.0 94.0 A 15 15 0 0 0 121.5 81.0",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 72.0 94.0 A 12 12 0 0 1 78.0 83.6",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 66.0 94.0 A 18 18 0 0 1 75.0 78.4",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 162.0 94.0 A 12 12 0 0 1 168.0 83.6",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 156.0 94.0 A 18 18 0 0 1 165.0 78.4",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "rect",
+        {
+         "x": 194,
+         "y": 2,
+         "width": 188,
+         "height": 108,
+         "rx": 8,
+         "fill": "#ffffff",
+         "stroke": "#c9d3e2"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "216,94 276,94 246,42",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "306,94 366,94 336,42",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 212,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "A"
+       ],
+       [
+        "text",
+        {
+         "x": 280,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "B"
+       ],
+       [
+        "text",
+        {
+         "x": 246,
+         "y": 36,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "C"
+       ],
+       [
+        "text",
+        {
+         "x": 302,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "D"
+       ],
+       [
+        "text",
+        {
+         "x": 370,
+         "y": 108,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "E"
+       ],
+       [
+        "text",
+        {
+         "x": 336,
+         "y": 36,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "F"
+       ],
+       [
+        "text",
+        {
+         "x": 206,
+         "y": 22,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "start",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "(2)"
+       ],
+       [
+        "line",
+        {
+         "x1": 229.6,
+         "y1": 65.1,
+         "x2": 237.2,
+         "y2": 62.6,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 319.6,
+         "y1": 65.1,
+         "x2": 327.2,
+         "y2": 62.6,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 264.3,
+         "y1": 79.0,
+         "x2": 265.9,
+         "y2": 71.2,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 260.9,
+         "y1": 73.1,
+         "x2": 262.5,
+         "y2": 65.3,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 354.3,
+         "y1": 79.0,
+         "x2": 355.9,
+         "y2": 71.2,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 350.9,
+         "y1": 73.1,
+         "x2": 352.5,
+         "y2": 65.3,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 246.0,
+         "y1": 89.5,
+         "x2": 246.0,
+         "y2": 98.5,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 336.0,
+         "y1": 89.5,
+         "x2": 336.0,
+         "y2": 98.5,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "rect",
+        {
+         "x": 2,
+         "y": 114,
+         "width": 188,
+         "height": 108,
+         "rx": 8,
+         "fill": "#ffffff",
+         "stroke": "#c9d3e2"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "24,206 84,206 54,154",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "114,206 174,206 144,154",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 20,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "A"
+       ],
+       [
+        "text",
+        {
+         "x": 88,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "B"
+       ],
+       [
+        "text",
+        {
+         "x": 54,
+         "y": 148,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "C"
+       ],
+       [
+        "text",
+        {
+         "x": 110,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "D"
+       ],
+       [
+        "text",
+        {
+         "x": 178,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "E"
+       ],
+       [
+        "text",
+        {
+         "x": 144,
+         "y": 148,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "F"
+       ],
+       [
+        "text",
+        {
+         "x": 14,
+         "y": 134,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "start",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "(3)"
+       ],
+       [
+        "line",
+        {
+         "x1": 54.0,
+         "y1": 201.5,
+         "x2": 54.0,
+         "y2": 210.5,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 144.0,
+         "y1": 201.5,
+         "x2": 144.0,
+         "y2": 210.5,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 39.0 206.0 A 15 15 0 0 0 31.5 193.0",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 129.0 206.0 A 15 15 0 0 0 121.5 193.0",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 72.0 206.0 A 12 12 0 0 1 78.0 195.6",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 66.0 206.0 A 18 18 0 0 1 75.0 190.4",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 162.0 206.0 A 12 12 0 0 1 168.0 195.6",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 156.0 206.0 A 18 18 0 0 1 165.0 190.4",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "rect",
+        {
+         "x": 194,
+         "y": 114,
+         "width": 188,
+         "height": 108,
+         "rx": 8,
+         "fill": "#ffffff",
+         "stroke": "#c9d3e2"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "216,206 276,206 246,154",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "polygon",
+        {
+         "points": "306,206 366,206 336,154",
+         "fill": "none",
+         "stroke": "#31566e",
+         "stroke-width": 2,
+         "stroke-linejoin": "round"
+        },
+        []
+       ],
+       [
+        "text",
+        {
+         "x": 212,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "A"
+       ],
+       [
+        "text",
+        {
+         "x": 280,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "B"
+       ],
+       [
+        "text",
+        {
+         "x": 246,
+         "y": 148,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "C"
+       ],
+       [
+        "text",
+        {
+         "x": 302,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "D"
+       ],
+       [
+        "text",
+        {
+         "x": 370,
+         "y": 220,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "E"
+       ],
+       [
+        "text",
+        {
+         "x": 336,
+         "y": 148,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "middle",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "F"
+       ],
+       [
+        "text",
+        {
+         "x": 206,
+         "y": 134,
+         "fill": "#152641",
+         "font-size": 11,
+         "text-anchor": "start",
+         "font-weight": "700",
+         "font-family": "Arial,sans-serif"
+        },
+        [],
+        "(4)"
+       ],
+       [
+        "line",
+        {
+         "x1": 229.6,
+         "y1": 177.1,
+         "x2": 237.2,
+         "y2": 174.6,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 319.6,
+         "y1": 177.1,
+         "x2": 327.2,
+         "y2": 174.6,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 246.0,
+         "y1": 201.5,
+         "x2": 246.0,
+         "y2": 210.5,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "line",
+        {
+         "x1": 336.0,
+         "y1": 201.5,
+         "x2": 336.0,
+         "y2": 210.5,
+         "stroke": "#c0392b",
+         "stroke-width": 1.6,
+         "stroke-linecap": "round"
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 231.0 206.0 A 15 15 0 0 0 223.5 193.0",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ],
+       [
+        "path",
+        {
+         "d": "M 321.0 206.0 A 15 15 0 0 0 313.5 193.0",
+         "fill": "none",
+         "stroke": "#c0392b",
+         "stroke-width": 1.6
+        },
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "A45",
+     "chapter": 1,
+     "skill": "المسلمات والبراهين الحرة",
+     "questionType": "written",
+     "q": [
+      [
+       "إذا وقعت النقطتان ",
+       [
+        "frmath",
+        [
+         "A"
+        ],
+        "A"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "B"
+        ],
+        "B"
+       ],
+       " في المستوى ",
+       [
+        "frmath",
+        [
+         "K"
+        ],
+        "K"
+       ],
+       "، فأثبت أن المستقيم ",
+       [
+        "frmath",
+        [
+         "AB"
+        ],
+        "AB"
+       ],
+       " يقع كليًا في المستوى ",
+       [
+        "frmath",
+        [
+         "K"
+        ],
+        "K"
+       ],
+       "."
+      ],
+      [],
+      null,
+      "من المسلمة: إذا وقعت نقطتان في مستوى فإن المستقيم الذي يحويهما يقع كليًا في ذلك المستوى.\nالنقطتان A و B تقعان في المستوى K (معطى).\nإذن المستقيم AB يقع كليًا في المستوى K."
+     ],
+     "solutionOnly": true
+    },
+    {
+     "id": "A46",
+     "chapter": 4,
+     "skill": "التباين في المثلث",
+     "questionType": "written",
+     "q": [
+      [
+       "إذا كان ",
+       [
+        "frmath",
+        [
+         "AB ≅ FG"
+        ],
+        "AB ≅ FG"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "AC ≅ FH"
+        ],
+        "AC ≅ FH"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "m∠A = 43°"
+        ],
+        "m∠A = 43°"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "m∠F = 30°"
+        ],
+        "m∠F = 30°"
+       ],
+       "، قارن بين ",
+       [
+        "frmath",
+        [
+         "BC"
+        ],
+        "BC"
+       ],
+       " و ",
+       [
+        "frmath",
+        [
+         "GH"
+        ],
+        "GH"
+       ],
+       "."
+      ],
+      [],
+      null,
+      "في المثلثين ABC و FGH: ضلعان متطابقان (AB ≅ FG و AC ≅ FH) والزاويتان المحصورتان بينهما مختلفتان.\nبما أن m∠A = 43° > m∠F = 30°، فإن الضلع المقابل للزاوية الأكبر أطول.\nإذن BC > GH."
+     ],
+     "solutionOnly": true
+    }
+   ]
+  }
+ ]
+}
