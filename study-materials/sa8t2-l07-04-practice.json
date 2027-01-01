@@ -1,0 +1,1432 @@
+{
+ "title": "تدريب | استراتيجية حل المسألة: تمثيل المسألة",
+ "note": "أجب ثم تحقّق من إجابتك. يظهر الشرح بعد المحاولة.",
+ "numerals": "arabic-indic",
+ "lesson": "7-4",
+ "bookPages": [
+  81,
+  82
+ ],
+ "models": [
+  {
+   "id": "sa8t2-l07-04-practice",
+   "title": "تدريب | استراتيجية حل المسألة: تمثيل المسألة",
+   "items": [
+    {
+     "skill": "استعمال استراتيجية تمثيل المسألة",
+     "q": [
+      [
+       "اشترى أحمد عصير تفاح وقطع شوكولاتة بـ ٤٥٫٥ ريالًا، ودفع للبائع ٥٠ ريالًا، فبكم طريقة يمكن أن يسترد الباقي إذا كان لدى البائع قطع من الفئتين: ريال، ١/٢ ريال؟"
+      ],
+      [
+       "٩",
+       "١٠",
+       "٤",
+       "٥"
+      ],
+      3,
+      [
+       "الباقي ٥٠ − ٤٥٫٥ = ٤٫٥ ريال، أي ٤ ريالات ونصف. وعدد قطع نصف الريال يجب أن يكون فرديًّا: ١ أو ٣ أو ٥ أو ٧ أو ٩، ومعها ٤ أو ٣ أو ٢ أو ١ أو ٠ من قطع الريال، فعدد الطرق ٥."
+      ]
+     ]
+    },
+    {
+     "skill": "استعمال استراتيجية تمثيل المسألة",
+     "q": [
+      [
+       "طول ملعب ٨٤ قدمًا، فإذا ركض مبارك ٢٠ قدمًا إلى الأمام و٨ أقدام إلى الخلف، فكم مرة أخرى عليه أن يكرر العملية حتى يصل إلى نهاية الملعب؟"
+      ],
+      [
+       "٦",
+       "٧",
+       "٨",
+       "١٢"
+      ],
+      1,
+      [
+       "في كل مرة يتقدم ٢٠ − ٨ = ١٢ قدمًا، وبعد ٦ مرات يقطع ٧٢ قدمًا، وفي المرة السابعة يتقدم ٢٠ قدمًا فيصل إلى ٩٢ قدمًا، أي يتجاوز نهاية الملعب ٨٤، فعدد المرات ٧."
+      ]
+     ]
+    },
+    {
+     "skill": "استعمال استراتيجية تمثيل المسألة",
+     "q": [
+      [
+       "أراد ماهر أن يرتب خمسة كتب لديه على الرف، بحيث يكون كتاب التفسير أولها وكتاب الاجتماعيات آخرها، فبكم طريقة يمكن ترتيب الكتب الخمسة على الرف؟"
+      ],
+      [
+       "٢٤",
+       "٣",
+       "٦",
+       "١٢"
+      ],
+      2,
+      [
+       "موضعا الكتابين محددان (الأول والأخير)، ويبقى ترتيب الكتب الثلاثة الأخرى: ٣ × ٢ × ١ = ٦ طرق."
+      ]
+     ]
+    },
+    {
+     "skill": "استعمال الاستراتيجية المناسبة",
+     "q": [
+      [
+       "صمّم فهد حديقة منزله على شكل مستطيل، على أن يكون محيطها يساوي ٢ ١/٤ مرة من محيط المستطيل الظاهر في الصورة. أوجد محيط الحديقة."
+      ],
+      [
+       "١٠٨ م",
+       "٢١٦ م",
+       "٤٨ م",
+       "٥٤ م"
+      ],
+      0,
+      [
+       "محيط المستطيل الظاهر = ٢ × (١٦ + ٨) = ٤٨ م، ومحيط الحديقة = ٢ ١/٤ × ٤٨ = ٢٫٢٥ × ٤٨ = ١٠٨ م."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 336 170",
+       "width": 336,
+       "height": 170,
+       "role": "img",
+       "aria-label": "حديقة على شكل مستطيل طولها ١٦ مترًا وعرضها ٨ أمتار",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 34,
+         "y": 22,
+         "width": 268,
+         "height": 120,
+         "fill": "#8fc47a",
+         "stroke": "#1b1b1b",
+         "stroke-width": 1.4,
+         "rx": 2
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": 87.74,
+         "cy": 55.6,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 84.99,
+         "cy": 60.36313972081442,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 79.49,
+         "cy": 60.36313972081442,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 76.74,
+         "cy": 55.6,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 79.49,
+         "cy": 50.836860279185586,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 84.99,
+         "cy": 50.836860279185586,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 82.24,
+         "cy": 55.6,
+         "r": 2.6,
+         "fill": "#c98a2e"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 130.62,
+         "cy": 88.0,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 127.87,
+         "cy": 92.76313972081441,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 122.37,
+         "cy": 92.76313972081441,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 119.62,
+         "cy": 88.0,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 122.37,
+         "cy": 83.23686027918559,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 127.87,
+         "cy": 83.23686027918559,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 125.12,
+         "cy": 88.0,
+         "r": 2.6,
+         "fill": "#c98a2e"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 173.5,
+         "cy": 58.0,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 170.75,
+         "cy": 62.763139720814415,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 165.25,
+         "cy": 62.763139720814415,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 162.5,
+         "cy": 58.0,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 165.25,
+         "cy": 53.23686027918559,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 170.75,
+         "cy": 53.236860279185585,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 168.0,
+         "cy": 58.0,
+         "r": 2.6,
+         "fill": "#c98a2e"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 216.38,
+         "cy": 96.4,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 213.63,
+         "cy": 101.16313972081441,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 208.13,
+         "cy": 101.16313972081441,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 205.38,
+         "cy": 96.4,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 208.13,
+         "cy": 91.6368602791856,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 213.63,
+         "cy": 91.6368602791856,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 210.88,
+         "cy": 96.4,
+         "r": 2.6,
+         "fill": "#c98a2e"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 259.26,
+         "cy": 62.800000000000004,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 256.51,
+         "cy": 67.56313972081442,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 251.01,
+         "cy": 67.56313972081442,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 248.26,
+         "cy": 62.800000000000004,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 251.01,
+         "cy": 58.03686027918559,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 256.51,
+         "cy": 58.03686027918559,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 253.76,
+         "cy": 62.800000000000004,
+         "r": 2.6,
+         "fill": "#c98a2e"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 109.18,
+         "cy": 115.60000000000001,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 106.43,
+         "cy": 120.36313972081442,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 100.93,
+         "cy": 120.36313972081442,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 98.18,
+         "cy": 115.60000000000001,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 100.93,
+         "cy": 110.8368602791856,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 106.43,
+         "cy": 110.8368602791856,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 103.68,
+         "cy": 115.60000000000001,
+         "r": 2.6,
+         "fill": "#c98a2e"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 194.94,
+         "cy": 120.39999999999999,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 192.19,
+         "cy": 125.1631397208144,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 186.69,
+         "cy": 125.1631397208144,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 183.94,
+         "cy": 120.39999999999999,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 186.69,
+         "cy": 115.63686027918558,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 192.19,
+         "cy": 115.63686027918558,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 189.44,
+         "cy": 120.39999999999999,
+         "r": 2.6,
+         "fill": "#c98a2e"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 280.70000000000005,
+         "cy": 108.39999999999999,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 277.95000000000005,
+         "cy": 113.1631397208144,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 272.45000000000005,
+         "cy": 113.1631397208144,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 269.70000000000005,
+         "cy": 108.39999999999999,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 272.45000000000005,
+         "cy": 103.63686027918558,
+         "r": 3.4,
+         "fill": "#5b8fd4"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 277.95000000000005,
+         "cy": 103.63686027918558,
+         "r": 3.4,
+         "fill": "#f2d24b"
+        },
+        null,
+        null
+       ],
+       [
+        "circle",
+        {
+         "cx": 275.20000000000005,
+         "cy": 108.39999999999999,
+         "r": 2.6,
+         "fill": "#c98a2e"
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 168.0,
+         "y": 164,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "١٦ م"
+       ],
+       [
+        "text",
+        {
+         "x": 320,
+         "y": 87.0,
+         "font-size": 13,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "٨ م"
+       ]
+      ]
+     ]
+    },
+    {
+     "skill": "استعمال الاستراتيجية المناسبة",
+     "q": [
+      [
+       "أكمل النمط الآتي."
+      ],
+      [
+       "٨٨ و٦٤",
+       "٩٠ و٧٠",
+       "٨٨ و٧٠",
+       "٨٦ و٧٠"
+      ],
+      2,
+      [
+       "الفرق بين كل حدين يزيد ٢ كل مرة: ١٠٠ − ٢ = ٩٨، ثم ٩٨ − ٤ = ٩٤، ثم ٩٤ − ٦ = ٨٨، ثم ٨٨ − ٨ = ٨٠، ثم ٨٠ − ١٠ = ٧٠، فالعددان ٨٨ و٧٠."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 336 64",
+       "width": 336,
+       "height": 64,
+       "role": "img",
+       "aria-label": "نمط عددي: ١٠٠، ٩٨، ٩٤، مربع فارغ، ٨٠، مربع فارغ",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 272,
+         "y": 10,
+         "width": 50,
+         "height": 44,
+         "fill": "#eaf1f8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.2,
+         "rx": 4
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 297.0,
+         "y": 40,
+         "font-size": 15,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "١٠٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 218,
+         "y": 10,
+         "width": 50,
+         "height": 44,
+         "fill": "#eaf1f8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.2,
+         "rx": 4
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 243.0,
+         "y": 40,
+         "font-size": 15,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "٩٨"
+       ],
+       [
+        "rect",
+        {
+         "x": 164,
+         "y": 10,
+         "width": 50,
+         "height": 44,
+         "fill": "#eaf1f8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.2,
+         "rx": 4
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 189.0,
+         "y": 40,
+         "font-size": 15,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "٩٤"
+       ],
+       [
+        "rect",
+        {
+         "x": 110,
+         "y": 10,
+         "width": 50,
+         "height": 44,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.2,
+         "rx": 4
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": 56,
+         "y": 10,
+         "width": 50,
+         "height": 44,
+         "fill": "#eaf1f8",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.2,
+         "rx": 4
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 81.0,
+         "y": 40,
+         "font-size": 15,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "٨٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 2,
+         "y": 10,
+         "width": 50,
+         "height": 44,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.2,
+         "rx": 4
+        }
+       ]
+      ]
+     ]
+    },
+    {
+     "skill": "استعمال الاستراتيجية المناسبة",
+     "q": [
+      [
+       "في اليوم الأول للعيد كان مع نورة مبلغ من المال، أقرضت أختها منه ٥٠ ريالًا، ثم صرفت نصف الباقي، وفي اليوم الثاني للعيد أعطاها عمها ١٠٠ ريال، وبعد أن صرفت ٩٠ ريالًا بقي معها ١١٠ ريالات. فما المبلغ الذي كان مع نورة في اليوم الأول للعيد؟"
+      ],
+      [
+       "٢٥٠",
+       "٣٠٠",
+       "٤٥٠",
+       "٢٠٠"
+      ],
+      0,
+      [
+       "بالحل العكسي: قبل صرف ٩٠ ريالًا كان معها ١١٠ + ٩٠ = ٢٠٠، وقبل أن يعطيها عمها ١٠٠ ريال كان معها ١٠٠، وهو نصف الباقي بعد الإقراض، فالباقي ٢٠٠، وقبل إقراض ٥٠ ريالًا كان معها ٢٠٠ + ٥٠ = ٢٥٠ ريالًا."
+      ]
+     ]
+    },
+    {
+     "skill": "استعمال الاستراتيجية المناسبة",
+     "q": [
+      [
+       "ما عدد الخيارات التي يمكن لقاسم أن يختار بها زَيَّه من بين: غترة بيضاء أو حمراء أو سكرية مع ثوب أبيض أو بني أو أسود؟"
+      ],
+      [
+       "١٢",
+       "١٨",
+       "٦",
+       "٩"
+      ],
+      3,
+      [
+       "لكل غترة من الغترات الثلاث يمكن اختيار أي ثوب من الأثواب الثلاثة، فعدد الخيارات ٣ × ٣ = ٩."
+      ]
+     ]
+    },
+    {
+     "skill": "استعمال الاستراتيجية المناسبة",
+     "q": [
+      [
+       "تقف علياء وفاطمة ومها وعبير في خط مستقيم. فبكم طريقة يمكن ترتيب هؤلاء البنات؟"
+      ],
+      [
+       "١٢",
+       "٢٤",
+       "٦٤",
+       "٤"
+      ],
+      1,
+      [
+       "عدد البنات ٤، وعدد طرق ترتيبهن ٤ × ٣ × ٢ × ١ = ٢٤ طريقة."
+      ]
+     ]
+    },
+    {
+     "skill": "استعمال الاستراتيجية المناسبة",
+     "q": [
+      [
+       "بالاعتماد على الرسم أدناه، كيف تقارن بين زائري المدينة (أ) والمدينة (هـ)؟"
+      ],
+      [
+       "زائرو المدينة (أ) أكثر من زائري المدينة (هـ)",
+       "زائرو المدينة (هـ) أكثر من زائري المدينة (أ)",
+       "عدد زائري المدينتين متساوٍ تقريبًا",
+       "لا يمكن المقارنة بين المدينتين من الرسم"
+      ],
+      0,
+      [
+       "عمود المدينة (أ) هو الأعلى في الرسم، ويقارب ١٧٥٠ ألف زائر، وعمود المدينة (هـ) أقصر الأعمدة ويقارب ٩٠٠ ألف زائر، فزائرو المدينة (أ) أكثر."
+      ]
+     ],
+     "figure": [
+      "svg",
+      {
+       "viewBox": "0 0 336 228",
+       "width": 336,
+       "height": 228,
+       "role": "img",
+       "aria-label": "رسم بياني بالأعمدة لعدد زائري خمس مدن ألعاب: أ، ب، ج، د، هـ",
+       "style": "max-width:100%;height:auto"
+      },
+      [
+       [
+        "rect",
+        {
+         "x": 48,
+         "y": 30,
+         "width": 278,
+         "height": 150,
+         "fill": "#ffffff",
+         "stroke": "#2b6cb0",
+         "stroke-width": 1.1,
+         "rx": 0
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 43,
+         "y": 183.4,
+         "font-size": 9,
+         "text-anchor": "end",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٠"
+       ],
+       [
+        "line",
+        {
+         "x1": 48,
+         "y1": 163.33333333333334,
+         "x2": 326,
+         "y2": 163.33333333333334,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 43,
+         "y": 166.73333333333335,
+         "font-size": 9,
+         "text-anchor": "end",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٢٠٠"
+       ],
+       [
+        "line",
+        {
+         "x1": 48,
+         "y1": 146.66666666666669,
+         "x2": 326,
+         "y2": 146.66666666666669,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 43,
+         "y": 150.0666666666667,
+         "font-size": 9,
+         "text-anchor": "end",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٤٠٠"
+       ],
+       [
+        "line",
+        {
+         "x1": 48,
+         "y1": 130.0,
+         "x2": 326,
+         "y2": 130.0,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 43,
+         "y": 133.4,
+         "font-size": 9,
+         "text-anchor": "end",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٦٠٠"
+       ],
+       [
+        "line",
+        {
+         "x1": 48,
+         "y1": 113.33333333333334,
+         "x2": 326,
+         "y2": 113.33333333333334,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 43,
+         "y": 116.73333333333335,
+         "font-size": 9,
+         "text-anchor": "end",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "٨٠٠"
+       ],
+       [
+        "line",
+        {
+         "x1": 48,
+         "y1": 96.66666666666666,
+         "x2": 326,
+         "y2": 96.66666666666666,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 43,
+         "y": 100.06666666666666,
+         "font-size": 9,
+         "text-anchor": "end",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٠٠٠"
+       ],
+       [
+        "line",
+        {
+         "x1": 48,
+         "y1": 80.0,
+         "x2": 326,
+         "y2": 80.0,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 43,
+         "y": 83.4,
+         "font-size": 9,
+         "text-anchor": "end",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٢٠٠"
+       ],
+       [
+        "line",
+        {
+         "x1": 48,
+         "y1": 63.33333333333333,
+         "x2": 326,
+         "y2": 63.33333333333333,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 43,
+         "y": 66.73333333333333,
+         "font-size": 9,
+         "text-anchor": "end",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٤٠٠"
+       ],
+       [
+        "line",
+        {
+         "x1": 48,
+         "y1": 46.666666666666686,
+         "x2": 326,
+         "y2": 46.666666666666686,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 43,
+         "y": 50.066666666666684,
+         "font-size": 9,
+         "text-anchor": "end",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٦٠٠"
+       ],
+       [
+        "line",
+        {
+         "x1": 48,
+         "y1": 30.0,
+         "x2": 326,
+         "y2": 30.0,
+         "stroke": "#c8d4e0",
+         "stroke-width": 0.8
+        }
+       ],
+       [
+        "text",
+        {
+         "x": 43,
+         "y": 33.4,
+         "font-size": 9,
+         "text-anchor": "end",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "direction": "ltr"
+        },
+        null,
+        "١٨٠٠"
+       ],
+       [
+        "rect",
+        {
+         "x": 55.0,
+         "y": 34.16666666666666,
+         "width": 41.6,
+         "height": 145.83333333333334,
+         "fill": "#7aa7d8",
+         "stroke": "#3c6ea5",
+         "stroke-width": 0.9
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 75.8,
+         "y": 193,
+         "font-size": 11,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "أ"
+       ],
+       [
+        "rect",
+        {
+         "x": 110.6,
+         "y": 55.0,
+         "width": 41.6,
+         "height": 125.0,
+         "fill": "#7aa7d8",
+         "stroke": "#3c6ea5",
+         "stroke-width": 0.9
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 131.4,
+         "y": 193,
+         "font-size": 11,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "ب"
+       ],
+       [
+        "rect",
+        {
+         "x": 166.2,
+         "y": 88.33333333333333,
+         "width": 41.6,
+         "height": 91.66666666666667,
+         "fill": "#7aa7d8",
+         "stroke": "#3c6ea5",
+         "stroke-width": 0.9
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 187.0,
+         "y": 193,
+         "font-size": 11,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "ج"
+       ],
+       [
+        "rect",
+        {
+         "x": 221.8,
+         "y": 96.66666666666666,
+         "width": 41.6,
+         "height": 83.33333333333334,
+         "fill": "#7aa7d8",
+         "stroke": "#3c6ea5",
+         "stroke-width": 0.9
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 242.60000000000002,
+         "y": 193,
+         "font-size": 11,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "د"
+       ],
+       [
+        "rect",
+        {
+         "x": 277.4,
+         "y": 105.0,
+         "width": 41.6,
+         "height": 75.0,
+         "fill": "#7aa7d8",
+         "stroke": "#3c6ea5",
+         "stroke-width": 0.9
+        },
+        null,
+        null
+       ],
+       [
+        "text",
+        {
+         "x": 298.2,
+         "y": 193,
+         "font-size": 11,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "هـ"
+       ],
+       [
+        "text",
+        {
+         "x": 11,
+         "y": 105.0,
+         "font-size": 9.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "transform": "rotate(-90 11 105.0)"
+        },
+        null,
+        "عدد الزائرين (ألف)"
+       ],
+       [
+        "text",
+        {
+         "x": 168.0,
+         "y": 16,
+         "font-size": 11.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif",
+         "font-weight": "700"
+        },
+        null,
+        "زائرو خمس مدن ألعاب"
+       ],
+       [
+        "text",
+        {
+         "x": 168.0,
+         "y": 224,
+         "font-size": 9.5,
+         "text-anchor": "middle",
+         "fill": "#132649",
+         "font-family": "Noto Naskh Arabic, Noto Sans Arabic, sans-serif"
+        },
+        null,
+        "مدن الألعاب"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
