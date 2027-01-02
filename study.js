@@ -2150,7 +2150,7 @@ const session=mawSessions(k);
   return {title:model.title,note:practice?'تدريب على هذا النموذج · يظهر التصحيح بعد اختيار الإجابة.':model.note,practice,instant:practice,models:[model]};
  }
  if(qDec26Bank(k)){
-  const [,kind,mode]=qDec26Bank(k),practice=mode==='practice',v=await load('qud-december-2026-editions-a30','dec26-editions-v53-dec31-quant'),id1=`qud-dec26-${kind}-01`,id2=`qud-dec26-${kind}-02`,requested=Q.get('model'),id=practice?requested:(requested&&v.models.some(m=>m.id===requested)?requested:id1);
+  const [,kind,mode]=qDec26Bank(k),practice=mode==='practice',v=await load('qud-december-2026-editions-a30','dec26-editions-v54-dec31-quant'),id1=`qud-dec26-${kind}-01`,id2=`qud-dec26-${kind}-02`,requested=Q.get('model'),id=practice?requested:(requested&&v.models.some(m=>m.id===requested)?requested:id1);
   if(!v.models.some(m=>m.id===id))throw unknownQuiz;
   const raw=v.models.find(m=>m.id===id);if(!raw)throw unknownQuiz;
   const model=classic(raw);
